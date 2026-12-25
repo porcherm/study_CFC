@@ -1,0 +1,43 @@
+/* Tailwind 4: a configuração é este arquivo. As cores apontam para os tokens, então o tema escuro troca sozinho. */
+@import "tailwindcss";
+@import "./tokens.css";
+
+@custom-variant dark (&:where([data-tema="escuro"], [data-tema="escuro"] *));
+
+@theme inline {
+  --color-*: initial;
+  --color-folha: var(--folha);
+  --color-pauta: var(--pauta);
+  --color-tinta: var(--tinta);
+  --color-chumbo: var(--chumbo);
+  --color-carbono: var(--carbono);
+  --color-sobre-carbono: var(--sobre-carbono);
+  --color-verde-livro: var(--verde-livro);
+  --color-estorno: var(--estorno);
+  --color-marca-texto: var(--marca-texto);
+  --color-sobre-marca-texto: var(--sobre-marca-texto);
+  --color-linha: var(--linha);
+  --color-contorno: var(--contorno);
+
+  --font-titulo: var(--fonte-titulo);
+  --font-texto: var(--fonte-texto);
+
+  --text-*: initial;
+  --text-nota: var(--texto-nota);
+  --text-apoio: var(--texto-apoio);
+  --text-base: var(--texto-base);
+  --text-enunciado: var(--texto-enunciado);
+  --text-titulo-3: var(--texto-titulo-3);
+  --text-titulo-2: var(--texto-titulo-2);
+  --text-titulo-1: var(--texto-titulo-1);
+  --text-placar: var(--texto-placar);
+
+  --spacing: 0.25rem;
+  --spacing-toque: var(--toque);
+  --container-leitura: var(--medida-leitura);
+
+  --radius-*: initial;
+  --radius-controle: var(--raio-controle);
+  --shadow-*: initial;
+  --shadow-janela: var(--sombra-janela);
+}

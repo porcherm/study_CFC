@@ -1,0 +1,93 @@
+/* Tokens de design. Fonte única de cor, tipo, espaço e raio: nenhuma tela usa valor solto. */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("../../public/fontes/archivo-latin-wdth-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("../../public/fontes/public-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Cor */
+  --folha: #ffffff;
+  --pauta: #e4f0e9;
+  --tinta: #14233b;
+  --chumbo: #4f5d70;
+  --carbono: #2447a8;
+  --sobre-carbono: #ffffff;
+  --verde-livro: #1b6b47;
+  --estorno: #b3261e;
+  --marca-texto: #ffe066;
+  --sobre-marca-texto: #14233b;
+  --linha: #c3d3ca;      /* divisão entre blocos */
+  --contorno: #6b7a8c;   /* borda de controle: 3:1 sobre Folha e Pauta */
+
+  /* Tipo */
+  --fonte-titulo: "Archivo", "Arial Narrow", Arial, sans-serif;
+  --fonte-texto: "Public Sans", system-ui, sans-serif;
+  --largura-titulo: 88%;
+  --texto-nota: 0.8125rem;      /* 13 */
+  --texto-apoio: 0.875rem;      /* 14 */
+  --texto-base: 1rem;           /* 16 */
+  --texto-enunciado: 1.0625rem; /* 17; 18 no desktop */
+  --texto-titulo-3: 1.125rem;   /* 18 */
+  --texto-titulo-2: 1.375rem;   /* 22 */
+  --texto-titulo-1: 1.75rem;    /* 28 */
+  --texto-placar: 3.5rem;       /* 56 */
+  --entrelinha-leitura: 1.6;
+  --entrelinha-interface: 1.4;
+  --entrelinha-titulo: 1.15;
+  --medida-leitura: 70ch;
+
+  /* Espaço: múltiplos de 4 */
+  --espaco-1: 0.25rem;
+  --espaco-2: 0.5rem;
+  --espaco-3: 0.75rem;
+  --espaco-4: 1rem;
+  --espaco-6: 1.5rem;
+  --espaco-8: 2rem;
+  --espaco-12: 3rem;
+  --toque: 2.75rem;             /* 44: área mínima de toque */
+
+  /* Forma */
+  --raio-controle: 4px;
+  --raio-papel: 0;              /* tabela e razonete */
+  --traco: 1px;
+  --traco-t: 2px;               /* as duas linhas do razonete */
+  --sombra-janela: 0 8px 32px rgb(20 35 59 / 0.24); /* só em janela sobreposta */
+
+  /* Movimento: só em resposta a uma ação */
+  --tempo-curto: 120ms;
+  --tempo-longo: 200ms;
+}
+
+@media (min-width: 64rem) {
+  :root { --texto-enunciado: 1.125rem; }
+}
+
+[data-tema="escuro"] {
+  color-scheme: dark;
+  --folha: #142033;
+  --pauta: #1c2c42;
+  --tinta: #eaf1f7;
+  --chumbo: #a9b7c8;
+  --carbono: #8fb0ff;
+  --sobre-carbono: #142033;
+  --verde-livro: #7fd1a6;
+  --estorno: #ff9c92;
+  --linha: #33465f;
+  --contorno: #7f90a6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --tempo-curto: 0ms; --tempo-longo: 0ms; }
+}

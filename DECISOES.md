@@ -34,7 +34,7 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **Confiança abaixo de 0,8 vai para a fila de revisão e sai do sorteio, mas a questão continua na prova completa.** O texto e o gabarito estão certos; só o tema é incerto. O `status` `revisar` fica para falha de conteúdo e esconde a questão.
 - **O conteúdo decide o tema.** Questão sobre uma NBC TG específica fica no tema dessa norma. Em 2020.1 e 2025.1, que imprimem a disciplina, vale a impressa, com duas exceções em 2020.1 (questões 36 e 40), que não cabem em nenhum tema dela.
 - **"Evolução e escolas do pensamento contábil" foi acrescentado à árvore.** Caiu em provas antigas e não está no edital atual, por isso não tem `referencia_edital`.
-- **Dois pesos por disciplina.** O inicial é o da especificação. O recalculado usa as 8 provas da FGV e está em `dados/estatisticas.json`. Falta escolher qual vale por padrão.
+- **Dois pesos por disciplina.** O inicial é o da especificação. O recalculado usa as 8 provas da FGV e está em `dados/estatisticas.json`. O recalculado é o padrão, por escolha do dono do projeto (`peso_simulado` em `dados/arvore.json`).
 
 ## Vigência
 
@@ -44,3 +44,11 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **Tributos sobre consumo:** a marca vale quando o tributo é o assunto ou entra na conta (compras, vendas, estoques, preço). Em balanços e DVA, onde é só mais uma linha, não.
 - **Não confirmado, por isso sem regra:** efeito da NBC TG 51 na classificação de juros e dividendos na DFC.
 - **Fontes:** [NBC TG 51](https://www.legisweb.com.br/legislacao/?id=488310), [revogação da Resolução 750/1993](https://cfc.org.br/noticias/revogacao-da-resolucao-no-7501993-contexto-e-consideracoes/), [NBC PG 01](https://cfc.org.br/noticias/codigo-de-etica-profissional-do-contador-e-atualizado-saiba-o-que-mudou/), [Estrutura Conceitual](https://netcpa.com.br/noticias/contabilidade-cfc-da-nova-redacao-a-nbc-tg-estrutura-conceitual-e-altera-diversas-normas/3766), [12ª edição do MCASP](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico), [fim da EIRELI](https://www.gov.br/mdic/pt-br/assuntos/drei/legislacao/arquivos/oficios-circulares-drei/2021/orientacoes-sobre-a-realizacao-de-arquivamentos-diante-da-revogacao-tacita-da-empresa-individual-de-responsabilidade-limitada-constante-do-inciso-vi-do-art-44-e-do-art-980-a-e-paragrafos-do-codigo-civil.pdf). As datas da NBC TG 47, 48 e 06 vêm da especificação. As da Lei 13.467, do CPC, da LC 155 e do relatório do auditor são de conhecimento geral e não foram conferidas em fonte nesta etapa.
+
+## Design
+
+- **Três cores além da paleta.** `linha` (divisão entre blocos), `contorno` (borda de controle, com pelo menos 3:1 de contraste) e `sobre-carbono` (texto do botão principal).
+- **Fontes hospedadas no próprio site**, sem chamar o Google Fonts. Archivo e Public Sans têm algarismos tabulares (conferido no arquivo) e licença livre.
+- **Tabela em 13 px e de borda a borda no celular.** Assim cinco colunas com centavos cabem em 360 px. Se passar disso, a tabela rola de lado.
+- **No modo treino, o botão da direita é "Conferir"** e vira "Próxima" depois da correção.
+- **A prévia (`web/design/`) é HTML simples**, sem dependências. Vira componente React depois da aprovação.
