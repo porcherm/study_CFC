@@ -1,0 +1,2303 @@
+{
+ "edicao": {
+  "id": "2023.1",
+  "ano": 2023,
+  "numero": 1,
+  "reaplicacao": false,
+  "banca": "Consulplan",
+  "data_prova": "2023-05-07",
+  "status_data": "confirmada",
+  "fonte_url": "https://cfc.org.br/exame-de-suficiencia-anteriores/1o-exame-de-suficiencia-de-2023/"
+ },
+ "prova": {
+  "caderno_tipo": "1",
+  "pdf_url": "https://cfc.org.br/wp-content/uploads/2023/06/EXAME-DE-SUFICIENCIA-TIPO-01-BRANCA_LIMPA.pdf",
+  "pdf_hash": "0a4c5f1bf85ad436be58699120cd27c053809e7f7a0d92f6a5b000846e04007a",
+  "gabarito_url": "https://cdnsite.consulplan.net/concursos/1754%20/%2025_174495.pdf",
+  "gabarito_origem": "oficial",
+  "gabarito_status": "definitivo"
+ },
+ "falhas": [],
+ "questoes": [
+  {
+   "id": "2023.1-01",
+   "numero": 1,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade comercial necessitou reabastecer seus estoques. O preço inicialmente estipulado pelo fornecedor era de R$ 12.000,00 a unidade. A sociedade comercial negociou o preço e acabou adquirindo 10 unidades da mercadoria pelo valor unitário de R$ 11.000,00, totalizando R$ 110.000,00. O valor total da compra inclui ICMS de R$ 20.000,00 e IPI de R$ 10.000,00. Adicionalmente, na compra, a sociedade pagou R$ 5.000,00 de seguro para o transporte de todo lote de mercadorias adquiridas. Poucos dias após a compra, a sociedade comercial revendeu 7 unidades das mercadorias adquiridas pelo valor unitário de R$ 15.000,00, o qual inclui ICMS de R$ 3.000,00. A sociedade comercial incorreu em gastos com frete de R$ 3.000,00 para entregar todas as mercadorias ao cliente. Com base, exclusivamente, nessas informações, após a contabilização das transações descritas, o valor do lucro bruto e o valor do estoque final foram, respectivamente, de:",
+   "alternativas": {
+    "A": "R$ 10.500,00 e R$ 31.500,00.",
+    "B": "R$ 14.500,00 e R$ 28.500,00.",
+    "C": "R$ 17.500,00 e R$ 28.500,00.",
+    "D": "R$ 24.500,00 e R$ 25.500,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q01.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mercadorias",
+   "tema_relacionado": "estoques",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-02",
+   "numero": 2,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "As informações apresentadas no quadro a seguir foram retiradas da folha de pagamento do mês de setembro de 2022, a ser paga em outubro de 2022, da Limpando e Brilhando Ltda:\n\n{{tabela:1}}\n\nConsiderando, exclusivamente, as informações e os valores apresentados no Quadro I, a contabilização das informações extraídas da folha de pagamento provocarão aumento do passivo circulante no montante de:",
+   "alternativas": {
+    "A": "R$ 239.000,00.",
+    "B": "R$ 256.000,00.",
+    "C": "R$ 278.000,00.",
+    "D": "R$ 285.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "QUADRO I",
+       ""
+      ],
+      [
+       "Valor bruto dos salários a pagar",
+       "R$ 200.000,00"
+      ],
+      [
+       "Contribuição previdenciária patronal",
+       "R$ 40.000,00"
+      ],
+      [
+       "Contribuição previdenciária dos empregados",
+       "R$ 22.000,00"
+      ],
+      [
+       "Imposto de Renda Retido na Fonte – IRRF",
+       "R$ 7.000,00"
+      ],
+      [
+       "FGTS",
+       "R$ 16.000,00"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       1,
+       2
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q02.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "folha-pagamento",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-03",
+   "numero": 3,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Para melhorar o controle e a geração de informações mais tempestivas, a Aços Planos S/A iniciou um projeto de desenvolvimento de um *software* para controle das etapas do processo produtivo. A Companhia incorreu nos seguintes gastos no projeto**:\n\n- 01/03/2019 a 31/08/2019: foram gastos R$ 10.000,00 em uma fase considerada de pesquisas, na qual várias indefinições quanto à funcionalidade do *software* foram avaliadas;\n- 01/09/2019 a 31/01/2020: foram gastos R$ 30.000,00, mas não foi possível segregar os valores entre as fases de pesquisas e de desenvolvimento;\n- 01/02/2020 a 30/06/2020: foram gastos R$ 110.000,00 na fase de desenvolvimento do *software*. Nessa fase, foi comprovada a efetividade do *software*, bem como a geração de benefícios econômicos futuros com a sua utilização. Ainda foram gastos R$ 15.000,00 com treinamento dos funcionários do departamento de produção para a utilização do *software*;\n- 01/07/2020: nesta data, foi avaliado que o *software* estava apto e disponível para o uso. A companhia realizou teste de recuperabilidade do ativo e avaliou que o valor em uso do *software* era de R$ 130.000,00.\n\n**A vida útil do *software* foi estimada em 5 anos, com valor residual de 10%, amortizado pelo método linear. Em 31/12/2022, a companhia vendeu o *software* para um concorrente por R$ 65.000,00, tendo em vista ter adquirido outro *software*. Considerando, unicamente, as informações apresentadas e o disposto na NBC TG 04 (R4), o resultado com a venda do *software*, em 31/12/2022, foi de**:",
+   "alternativas": {
+    "A": "Lucro de R$ 4.500,00.",
+    "B": "Lucro de R$ 10.000,00.",
+    "C": "Prejuízo de R$ 3.750,00.",
+    "D": "Prejuízo de R$ 6.500,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q03.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "intangivel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 04"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-04",
+   "numero": 4,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**O balancete de verificação de uma sociedade empresária apresentava as seguintes contas patrimoniais e respectivos saldos em 31/12/2022**:\n\n{{tabela:1}}\n\n**Antes do término do exercício social, a sociedade empresária realizou as seguintes transações em 31/12/2022**:\n\n- Compra de um veículo de R$ 80.000,00, financiado em 20 prestações mensais de R$ 5.000,00;\n- Desconto de uma duplicata com valor nominal de R$ 10.000,00, com vencimento em 60 dias. A instituição financeira cobrou antecipadamente encargos financeiros de R$ 1.000,00;\n- A sociedade empresária recebeu uma encomenda para venda de novos produtos, tendo recebido adiantamento do cliente no valor de R$ 7.000,00;\n- Contratação de apólice de seguro para as máquinas e equipamentos, com vigência de 12 meses. O prêmio do seguro no valor de R$ 6.000,00 foi pago à vista;\n- A fatura de R$ 10.000,00 de um determinado fornecedor foi paga com desconto de 10%.\n\n**Após as devidas contabilizações das transações listadas anteriormente, assinale a alternativa que apresenta o saldo correto em 31/12/2022**:",
+   "alternativas": {
+    "A": "Passivo exigível: R$ 330.000,00.",
+    "B": "Passivo exigível: R$ 350.000,00.",
+    "C": "Ativo imobilizado: R$ 330.000,00.",
+    "D": "Patrimônio líquido: R$ 346.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas contábeis",
+       "Saldo – R$"
+      ],
+      [
+       "Disponibilidades",
+       "40.000,00"
+      ],
+      [
+       "Clientes",
+       "140.000,00"
+      ],
+      [
+       "Estoque",
+       "180.000,00"
+      ],
+      [
+       "Máquinas e equipamentos",
+       "260.000,00"
+      ],
+      [
+       "Depreciação acumulada",
+       "(30.000,00)"
+      ],
+      [
+       "Empréstimos",
+       "100.000,00"
+      ],
+      [
+       "Fornecedores",
+       "80.000,00"
+      ],
+      [
+       "Salários a pagar",
+       "50.000,00"
+      ],
+      [
+       "Tributos a recolher",
+       "14.000,00"
+      ],
+      [
+       "Capital social",
+       "300.000,00"
+      ],
+      [
+       "Lucro ou prejuízo acumulado",
+       "46.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q04.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": "balanco-patrimonial",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-05",
+   "numero": 5,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma indústria, optante do lucro real, apresentou as seguintes receitas, despesas e custos ao final do exercício de 2022**:\n\n- Receita de vendas (tributável): R$ 1.000.000,00;\n- Receita de dividendos recebidos (não tributável): R$ 240.000,00;\n- Custo dos produtos vendidos (dedutível): R$ 420.000,00;\n- Despesas com provisão para processos judiciais (não dedutíveis – temporárias): R$ 100.000,00;\n- Despesas com multas de infrações fiscais (não dedutíveis): R$ 80.000,00.\n\n**A indústria apresenta histórico de lucratividade e um orçamento criterioso que também prevê a apuração de lucro tributável nos próximos cinco anos. Considerando o disposto no NBC TG 32 (R4) – Tributos sobre o Lucro e considerando, para esta questão, a alíquota fixa de tributos sobre o lucro de 34%, o balanço patrimonial, em 31/12/2022, apresentará os seguintes saldos**:",
+   "alternativas": {
+    "A": "Ativo fiscal diferido: R$ 0,00; Tributos sobre o lucro a recolher (passivo circulante): R$ 217.600,00.",
+    "B": "Ativo fiscal diferido: R$ 0,00; Tributos sobre o lucro a recolher (passivo circulante): R$ 197.200,00.",
+    "C": "Ativo fiscal diferido (circulante): R$ 34.000,00; Tributos sobre o lucro a recolher (passivo circulante): R$ 197.200,00.",
+    "D": "Ativo fiscal diferido (realizável a longo prazo): R$ 34.000,00; Tributos sobre o lucro a recolher (passivo circulante): R$ 197.200,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q05.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "tributos-lucro",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 32"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-06",
+   "numero": 6,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Certa empresa realizou uma venda de 1.240 unidades por R$ 180,00 cada unidade, com incidência de ICMS à alíquota de 12%. Destacado na nota, também houve a incidência de 8% de IPI. A empresa adota o método PEPS para o controle de estoque, cujo custo desta venda foi de R$ 115,00 para cada unidade. Considerando, unicamente, as informações disponibilizadas, o Lucro Bruto dessa única transação de venda é de:",
+   "alternativas": {
+    "A": "R$ 17.980,00.",
+    "B": "R$ 26.908,00.",
+    "C": "R$ 35.960,00.",
+    "D": "R$ 53.816,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q06.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mercadorias",
+   "tema_relacionado": "dre",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-07",
+   "numero": 7,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**No encerramento de determinado exercício, uma transportadora possuía os seguintes caminhões**:\n\n{{tabela:1}}\n\n**Durante o exercício, ocorreram fatores internos e externos indicativos de perdas. Desse modo, foram realizados testes de recuperabilidade, gerando as seguintes informações**:\n\n**I**. O valor de mercado do Caminhão A é de R$ 375.000,00. Para vendê-lo, há gastos de R$ 850,00. O fluxo de caixa gerado por este caminhão, descontado ao valor presente, é R$ 373.100,00;\n\n**II**. O valor de mercado do Caminhão B é de R$ 316.200,00. Para vendê-lo, há gastos de R$ 500,00. O fluxo de caixa gerado por este caminhão, descontado ao valor presente, é de R$ 316.100,00;\n\n**III**. O valor de mercado do Caminhão C é de R$ 347.200,00. Para vendê-lo, há gastos de R$ 450,00. O fluxo de caixa gerado por este caminhão, descontado ao valor presente, é de R$ 345.300,00.\n\n**Considerando, unicamente, as informações disponibilizadas e a NBC TG 01 (R4) – Redução ao Valor Recuperável de Ativos, o Valor Contábil Líquido de cada caminhão apresentado no Balanço Patrimonial, em seu encerramento, é de**:",
+   "alternativas": {
+    "A": "Caminhão A = R$ 373.100,00; Caminhão B = R$ 316.100,00; Caminhão C = R$ 347.200,00.",
+    "B": "Caminhão A = R$ 372.600,00; Caminhão B = R$ 316.100,00; Caminhão C = R$ 346.750,00.",
+    "C": "Caminhão A = R$ 374.500,00; Caminhão B = R$ 316.300,00; Caminhão C = R$ 345.300,00.",
+    "D": "Caminhão A = R$ 373.100,00; Caminhão B = R$ 315.700,00; Caminhão C = R$ 345.300,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Valor de Compra",
+       "Depreciação Acumulada"
+      ],
+      [
+       "Caminhão A",
+       "R$ 525.000,00",
+       "R$ 152.400,00"
+      ],
+      [
+       "Caminhão B",
+       "R$ 493.000,00",
+       "R$ 176.700,00"
+      ],
+      [
+       "Caminhão C",
+       "R$ 444.000,00",
+       "R$ 96.200,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q07.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-recuperavel",
+   "tema_relacionado": "depreciacao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-08",
+   "numero": 8,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma empresa prestadora de serviços de informática, estabelecida em Belo Horizonte/MG, apresentou os seguintes dados no mês de julho de certo ano**:\n\n- Recebeu R$ 38.000,00 em função de serviços prestados na cidade de Contagem/MG. O custo destes serviços prestados foi de R$ 16.800,00;\n- Recebeu R$ 84.000,00 em função de serviços prestados na cidade de Belo Horizonte/MG. O custo destes serviços prestados foi de R$ 27.500,00;\n- Incorreu em R$ 3.000,00 de despesas financeiras com Banco situado em Belo Horizonte/MG;\n- Recebeu R$ 20.000,00 em função de serviços prestados na cidade de Buenos Aires/Argentina. O custo destes serviços prestados foi de R$ 6.750,00.\n\n**Considerando, exclusivamente, as informações anteriores, as disposições da Lei Complementar nº 116/2003 (versa sobre o ISSQN) e o fato de a empresa ser tributada pelo Imposto Sobre Serviços de Qualquer Natureza (ISSQN) com a alíquota de 3%, informe o valor devido deste imposto no mês de julho**.",
+   "alternativas": {
+    "A": "R$ 2.391,00.",
+    "B": "R$ 2.728,50.",
+    "C": "R$ 3.660,00.",
+    "D": "R$ 4.260,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q08.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-tributos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei Complementar 116/2003"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-09",
+   "numero": 9,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No dia 20/02/2022, certa indústria adquiriu uma máquina em outro estado da federação por R$ 380.000,00. O frete, de R$ 5.850,00, foi pago pela empresa vendedora. No processo de instalação no parque fabril, foi dispendido o montante de R$ 5.200,00. O valor residual estimado é de R$ 19.400,00. A capacidade produtiva é 3.500 unidades e a vida útil estimada da máquina é de 8.000 h. A indústria espera utilizar a máquina por 8 anos, contados a partir do primeiro dia de operação, que ocorreu em 01/03/2022. Até o dia 31/12/2022, a máquina operou por 450 h e produziu 280 unidades. Baseando-se, exclusivamente, nas informações disponibilizadas e na NBC TG 27 (R4) – Ativo Imobilizado, é correto afirmar que a despesa de depreciação desta máquina, apurada de acordo com o método das horas de trabalho (baseada no uso), no ano de 2022, foi de:",
+   "alternativas": {
+    "A": "R$ 20.576,25.",
+    "B": "R$ 29.732,00.",
+    "C": "R$ 34.293,75.",
+    "D": "R$ 81.288,89."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q09.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "depreciacao",
+   "tema_relacionado": "imobilizado",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 27"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-10",
+   "numero": 10,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No dia 01/10/2022, certa empresa obteve um empréstimo junto a uma instituição financeira no montante de R$ 520.000,00, valor este creditado em sua conta corrente na mesma data. O empréstimo será pago em 8 prestações mensais iguais de R$ 70.985,10 (sistema de amortização *Price*), vencendo a primeira no dia 01/11/2022. Referente a este empréstimo e considerando a taxa de juros compostos de 2% a.m, qual o total, aproximadamente, das despesas de juros relativas ao ano de 2022? Para realização dos cálculos, se necessário, utilize o quadro disponibilizado a seguir:\n\n{{tabela:1}}",
+   "alternativas": {
+    "A": "R$ 19.588,29.",
+    "B": "R$ 20.800,00.",
+    "C": "R$ 27.540,66.",
+    "D": "R$ 60.585,09."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Parcelas",
+       "Juros",
+       "Amortização",
+       "Valor da Parcela",
+       "Saldo Devedor"
+      ],
+      [
+       "---",
+       "----",
+       "---",
+       "----",
+       "R$ 520.000,00"
+      ],
+      [
+       "1ª",
+       "",
+       "",
+       "R$ 70.985,10",
+       ""
+      ],
+      [
+       "2ª",
+       "",
+       "",
+       "R$ 70.985,10",
+       ""
+      ],
+      [
+       "3ª",
+       "",
+       "",
+       "R$ 70.985,10",
+       ""
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q10.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "operacoes-financeiras",
+   "tema_relacionado": "juros",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-11",
+   "numero": 11,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No dia 25/10/2022, determinada empresa recebeu a quantia de R$ 270.000,00 por uma operação de venda de mercadorias. Não havendo o total de mercadorias em estoque, entregou 1/3 na data do fechamento do negócio e agendou a entrega do restante para o dia 05/01/2023. O custo total das mercadorias vendidas é de R$ 210.000,00. Desconsiderando quaisquer tipos de impostos e unicamente as informações disponibilizadas, qual o correto lançamento contábil a ser feito no dia 25/10/2022?",
+   "alternativas": {
+    "A": "{{tabela:1}}",
+    "B": "{{tabela:2}}",
+    "C": "{{tabela:3}}",
+    "D": "{{tabela:4}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "D",
+       "Caixa",
+       "R$ 90.000,00"
+      ],
+      [
+       "D",
+       "Custo da Mercadoria Vendida",
+       "R$ 70.000,00"
+      ],
+      [
+       "C",
+       "Receita de Vendas",
+       "R$ 90.000,00"
+      ],
+      [
+       "C",
+       "Estoques",
+       "R$ 70.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "D",
+       "Caixa",
+       "R$ 270.000,00"
+      ],
+      [
+       "D",
+       "Custo da Mercadoria Vendida",
+       "R$ 70.000,00"
+      ],
+      [
+       "C",
+       "Adiantamento de clientes",
+       "R$ 180.000,00"
+      ],
+      [
+       "C",
+       "Receita de Vendas",
+       "R$ 90.000,00"
+      ],
+      [
+       "C",
+       "Estoques",
+       "R$ 70.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "D",
+       "Caixa",
+       "R$ 270.000,00"
+      ],
+      [
+       "D",
+       "Custo da Mercadoria Vendida",
+       "R$ 210.000,00"
+      ],
+      [
+       "C",
+       "Receita de Vendas",
+       "R$ 270.000,00"
+      ],
+      [
+       "C",
+       "Estoques",
+       "R$ 210.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "D",
+       "Caixa",
+       "R$ 270.000,00"
+      ],
+      [
+       "D",
+       "Custo da Mercadoria Vendida",
+       "R$ 70.000,00"
+      ],
+      [
+       "D",
+       "Receita Futura a Apropriar",
+       "R$ 180.000,00"
+      ],
+      [
+       "C",
+       "Receita de Vendas",
+       "R$ 90.000,00"
+      ],
+      [
+       "C",
+       "Estoques",
+       "R$ 70.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q11.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mercadorias",
+   "tema_relacionado": "escrituracao",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-12",
+   "numero": 12,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma sociedade empresária apresentou as seguintes informações no encerramento do exercício de 2022**:\n\n- Lucro líquido do exercício: R$ 20.000,00;\n- Ajuste positivo no valor justo de instrumentos financeiros disponíveis para venda: R$ 2.500,00;\n- Tributos sobre ajustes de instrumentos financeiros: 30%.\n\n**Considerando, unicamente, as informações apresentadas, a Demonstração do Resultado Abrangente (DRA) deverá evidenciar um resultado de**:",
+   "alternativas": {
+    "A": "R$ 1.750,00.",
+    "B": "R$ 3.250,00.",
+    "C": "R$ 15.750,00.",
+    "D": "R$ 21.750,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q12.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dra",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-13",
+   "numero": 13,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma sociedade empresária apresentou os saldos patrimoniais a seguir, extraídos do Balancete de Verificação em 31/12/2022**:\n\n{{tabela:1}}\n\n**Considerando, unicamente, as informações disponibilizadas e os saldos apresentados, analise as afirmativas a seguir**.\n\n**I**. O valor do Ativo Circulante é de R$ 48.000,00 e do Ativo Não Circulante é de R$ 129.000,00;\n\n**II**. O valor do Passivo Circulante é de R$ 38.000,00 e do Passivo Não Circulante é de R$ 37.000,00;\n\n**III**. O valor do Patrimônio Líquido é de R$ 115.000,00 e do Patrimônio Bruto é de R$ 174.000,00;\n\n**IV**. A diferença entre o Ativo Circulante e o Passivo Circulante é de R$ 10.000,00.\n\n**Está correto o que se afirma em**",
+   "alternativas": {
+    "A": "I, II, III e IV.",
+    "B": "II e III, apenas.",
+    "C": "III e IV, apenas.",
+    "D": "I, II e IV, apenas."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Bancos",
+       "R$ 15.000,00"
+      ],
+      [
+       "Caixa",
+       "R$ 5.000,00"
+      ],
+      [
+       "Capital a Integralizar",
+       "R$ 25.000,00"
+      ],
+      [
+       "Capital Subscrito",
+       "R$ 150.000,00"
+      ],
+      [
+       "Contas a Pagar",
+       "R$ 1.000,00"
+      ],
+      [
+       "Depreciação Acumulada",
+       "R$ 6.000,00"
+      ],
+      [
+       "Duplicatas a Receber",
+       "R$ 19.000,00"
+      ],
+      [
+       "Duplicatas Descontadas",
+       "R$ 9.000,00"
+      ],
+      [
+       "Estoque de Mercadorias para revenda",
+       "R$ 18.000,00"
+      ],
+      [
+       "Financiamentos a Pagar a Longo Prazo",
+       "R$ 12.000,00"
+      ],
+      [
+       "Fornecedores",
+       "R$ 20.000,00"
+      ],
+      [
+       "Imóveis",
+       "R$ 40.000,00"
+      ],
+      [
+       "Impostos a Pagar",
+       "R$ 17.000,00"
+      ],
+      [
+       "Móveis",
+       "R$ 14.000,00"
+      ],
+      [
+       "Participações em outras sociedades",
+       "R$ 30.000,00"
+      ],
+      [
+       "Prejuízos Acumulados",
+       "R$ 10.000,00"
+      ],
+      [
+       "Títulos a Receber a Longo Prazo",
+       "R$ 23.000,00"
+      ],
+      [
+       "Veículos",
+       "R$ 16.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q13.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": "patrimonio",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-14",
+   "numero": 14,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou as seguintes informações para elaboração da Demonstração do Resultado em 31/12/2022:\n\n{{tabela:1}}\n\nConsiderando, unicamente, as informações disponibilizadas, o Lucro Bruto será de:",
+   "alternativas": {
+    "A": "R$ 30.110,00.",
+    "B": "R$ 39.500,00.",
+    "C": "R$ 40.000,00.",
+    "D": "R$ 55.150,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Receita Bruta com Vendas de Mercadorias",
+       "R$ 100.000,00"
+      ],
+      [
+       "PIS sobre vendas",
+       "R$ 650,00"
+      ],
+      [
+       "COFINS sobre vendas",
+       "R$ 3.000,00"
+      ],
+      [
+       "ICMS sobre vendas",
+       "R$ 12.000,00"
+      ],
+      [
+       "Vendas Canceladas",
+       "R$ 1.240,00"
+      ],
+      [
+       "Compras Brutas de Mercadorias para revenda",
+       "R$ 60.000,00"
+      ],
+      [
+       "PIS sobre compras a recuperar",
+       "R$ 390,00"
+      ],
+      [
+       "COFINS sobre compras a recuperar",
+       "R$ 1.800,00"
+      ],
+      [
+       "ICMS sobre compras a recuperar",
+       "R$ 7.200,00"
+      ],
+      [
+       "Estoque Inicial de Mercadorias (01/01/2022)",
+       "R$ 5.000,00"
+      ],
+      [
+       "Estoque Final de Mercadorias (31/12/2022)",
+       "R$ 12.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q14.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-15",
+   "numero": 15,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Cia X presta serviços de auditoria e tem a sua sede no Pará. Em janeiro de X1, a entidade decidiu abrir uma filial no Ceará, tendo transferido um grupo de funcionários para trabalhar na nova filial. Os funcionários transferidos passaram a morar em um imóvel que pertence à Cia X. Pela moradia, cada funcionário paga um aluguel de R$ 5.000,00 por mês. O imóvel em questão deve ser contabilizado no Balanço Patrimonial da Cia X como:",
+   "alternativas": {
+    "A": "Ativo Circulante.",
+    "B": "Ativo Imobilizado.",
+    "C": "Ativo Realizável a Longo Prazo.",
+    "D": "Propriedade para Investimento."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q15.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "imobilizado",
+   "tema_relacionado": "propriedade-investimento",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-16",
+   "numero": 16,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma loja compra e vende mochilas. Em 02/01/X0, a loja comprou 100 unidades de mochilas para revenda por R$ 50,00 cada. O frete para a entrega, no montante de R$ 300,00, foi arcado pela loja compradora. Além disso, a loja gastou R$ 500,00 com a publicidade das mochilas. Cada mochila foi colocada à venda por R$ 80,00. Considerando, exclusivamente, as informações disponibilizadas e, por isso, ignorando os tributos porventura incidentes, assinale o valor do custo unitário da mochila até então apurado pela loja.",
+   "alternativas": {
+    "A": "R$ 50,00.",
+    "B": "R$ 53,00.",
+    "C": "R$ 58,00.",
+    "D": "R$ 80,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q16.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-17",
+   "numero": 17,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma entidade contabilizou os seguintes fatos no ano de X1**:\n\n- Venda à vista de estoque, cujo valor contábil era de R$ 100.000,00 por R$ 300.000,00;\n- Pagamento de R$ 100.000,00 a fornecedores pelo estoque adquirido;\n- Reconhecimento e pagamento de despesas de salários, no valor de R$ 48.000,00;\n- Venda à vista de ativo imobilizado, cujo valor contábil era de R$ 20.000,00 por R$ 35.000,00;\n- Recebimento de R$ 42.000,00 a título de empréstimo bancário.\n\n**Assinale o valor do fluxo de caixa gerado pela Atividade Operacional contabilizado na Demonstração dos Fluxos de Caixa da entidade**.",
+   "alternativas": {
+    "A": "R$ 100.000,00.",
+    "B": "R$ 152.000,00.",
+    "C": "R$ 187.000,00.",
+    "D": "R$ 194.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q17.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-18",
+   "numero": 18,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Considerando os conceitos, os princípios e as finalidades da Contabilidade de Custos, marque <u>V</u> para as afirmativas verdadeiras e <u>F</u> para as falsas**.\n\n( ) Em sua gênese, a Contabilidade de Custos surgiu da necessidade de avaliar os estoques de indústrias de manufaturas. Com o passar do tempo, agregou outras importantes funções: o planejamento, o controle e a tomada de decisão.\n\n( ) No que tange aos aspectos de planejamento e controle, sua missão é subsidiar a elaboração de padrões e orçamentos para, posteriormente, verificar os custos efetivamente incorridos.\n\n( ) A Contabilidade de Custos tem sua aplicação restrita à atividade industrial, sendo de pouca ou nenhuma utilidade nos ramos financeiro e de prestação de serviços.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "V, F, F.",
+    "B": "F, V, V.",
+    "C": "V, V, F.",
+    "D": "F, F, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q18.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-conceitos",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-19",
+   "numero": 19,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Considere as informações a seguir, relativas aos custos incorridos na fabricação do produto de determinada empresa industrial no exercício de 2022 (considere, também, que a empresa fabrica um único produto)**:\n\n- Estoque inicial de produtos acabados .. R$ 45.000,00\n- Depreciação das máquinas R$ 16.000,00\n- Custo de embalagens prontas (individuais) R$ 6.000,00\n\n{{tabela:1}}\n\n<u>Informações adicionais</u>:\n\n- Ao final do exercício, não havia estoques de matéria-prima, nem de produtos em elaboração;\n- Os gastos com energia elétrica e água são alocados à proporção de 25% para o setor administrativo e 75% para o departamento de produção;\n- Em 31/12/2022, o valor total do Estoque de produtos acabados era de R$ 32.500,00.\n\n**Com base, unicamente, nas informações disponibilizadas, o custo de mão de obra direta incorrido no período foi de**:",
+   "alternativas": {
+    "A": "R$ 16.500,00.",
+    "B": "R$ 19.375,00.",
+    "C": "R$ 22.500,00.",
+    "D": "R$ 27.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Aluguel do galpão fabril",
+       "R$ 18.000,00"
+      ],
+      [
+       "Mão de obra indireta",
+       "R$ 4.500,00"
+      ],
+      [
+       "Custos de transformação",
+       "R$ 70.375,00"
+      ],
+      [
+       "Matéria-prima direta",
+       "R$ 25.500,00"
+      ],
+      [
+       "Energia Elétrica/Água",
+       "R$ 12.500,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q19.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custo-producao",
+   "tema_relacionado": "materiais-mao-de-obra",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-20",
+   "numero": 20,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considerando as informações disponibilizadas anteriormente, inclusive a correta resolução da questão anterior, o valor do Custo das Mercadorias Vendidas (CMV) em 2022, de acordo com o método do Custeio por Absorção, é de:",
+   "alternativas": {
+    "A": "R$ 91.875,00.",
+    "B": "R$ 108.375,00.",
+    "C": "R$ 114.375,00.",
+    "D": "R$ 184.750,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q20.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custo-producao",
+   "tema_relacionado": "absorcao-variavel",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-21",
+   "numero": 21,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Um desafio da Contabilidade de Custos tem sido a alocação dos Custos Indiretos de forma que melhor reflita o custo efetivamente incorrido na produção de determinado ativo. Por vezes, os métodos de custeio adotados para fins fiscais são arbitrários, não servindo como fonte para tomada de decisões gerenciais. Para esse fim, outros métodos foram desenvolvidos, dentre eles um que aloca os custos não verticalmente, de acordo com a estrutura organizacional da empresa, mas de forma horizontal e interdepartamental, com base nos processos realizados, em uma tentativa de reduzir as distorções provocadas pelo rateio arbitrário dos custos indiretos. Trata-se do método denominado:",
+   "alternativas": {
+    "A": "Custeio Variável.",
+    "B": "Custeio Escalonado.",
+    "C": "Custeio Pleno (RKW).",
+    "D": "Custeio Baseado em Atividades (ABC)."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q21.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "abc",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-22",
+   "numero": 22,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Constituição Federal, nos artigos 157, inciso I, e 158, inciso I, determina que pertencem aos Estados, Distrito Federal e aos Municípios o imposto de renda e os proventos de qualquer natureza, incidentes na fonte, pagos por eles, por suas autarquias e pelas fundações que instituírem e mantiverem. Desse modo, a contabilidade espelha o fato efetivamente ocorrido: mesmo correspondendo à arrecadação de um tributo de competência da União, tais recursos não pertencem a ela. Considere a incidência do imposto de renda retido na fonte no montante de R$ 50.000,00 da folha de pagamento dos servidores públicos municipais, referente à competência de janeiro de 2023. O valor do referido imposto deverá ser contabilizado pelo município como:",
+   "alternativas": {
+    "A": "Receitas Correntes de Impostos.",
+    "B": "Receitas de Capital de Impostos.",
+    "C": "Receitas Correntes de Transferências da União.",
+    "D": "Receitas de Capital de Transferências da União."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q22.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-receita-orcamentaria",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Constituição Federal"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-23",
+   "numero": 23,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Os princípios orçamentários norteiam a elaboração e a execução do orçamento público e são válidos para todos os poderes e para todas as esferas de governo. Os princípios orçamentários têm caráter impositivo, embora não sejam absolutos, pois alguns deles possuem exceções e relativizações. Considerando que um município tenha incluído, no projeto de Lei Orçamentária Anual, autorização para abertura de crédito adicional suplementar e contratação de operações de crédito, nos termos da lei, é uma exceção a qual princípio orçamentário?",
+   "alternativas": {
+    "A": "Unidade.",
+    "B": "Exclusividade.",
+    "C": "Transparência.",
+    "D": "Universalidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q23.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-principios-orcamentarios",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-24",
+   "numero": 24,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Demonstração das Variações Patrimoniais (DVP) evidenciará as alterações verificadas no patrimônio, resultantes ou independentes da execução orçamentária, e indicará o resultado patrimonial do exercício. O resultado patrimonial do período é apurado na DVP pelo confronto entre as variações patrimoniais quantitativas aumentativas e diminutivas. O valor apurado passa a compor o saldo patrimonial do Balanço Patrimonial (BP) do exercício. Considere a situação hipotética das variações patrimoniais ocorridas no exercício financeiro de 2022 em um determinado município:\n\n{{tabela:1}}\n\nConsiderando, unicamente, as informações disponibilizadas, o resultado patrimonial do município será:",
+   "alternativas": {
+    "A": "R$ 0,00 (nulo).",
+    "B": "R$ 10,00.",
+    "C": "R$ 20,00.",
+    "D": "R$ 30,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Valor recebido de impostos e taxas",
+       "R$ 60,00"
+      ],
+      [
+       "Incorporações de passivos",
+       "R$ 5,00"
+      ],
+      [
+       "Uso de bens, serviços e consumo de capital fixo",
+       "R$ 5,00"
+      ],
+      [
+       "Transferências recebidas de convênios",
+       "R$ 20,00"
+      ],
+      [
+       "Reavaliação e ganhos de ativos",
+       "R$ 4,00"
+      ],
+      [
+       "Transferências concedidas a instituições",
+       "R$ 10,00"
+      ],
+      [
+       "Remuneração do pessoal e encargos",
+       "R$ 40,00"
+      ],
+      [
+       "Benefícios previdenciários e assistenciais",
+       "R$ 20,00"
+      ],
+      [
+       "Resultado positivo da equivalência patrimonial",
+       "R$ 10,00"
+      ],
+      [
+       "Juros auferidos",
+       "R$ 6,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q24.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-demonstracoes",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-25",
+   "numero": 25,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Certa empresa apresentou os seguintes saldos no encerramento do exercício de 2022:\n\n{{tabela:1}}\n\nConsiderando, exclusivamente, as informações disponibilizadas, informe a composição do endividamento dessa empresa.",
+   "alternativas": {
+    "A": "24,43%",
+    "B": "32,33%",
+    "C": "71,85%",
+    "D": "74,62%"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "",
+       "2022 – R$",
+       "",
+       "2022 – R$"
+      ],
+      [
+       "Ativo Circulante:",
+       "",
+       "Passivo Circulante:",
+       ""
+      ],
+      [
+       "Disponíveis",
+       "705",
+       "Fornecedor",
+       "1.155"
+      ],
+      [
+       "Clientes",
+       "1.425",
+       "Salários a Pagar",
+       "300"
+      ],
+      [
+       "Estoques",
+       "765",
+       "",
+       ""
+      ],
+      [
+       "Aplicações Financeiras",
+       "270",
+       "Passivo Não Circulante:",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Financiamento",
+       "4.500"
+      ],
+      [
+       "Ativo Não Circulante:",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Investimentos",
+       "600",
+       "Patrimônio Líquido:",
+       ""
+      ],
+      [
+       "Imobilizado",
+       "3.750",
+       "Capital Social",
+       "1.800"
+      ],
+      [
+       "Intangível",
+       "465",
+       "Reservas de Lucro",
+       "225"
+      ],
+      [
+       "Total 7.980",
+       "",
+       "Total 7.980",
+       ""
+      ]
+     ],
+     "mesclas": [
+      [
+       11,
+       0,
+       1,
+       2
+      ],
+      [
+       11,
+       2,
+       1,
+       2
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q25.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "indices",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-26",
+   "numero": 26,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Durante o processo de fabricação de um produto, uma empresa apresentou as seguintes informações a respeito do Custo Padrão e do Custo Real**:\n\n**CUSTO PADRÃO**:\n\nQuantidade: Preço:\n\n{{tabela:1}}\n\n**CUSTO REAL**:\n\nQuantidade: Preço:\n\n{{tabela:2}}\n\n**Considerando, exclusivamente, as informações anteriores, informe as variações mistas ocorridas, respectivamente, sobre a matéria-prima e sobre a embalagem, informando, também, se referidas variações foram favoráveis (F) ou desfavoráveis (D)**.",
+   "alternativas": {
+    "A": "R$ 10 (D) e R$ 3 (F).",
+    "B": "R$ 60 (D) e R$ 3 (D).",
+    "C": "R$ 60 (D) e R$ 10 (F).",
+    "D": "R$ 240 (D) e R$ 30 (D)."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Matéria-prima",
+       "120 kg",
+       "R$ 12 por kg"
+      ],
+      [
+       "Embalagem",
+       "20 metros",
+       "R$ 5 por metro"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Matéria-prima",
+       "125 kg",
+       "R$ 14 por kg"
+      ],
+      [
+       "Embalagem",
+       "18 metros",
+       "R$ 6,5 por metro"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q26.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "variacoes-custo",
+   "tema_relacionado": "custo-padrao",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-27",
+   "numero": 27,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma sociedade empresária apresentou as seguintes informações**:\n\n{{tabela:1}}\n\n**Considerando somente as informações disponibilizadas, marque <u>V</u> para as afirmativas verdadeiras e <u>F</u> para as falsas**.\n\n( ) O <u>produto A</u> contribui menos do que o produto B para a cobertura dos custos e despesas fixas da empresa, pois seus custos e despesas variáveis são mais elevados.\n\n( ) O <u>produto A</u> é o que mais contribui para a cobertura dos custos e despesas fixas da empresa, pois sua margem de contribuição é a maior dentre os produtos.\n\n( ) O <u>produto B</u> é o que mais contribui para a cobertura dos custos e despesas fixas da empresa, pois apresenta custos e despesas variáveis mais baixos do que os demais produtos.\n\n( ) O <u>produto C</u> contribui negativamente para a cobertura dos custos e despesas fixas da empresa, pois apresenta margem de contribuição negativa.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "F, F, V, V.",
+    "B": "F, V, F, V.",
+    "C": "V, F, V, F.",
+    "D": "V, V, F, F."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Produto A",
+       "Produto B",
+       "Produto C"
+      ],
+      [
+       "Receita de Vendas",
+       "R$ 45.000,00",
+       "R$ 32.000,00",
+       "R$ 27.000,00"
+      ],
+      [
+       "Custos e Despesas Variáveis",
+       "R$ 22.000,00",
+       "R$ 20.000,00",
+       "R$ 29.200,00"
+      ],
+      [
+       "Custos e Despesas Fixas comuns",
+       "R$ 18.000,00",
+       "",
+       ""
+      ]
+     ],
+     "mesclas": [
+      [
+       3,
+       1,
+       1,
+       3
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q27.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "margem-contribuicao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-28",
+   "numero": 28,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Sobre obrigação tributária, analise as afirmativas a seguir**.\n\n**I**. O saldo da conta “IPI a Recolher”, que representa uma obrigação com o governo federal, é resultante de cálculos “por fora” de referido imposto, o qual é calculado sobre o valor bruto cobrado do cliente.\n\n**II**. A conta “IPI a Recolher” existe apenas para empresas contribuintes do IPI.\n\n**III**. Quanto ao Imposto sobre Produtos Industrializados – IPI, a obrigação da empresa contribuinte representa o valor do imposto calculado sobre as vendas efetuadas, deduzido do valor pago por ocasião das compras com direito a crédito.\n\n**IV**. As empresas comerciais contribuintes do IPI, com direito ao crédito do imposto sobre mercadorias vendidas, deverão agregar o valor do imposto ao valor da mercadoria adquirida.\n\n**Está INCORRETO o que se afirma apenas em**",
+   "alternativas": {
+    "A": "III.",
+    "B": "IV.",
+    "C": "I e II.",
+    "D": "I e IV."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q28.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-tributos",
+   "tema_relacionado": "mercadorias",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-29",
+   "numero": 29,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Considerando os direitos trabalhistas, especificamente no que se refere aos Encargos Sociais e ao Fundo de Garantia por Tempo de Serviço (FGTS), marque <u>V</u> para as afirmativas verdadeiras e <u>F</u> para as falsas**.\n\n( ) No que se refere às obrigações da empresa, a parcela do INSS a pagar engloba somente os valores do encargo devidos pela empresa, não devendo ser registrada a contribuição devida pelo empregado.\n\n( ) As obrigações junto à Previdência Social, resultantes dos salários pagos pela empresa, deverão ser registradas em conta do Passivo.\n\n( ) Os registros das obrigações da empresa junto à Previdência Social (INSS e FGTS) devem ser feitos no mês de competência da folha de pagamento a que se referem.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "F, V, V.",
+    "B": "V, F, V.",
+    "C": "F, F, F.",
+    "D": "V, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q29.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-trabalho",
+   "tema_relacionado": "dir-previdencia",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-30",
+   "numero": 30,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em atenção ao Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte, não poderá se beneficiar do tratamento jurídico diferenciado previsto em referido Estatuto, EXCETO:",
+   "alternativas": {
+    "A": "Cooperativas de Crédito.",
+    "B": "Pessoa jurídica que participe do capital de outra pessoa jurídica.",
+    "C": "Empresa de pequeno porte que tenha participação de outra pessoa jurídica em seu capital.",
+    "D": "No caso de microempresa, sociedade empresária devidamente registrada no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, desde que aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q30.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-simples",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-31",
+   "numero": 31,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Um contabilista foi convidado pelo seu cliente lojista para lhe ajudar a identificar sua margem de lucro em uma determinada venda. As seguintes informações foram passadas ao contabilista**:\n\n- O lojista concede desconto de 10% sobre o valor da etiqueta em todas as vendas à vista, independente da modalidade de pagamento;\n- O cliente lojista efetuou o pagamento por meio de cartão de crédito;\n- O valor líquido creditado ao lojista foi de R$ 102,60, já abatida a taxa de desconto da operadora da maquininha, que é de 5%;\n- O preço de custo das mercadorias vendidas é de R$ 60,00.\n\n**Considerando, exclusivamente, as informações disponibilizadas, quanto o lojista receberia, a mais, se ele tivesse efetuado a venda à vista, recebido em espécie (dinheiro) ou PIX (sem tarifa) no ato da venda**?",
+   "alternativas": {
+    "A": "R$ 5,40.",
+    "B": "R$ 7,40.",
+    "C": "R$ 12,00.",
+    "D": "R$ 17,40."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q31.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "taxas",
+   "tema_relacionado": "preco-venda",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.7,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-32",
+   "numero": 32,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Um microempresário, sem controles contábeis fidedignos, precisou calcular o prazo médio de recebimento de suas vendas a prazo. Levando em consideração o fichário de crediário dos recebimentos a serem auferidos e seus respectivos prazos, chegou-se à seguinte distribuição:\n\n{{tabela:1}}\n\nConsiderando, exclusivamente, as informações disponibilizadas, assinale o prazo médio aproximado de recebimentos das vendas desse microempresário.",
+   "alternativas": {
+    "A": "22 dias.",
+    "B": "23 dias.",
+    "C": "24 dias.",
+    "D": "27 dias."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Valor a Receber – R$",
+       "Prazo (dias)"
+      ],
+      [
+       "999",
+       "15"
+      ],
+      [
+       "949",
+       "20"
+      ],
+      [
+       "799",
+       "25"
+      ],
+      [
+       "299",
+       "30"
+      ],
+      [
+       "179",
+       "45"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q32.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ciclos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-33",
+   "numero": 33,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Segundo a Norma Brasileira de Contabilidade – NBC TG – Estrutura Conceitual, as características qualitativas de informações financeiras úteis se aplicam a informações financeiras fornecidas nas demonstrações contábeis, bem como a informações financeiras fornecidas de outras formas. Nesse sentido, se as informações financeiras devem ser úteis, elas devem apresentar características qualitativas fundamentais além daquelas de melhoria, que visam aumentar sua utilidade. Classifique as características qualitativas da informação contábil apresentadas a seguir em Fundamental (F) e de Melhoria (M)**.\n\n( ) Capacidade de Verificação.\n\n( ) Comparabilidade.\n\n( ) Compreensibilidade.\n\n( ) Relevância.\n\n( ) Representação fidedigna.\n\n( ) Tempestividade.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "F, F, M, M, F, M.",
+    "B": "F, M, F, F, M, F.",
+    "C": "M, M, F, M, F, F.",
+    "D": "M, M, M, F, F, M."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q33.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-34",
+   "numero": 34,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou as seguintes informações e respectivos saldos em determinado exercício:\n\n{{tabela:1}}\n\nConsiderando somente as informações disponibilizadas, o valor do capital próprio corresponde a:",
+   "alternativas": {
+    "A": "R$ 6.000,00.",
+    "B": "R$ 7.200,00.",
+    "C": "R$ 11.000,00.",
+    "D": "R$ 16.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Capital Subscrito",
+       "R$ 8.000,00"
+      ],
+      [
+       "Capital a Integralizar",
+       "R$ 2.000,00"
+      ],
+      [
+       "Capital Fixo",
+       "R$ 5.000,00"
+      ],
+      [
+       "Capital de Terceiros",
+       "R$ 10.000,00"
+      ],
+      [
+       "Ações em Tesouraria",
+       "R$ 600,00"
+      ],
+      [
+       "Reservas de Lucros",
+       "R$ 1.400,00"
+      ],
+      [
+       "Prejuízos Acumulados",
+       "R$ 800,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q34.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "patrimonio",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-35",
+   "numero": 35,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 05/01/X0, uma empresa que presta serviços de consultoria contábil vendeu um carro, que antes era utilizado para deslocamento de seus funcionários, obtendo uma receita de R$ 68.000,00 à vista. Tendo por base, unicamente, as informações disponibilizadas, assinale a contabilização correta de referida venda na Demonstração do Resultado do Exercício da empresa.",
+   "alternativas": {
+    "A": "Receitas de Vendas.",
+    "B": "Receitas Financeiras.",
+    "C": "Outras Receitas Operacionais.",
+    "D": "Ganhos com a alienações de ativos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q35.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-36",
+   "numero": 36,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "As contas que formam o patrimônio líquido de uma entidade podem sofrer variações por diferentes motivos. Assinale a alternativa que indica um fato que afeta o patrimônio total de uma entidade.",
+   "alternativas": {
+    "A": "Compensação de prejuízos com reservas.",
+    "B": "Subscrição e integralização de capital social.",
+    "C": "Aumento de capital social com utilização de lucros e reservas.",
+    "D": "Reversões de reservas patrimoniais para a conta de lucros ou prejuízos acumulados."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q36.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-37",
+   "numero": 37,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Com base na NBC PG 100 (R1) – Cumprimento do Código, dos Princípios Fundamentais e da Estrutura Conceitual, analise as afirmativas a seguir**.\n\n**I**. O profissional da contabilidade tem a obrigação de cumprir os princípios fundamentais de Ética Profissional. Contudo, poderá haver casos de conflito na aplicação prática dos princípios, ocasião em que o profissional deverá, sempre de maneira anônima, consultar o respectivo Conselho Regional de Contabilidade, ficando vinculado ao parecer obtido, eximindo-se do dever de julgamento profissional.\n\n**II**. O profissional da contabilidade não deve, de forma consciente, estar associado a relatórios, declarações, comunicações ou outras informações que acredita conter informações ou declarações significativamente falsas ou enganosas. Essa obrigação está diretamente relacionada à observância do princípio fundamental da Integridade.\n\n**III**. Em respeito ao princípio fundamental da Confidencialidade, é vedado ao profissional de contabilidade divulgar informações confidenciais de clientes ou da entidade empregadora, enquanto perdurar seu vínculo com essas pessoas, ainda quando solicitado para a produção de evidências em procedimentos legais.\n\n**Está correto o que se afirma apenas em**",
+   "alternativas": {
+    "A": "I.",
+    "B": "II.",
+    "C": "I e II.",
+    "D": "II e III."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q37.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "normas-profissionais",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PG 100"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-38",
+   "numero": 38,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Considerando as disposições da Norma Brasileira de Contabilidade, NBC PG 200 (R1) de 21 de novembro de 2019, que dispõe sobre contadores empregados (contadores internos), marque <u>V</u> para as afirmativas verdadeiras e <u>F</u> para as falsas**.\n\n( ) Quanto ao uso de critério na preparação ou apresentação das informações, o profissional de contabilidade, ao desenvolver atividades profissionais que não requerem a observância de estrutura de relatório relevante, não deverá exercer qualquer tipo de julgamento profissional.\n\n( ) Ao decidir confiar no trabalho de terceiros, sejam estes dentro ou fora da instituição para a qual trabalha, o profissional de contabilidade estará impedido de exercer julgamento profissional quanto à preparação e apresentação de informações.\n\n( ) O princípio de competência profissional e devido zelo requer que o profissional da contabilidade somente realize tarefas significativas para as quais ele tenha, ou possa vir a obter, treinamento ou experiência suficientes.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "F, F, V.",
+    "B": "V, F, V.",
+    "C": "V, V, F.",
+    "D": "F, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q38.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "normas-profissionais",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PG 200"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-39",
+   "numero": 39,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Consoante o disposto na Norma Brasileira de Contabilidade, NBC PO 900 de 2019, que versa sobre a independência do profissional de contabilidade para trabalho de asseguração diferente de auditoria e revisão, assinale a afirmativa INCORRETA.",
+   "alternativas": {
+    "A": "Durante o período de contratação, a dependência do profissional de contabilidade deve ser assegurada.",
+    "B": "O relatório de asseguração diferente de auditoria e revisão pode incluir restrição de uso e de distribuição.",
+    "C": "Os trabalhos de asseguração podem se basear em afirmações ou estarem baseados em relatório direto. Nos dois casos, envolvem três partes distintas: a firma; a parte responsável; e, os usuários pretendidos.",
+    "D": "No relatório de asseguração diferente de auditoria e revisão, a independência está vinculada aos princípios de objetividade e integridade, compreendendo a independência de pensamento e a aparência de independência."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q39.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "normas-profissionais",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PO 900"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-40",
+   "numero": 40,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Analise as afirmativas a seguir**.\n\n**I**. O Código de Ética do Profissional do Contador fixa a conduta do profissional de contabilidade quando no exercício da sua atividade não se estendendo aos assuntos relacionados à classe.\n\n**II**. A conduta ética do contador se restringe, exclusivamente, aos preceitos estabelecidos na NBC PG 01 – Código de Ética Profissional do Contador.\n\n**III**. O Código de Ética Profissional do Contador não se aplica ao técnico em contabilidade, que tem o seu próprio Código.\n\n**Está INCORRETO o que se afirma em**",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I, apenas.",
+    "C": "II, apenas.",
+    "D": "III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q40.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PG 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-41",
+   "numero": 41,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Para elaboração das demonstrações financeiras do exercício social findo em 31/12/2022, o contador de uma sociedade empresária analisava a classificação e mensuração dos seguintes ativos**:\n\n**1**. Participação societária com intenção de venda no curto prazo;\n\n**2**. Valores a receber de clientes com prazo de vencimento de 500 dias;\n\n**3**. Estoque de mercadorias cujo valor estimado de venda é inferior ao seu custo de aquisição;\n\n**4**. Carteira de recebíveis (decorrentes de vendas a prazo) usualmente destinada à negociação para recebimento antecipado ao vencimento desses valores.\n\n**Considerando o disposto na NBC TG Estrutura Conceitual – Estrutura Conceitual para Relatório Financeiro, na NBC TG 16 (R2) – Estoques, NBC TG 12 – Ajuste a Valor Presente e no NBC TG 48 – Instrumentos Financeiros, as bases de mensuração a serem utilizadas para os quatro ativos descritos acima devem ser as seguintes, respectivamente**:",
+   "alternativas": {
+    "A": "**1**. Valor justo **2**. Valor presente **3**. Valor justo **4**. Valor presente",
+    "B": "**1**. Valor justo **2**. Valor justo **3**. Valor realizável líquido **4**. Valor presente",
+    "C": "**1**. Valor justo **2**. Valor presente **3**. Valor realizável líquido **4**. Valor justo",
+    "D": "**1**. Valor realizável líquido **2**. Valor presente **3**. Valor realizável líquido **4**. Valor justo"
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q41.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-justo",
+   "tema_relacionado": "valor-presente",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual",
+    "NBC TG 16",
+    "NBC TG 12",
+    "NBC TG 48"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-42",
+   "numero": 42,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 30 de outubro de 2019, uma indústria comprou um equipamento pelo valor de R$ 1.200.000,00 à vista. Adicionalmente, a empresa ainda desembolsou R$ 40.000,00 para transportar o equipamento da sede do vendedor ao local de sua instalação, R$ 100.000,00 com tributos não recuperáveis, R$ 10.000,00 com seguro no transporte e incorreu em gastos com instalação no montante de R$ 45.000,00. Devidamente instalada, a máquina ficou apta para produzir em 1º de janeiro de 2020. O método linear foi adotado para o cálculo da depreciação e a vida útil estimada de 10 anos.\n\nEm 01/01/2021, a administração da indústria apurou os seguintes valores na realização do teste de redução ao valor recuperável (*impairment*):\n\n{{tabela:1}}\n\nEm 31/12/2022, a administração da indústria realizou novo teste de redução ao valor recuperável (*impairment*) e apurou os seguintes valores:\n\n{{tabela:2}}\n\n**Considerando, unicamente, as informações disponibilizadas e, ainda, de acordo com a NBC TG 01 (R4) – Redução ao Valor Recuperável de Ativos e com a NBC TG 27 (R4) – Ativo Imobilizado, é correto afirmar que o valor contábil líquido (deduzido o saldo da depreciação acumulada) desse equipamento, em 31/12/2022, foi de**:",
+   "alternativas": {
+    "A": "R$ 889.000,00.",
+    "B": "R$ 950.000,00.",
+    "C": "R$ 976.500,00.",
+    "D": "R$ 1.000.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Valor justo líquido de despesas de venda",
+       "R$ 1.100.000,00"
+      ],
+      [
+       "Valor em uso",
+       "R$ 1.143.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Valor justo líquido de despesas de venda",
+       "R$ 950.000,00"
+      ],
+      [
+       "Valor em uso",
+       "R$ 1.000.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q42.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "depreciacao",
+   "tema_relacionado": "imobilizado",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 01",
+    "NBC TG 27"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-43",
+   "numero": 43,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma sociedade empresária apresentou as seguintes informações sobre as contas do Patrimônio Líquido**:\n\n{{tabela:1}}\n\n**Durante o exercício social de 2022, ocorreram os seguintes eventos**:\n\n- O Capital Social foi aumentado no valor de R$ 10.000,00, em moeda corrente;\n- O Lucro do Exercício foi de R$ 10.000,00;\n- A Reserva para Contingências foi totalmente revertida;\n- A Reserva Legal foi constituída pelo percentual de 5% sobre o lucro do exercício;\n- A Reserva Estatutária foi constituída no valor de R$ 5.750,00;\n- Os Dividendos tiveram a destinação de R$ 5.000,00.\n\n**Considerando unicamente as informações disponibilizadas e as Normas Brasileiras de Contabilidade aplicáveis, é correto afirmar que a Demonstração de Mutações do Patrimônio Líquido (DMPL) evidenciará em 31/12/2022**:",
+   "alternativas": {
+    "A": "O saldo do Patrimônio Líquido no valor de R$ 95.000,00.",
+    "B": "O saldo do Patrimônio Líquido no valor de R$ 80.500,00.",
+    "C": "O saldo da conta de Lucros e Prejuízos Acumulados no valor de R$ 0,00.",
+    "D": "O saldo da conta de Lucros e Prejuízos Acumulados no valor de R$ 20.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Saldo Inicial – (01/01/2022)"
+      ],
+      [
+       "Capital Social",
+       "R$ 50.000,00"
+      ],
+      [
+       "Reserva Legal",
+       "R$ 3.000,00"
+      ],
+      [
+       "Reserva Estatutária",
+       "R$ 5.750,00"
+      ],
+      [
+       "Reserva para Contingências",
+       "R$ 1.250,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2023.1/q43.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-44",
+   "numero": 44,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma sociedade empresária apresentou, em 31/12/2022, as variações ocorridas nas seguintes contas em relação aos saldos existentes em 31/12/2021**:\n\n- Redução do saldo de Estoques de Mercadorias: R$ 2.000,00;\n- Redução do saldo de Fornecedores: R$ 1.400,00;\n- Aumento do saldo de Duplicatas a Receber: R$ 2.200,00;\n- Aumento do saldo de Salários a Pagar: R$ 1.800,00;\n- Aumento de Empréstimos a acionistas: R$ 3.000,00;\n- Aumento de Capital em espécie: R$ 2.500,00.\n\n<u>Informações adicionais</u>:\n\n- O Lucro Líquido do exercício foi de R$ 5.300,00;\n- As despesas com depreciação, do exercício, foram de R$ 1.000,00.\n\n**Considerando, exclusivamente, as informações disponibilizadas e as Normas Brasileiras de Contabilidade aplicáveis, a Demonstração dos Fluxos de Caixa evidenciará um Fluxo de Caixa gerado pelas Atividades Operacionais de**:",
+   "alternativas": {
+    "A": "R$ 5.500,00.",
+    "B": "R$ 6.000,00.",
+    "C": "R$ 6.100,00.",
+    "D": "R$ 6.500,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q44.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-45",
+   "numero": 45,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Sobre as premissas nas quais a auditoria de demonstrações contábeis deve ser conduzida, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Cabe aos auditores fornecer acesso às informações relevantes para elaboração e apresentação das demonstrações contábeis.",
+    "B": "Os auditores são os responsáveis pela elaboração das demonstrações contábeis, inclusive no que diz respeito à adequada apresentação.",
+    "C": "É responsabilidade do auditor conceder acesso irrestrito àqueles que a administração julgar necessário para obtenção de evidências de auditoria.",
+    "D": "A administração da entidade auditada é a responsável pelo controle interno que os administradores e, quando apropriado, os responsáveis pela governança determinam ser necessário para permitir a elaboração de demonstrações contábeis que estejam livres de distorção relevante, independentemente se causada por fraude ou erro."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q45.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-objetivos",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-46",
+   "numero": 46,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Além de profundo conhecimento na área contábil, o auditor deve ter elevado senso de responsabilidade na condução do seu trabalho e ter consciência dos limites de suas atribuições, marque <u>V</u> para as afirmativas verdadeiras e <u>F</u> para as falsas**.\n\n( ) A responsabilidade pela prevenção e detecção da fraude é do auditor.\n\n( ) É importante que o auditor também atue como supervisor geral dos responsáveis pela governança e enfatize a importância de se prevenir fraudes.\n\n( ) O auditor é o responsável pela criação de uma cultura de honestidade e comportamento ético na entidade auditada, o que deve ser reforçado por supervisão ativa dos responsáveis pela governança.\n\n( ) A responsabilidade do auditor pela governança da entidade auditada inclui a consideração do potencial de burlar controles ou de outra influência indevida sobre o processo de elaboração de informações contábeis.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "F, F, F, F.",
+    "B": "V, V, F, F.",
+    "C": "F, V, V, V.",
+    "D": "V, F, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q46.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-fraude",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-47",
+   "numero": 47,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Ariovaldo, profissional graduado em ciências contábeis e com vasta experiência na área, foi legalmente nomeado perito judicial. Ao iniciar os trabalhos, Ariovaldo percebe que, para elaboração do Laudo e respostas aos quesitos formulados pelas partes, não se fazem necessários conhecimentos técnicos ou científicos especializados, mas, tão somente, planilhamento de lançamentos a débito e a crédito existentes em 72 contas bancárias do investigado, além de apuração dos montantes movimentados em todas as contas pelo período de 5 anos. Considerando o grande volume de trabalho, haja vista que todos os extratos bancários foram disponibilizados em meio físico (impressos), o fato de outros servidores do judiciário ou mesmo de outros órgãos públicos serem capazes de fazer o planilhamento e a apuração dos saldos movimentados, as disposições do Código de Processo Civil e, unicamente, as informações anteriormente disponibilizadas, Ariovaldo deve:",
+   "alternativas": {
+    "A": "Alegar impedimento e recusar o trabalho.",
+    "B": "Escusar-se do encargo alegando justo motivo.",
+    "C": "Empregar toda diligência exigida e, no prazo acordado, entregar seu trabalho.",
+    "D": "Declarar possibilidade de suspeição, pois esse tipo de trabalho tem grande probabilidade de erro."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q47.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-perito",
+   "tema_relacionado": "per-normas",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Código de Processo Civil"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-48",
+   "numero": 48,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Mário, formado em direito e em ciências contábeis, já atuou como perito judicial designado em inúmeras periciais contábeis requisitadas pelo Poder Judiciário. Profundo conhecedor, também, de direito tributário, foi aprovado em concurso público, devidamente empossado, tornando-se membro do Ministério Público. Considerando as disposições do Código de Processo Civil e, unicamente, as informações anteriormente disponibilizadas, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Por ter se tornado membro do Ministério Público, Mário está impedido de atuar como perito judicial.",
+    "B": "Se Mário tornou-se membro do Ministério Público Federal, ele poderá atuar como perito judicial na esfera estadual.",
+    "C": "Mário poderá atuar como perito judicial na área contábil, pois o concurso para o qual foi aprovado se deve à sua formação em direito.",
+    "D": "Desde que os trabalhos periciais não tenham ligação com as causas nas quais ele atua no Ministério Público, não há impedimento para que Mário atue como perito judicial."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q48.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-perito",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Código de Processo Civil"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-49",
+   "numero": 49,
+   "origem": "oficial",
+   "apoio_md": "**Texto para responder às questões <u>49</u> e <u>50</u>**.\n\nA partir da metade da década de 1990, o termo meio ambiente passou a ter destaque em razão da sua importância para a sobrevivência e evolução das espécies, tanto da fauna quanto da flora. A sociedade não se sustenta sem as condições equilibradas da natureza, como água potável, ar puro, solo fértil e clima agradável. Com a preocupação crescente da sociedade em relação ao meio ambiente, as empresas mais conscientes passaram também a se preocupar e tratar esta área, como, por exemplo, por meio da aplicação de esforços em sustentabilidade e esforços para a destinação correta de resíduos. Da mesma forma que outras áreas de uma organização, como produção, insumos, maquinários, entre outros, os impactos ambientais gerados pelo processo produtivo também podem ser calculados, passando a fazer parte do sistema contábil da empresa, e, assim, surge a contabilidade ambiental. Um sistema contábil ambiental é uma importante ferramenta para o fornecimento de informações aos usuários internos e também aos externos da organização; por meio dessas informações, ele auxilia a tomada de decisões e a fixação de políticas ambientais. Este trabalho está focado no desenvolvimento sustentável, na sustentabilidade econômica, social e ambiental, bem como na contabilidade ambiental e seus respectivos grupos contábeis, como ativos, passivos, custos, despesas e receitas ambientais, e nos sistemas de informações contábeis. Objetiva-se apresentar as vantagens que a contabilidade ambiental pode proporcionar para as organizações e para a sociedade em geral. A contabilidade é um dos principais sistemas de informação de uma empresa. Ela também deve evidenciar monetariamente os resultados alcançados no processo de proteção e preservação do meio ambiente. No passado as organizações se preocupavam apenas com a eficiência dos sistemas produtivos, porém atualmente, com o aumento da concorrência e das dificuldades no mercado, há um crescimento da contabilidade ambiental em suas estratégias.\n\n(***Francielle Both. Augusto Fischer. Unoesc & Ciência – ACSA v. 8 n. 1, 2017. Disponível em: https://periodicos.unoesc.edu.br/acsa/article/view/12599***.\n\n***Fragmento***.)",
+   "enunciado_md": "Considerando as informações e ideias apresentadas no texto, pode-se afirmar que:",
+   "alternativas": {
+    "A": "Fatores externos às organizações são reconhecidos como elementos de contribuição para mudança de atuação e estratégias incluindo questões relacionadas ao meio ambiente.",
+    "B": "A necessidade do estabelecimento de uma relação direta entre a contabilidade e o meio ambiente surge a partir do momento que empresas passam a se interessar por tal aspecto de sua produção.",
+    "C": "A partir de um marcador temporal, a importância do assunto meio ambiente é evidenciada na sociedade, demonstrando a evolução e o desenvolvimento dos ideais determinada pela evolução de aspecto histórico.",
+    "D": "Políticas ambientais bem definidas, objetivas e precisas são capazes de contribuir de fato para que um sistema contábil ambiental alcance outras áreas da organização, contribuindo positivamente de forma a extrapolar o objetivo inicial."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q49.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2023.1-50",
+   "numero": 50,
+   "origem": "oficial",
+   "apoio_md": "**Texto para responder às questões <u>49</u> e <u>50</u>**.\n\nA partir da metade da década de 1990, o termo meio ambiente passou a ter destaque em razão da sua importância para a sobrevivência e evolução das espécies, tanto da fauna quanto da flora. A sociedade não se sustenta sem as condições equilibradas da natureza, como água potável, ar puro, solo fértil e clima agradável. Com a preocupação crescente da sociedade em relação ao meio ambiente, as empresas mais conscientes passaram também a se preocupar e tratar esta área, como, por exemplo, por meio da aplicação de esforços em sustentabilidade e esforços para a destinação correta de resíduos. Da mesma forma que outras áreas de uma organização, como produção, insumos, maquinários, entre outros, os impactos ambientais gerados pelo processo produtivo também podem ser calculados, passando a fazer parte do sistema contábil da empresa, e, assim, surge a contabilidade ambiental. Um sistema contábil ambiental é uma importante ferramenta para o fornecimento de informações aos usuários internos e também aos externos da organização; por meio dessas informações, ele auxilia a tomada de decisões e a fixação de políticas ambientais. Este trabalho está focado no desenvolvimento sustentável, na sustentabilidade econômica, social e ambiental, bem como na contabilidade ambiental e seus respectivos grupos contábeis, como ativos, passivos, custos, despesas e receitas ambientais, e nos sistemas de informações contábeis. Objetiva-se apresentar as vantagens que a contabilidade ambiental pode proporcionar para as organizações e para a sociedade em geral. A contabilidade é um dos principais sistemas de informação de uma empresa. Ela também deve evidenciar monetariamente os resultados alcançados no processo de proteção e preservação do meio ambiente. No passado as organizações se preocupavam apenas com a eficiência dos sistemas produtivos, porém atualmente, com o aumento da concorrência e das dificuldades no mercado, há um crescimento da contabilidade ambiental em suas estratégias.\n\n(***Francielle Both. Augusto Fischer. Unoesc & Ciência – ACSA v. 8 n. 1, 2017. Disponível em: https://periodicos.unoesc.edu.br/acsa/article/view/12599***.\n\n***Fragmento***.)",
+   "enunciado_md": "“*No passado as organizações se preocupavam apenas com a eficiência dos sistemas produtivos, porém atualmente, com o aumento da concorrência e das dificuldades no mercado, há um crescimento da contabilidade ambiental em suas estratégias*.” Em relação ao período anterior, pode-se afirmar que a mensagem essencial apresentada em seu enunciado não teria o seu sentido original modificado caso fosse reescrito como indicado em:",
+   "alternativas": {
+    "A": "Nos dias atuais, a contabilidade ambiental – em sua atuação – tem crescido consideravelmente. No passado, a eficiência dos sistemas produtivos era a única preocupação das organizações.",
+    "B": "No passado, a eficiência dos sistemas produtivos era vista com grande preocupação, e atualmente, com o aumento da concorrência e das dificuldades no mercado, há um crescimento da contabilidade ambiental em suas estratégias.",
+    "C": "Em outros tempos, havia grande relevância para a eficiência dos sistemas produtivos; atualmente, com o aumento da concorrência e das dificuldades no mercado, a preocupação passa a ser com a contabilidade ambiental em suas estratégias.",
+    "D": "No passado, de certo modo, as organizações se preocupavam exclusivamente com a eficiência dos sistemas produtivos, porém, atualmente, com o aumento da concorrência e das dificuldades no mercado, tem havido um crescimento da contabilidade ambiental em suas estratégias."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2023.1/q50.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-coesao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  }
+ ]
+}

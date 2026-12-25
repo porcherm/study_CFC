@@ -1,0 +1,3106 @@
+{
+ "edicao": {
+  "id": "2014.2",
+  "ano": 2014,
+  "numero": 2,
+  "reaplicacao": false,
+  "banca": "FBC",
+  "data_prova": "2014-09-14",
+  "status_data": "confirmada",
+  "fonte_url": "https://cfc.org.br/exame-de-suficiencia-anteriores/2o-exame-de-suficiencia-de-2014/"
+ },
+ "prova": {
+  "caderno_tipo": "único",
+  "pdf_url": "https://cfc.org.br/wp-content/uploads/2025/03/2014_2_bac_prova.pdf",
+  "pdf_hash": "e15318fbd54bb4725ca24a4fc96c4dd48891f97bb0103414b6b6a4de0fa4d4c3",
+  "gabarito_url": "https://web.archive.org/web/20191023190454id_/https://cfc.org.br/wp-content/uploads/2014/07/Gabaritos_ExSuf_2_2014_BACHAREL-2.pdf",
+  "gabarito_origem": "arquivo",
+  "gabarito_status": "definitivo"
+ },
+ "falhas": [
+  "baixada, depois de falhar em outra fonte: gabarito https://cfc.org.br/wp-content/uploads/2014/07/Gabaritos_ExSuf_2_2014_BACHAREL-2.pdf: não existe mais no site oficial"
+ ],
+ "questoes": [
+  {
+   "id": "2014.2-01",
+   "numero": 1,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária contraiu, em 30.6.2014, um empréstimo, para pagamento em 6 meses, no valor de R$24.000,00. Foi descontada, no ato da liberação do referido empréstimo, a importância de R$2.000,00, a título de juros relativos ao contrato de empréstimo.\n\n**Considerando-se que a apuração do resultado é mensal, o registro contábil dessa transação, no momento da concessão do empréstimo, será**:",
+   "alternativas": {
+    "A": "{{tabela:1}}",
+    "B": "{{tabela:2}}",
+    "C": "{{tabela:3}}",
+    "D": "{{tabela:4}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Bancos Conta Movimento - Ativo",
+       "R$22.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Juros a Transcorrer - Passivo",
+       "R$2.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Empréstimos a Pagar - Passivo",
+       "R$24.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Bancos Conta Movimento - Ativo",
+       "R$24.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Juros a Transcorrer - Passivo",
+       "R$2.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Empréstimos a Pagar - Passivo",
+       "R$22.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Bancos Conta Movimento - Ativo",
+       "R$24.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Despesas Financeiras - Resultado",
+       "R$2.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Empréstimos a Pagar - Passivo",
+       "R$22.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Bancos Conta Movimento - Ativo",
+       "R$22.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Despesas Financeiras - Resultado",
+       "R$2.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Empréstimos a Pagar - Passivo",
+       "R$24.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q01.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "operacoes-financeiras",
+   "tema_relacionado": "escrituracao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-02",
+   "numero": 2,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou as seguintes informações relacionadas às operações com mercadorias:\n\n{{tabela:1}}\n\n**Considerando-se que o seguro e o frete sobre as mercadorias adquiridas no período foram pagos pela empresa compradora, e desconsiderando os efeitos tributários das operações, é CORRETO afirmar que o Estoque Final de Mercadorias é de**:",
+   "alternativas": {
+    "A": "R$24.800,00.",
+    "B": "R$26.300,00.",
+    "C": "R$27.400,00.",
+    "D": "R$27.700,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Receita bruta com venda de mercadorias",
+       "R$210.000,00"
+      ],
+      [
+       "Seguro sobre mercadorias adquiridas no período",
+       "R$300,00"
+      ],
+      [
+       "Fretes sobre mercadorias adquiridas no período",
+       "R$400,00"
+      ],
+      [
+       "Estoque inicial de mercadorias",
+       "R$35.000,00"
+      ],
+      [
+       "Abatimentos sobre vendas",
+       "R$1.500,00"
+      ],
+      [
+       "Devolução de mercadorias adquiridas no período",
+       "R$3.000,00"
+      ],
+      [
+       "Custo das mercadorias vendidas",
+       "R$140.000,00"
+      ],
+      [
+       "Compras de mercadorias no período",
+       "R$135.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q02.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": "mercadorias",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-03",
+   "numero": 3,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG 26 (R1) – Apresentação das Demonstrações Contábeis, são exemplos de informações apresentadas na Demonstração do Resultado Abrangente, **EXCETO**:",
+   "alternativas": {
+    "A": "ajustes de conversão do período.",
+    "B": "aumento de capital em dinheiro.",
+    "C": "equivalência patrimonial sobre ganhos abrangentes de coligadas.",
+    "D": "realização da reserva de reavaliação."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q03.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dra",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 26"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "A NBC TG 51 substitui a NBC TG 26 a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-04",
+   "numero": 4,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com relação à ITG 1000 – Modelo Contábil para Microempresa e Empresa de Pequeno Porte, identifique nos itens abaixo o(s) elemento(s) que deve(m) constar, obrigatoriamente, nas Notas Explicativas relativas às Demonstrações Contábeis.\n\nI. Declaração explícita e não reservada em conformidade com a ITG 1000.\n\nII. Descrição resumida das operações da entidade e suas principais atividades.\n\nIII. Referência às principais práticas contábeis adotadas na elaboração das demonstrações contábeis.\n\nIV. Descrição resumida das políticas contábeis significativas utilizadas pela entidade.\n\n**Deve(m) constar, obrigatoriamente, nas Notas Explicativas, o(s) elemento(s) apresentado(s) no(s) item(ns)**:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I, II, III e IV.",
+    "C": "II e III, apenas.",
+    "D": "III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q04.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "pme",
+   "tema_relacionado": "notas-explicativas",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "ITG 1000"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-05",
+   "numero": 5,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentava, ao final do exercício de 2013, um saldo de R$1.530.000,00 na conta Máquinas e Equipamentos, assim discriminado:\n\n{{tabela:1}}\n\nA empresa realiza a contabilização mensal dos encargos de depreciação e utiliza, para todos os equipamentos, uma taxa anual de 24%. Além disso, considera o valor residual igual a zero. Todos os equipamentos entraram em uso na data de sua aquisição.\n\n**Considerando-se os dados acima, assinale a opção que apresenta o valor dos encargos com depreciação no ano de 2013**.",
+   "alternativas": {
+    "A": "R$255.000,00.",
+    "B": "R$367.200,00.",
+    "C": "R$391.000,00.",
+    "D": "R$503.200,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Equipamento",
+       "Aquisição",
+       "Custo de Aquisição"
+      ],
+      [
+       "A",
+       "2.3.2012",
+       "R$680.000,00"
+      ],
+      [
+       "B",
+       "1 .6.2013",
+       "R$510.000,00"
+      ],
+      [
+       "C",
+       "1 .10.2013",
+       "R$340.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q05.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "depreciacao",
+   "tema_relacionado": "imobilizado",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-06",
+   "numero": 6,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou os seguintes dados de transações realizadas\n\n{{tabela:1}}\n\n**Com base nos dados acima, e sabendo-se que o ICMS sobre as compras é recuperável, a apuração do resultado apresenta**:",
+   "alternativas": {
+    "A": "Lucro Bruto de R$3.725,00.",
+    "B": "Lucro Bruto de R$6.125,00.",
+    "C": "Lucro Líquido de R$2.125,00.",
+    "D": "Lucro Líquido de R$8.845,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Dados",
+       "Valores"
+      ],
+      [
+       "Estoque inicial de mercadorias",
+       "R$6.250,00"
+      ],
+      [
+       "Compras de mercadorias – valor total da nota fiscal",
+       "R$16.000,00"
+      ],
+      [
+       "Vendas de mercadorias – valor total da nota fiscal",
+       "R$18.500,00"
+      ],
+      [
+       "Estoque final de mercadorias",
+       "R$10.250,00"
+      ],
+      [
+       "ICMS recuperável, destacado na nota fiscal de compra",
+       "R$2.400,00"
+      ],
+      [
+       "ICMS a recolher",
+       "R$375,00"
+      ],
+      [
+       "ICMS sobre vendas, destacado na nota fiscal de venda",
+       "R$2.775,00"
+      ],
+      [
+       "Despesas com salários",
+       "R$4.000,00"
+      ],
+      [
+       "Despesas com encargos trabalhistas",
+       "R$480,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q06.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mercadorias",
+   "tema_relacionado": "dre",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-07",
+   "numero": 7,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária celebrou um contrato de arrendamento mercantil, na condição de arrendatária, com as seguintes informações:\n\n- Bem arrendado: Máquina\n- Prazo do arrendamento: 48 meses\n- Valor mensal das prestações: R$1.000,00\n- Valor residual a ser pago no final dos 48 meses: R$1.200,00\n- Valor presente das prestações mais valor presente do valor residual: R$38.700,00\n- Valor do bem no mercado para compra à vista: R$39.000,00\n\nDe acordo com os critérios da NBC TG 06 (R1) – Arrendamento Mercantil, a operação foi classificada como arrendamento mercantil financeiro.\n\n**Conforme as informações acima, o reconhecimento inicial irá gerar um registro no ativo imobilizado no valor de**:",
+   "alternativas": {
+    "A": "R$38.700,00.",
+    "B": "R$39.000,00.",
+    "C": "R$48.000,00.",
+    "D": "R$49.200,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q07.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "arrendamentos",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 06"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Arrendamentos: a NBC TG 06 (R3) passou a valer em 2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-08",
+   "numero": 8,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária realizou as seguintes transações, no mês de dezembro de 2013:\n\n{{tabela:1}}\n\nConsidere a alíquota de 10% para o cálculo dos tributos incidentes sobre a venda.\n\nA empresa apresentou os seguintes dados do estoque de mercadorias para revenda:\n\n{{tabela:2}}\n\n**Com base nos dados apresentados, o Lucro Bruto apurado em dezembro de 2013, de acordo com as Normas Brasileiras de Contabilidade, é de**:",
+   "alternativas": {
+    "A": "R$22.000,00.",
+    "B": "R$29.000,00.",
+    "C": "R$49.000,00.",
+    "D": "R$58.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Transação",
+       "Valor"
+      ],
+      [
+       "Venda de mercadorias, à vista, entregues em dezembro de 2013",
+       "R$80.000,00"
+      ],
+      [
+       "Venda de mercadorias, a prazo, entregues em dezembro de 2013",
+       "R$30.000,00"
+      ],
+      [
+       "Venda de mercadorias, à vista, a serem compradas e entregues em janeiro de 2014",
+       "R$10.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Estoque inicial de mercadorias em 30.11.2013",
+       "R$10.000,00"
+      ],
+      [
+       "Custo de aquisição das compras de mercadorias do mês de dezembro de 2013",
+       "R$60.000,00"
+      ],
+      [
+       "Estoque final de mercadorias em 31.12.2013",
+       "R$20.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q08.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mercadorias",
+   "tema_relacionado": "dre",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-09",
+   "numero": 9,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 20.12.2013, uma Sociedade Empresária adquiriu um terreno, à vista, para a extração de minério. Com relação à aquisição, os seguintes dados foram apresentados:\n\n- Preço do terreno R$2.400.000,00\n- Quantidade estimada de minérios da jazida 250.000m<sup>3</sup>\n\nA empresa apresentou as seguintes estimativas de uso do terreno:\n\n{{tabela:1}}\n\nEm agosto de 2014, foram explorados 3.000m<sup>3</sup> de minério.\n\nA empresa utiliza o método das unidades produzidas para cálculo da exaustão.\n\n**Conforme as informações acima, é CORRETO afirmar que o valor do custo da exaustão, em agosto de 2014, é de**:",
+   "alternativas": {
+    "A": "R$21.600,00.",
+    "B": "R$27.000,00.",
+    "C": "R$28.800,00.",
+    "D": "R$36.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Estimativa de exploração total da jazida",
+       "200.000m3"
+      ],
+      [
+       "Tempo de extração",
+       "5 anos"
+      ],
+      [
+       "Valor residual",
+       "R$600.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q09.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "depreciacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-10",
+   "numero": 10,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com base na NBC TG 03 (R2) – Demonstração dos Fluxos de Caixa, na elaboração da Demonstração dos Fluxos de Caixa, classificam-se como atividade de financiamento os:",
+   "alternativas": {
+    "A": "recebimentos de valores decorrentes da alienação de participações societárias.",
+    "B": "pagamentos em caixa para aquisição de instrumentos patrimoniais ou instrumentos de dívida de outras entidades e participações societárias em *joint ventures*.",
+    "C": "recebimentos de caixa resultantes da venda de ativo imobilizado, intangíveis e outros ativos de longo prazo.",
+    "D": "recebimentos em caixa pela emissão de debêntures, empréstimos, notas promissórias, outros títulos de dívida, hipotecas e outros empréstimos de curto e longo prazos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q10.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 03"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-11",
+   "numero": 11,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou as seguintes transações de uma determinada mercadoria, no mês de dezembro de 2013:\n\n- Aquisição de mercadorias no valor de R$100.000,00. Neste valor, estão incluídos os seguintes tributos recuperáveis: ICMS na alíquota de 12%; PIS na alíquota 1,65%; e Cofins na alíquota 7,6%.\n- Venda, por R$250.000,00, de 50% das mercadorias adquiridas. ICMS sobre a venda: 12%; PIS sobre a venda: 1,65%; e Cofins sobre a venda: 7,6%.\n- Não havia saldo inicial de mercadorias.\n\n**De acordo com os dados apresentados, afirma-se que a contribuição dessas transações para o valor adicionado da empresa, em dezembro de 2013, é de**:",
+   "alternativas": {
+    "A": "R$150.000,00.",
+    "B": "R$171.250,00.",
+    "C": "R$200.000,00.",
+    "D": "R$210.625,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q11.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dva",
+   "tema_relacionado": "mercadorias",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-12",
+   "numero": 12,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou os dados abaixo, referentes ao ano de 2014:\n\n{{tabela:1}}\n\n**O lucro apurado do mês de julho, observando-se o Regime de Competência, foi de**:",
+   "alternativas": {
+    "A": "R$70.000,00.",
+    "B": "R$84.000,00.",
+    "C": "R$98.000,00.",
+    "D": "R$102.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Despesa incorrida em agosto e paga em julho",
+       "R$4.000,00"
+      ],
+      [
+       "Despesa incorrida em julho e paga em agosto",
+       "R$2.000,00"
+      ],
+      [
+       "Despesa incorrida em julho e paga em julho",
+       "R$8.000,00"
+      ],
+      [
+       "Receita realizada em agosto e recebida em julho",
+       "R$32.000,00"
+      ],
+      [
+       "Receita realizada em julho e recebida em agosto",
+       "R$16.000,00"
+      ],
+      [
+       "Receita realizada em julho e recebida em julho",
+       "R$64.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q12.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "despesas-antecipadas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-13",
+   "numero": 13,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação ao impacto provocado pelo registro contábil no Ativo Circulante de uma Sociedade Empresária Industrial, analise os eventos descritos e, em seguida, assinale a opção **CORRETA**\n\n{{tabela:1}}\n\n**Em relação ao impacto líquido provocado no Ativo Circulante, assinale a opção CORRETA**.",
+   "alternativas": {
+    "A": "Apenas os eventos A e H têm como resultado um aumento no Ativo Circulante.",
+    "B": "Apenas os eventos B e E têm como resultado um aumento no Ativo Circulante.",
+    "C": "Apenas os eventos C e D têm como resultado uma redução no Ativo Circulante.",
+    "D": "Apenas os eventos F e G têm como resultado uma redução no Ativo Circulante."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Eventos",
+       "Descrições"
+      ],
+      [
+       "A",
+       "Aquisição, à vista, de terreno para construção da nova sede da empresa."
+      ],
+      [
+       "B",
+       "Aquisição de matéria-prima, a prazo, para uso durante o ciclo operacional."
+      ],
+      [
+       "C",
+       "Aplicação financeira em fundo de renda fixa com resgate diário, realizada com recursos provenientes da conta corrente de depósito à vista da sociedade empresária no banco."
+      ],
+      [
+       "D",
+       "Pagamento de adiantamento de salário aos empregados, para compensação na data do pagamento da folha de salários, que ocorrerá no último dia útil do mês."
+      ],
+      [
+       "E",
+       "Recebimento de adiantamento de clientes, por conta de produto a ser fabricado, por encomenda, com prazo de entrega previsto para 18 meses."
+      ],
+      [
+       "F",
+       "Apropriação, como despesa do período, de parcela do seguro pago antecipadamente."
+      ],
+      [
+       "G",
+       "Aumento de capital com incorporação de reservas de lucros."
+      ],
+      [
+       "H",
+       "Pagamento de aluguel relativo ao mês anterior."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q13.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-14",
+   "numero": 14,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma indústria vendeu produtos por R$250.000,00. Neste valor, estão incluídos R$30.000,00 de ICMS e R$25.000,00 de IPI. Essa operação resultou um prejuízo de R$22.000,00.\n\n**De acordo com os dados acima, os valores da Receita Líquida e do Custo dos Produtos Vendidos foram, respectivamente, de**:",
+   "alternativas": {
+    "A": "R$195.000,00 e R$217.000,00.",
+    "B": "R$220.000,00 e R$242.000,00.",
+    "C": "R$225.000,00 e R$247.000,00.",
+    "D": "R$250.000,00 e R$272.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q14.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-15",
+   "numero": 15,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou os seguintes dados, extraídos da folha de pagamento do mês de agosto de 2014:\n\n{{tabela:1}}\n\n**Considerando-se apenas os dados acima, o valor total da despesa do mês de agosto de 2014 corresponde a**:",
+   "alternativas": {
+    "A": "R$124.652,40.",
+    "B": "R$127.832,40.",
+    "C": "R$131.752,40.",
+    "D": "R$133.432,40."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Imposto de Renda Retido na Fonte dos Funcionários",
+       "R$5.500,00"
+      ],
+      [
+       "Horas-Extras",
+       "R$4.800,00"
+      ],
+      [
+       "Contribuição Previdenciária dos Funcionários",
+       "R$7.200,00"
+      ],
+      [
+       "Contribuição Previdenciária – Patronal",
+       "R$23.168,40"
+      ],
+      [
+       "Salário-Família",
+       "R$380,00"
+      ],
+      [
+       "Salário-Maternidade",
+       "R$1.200,00"
+      ],
+      [
+       "Salários-Base dos Funcionários",
+       "R$85.000,00"
+      ],
+      [
+       "FGTS",
+       "R$7.184,00"
+      ],
+      [
+       "Vale-Transporte – Parte Funcionários",
+       "R$1.600,00"
+      ],
+      [
+       "Vale-Transporte – Parte da Empresa",
+       "R$4.500,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q15.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "folha-pagamento",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-16",
+   "numero": 16,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária tem custos fixos totais de R$190.000,00 por mês, custos variáveis de R$12,00 por unidade produzida e despesas variáveis com vendas de R$2,00 por unidade vendida.\n\nNo mês de junho de 2014, o volume produzido foi de 10.000 unidades, e todas as unidades produzidas no mês foram vendidas ao preço de R$60,00 por unidade, líquido de impostos.\n\nNão havia estoques iniciais.\n\n**Utilizando-se o Custeio por Absorção, é CORRETO afirmar que o Lucro Bruto, em junho de 2014, foi de**:",
+   "alternativas": {
+    "A": "R$270.000,00.",
+    "B": "R$290.000,00.",
+    "C": "R$410.000,00.",
+    "D": "R$460.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q16.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "absorcao-variavel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-17",
+   "numero": 17,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Relacione os métodos de custeio, enumerados na primeira coluna, com as respectivas descrições na segunda coluna e, em seguida, assinale a opção **CORRETA**\n\n(1) Custeio Baseado em Atividades\n\n(2) Custeio por Absorção\n\n(3) Custeio Variável\n\n(4) Custeio Pleno ou RKW\n\n( ) Método que aloca os custos variáveis aos produtos e considera os custos fixos como despesa do período, afetando o resultado desse período.\n\n( ) Forma de alocação de custos que consiste no rateio dos custos de produção e de todas as despesas da empresa, inclusive as financeiras, a todos os produtos.\n\n( ) Procura reduzir as distorções provocadas pelo rateio arbitrário dos custos indiretos, por meio da utilização de direcionadores de custos.\n\n( ) Consiste na apropriação de todos os custos de produção aos bens elaborados. Todos os gastos relativos ao esforço de produção são distribuídos para todos os produtos ou serviços feitos.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "2, 1, 4, 3.",
+    "B": "2, 4, 1, 3.",
+    "C": "3, 1, 4, 2.",
+    "D": "3, 4, 1, 2."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q17.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "absorcao-variavel",
+   "tema_relacionado": "abc",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-18",
+   "numero": 18,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma indústria produz um determinado produto e apresentou as seguintes movimentações em determinado período.\n\n{{tabela:1}}\n\n**Com base no Custeio por Absorção, e desconsiderando os tributos incidentes, os valores do Estoque Final e do Resultado Líquido com Mercadorias, respectivamente, são de**:",
+   "alternativas": {
+    "A": "R$1.812,50 e R$2.062,50.",
+    "B": "R$1.812,50 e R$4.262,50.",
+    "C": "R$2.000,00 e R$1.500,00.",
+    "D": "R$2.000,00 e R$4.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Estoque inicial de produtos acabados",
+       "zero unidade"
+      ],
+      [
+       "Quantidade produzida no período",
+       "200 unidades"
+      ],
+      [
+       "Quantidade vendida no período",
+       "150 unidades"
+      ],
+      [
+       "Preço de venda unitário",
+       "R$50,00"
+      ],
+      [
+       "Custo fixo total",
+       "R$5.000,00"
+      ],
+      [
+       "Custo variável por unidade",
+       "R$15,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q18.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "absorcao-variavel",
+   "tema_relacionado": "estoques",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-19",
+   "numero": 19,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Durante o mês de julho de 2014, uma indústria que produz seus produtos em ambientes separados do local de comercialização obteve os seguintes gastos:\n\n{{tabela:1}}\n\nInformações adicionais:\n\n- Todas as unidades iniciadas foram concluídas no período.\n- Não havia produtos em processo no início e no final do período.\n\n**Com base nos dados acima, assinale a opção CORRETA**.",
+   "alternativas": {
+    "A": "O Custo da Produção Acabada no período foi de R$86.770,00.",
+    "B": "O Custo de Produção do período foi de R$86.240,00.",
+    "C": "O Custo de Transformação no período foi de R$8.420,00.",
+    "D": "O Custo Primário no período foi de R$74.200,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Aluguel do prédio da área de vendas",
+       "R$3.620,00"
+      ],
+      [
+       "Depreciação das máquinas da produção",
+       "R$3.180,00"
+      ],
+      [
+       "Energia elétrica consumida pela fábrica",
+       "R$5.240,00"
+      ],
+      [
+       "Mão de obra direta utilizada na produção",
+       "R$42.400,00"
+      ],
+      [
+       "Matéria-prima consumida",
+       "R$31.800,00"
+      ],
+      [
+       "Telefone utilizado pelo setor comercial",
+       "R$530,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q19.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custo-producao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-20",
+   "numero": 20,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com as Normas Brasileiras de Contabilidade Aplicadas ao Setor Público, relacione o tipo de fluxo de caixa adotado por uma determinada prefeitura, descrito na primeira coluna, com as respectivas operações, apresentadas na segunda coluna, e, em seguida, assinale a opção **CORRETA**\n\n(1) Fluxo de Caixa das Operações\n\n(2) Fluxo de Caixa dos Financiamentos\n\n(3) Fluxo de Caixa dos Investimentos\n\n( ) Compreende os recursos relacionados à captação e à amortização de empréstimos e financiamentos.\n\n( ) Compreende os recursos relacionados à aquisição e à alienação de ativo não circulante, bem como os recebimentos em dinheiro por liquidação de adiantamentos ou amortização de empréstimos concedidos e outras operações da mesma natureza.\n\n( ) Compreende os ingressos, inclusive decorrentes de receitas originárias e derivadas, e os desembolsos relacionados com a ação pública e os demais fluxos que não se qualificam como de investimento ou financiamento.\n\nA sequência **CORRETA** é:",
+   "alternativas": {
+    "A": "2, 1, 3.",
+    "B": "2, 3, 1.",
+    "C": "3, 1, 2.",
+    "D": "3, 2, 1."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q20.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-demonstracoes",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-21",
+   "numero": 21,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma entidade do setor público realizou a venda de um veículo do ativo imobilizado, o qual apresentava os seguintes valores registrados em 31.12.2013:\n\n{{tabela:1}}\n\nA administração pública orçou a venda do veículo para o exercício de 2014 por R$28.000,00.\n\n**Além de registro em contas de controle, o recebimento do valor da venda, à vista, em 2014, pelo valor orçado, irá resultar em**:",
+   "alternativas": {
+    "A": "Um registro a crédito no grupo de variação patrimonial aumentativa no valor de R$4.000,00, de natureza patrimonial; registros a débito e a crédito no grupo de execução de orçamento, de natureza orçamentária, no valor de R$24.000,00.",
+    "B": "Um registro a crédito no grupo de variação patrimonial aumentativa no valor de R$23.600,00, de natureza patrimonial; registros a débito e a crédito no grupo de execução de orçamento, de natureza orçamentária, no valor de R$28.000,00.",
+    "C": "Um registro a crédito no grupo de variação patrimonial aumentativa no valor de R$28.000,00, de natureza patrimonial; registros a débito e a crédito no grupo de execução de orçamento, de natureza orçamentária, no valor de R$23.600,00.",
+    "D": "Um registro a crédito no grupo de variação patrimonial aumentativa no valor de R$4.400,00, de natureza patrimonial; registros a débito e a crédito no grupo de execução de orçamento, de natureza orçamentária, no valor de R$28.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Bens Móveis – Veículos",
+       "R$24.000,00"
+      ],
+      [
+       "Depreciação Acumulada – Veículos",
+       "R$400,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q21.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-patrimonial",
+   "tema_relacionado": "sp-receita-orcamentaria",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-22",
+   "numero": 22,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com base na NBC T 16.9 – Depreciação, Amortização e Exaustão assinale a opção **CORRETA**.\n\nO imobilizado de uma entidade do setor público estava assim constituído:\n\n{{tabela:1}}\n\nNo decorrer do ano de 2013, não houve novas aquisições, nem baixas. Foram mantidos os critérios de vida útil e valor residual, e não foram identificadas perdas por recuperabilidade\n\n**Acerca da situação acima, o valor contábil do imobilizado apresentado no Balanço Patrimonial, em 31.12.2013, é de**:",
+   "alternativas": {
+    "A": "R$505.725,00.",
+    "B": "R$515.300,00.",
+    "C": "R$572.075,00.",
+    "D": "R$674.700,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Itens",
+       "Custo de Aquisição",
+       "Vida útil",
+       "Valor Residual",
+       "Depreciação Acumulada em 31.12.2012"
+      ],
+      [
+       "Veículos",
+       "R$240.000,00",
+       "6 anos",
+       "R$24.000,00",
+       "R$108.000,00"
+      ],
+      [
+       "Máquinas e Equipamentos",
+       "R$650.000,00",
+       "8 anos",
+       "R$35.000,00",
+       "R$230.625,00"
+      ],
+      [
+       "Móveis e Utensílios",
+       "R$120.000,00",
+       "10 anos",
+       "R$12.000,00",
+       "R$32.400,00"
+      ],
+      [
+       "Computadores e Periféricos",
+       "R$180.000,00",
+       "4 anos",
+       "–",
+       "R$135.000,00"
+      ],
+      [
+       "Total",
+       "R$1.190.000,00",
+       "",
+       "",
+       "R$506.025,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q22.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-imobilizado",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC T 16.9"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-23",
+   "numero": 23,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária elaborou o seguinte plano operacional de produção para o mês de julho de 2014:\n\n{{tabela:1}}\n\nAo final do mês, fez o levantamento da produção e dos custos e chegou aos seguintes resultados:\n\n{{tabela:2}}\n\n**Com base nos dados acima, assinale a opção INCORRETA**.",
+   "alternativas": {
+    "A": "Houve Variação de Preço favorável de R$4,00 por unidade.",
+    "B": "Houve Variação de Volume desfavorável de R$6,00 por unidade.",
+    "C": "Houve Variação Mista favorável de R$0,20 por unidade.",
+    "D": "Houve Variação Total favorável de R$1,80 por unidade."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Quantidade projetada de produção para o mês",
+       "40.000 unidades"
+      ],
+      [
+       "Padrão de horas consumidas para produzir cada unidade",
+       "2 horas"
+      ],
+      [
+       "Padrão de valor a ser pago para a mão de obra direta",
+       "R$60,00 por hora"
+      ],
+      [
+       "Custo unitário padrão",
+       "R$120,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Quantidade produzida no mês",
+       "40.000 unidades"
+      ],
+      [
+       "Horas consumidas para produzir cada unidade",
+       "2,1 horas"
+      ],
+      [
+       "Valor pago para a mão de obra direta",
+       "R$58,00 por hora"
+      ],
+      [
+       "Custo unitário realizado",
+       "R$121,80"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q23.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "variacoes-custo",
+   "tema_relacionado": "custo-padrao",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-24",
+   "numero": 24,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou as seguintes projeções de custos para o ano de 2014:\n\n- Preço de venda: R$40,00 por unidade.\n- Custos variáveis: R$32,00 por unidade.\n- Custos fixos totais: R$80.000,00 por ano.\n- Depreciação: R$6.400,00 por ano, já incluída nos Custos Fixos Totais.\n\nEm 31.12.2013, o Patrimônio Líquido da empresa era de R$160.000,00, e a administração da empresa determinou que o lucro do ano de 2014 deverá ser o equivalente a 7% do Patrimônio Líquido de 2013.\n\n**Com base nos dados acima, assinale a opção CORRETA**.",
+   "alternativas": {
+    "A": "O Ponto de Equilíbrio Contábil da empresa, em 2014, é de 10.800 unidades, e o Ponto de Equilíbrio Econômico, em 2014, é de 10.000 unidades.",
+    "B": "O Ponto de Equilíbrio Contábil da empresa, em 2014, é de 9.200 unidades, e o Ponto de Equilíbrio Econômico, em 2014, é de 10.800 unidades.",
+    "C": "O Ponto de Equilíbrio Econômico da empresa, em 2014, é de 11.400 unidades, e o Ponto de Equilíbrio Financeiro da empresa, em 2014, é de 9.200 unidades.",
+    "D": "O Ponto de Equilíbrio Financeiro da empresa, em 2014, é de 10.000 unidades, e o Ponto de Equilíbrio Contábil da empresa, em 2014, é de 11.400 unidades."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q24.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ponto-equilibrio",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-25",
+   "numero": 25,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou os seguintes dados, extraídos da Demonstração do Resultado e do Balanço Patrimonial dos anos de 2012 e 2013:\n\n{{tabela:1}}\n\n{{tabela:2}}\n\nPara calcular os indicadores contábeis, a empresa considera que o mês tem 30 dias e utiliza o estoque médio.\n\n**O Giro e o Prazo Médio de Rotação do Estoque relativos a 2013 são, respectivamente**:",
+   "alternativas": {
+    "A": "13 vezes e 28 dias.",
+    "B": "14 vezes e 25 dias.",
+    "C": "15 vezes e 24 dias.",
+    "D": "16 vezes e 23 dias."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Balanço Patrimonial",
+       "31.12.2013",
+       "31.12.2012"
+      ],
+      [
+       "Estoque",
+       "R$800.000,00",
+       "R$900.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Demonstração do Resultado",
+       "31.12.2013",
+       "31.12.2012"
+      ],
+      [
+       "Custo das Mercadorias Vendidas",
+       "R$12.750.000,00",
+       "R$10.220.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q25.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ciclos",
+   "tema_relacionado": "estoques",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-26",
+   "numero": 26,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária está analisando a venda de seu produto, lançado recentemente, a R$5,00 por unidade. Os custos e despesas variáveis desse produto totalizam R$4,00 por unidade, e suas despesas fixas são de R$220.000,00 por ano.\n\nO Ativo total da empresa, em 31 de dezembro de 2013, era de R$600.000,00, e espera-se obter um retorno sobre o ativo total que seja superior em 5% à média do retorno do mercado, que é de 18% ao ano.\n\n**Sabendo-se que a margem de contribuição unitária é de R$1,00 e, ainda, desconsiderando-se a incidência de impostos sobre o lucro, a quantidade de unidades a serem vendidas para se obter o retorno desejado é de**:",
+   "alternativas": {
+    "A": "220.000 unidades.",
+    "B": "250.000 unidades.",
+    "C": "328.000 unidades.",
+    "D": "358.000 unidades."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q26.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ponto-equilibrio",
+   "tema_relacionado": "preco-venda",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-27",
+   "numero": 27,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O Código Tributário Nacional estabelece que, na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará, sucessivamente, na ordem indicada: a analogia; os princípios gerais de Direito Tributário; os princípios gerais de Direito Público; a equidade.\n\n**Em relação ao critério de interpretação anteriormente descrito, assinale a opção CORRETA**.",
+   "alternativas": {
+    "A": "O emprego da analogia poderá resultar na exigência de tributo não previsto em lei; e o emprego da equidade não poderá resultar na dispensa do pagamento de tributo devido.",
+    "B": "O emprego da analogia poderá resultar na exigência de tributo não previsto em lei; e o emprego da equidade poderá resultar na dispensa do pagamento de tributo devido.",
+    "C": "O emprego da analogia não poderá resultar na exigência de tributo não previsto em lei; e o emprego da equidade não poderá resultar na dispensa do pagamento de tributo devido.",
+    "D": "O emprego da analogia não poderá resultar na exigência de tributo não previsto em lei; e o emprego da equidade poderá resultar na dispensa do pagamento de tributo devido."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q27.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 5.172/1966"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-28",
+   "numero": 28,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considere que uma Lei Ordinária federal aumentou a alíquota e ampliou a base de cálculo de um determinado tributo.\n\n**Acerca da situação apresentada, conforme o que estabelece a Constituição Federal, assinale a opção CORRETA**.",
+   "alternativas": {
+    "A": "A Lei Ordinária não poderia ter alterado a alíquota nem a base de cálculo, uma vez que a alteração de ambas é matéria reservada a Lei Complementar.",
+    "B": "A Lei Ordinária não poderia ter alterado a alíquota, mas poderia alterar a base de cálculo, uma vez que apenas a alteração de alíquota é matéria reservada a Lei Complementar.",
+    "C": "A Lei Ordinária poderia ter alterado a alíquota e a base de cálculo, já que a alteração de ambas não é matéria reservada a Lei Complementar",
+    "D": "A Lei Ordinária poderia ter alterado a alíquota, mas, não, a base de cálculo, uma vez que a alteração da base de cálculo é matéria reservada a Lei Complementar."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q28.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Constituição Federal"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-29",
+   "numero": 29,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Assinale a opção que apresenta o tributo cobrado pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios, no âmbito de suas respectivas atribuições, instituído para fazer face ao custo de obras públicas de que decorra valorização imobiliária.",
+   "alternativas": {
+    "A": "Contribuição de Melhoria.",
+    "B": "Empréstimo Compulsório.",
+    "C": "Imposto.",
+    "D": "Taxa."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q29.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-30",
+   "numero": 30,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa de logística oferece serviços de armazenagem em um galpão climatizado e serviços de transporte de mercadorias\n\nO valor das tarifas a serem cobradas por ambos os serviços foi estabelecido em função do espaço necessário para a armazenagem e da distância para o frete.\n\nAs tarifas estabelecidas são apresentadas na tabela abaixo:\n\n{{tabela:1}}\n\n**Com base nos dados apresentados na tabela acima, assinale a opção INCORRETA**.",
+   "alternativas": {
+    "A": "A média aritmética da Tarifa do Frete por km rodado é de R$2,29 por km.",
+    "B": "A média aritmética da Tarifa da Armazenagem por m<sup>2</sup> é de R$52,00 por m<sup>2</sup>",
+    "C": "A mediana da Tarifa da Armazenagem do espaço total é de R$156,00.",
+    "D": "A mediana da Tarifa do Frete para a distância total é de R$68,57."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Distância em km",
+       "Tarifa do frete para a distância total",
+       "Tarifa do frete por km rodado",
+       "m2 para a armazenagem",
+       "Tarifa da armazenagem do espaço total",
+       "Tarifa da armazenagem por m2"
+      ],
+      [
+       "10",
+       "R$34,29",
+       "R$3,43",
+       "1",
+       "R$50,00",
+       "R$50,00"
+      ],
+      [
+       "20",
+       "R$47,14",
+       "R$2,36",
+       "2",
+       "R$102,00",
+       "R$51,00"
+      ],
+      [
+       "30",
+       "R$68,57",
+       "R$2,29",
+       "3",
+       "R$156,00",
+       "R$52,00"
+      ],
+      [
+       "40",
+       "R$98,57",
+       "R$2,46",
+       "4",
+       "R$212,00",
+       "R$53,00"
+      ],
+      [
+       "50",
+       "R$137,14",
+       "R$2,74",
+       "5",
+       "R$270,00",
+       "R$54,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q30.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "est-descritiva",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-31",
+   "numero": 31,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária obteve um empréstimo com vencimento final para 30.11.2016.\n\nO valor total a ser pago para a quitação da dívida, no vencimento, incluindo-se juros e principal, é de R$125.440,00.\n\nO contrato permite liquidação antecipada, utilizando-se a taxa de juros compostos de 12%a.a.\n\n**Com base nos dados informados, o saldo do empréstimo, dois anos antes do vencimento, será de**:",
+   "alternativas": {
+    "A": "R$93.528,06.",
+    "B": "R$100.000,00.",
+    "C": "R$101.161,29.",
+    "D": "R$112.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q31.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "juros",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-32",
+   "numero": 32,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Um comprador está estudando duas alternativas para a compra de uma máquina. A primeira alternativa é adquirir a máquina à vista, ao preço de R$3.807,73; a segunda alternativa é adquirir a máquina a prazo, em quatro parcelas mensais de R$1.000,00, sem entrada.\n\n**Tabela** - **Fatores de acumulação de capital para uma série postecipada uniforme de pagamentos**\n\n{{tabela:1}}\n\n**Utilize os dados informados na tabela acima e, em seguida, assinale a opção CORRETA**.",
+   "alternativas": {
+    "A": "Considerando-se uma taxa de juros de 1% ao mês, o preço a prazo é mais atrativo.",
+    "B": "Considerando-se uma taxa de juros de 2% ao mês, os preços à vista e a prazo são equivalentes.",
+    "C": "Considerando-se uma taxa de juros de 3% ao mês, o preço à vista é mais atrativo.",
+    "D": "Considerando-se uma taxa de juros de 4% ao mês, os preços à vista e a prazo são equivalentes."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 2,
+     "linhas": [
+      [
+       "Parcelas",
+       "Taxa de juros (a.m.)",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "1%",
+       "2%",
+       "3%",
+       "4%",
+       "5%",
+       "6%"
+      ],
+      [
+       "1",
+       "0,99010",
+       "0,98039",
+       "0,97087",
+       "0,96154",
+       "0,95238",
+       "0,94340"
+      ],
+      [
+       "2",
+       "1,97040",
+       "1,94156",
+       "1,91347",
+       "1,88609",
+       "1,85941",
+       "1,83339"
+      ],
+      [
+       "3",
+       "2,94099",
+       "2,88388",
+       "2,82861",
+       "2,77509",
+       "2,72325",
+       "2,67301"
+      ],
+      [
+       "4",
+       "3,90197",
+       "3,80773",
+       "3,71710",
+       "3,62990",
+       "3,54595",
+       "3,46511"
+      ],
+      [
+       "5",
+       "4,85343",
+       "4,71346",
+       "4,57971",
+       "4,45182",
+       "4,32948",
+       "4,21236"
+      ],
+      [
+       "6",
+       "5,79548",
+       "5,60143",
+       "5,41719",
+       "5,24214",
+       "5,07569",
+       "4,91732"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       6
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q32.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "mat-investimentos",
+   "tema_relacionado": "amortizacao",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-33",
+   "numero": 33,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com as Normas Brasileiras de Contabilidade, relacione os critérios de mensuração apresentados na primeira coluna com suas respectivas contas, apresentadas na segunda coluna, e, em seguida, assinale a opção **CORRETA**.\n\n(1) Item avaliado pelo Método de Custo ou pelo Método de Reavaliação, quando este for permitido por lei.\n\n(2) Item avaliado pelo Valor de Custo ou pelo Valor Realizável Líquido, dos dois o menor.\n\n( ) Estoque de Mercadorias para Revenda\n\n( ) Imóveis de Uso\n\n( ) Marcas e Patentes\n\nA sequência **CORRETA** é:",
+   "alternativas": {
+    "A": "1, 2, 2.",
+    "B": "1, 1, 2.",
+    "C": "2, 2, 1.",
+    "D": "2, 1, 1."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q33.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-justo",
+   "tema_relacionado": "valor-recuperavel",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-34",
+   "numero": 34,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG 30 – Receita:\n\n“Quando o desfecho de transação que envolva a prestação de serviços puder ser confiavelmente estimado, a receita associada à transação deve ser reconhecida tomando por base a proporção dos serviços prestados até a data do balanço.”\n\n**Acerca da afirmação acima, NÃO se constitui condição a ser satisfeita, para que o desfecho da transação possa ser confiavelmente estimado, quando**:",
+   "alternativas": {
+    "A": "os serviços executados até a data do balanço puderem ser confiavelmente mensurados.",
+    "B": "for provável que os benefícios econômicos associados à transação fluirão para a entidade.",
+    "C": "for possível mensurar confiavelmente o valor da receita.",
+    "D": "os serviços tiverem sido concluídos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q34.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "receitas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 30"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Receita: a NBC TG 47 passou a valer em 2018.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-35",
+   "numero": 35,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa de transporte de cargas adquiriu, à vista, um furgão, em 2.1.2012, por R$70.000,00.\n\nDurante o ano de 2013, esse furgão gerou fluxos de caixa líquidos, no montante total de R$20.000,00, e apresenta perspectivas de gerar o mesmo montante anual de fluxos de caixa líquidos durante o restante da sua vida útil.\n\nSabe-se que:\n\n- o valor residual desse furgão, após 5 anos de uso, é de R$10.000,00;\n- a empresa pretende manter esse bem em uso por mais 4 anos;\n- a taxa de juros prevista para o período de vida útil do bem é de 10% ao ano;\n- o valor de compra, na data de 31.12.2013, de um furgão equivalente, no mesmo estado, do mesmo fabricante e modelo, é de R$65.000,00;\n- a empresa recebeu proposta para vender o furgão pelo valor de mercado, em 31.12.2013, por R$60.000,00.\n\n**Considerando-se as bases de mensuração expostas na NBC TG** – **Estrutura Conceitual, assinale a opção INCORRETA**.",
+   "alternativas": {
+    "A": "O custo de aquisição, em 31.12.2013, é de R$48.000,00.",
+    "B": "O valor realizável líquido, em 31.12.2013, é de R$60.000,00.",
+    "C": "O valor presente dos fluxos de caixa líquidos, em 31.12.2013, é de R$63.397,61.",
+    "D": "O custo corrente, em 31.12.2013, é de R$65.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q35.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-mensuracao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-36",
+   "numero": 36,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com base na NBC PG 100 – Aplicação Geral aos Profissionais da Contabilidade, relacione as nomenclaturas dos princípios éticos que o profissional da Contabilidade deve cumprir, apresentadas na primeira coluna, com as situações descritas na segunda coluna e, em seguida, assinale a opção **CORRETA**\n\n(1) Integridade\n\n(2) Objetividade\n\n(3) Comportamento profissional\n\n( ) Cumprir as leis e os regulamentos pertinentes e evitar qualquer ação que desacredite a profissão.\n\n( ) Ser franco e honesto em todos os relacionamentos profissionais e comerciais.\n\n( ) Não permitir que comportamento tendencioso, conflito de interesse ou influência indevida de outros afetem o julgamento profissional ou de negócio.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "1, 2, 3.",
+    "B": "2, 1, 3.",
+    "C": "3, 1, 2.",
+    "D": "3, 2, 1."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q36.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "normas-profissionais",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PG 100"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-37",
+   "numero": 37,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o que determina a NBC PG 100 – Aplicação Geral aos Profissionais da Contabilidade, a respeito do sigilo profissional, julgue os itens abaixo e, em seguida, assinale a opção **CORRETA**.\n\n**I**. A necessidade de se cumprir o princípio do sigilo profissional encerra-se após cinco anos, contados a partir do término das relações entre o profissional da Contabilidade e seu cliente ou empregador.\n\n**II**. O profissional da Contabilidade deve tomar as providências adequadas para assegurar que o pessoal da sua equipe de trabalho respeite o dever de sigilo do profissional da Contabilidade.\n\n**III**. O profissional da Contabilidade deve manter sigilo das informações obtidas no exercício profissional, inclusive no ambiente social, e permanecer alerta à possibilidade de divulgação involuntária de informações sigilosas de seus clientes a familiares.\n\n**Está(ão) certo(s) o(s) item(ns)**:",
+   "alternativas": {
+    "A": "I e II, apenas",
+    "B": "I, II e III.",
+    "C": "II e III, apenas.",
+    "D": "III, apenas"
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q37.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "normas-profissionais",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PG 100"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-38",
+   "numero": 38,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a Resolução CFC n.º 1.370/11 – Regulamento Geral dos Conselhos de Contabilidade, compete aos Conselhos Regionais de Contabilidade:",
+   "alternativas": {
+    "A": "elaborar, aprovar e alterar as Normas Brasileiras de Contabilidade de Natureza Técnica e Profissional e os princípios que as fundamentam.",
+    "B": "exercer a função normativa superior e baixar os atos necessários à interpretação e execução deste Regulamento e à disciplina e fiscalização do exercício profissional.",
+    "C": "processar, conceder, organizar, manter, baixar, revigorar e cancelar os registros de contador, técnico em contabilidade e organização contábil.",
+    "D": "representar, com exclusividade, os profissionais da Contabilidade brasileiros nos órgãos internacionais e coordenar a representação nos eventos internacionais de Contabilidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q38.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "conselhos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 1.370/2011"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Conselhos: o edital atual cobra a Resolução CFC 1.612/2021.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-39",
+   "numero": 39,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação às variações do custo histórico previstas na Resolução CFC n.º 750/93, considerando-se o Princípio da Continuidade, assinale a opção **CORRETA**",
+   "alternativas": {
+    "A": "Uma vez integrado ao patrimônio, um ativo pode sofrer variação decorrente da constatação de que o seu valor justo é superior ao custo de aquisição.",
+    "B": "Uma vez integrado ao patrimônio, um ativo pode sofrer variação decorrente da constatação de que o seu valor realizável é superior ao seu custo de aquisição.",
+    "C": "Uma vez integrado ao patrimônio, um ativo ou passivo pode sofrer variação decorrente do custo corrente que representa o valor presente dos ativos e passivos, menos os fluxos de saídas e entradas de caixa.",
+    "D": "Uma vez integrado ao patrimônio, um ativo ou passivo pode sofrer variação decorrente da atualização monetária quando se determina o valor de troca dos ativos ou passivos objetos de avaliação em um mercado ativo."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q39.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "principios",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 750/1993"
+   ],
+   "vigencia": "desatualizada",
+   "vigencia_motivo": "Trata dos Princípios de Contabilidade da Resolução CFC 750/1993, revogada em 2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-40",
+   "numero": 40,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em janeiro de 2014, uma Sociedade considerada média empresa alterou o modo de uso de alguns bens que integram o ativo imobilizado e, consequentemente, modificou o valor residual e a vida útil desses bens.\n\n**De acordo com a NBC TG 1000** – **Contabilidade para Pequenas e Médias Empresas, uma mudança no valor residual, no método de depreciação ou na vida útil de um bem classificado como ativo imobilizado deve ser tratada como**:",
+   "alternativas": {
+    "A": "mudança de estimativa contábil: calcula-se a depreciação, utiliza-se o novo valor residual e a vida útil, com base no custo de aquisição ajustado do bem, e procede-se ao ajuste na depreciação no exercício da mudança e em exercícios futuros.",
+    "B": "mudança de estimativa contábil: calcula-se a depreciação, utiliza-se o novo valor residual e a vida útil, com base no custo de aquisição inicial do bem, e procede-se ao ajuste na depreciação em exercícios anteriores e em exercícios futuros.",
+    "C": "mudança de política contábil: calcula-se a depreciação, utiliza-se o novo valor residual e a vida útil, com base no custo de aquisição inicial do bem, e procede-se ao ajuste na depreciação em exercícios anteriores.",
+    "D": "mudança de política contábil: calcula-se a depreciação, utiliza-se o novo valor residual e a vida útil, com base no custo de aquisição ajustado do bem, e procede-se ao ajuste na depreciação em exercícios anteriores."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q40.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "pme",
+   "tema_relacionado": "politicas-erros",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 1000"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-41",
+   "numero": 41,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o que estabelece a NBC TG 16 (R1) Estoques, a respeito do custo dos estoques, é **CORRETO** afirmar que:",
+   "alternativas": {
+    "A": "o custo de aquisição compreende o preço de compra acrescido aos impostos recuperáveis, descontos e abatimentos.",
+    "B": "o custo dos estoques pode ser atribuído pelo uso dos critérios Primeiro a Entrar, Primeiro a Sair – PEPS, ou Último a Entrar, Primeiro a Sair – UEPS.",
+    "C": "o custo-padrão ou o método de varejo podem ser usados por conveniência se os resultados se aproximarem do custo real.",
+    "D": "o total dos custos fixos indiretos de fabricação deve ser atribuído às unidades produzidas. Em nenhum caso, é admitido o registro de tais custos como despesa do período em que foram incorridos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q41.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 16"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-42",
+   "numero": 42,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG 28 (R1) – Propriedade para Investimento, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**\n\n**I**. No reconhecimento inicial, a propriedade para investimento deve ser mensurada pelo seu custo, que inclui os custos de transação.\n\n**II**. As propriedades para investimento avaliadas pelo método do custo e não classificadas como mantidas para a venda estão sujeitas a cálculo e registro contábil de Depreciação Acumulada, de acordo com os requisitos da NBC TG 27 (R1) – Ativo Imobilizado.\n\n**III**. Se a entidade tiver previamente mensurado a propriedade para investimento pelo valor justo, ela poderá passar a mensurar tal propriedade pelo método do custo, caso os preços do mercado se tornem menos prontamente disponíveis.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, V.",
+    "B": "F, V, F.",
+    "C": "V, F, V.",
+    "D": "V, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q42.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "propriedade-investimento",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 28",
+    "NBC TG 27"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-43",
+   "numero": 43,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TA 200 – Objetivos Gerais do Auditor Independente e a Condução da Auditoria em Conformidade com Normas de Auditoria, relacione os termos utilizados na primeira coluna com os significados correspondentes na segunda coluna e, em seguida, assinale a opção **CORRETA**.\n\n(1) Evidência de Auditoria\n\n(2) Asseguração Razoável\n\n(3) Julgamento Profissional\n\n( ) É a aplicação de treinamento, conhecimento e experiência relevantes, dentro do contexto fornecido pelas normas de auditoria, contábeis e éticas, na tomada de decisões informadas a respeito dos cursos de ação apropriados nas circunstâncias do trabalho de auditoria.\n\n( ) São as informações utilizadas pelo auditor para fundamentar suas conclusões em que se baseia a sua opinião, incluindo informações contidas nos registros contábeis subjacentes às demonstrações contábeis e outras informações.\n\n( ) É, no contexto da auditoria de demonstrações contábeis, um nível alto, mas, não, absoluto, de segurança.\n\nA sequência **CORRETA** é:",
+   "alternativas": {
+    "A": "1, 2, 3.",
+    "B": "2, 3, 1.",
+    "C": "3, 1, 2.",
+    "D": "3, 2, 1."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q43.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-objetivos",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 200"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-44",
+   "numero": 44,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considere que uma sociedade empresária usa o método de equivalência patrimonial para avaliar o investimento em uma entidade coligada. O auditor não conseguiu obter evidência de auditoria apropriada e suficiente sobre as informações contábeis dessa coligada para avaliar se o método de equivalência patrimonial foi aplicado de forma adequada. O auditor avaliou, ainda, que os possíveis efeitos de distorções não detectadas poderiam ser relevantes, mas não generalizadas.\n\n**No caso descrito, o auditor deverá, em seu relatório**:",
+   "alternativas": {
+    "A": "abster-se de expressar opinião.",
+    "B": "elaborar parágrafo de outros assuntos.",
+    "C": "emitir opinião adversa.",
+    "D": "emitir opinião com ressalva."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q44.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-opiniao-modificada",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Auditoria: o relatório do auditor mudou para exercícios encerrados a partir de 31/12/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-45",
+   "numero": 45,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com relação à Evidência de Auditoria apropriada e suficiente, conforme a NBC TA 500 – Evidência em Auditoria, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**\n\nI. A evidência de auditoria é necessária para fundamentar a opinião e o relatório do auditor. Ela tem natureza cumulativa e é obtida, principalmente, a partir dos procedimentos de auditoria realizados durante o curso do trabalho.\n\nII. Obtém-se segurança razoável quando o auditor obtiver evidência de auditoria apropriada e suficiente para a redução do risco de auditoria a um nível aceitavelmente baixo.\n\nIII. A suficiência e a adequação da evidência de auditoria estão inter-relacionadas. A obtenção de mais evidência de auditoria compensa a sua má qualidade.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, F.",
+    "B": "V, F, V.",
+    "C": "V, V, F.",
+    "D": "V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q45.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-objetivos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 500"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-46",
+   "numero": 46,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o Código de Processo Civil – CPC, após a entrega do Laudo Pericial, a parte que desejar esclarecimento a respeito do documento deverá requerer:",
+   "alternativas": {
+    "A": "ao advogado que mande intimar o perito a comparecer em audiência, e as partes formulem, se necessário, desde logo, as perguntas, sob forma de quesitos.",
+    "B": "ao juiz que mande intimar o perito a comparecer em audiência, e as partes formulem, se necessário, desde logo, as perguntas, sob forma de quesitos.",
+    "C": "ao Ministério Público que mande intimar o perito a comparecer em audiência, e as partes formulem, se necessário, desde logo, as perguntas, sob forma de quesitos.",
+    "D": "ao oficial de justiça que mande intimar o perito a comparecer em audiência, e as partes formulem, se necessário, desde logo, as perguntas, sob forma de quesitos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q46.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-laudo",
+   "tema_relacionado": "per-normas",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Código de Processo Civil"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Perícia: anterior ao Código de Processo Civil atual, em vigor desde 18/03/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-47",
+   "numero": 47,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com base na NBC PP 01 – Perito Contábil, relacione a primeira coluna com as definições na segunda coluna e, em seguida, assinale a opção **CORRETA**.\n\nI. Responsabilidade e Ética\n\nII. Zelo Profissional\n\nIII. Competência Técnico-Profissional\n\n( ) É a propugnação pela celeridade processual, valendo-se dos meios que garantam eficiência, segurança, publicidade dos atos periciais, economicidade, o contraditório e a ampla defesa.\n\n( ) É quando o espírito de solidariedade do perito-contador e do perito-contador assistente não induz nem justifica a participação ou a conivência com erros ou atos infringentes às normas profissionais, técnicas e éticas que regem o exercício da profissão, devendo estar vinculado à busca da verdade fática a fim de esclarecer o objeto da perícia de forma técnica.\n\n( ) É quando o perito-contador, ciente do livre exercício profissional, deve o perito-contador, sempre que possível e não houver prejuízo aos seus compromissos profissionais e suas finanças pessoais, em colaboração com o Poder Judiciário, aceitar o encargo confiado, na condição de perito-contador do juízo, ou escusar-se do encargo, no prazo legal, apresentando suas razões.\n\nA sequência **CORRETA** é:",
+   "alternativas": {
+    "A": "1, 2, 3.",
+    "B": "2, 1, 3.",
+    "C": "2, 3, 1.",
+    "D": "3, 2, 1."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2014.2/q47.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-perito",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PP 01"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Perícia: anterior ao Código de Processo Civil atual, em vigor desde 18/03/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-48",
+   "numero": 48,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**Pequenos Choques** – **A Bandejinha**\n\n{{tabela:1}}\n\nJoão Ubaldo Ribeiro. *Um brasileiro em Berlim*. Rio de Janeiro: Editora Nova Fronteira,1995. p. 109.",
+   "enunciado_md": "Segundo o autor:",
+   "alternativas": {
+    "A": "as relações culturais com o dinheiro são genéricas e similares.",
+    "B": "alguns profissionais de vários países desconfiam dos brasileiros na hora do pagamento.",
+    "C": "não é costume, na Alemanha, entregar o dinheiro em mão, mas, sim, depositá-lo em uma bandejinha que se costuma colocar por perto.",
+    "D": "as palavras ininteligíveis que um motorista de ônibus lhe disse certo dia eram elogios à sua atitude de honestidade quanto ao pagamento exato."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "Os alemães não notam. Sei disso porque já tentei conversar com"
+      ],
+      [
+       "",
+       "diversos deles sobre o assunto e eles não compreendem o que quero dizer,"
+      ],
+      [
+       "",
+       "não vêem nada do que vejo. Em compensação, outros brasileiros notam, logo"
+      ],
+      [
+       "",
+       "não devo estar inventando coisas. Refiro-me a dinheiro, mais precisamente a"
+      ],
+      [
+       "5",
+       "pagamentos. O relacionamento dos alemães com dinheiro é muito diferente do"
+      ],
+      [
+       "",
+       "nosso. Claro, dirão os mais bem-informados, na Alemanha existe dinheiro e no"
+      ],
+      [
+       "",
+       "Brasil existem apenas uns papeluchos engraçados que mudam toda semana e"
+      ],
+      [
+       "",
+       "que o governo insiste em dizer que é dinheiro, mas ninguém acredita. Verdade,"
+      ],
+      [
+       "",
+       "verdade, cruel verdade, e certamente isto tem qualquer coisa a ver com o"
+      ],
+      [
+       "10",
+       "problema, mas há algo mais, porque já estive em muitos outros países onde"
+      ],
+      [
+       "",
+       "também há dinheiro e insisto que os alemães são diferentes. No começo, a"
+      ],
+      [
+       "",
+       "gente se assustava e eu atribuía tudo a minha aparência de contrabandista"
+      ],
+      [
+       "",
+       "paraguaio foragido da Interpol. Mas depois percebi que o fenômeno é genérico"
+      ],
+      [
+       "",
+       "e cheguei mesmo a inventar maneiras de me divertir com ele. Repito que isso é"
+      ],
+      [
+       "15",
+       "imperceptível para os próprios alemães, assim como um peixe deve achar que"
+      ],
+      [
+       "",
+       "o mundo é feito de água, mas a primeira coisa que a gente nota, na hora de"
+      ],
+      [
+       "",
+       "pagar, é que se estabelece um imediato clima de ansiedade e tensão, que só"
+      ],
+      [
+       "",
+       "se dissipa depois que tiramos o dinheiro do bolso, pagamos e recebemos o"
+      ],
+      [
+       "",
+       "troco, tudo rigorosissimamente contado. \"São dezoito marcos e vinte e dois\","
+      ],
+      [
+       "20",
+       "diz a mocinha do balcão, e um silêncio carregado se estabelece, enquanto os"
+      ],
+      [
+       "",
+       "olhos dela acompanham nervosamente o desenrolar da operação. A impressão"
+      ],
+      [
+       "",
+       "que se tem é que, se alguém der um tiro de canhão lá fora, ela só vai perguntar"
+      ],
+      [
+       "",
+       "o que houve depois de ter certeza de que tudo foi feito corretamente."
+      ],
+      [
+       "",
+       "Pagamento completado, tudo certo, o ambiente se desanuvia, há sorrisos,"
+      ],
+      [
+       "25",
+       "quase suspiros de alívio – que barulho foi esse lá fora, alguém deu um tiro de"
+      ],
+      [
+       "",
+       "canhão?"
+      ],
+      [
+       "",
+       "Num táxi carioca, o passageiro é quem pergunta quanto foi a corrida,"
+      ],
+      [
+       "",
+       "enquanto o motorista se queixa dos buracos no asfalto ou indaga se não é"
+      ],
+      [
+       "",
+       "nesta rua que mora uma famosa cantora. Na Alemanha, o motorista pára,"
+      ],
+      [
+       "30",
+       "desliga o taxímetro e, antes que outra palavra seja pronunciada, anuncia o"
+      ],
+      [
+       "",
+       "custo. Não me lembro de ter perguntado, na Alemanha, o preço de qualquer"
+      ],
+      [
+       "",
+       "coisa ou serviço. Assim que se torna evidente que vou comprar, o atendente"
+      ],
+      [
+       "",
+       "me diz quanto devo, sem esperar que eu pergunte (e o tal clima ansioso se"
+      ],
+      [
+       "",
+       "instaura instantaneamente). Se eu nunca tivesse ouvido falar na Alemanha e de"
+      ],
+      [
+       "35",
+       "repente me visse vivendo aqui, ia passar algum tempo achando que uma das"
+      ],
+      [
+       "",
+       "coisas mais comuns aqui é o sujeito entrar numa loja, pedir uma coisa e sair"
+      ],
+      [
+       "",
+       "sem pagar – daí o nervosismo que envolve os pagamentos."
+      ],
+      [
+       "",
+       "Finalmente, a bandejinha. Agora já sabemos que, quando Deus criou o"
+      ],
+      [
+       "",
+       "mundo, criou a bandejinha e que sem ela a civilização é impossível, mas"
+      ],
+      [
+       "40",
+       "levamos algum tempo para nos habituarmos. A bandejinha me pegou logo nos"
+      ],
+      [
+       "",
+       "primeiros dias de minha vida em Berlim, na tabacaria aqui da esquina. Pedi um"
+      ],
+      [
+       "",
+       "maço de cigarros, fui imediatamente informado do preço, estendi o dinheiro"
+      ],
+      [
+       "",
+       "para a senhora do balcão e ela não o tomou da minha mão, mas apenas me"
+      ],
+      [
+       "",
+       "encarou em silêncio, com um ar severo e talvez um pouco impaciente. Não"
+      ],
+      [
+       "45",
+       "entendi, me atrapalhei, conferi o dinheiro – qual era o problema? Só então"
+      ],
+      [
+       "",
+       "observei que o olhar dela ia de meu rosto para a bandejinha ao lado da"
+      ],
+      [
+       "",
+       "registradora. Já conhecia a bandejinha de breves estadas anteriores na"
+      ],
+      [
+       "",
+       "Alemanha, mas havia esquecido dela. Claro, a bandejinha! Depositei o dinheiro"
+      ],
+      [
+       "",
+       "na bandejinha, ela fez a cara satisfeita de quem havia acabado de dar uma"
+      ],
+      [
+       "50",
+       "lição, agradeceu e pôs o troco na bandejinha."
+      ],
+      [
+       "",
+       "Depois disso, ainda tive alguns problemas por esquecer da bandejinha,"
+      ],
+      [
+       "",
+       "como no dia em que entreguei o dinheiro da passagem ao motorista de um"
+      ],
+      [
+       "",
+       "ônibus e ele me disse algumas coisas que não entendi, mas que tenho certeza"
+      ],
+      [
+       "",
+       "de que não eram para me elogiar. Agora não esqueço mais, cumpro os usos da"
+      ],
+      [
+       "55",
+       "terra e não discuto. Não sei por que os alemães não gostam de que lhes"
+      ],
+      [
+       "",
+       "entreguem o pagamento diretamente nas mãos, não sei nem se é uma"
+      ],
+      [
+       "",
+       "exigência do Bundesbank, mas nem esmola eu dou mais na mão, aqui em"
+      ],
+      [
+       "",
+       "Berlim. Jogo a moeda no chapéu ou na caixinha do pedinte, não quero ser"
+      ],
+      [
+       "",
+       "espinafrado em plena Breidscheidplatz. E, de qualquer forma, como disse"
+      ],
+      [
+       "60",
+       "antes, a bandejinha às vezes me diverte. Vingo-me todo dia do motorista de"
+      ],
+      [
+       "",
+       "ônibus que me disse desaforos por causa da bandejinha. Conto"
+      ],
+      [
+       "",
+       "cuidadosamente moedas, fazendo questão de incluir muitas de dez pfennig,"
+      ],
+      [
+       "",
+       "junto o preço exato da passagem e ponho uma pilhazinha na bandeja. E –"
+      ],
+      [
+       "",
+       "Deus há de perdoar-me – tenho um prazerzinho sádico em ver o sobressalto do"
+      ],
+      [
+       "65",
+       "motorista e o gesto ansioso com que ele espalha as moedas para contá-las e,"
+      ],
+      [
+       "",
+       "dois segundos depois, quase despenca na cadeira, aliviado em ver que a conta"
+      ],
+      [
+       "",
+       "está certa e que, no meio das moedas, não há nenhum zloty, ou qualquer coisa"
+      ],
+      [
+       "",
+       "assim. Mas vou parar com isso, tenho medo de algum dia matar um de enfarte."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q48.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-49",
+   "numero": 49,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**Pequenos Choques** – **A Bandejinha**\n\n{{tabela:1}}\n\nJoão Ubaldo Ribeiro. *Um brasileiro em Berlim*. Rio de Janeiro: Editora Nova Fronteira,1995. p. 109.",
+   "enunciado_md": "O texto é marcado pelo humorismo. Os itens a seguir contêm exemplos disso, EXCETO:",
+   "alternativas": {
+    "A": "“Verdade, verdade, cruel verdade” (l. 8-9).",
+    "B": "“eu atribuía tudo a minha aparência de contrabandista paraguaio foragido da Interpol.” (l. 12- 13).",
+    "C": "“Agora já sabemos que, quando Deus criou o mundo, criou a bandejinha” (l. 38-39).",
+    "D": "“Depois disso, ainda tive alguns problemas por esquecer da bandejinha” (l. 51)."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "Os alemães não notam. Sei disso porque já tentei conversar com"
+      ],
+      [
+       "",
+       "diversos deles sobre o assunto e eles não compreendem o que quero dizer,"
+      ],
+      [
+       "",
+       "não vêem nada do que vejo. Em compensação, outros brasileiros notam, logo"
+      ],
+      [
+       "",
+       "não devo estar inventando coisas. Refiro-me a dinheiro, mais precisamente a"
+      ],
+      [
+       "5",
+       "pagamentos. O relacionamento dos alemães com dinheiro é muito diferente do"
+      ],
+      [
+       "",
+       "nosso. Claro, dirão os mais bem-informados, na Alemanha existe dinheiro e no"
+      ],
+      [
+       "",
+       "Brasil existem apenas uns papeluchos engraçados que mudam toda semana e"
+      ],
+      [
+       "",
+       "que o governo insiste em dizer que é dinheiro, mas ninguém acredita. Verdade,"
+      ],
+      [
+       "",
+       "verdade, cruel verdade, e certamente isto tem qualquer coisa a ver com o"
+      ],
+      [
+       "10",
+       "problema, mas há algo mais, porque já estive em muitos outros países onde"
+      ],
+      [
+       "",
+       "também há dinheiro e insisto que os alemães são diferentes. No começo, a"
+      ],
+      [
+       "",
+       "gente se assustava e eu atribuía tudo a minha aparência de contrabandista"
+      ],
+      [
+       "",
+       "paraguaio foragido da Interpol. Mas depois percebi que o fenômeno é genérico"
+      ],
+      [
+       "",
+       "e cheguei mesmo a inventar maneiras de me divertir com ele. Repito que isso é"
+      ],
+      [
+       "15",
+       "imperceptível para os próprios alemães, assim como um peixe deve achar que"
+      ],
+      [
+       "",
+       "o mundo é feito de água, mas a primeira coisa que a gente nota, na hora de"
+      ],
+      [
+       "",
+       "pagar, é que se estabelece um imediato clima de ansiedade e tensão, que só"
+      ],
+      [
+       "",
+       "se dissipa depois que tiramos o dinheiro do bolso, pagamos e recebemos o"
+      ],
+      [
+       "",
+       "troco, tudo rigorosissimamente contado. \"São dezoito marcos e vinte e dois\","
+      ],
+      [
+       "20",
+       "diz a mocinha do balcão, e um silêncio carregado se estabelece, enquanto os"
+      ],
+      [
+       "",
+       "olhos dela acompanham nervosamente o desenrolar da operação. A impressão"
+      ],
+      [
+       "",
+       "que se tem é que, se alguém der um tiro de canhão lá fora, ela só vai perguntar"
+      ],
+      [
+       "",
+       "o que houve depois de ter certeza de que tudo foi feito corretamente."
+      ],
+      [
+       "",
+       "Pagamento completado, tudo certo, o ambiente se desanuvia, há sorrisos,"
+      ],
+      [
+       "25",
+       "quase suspiros de alívio – que barulho foi esse lá fora, alguém deu um tiro de"
+      ],
+      [
+       "",
+       "canhão?"
+      ],
+      [
+       "",
+       "Num táxi carioca, o passageiro é quem pergunta quanto foi a corrida,"
+      ],
+      [
+       "",
+       "enquanto o motorista se queixa dos buracos no asfalto ou indaga se não é"
+      ],
+      [
+       "",
+       "nesta rua que mora uma famosa cantora. Na Alemanha, o motorista pára,"
+      ],
+      [
+       "30",
+       "desliga o taxímetro e, antes que outra palavra seja pronunciada, anuncia o"
+      ],
+      [
+       "",
+       "custo. Não me lembro de ter perguntado, na Alemanha, o preço de qualquer"
+      ],
+      [
+       "",
+       "coisa ou serviço. Assim que se torna evidente que vou comprar, o atendente"
+      ],
+      [
+       "",
+       "me diz quanto devo, sem esperar que eu pergunte (e o tal clima ansioso se"
+      ],
+      [
+       "",
+       "instaura instantaneamente). Se eu nunca tivesse ouvido falar na Alemanha e de"
+      ],
+      [
+       "35",
+       "repente me visse vivendo aqui, ia passar algum tempo achando que uma das"
+      ],
+      [
+       "",
+       "coisas mais comuns aqui é o sujeito entrar numa loja, pedir uma coisa e sair"
+      ],
+      [
+       "",
+       "sem pagar – daí o nervosismo que envolve os pagamentos."
+      ],
+      [
+       "",
+       "Finalmente, a bandejinha. Agora já sabemos que, quando Deus criou o"
+      ],
+      [
+       "",
+       "mundo, criou a bandejinha e que sem ela a civilização é impossível, mas"
+      ],
+      [
+       "40",
+       "levamos algum tempo para nos habituarmos. A bandejinha me pegou logo nos"
+      ],
+      [
+       "",
+       "primeiros dias de minha vida em Berlim, na tabacaria aqui da esquina. Pedi um"
+      ],
+      [
+       "",
+       "maço de cigarros, fui imediatamente informado do preço, estendi o dinheiro"
+      ],
+      [
+       "",
+       "para a senhora do balcão e ela não o tomou da minha mão, mas apenas me"
+      ],
+      [
+       "",
+       "encarou em silêncio, com um ar severo e talvez um pouco impaciente. Não"
+      ],
+      [
+       "45",
+       "entendi, me atrapalhei, conferi o dinheiro – qual era o problema? Só então"
+      ],
+      [
+       "",
+       "observei que o olhar dela ia de meu rosto para a bandejinha ao lado da"
+      ],
+      [
+       "",
+       "registradora. Já conhecia a bandejinha de breves estadas anteriores na"
+      ],
+      [
+       "",
+       "Alemanha, mas havia esquecido dela. Claro, a bandejinha! Depositei o dinheiro"
+      ],
+      [
+       "",
+       "na bandejinha, ela fez a cara satisfeita de quem havia acabado de dar uma"
+      ],
+      [
+       "50",
+       "lição, agradeceu e pôs o troco na bandejinha."
+      ],
+      [
+       "",
+       "Depois disso, ainda tive alguns problemas por esquecer da bandejinha,"
+      ],
+      [
+       "",
+       "como no dia em que entreguei o dinheiro da passagem ao motorista de um"
+      ],
+      [
+       "",
+       "ônibus e ele me disse algumas coisas que não entendi, mas que tenho certeza"
+      ],
+      [
+       "",
+       "de que não eram para me elogiar. Agora não esqueço mais, cumpro os usos da"
+      ],
+      [
+       "55",
+       "terra e não discuto. Não sei por que os alemães não gostam de que lhes"
+      ],
+      [
+       "",
+       "entreguem o pagamento diretamente nas mãos, não sei nem se é uma"
+      ],
+      [
+       "",
+       "exigência do Bundesbank, mas nem esmola eu dou mais na mão, aqui em"
+      ],
+      [
+       "",
+       "Berlim. Jogo a moeda no chapéu ou na caixinha do pedinte, não quero ser"
+      ],
+      [
+       "",
+       "espinafrado em plena Breidscheidplatz. E, de qualquer forma, como disse"
+      ],
+      [
+       "60",
+       "antes, a bandejinha às vezes me diverte. Vingo-me todo dia do motorista de"
+      ],
+      [
+       "",
+       "ônibus que me disse desaforos por causa da bandejinha. Conto"
+      ],
+      [
+       "",
+       "cuidadosamente moedas, fazendo questão de incluir muitas de dez pfennig,"
+      ],
+      [
+       "",
+       "junto o preço exato da passagem e ponho uma pilhazinha na bandeja. E –"
+      ],
+      [
+       "",
+       "Deus há de perdoar-me – tenho um prazerzinho sádico em ver o sobressalto do"
+      ],
+      [
+       "65",
+       "motorista e o gesto ansioso com que ele espalha as moedas para contá-las e,"
+      ],
+      [
+       "",
+       "dois segundos depois, quase despenca na cadeira, aliviado em ver que a conta"
+      ],
+      [
+       "",
+       "está certa e que, no meio das moedas, não há nenhum zloty, ou qualquer coisa"
+      ],
+      [
+       "",
+       "assim. Mas vou parar com isso, tenho medo de algum dia matar um de enfarte."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q49.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2014.2-50",
+   "numero": 50,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**Pequenos Choques** – **A Bandejinha**\n\n{{tabela:1}}\n\nJoão Ubaldo Ribeiro. *Um brasileiro em Berlim*. Rio de Janeiro: Editora Nova Fronteira,1995. p. 109.",
+   "enunciado_md": "A propósito das relações entre sentido e pontuação, assinale a opção INCORRETA.",
+   "alternativas": {
+    "A": "Em “Claro, dirão os mais bem-informados, na Alemanha existe dinheiro” (l. 6), as vírgulas isolam o predicado, para dar ênfase aos argumentos do autor.",
+    "B": "Em “Verdade, verdade, cruel verdade,” (l. 8-9), as vírgulas isolam termos coordenados, cuja repetição enfatiza a percepção irônica quanto à existência de dinheiro no nosso país.",
+    "C": "Em “o atendente me diz quanto devo, sem esperar que eu pergunte (e o tal clima ansioso se instaura instantaneamente).” (l. 32-34), os parênteses isolam o enunciado que retoma o ponto de vista do autor quanto à relação tensa dos alemães com o dinheiro.",
+    "D": "Em “E – Deus há de perdoar-me – tenho um prazerzinho sádico em ver o sobressalto do motorista” (l. 63-65), o uso de travessões isola o enunciado que, nas entrelinhas, revela a sensação de culpa do autor quanto à satisfação que sente com o ato de vingança contra o motorista."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "Os alemães não notam. Sei disso porque já tentei conversar com"
+      ],
+      [
+       "",
+       "diversos deles sobre o assunto e eles não compreendem o que quero dizer,"
+      ],
+      [
+       "",
+       "não vêem nada do que vejo. Em compensação, outros brasileiros notam, logo"
+      ],
+      [
+       "",
+       "não devo estar inventando coisas. Refiro-me a dinheiro, mais precisamente a"
+      ],
+      [
+       "5",
+       "pagamentos. O relacionamento dos alemães com dinheiro é muito diferente do"
+      ],
+      [
+       "",
+       "nosso. Claro, dirão os mais bem-informados, na Alemanha existe dinheiro e no"
+      ],
+      [
+       "",
+       "Brasil existem apenas uns papeluchos engraçados que mudam toda semana e"
+      ],
+      [
+       "",
+       "que o governo insiste em dizer que é dinheiro, mas ninguém acredita. Verdade,"
+      ],
+      [
+       "",
+       "verdade, cruel verdade, e certamente isto tem qualquer coisa a ver com o"
+      ],
+      [
+       "10",
+       "problema, mas há algo mais, porque já estive em muitos outros países onde"
+      ],
+      [
+       "",
+       "também há dinheiro e insisto que os alemães são diferentes. No começo, a"
+      ],
+      [
+       "",
+       "gente se assustava e eu atribuía tudo a minha aparência de contrabandista"
+      ],
+      [
+       "",
+       "paraguaio foragido da Interpol. Mas depois percebi que o fenômeno é genérico"
+      ],
+      [
+       "",
+       "e cheguei mesmo a inventar maneiras de me divertir com ele. Repito que isso é"
+      ],
+      [
+       "15",
+       "imperceptível para os próprios alemães, assim como um peixe deve achar que"
+      ],
+      [
+       "",
+       "o mundo é feito de água, mas a primeira coisa que a gente nota, na hora de"
+      ],
+      [
+       "",
+       "pagar, é que se estabelece um imediato clima de ansiedade e tensão, que só"
+      ],
+      [
+       "",
+       "se dissipa depois que tiramos o dinheiro do bolso, pagamos e recebemos o"
+      ],
+      [
+       "",
+       "troco, tudo rigorosissimamente contado. \"São dezoito marcos e vinte e dois\","
+      ],
+      [
+       "20",
+       "diz a mocinha do balcão, e um silêncio carregado se estabelece, enquanto os"
+      ],
+      [
+       "",
+       "olhos dela acompanham nervosamente o desenrolar da operação. A impressão"
+      ],
+      [
+       "",
+       "que se tem é que, se alguém der um tiro de canhão lá fora, ela só vai perguntar"
+      ],
+      [
+       "",
+       "o que houve depois de ter certeza de que tudo foi feito corretamente."
+      ],
+      [
+       "",
+       "Pagamento completado, tudo certo, o ambiente se desanuvia, há sorrisos,"
+      ],
+      [
+       "25",
+       "quase suspiros de alívio – que barulho foi esse lá fora, alguém deu um tiro de"
+      ],
+      [
+       "",
+       "canhão?"
+      ],
+      [
+       "",
+       "Num táxi carioca, o passageiro é quem pergunta quanto foi a corrida,"
+      ],
+      [
+       "",
+       "enquanto o motorista se queixa dos buracos no asfalto ou indaga se não é"
+      ],
+      [
+       "",
+       "nesta rua que mora uma famosa cantora. Na Alemanha, o motorista pára,"
+      ],
+      [
+       "30",
+       "desliga o taxímetro e, antes que outra palavra seja pronunciada, anuncia o"
+      ],
+      [
+       "",
+       "custo. Não me lembro de ter perguntado, na Alemanha, o preço de qualquer"
+      ],
+      [
+       "",
+       "coisa ou serviço. Assim que se torna evidente que vou comprar, o atendente"
+      ],
+      [
+       "",
+       "me diz quanto devo, sem esperar que eu pergunte (e o tal clima ansioso se"
+      ],
+      [
+       "",
+       "instaura instantaneamente). Se eu nunca tivesse ouvido falar na Alemanha e de"
+      ],
+      [
+       "35",
+       "repente me visse vivendo aqui, ia passar algum tempo achando que uma das"
+      ],
+      [
+       "",
+       "coisas mais comuns aqui é o sujeito entrar numa loja, pedir uma coisa e sair"
+      ],
+      [
+       "",
+       "sem pagar – daí o nervosismo que envolve os pagamentos."
+      ],
+      [
+       "",
+       "Finalmente, a bandejinha. Agora já sabemos que, quando Deus criou o"
+      ],
+      [
+       "",
+       "mundo, criou a bandejinha e que sem ela a civilização é impossível, mas"
+      ],
+      [
+       "40",
+       "levamos algum tempo para nos habituarmos. A bandejinha me pegou logo nos"
+      ],
+      [
+       "",
+       "primeiros dias de minha vida em Berlim, na tabacaria aqui da esquina. Pedi um"
+      ],
+      [
+       "",
+       "maço de cigarros, fui imediatamente informado do preço, estendi o dinheiro"
+      ],
+      [
+       "",
+       "para a senhora do balcão e ela não o tomou da minha mão, mas apenas me"
+      ],
+      [
+       "",
+       "encarou em silêncio, com um ar severo e talvez um pouco impaciente. Não"
+      ],
+      [
+       "45",
+       "entendi, me atrapalhei, conferi o dinheiro – qual era o problema? Só então"
+      ],
+      [
+       "",
+       "observei que o olhar dela ia de meu rosto para a bandejinha ao lado da"
+      ],
+      [
+       "",
+       "registradora. Já conhecia a bandejinha de breves estadas anteriores na"
+      ],
+      [
+       "",
+       "Alemanha, mas havia esquecido dela. Claro, a bandejinha! Depositei o dinheiro"
+      ],
+      [
+       "",
+       "na bandejinha, ela fez a cara satisfeita de quem havia acabado de dar uma"
+      ],
+      [
+       "50",
+       "lição, agradeceu e pôs o troco na bandejinha."
+      ],
+      [
+       "",
+       "Depois disso, ainda tive alguns problemas por esquecer da bandejinha,"
+      ],
+      [
+       "",
+       "como no dia em que entreguei o dinheiro da passagem ao motorista de um"
+      ],
+      [
+       "",
+       "ônibus e ele me disse algumas coisas que não entendi, mas que tenho certeza"
+      ],
+      [
+       "",
+       "de que não eram para me elogiar. Agora não esqueço mais, cumpro os usos da"
+      ],
+      [
+       "55",
+       "terra e não discuto. Não sei por que os alemães não gostam de que lhes"
+      ],
+      [
+       "",
+       "entreguem o pagamento diretamente nas mãos, não sei nem se é uma"
+      ],
+      [
+       "",
+       "exigência do Bundesbank, mas nem esmola eu dou mais na mão, aqui em"
+      ],
+      [
+       "",
+       "Berlim. Jogo a moeda no chapéu ou na caixinha do pedinte, não quero ser"
+      ],
+      [
+       "",
+       "espinafrado em plena Breidscheidplatz. E, de qualquer forma, como disse"
+      ],
+      [
+       "60",
+       "antes, a bandejinha às vezes me diverte. Vingo-me todo dia do motorista de"
+      ],
+      [
+       "",
+       "ônibus que me disse desaforos por causa da bandejinha. Conto"
+      ],
+      [
+       "",
+       "cuidadosamente moedas, fazendo questão de incluir muitas de dez pfennig,"
+      ],
+      [
+       "",
+       "junto o preço exato da passagem e ponho uma pilhazinha na bandeja. E –"
+      ],
+      [
+       "",
+       "Deus há de perdoar-me – tenho um prazerzinho sádico em ver o sobressalto do"
+      ],
+      [
+       "65",
+       "motorista e o gesto ansioso com que ele espalha as moedas para contá-las e,"
+      ],
+      [
+       "",
+       "dois segundos depois, quase despenca na cadeira, aliviado em ver que a conta"
+      ],
+      [
+       "",
+       "está certa e que, no meio das moedas, não há nenhum zloty, ou qualquer coisa"
+      ],
+      [
+       "",
+       "assim. Mas vou parar com isso, tenho medo de algum dia matar um de enfarte."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2014.2/q50.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-pontuacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  }
+ ]
+}

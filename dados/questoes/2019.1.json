@@ -1,0 +1,2022 @@
+{
+ "edicao": {
+  "id": "2019.1",
+  "ano": 2019,
+  "numero": 1,
+  "reaplicacao": false,
+  "banca": "Consulplan",
+  "data_prova": "2019-07-07",
+  "status_data": "confirmada",
+  "fonte_url": "https://cfc.org.br/exame-de-suficiencia-anteriores/1o-exame-de-suficiencia-de-2019/"
+ },
+ "prova": {
+  "caderno_tipo": "1",
+  "pdf_url": "https://cdnsite.consulplan.net/concursos/1506/a08072019094055_0.pdf",
+  "pdf_hash": "619036668d312b0329450d869c7558b0130254283eae488f33e27ad408121852",
+  "gabarito_url": "https://cdnsite.consulplan.net/concursos/1506/21_282239.pdf",
+  "gabarito_origem": "oficial",
+  "gabarito_status": "definitivo"
+ },
+ "falhas": [],
+ "questoes": [
+  {
+   "id": "2019.1-01",
+   "numero": 1,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Com base na NBC TG 01 (R4) – Redução ao valor recuperável de ativos, analise as afirmativas a seguir**.\n\n**I**. A perda por desvalorização do ativo deve ser reconhecida imediatamente na demonstração do resultado, a menos que o ativo tenha sido reavaliado. Qualquer desvalorização de ativo reavaliado deve ser tratada como diminuição do saldo da reavaliação.\n\n**II**. As perdas por desvalorização reconhecidas para o ágio por expectativa de rentabilidade futura (*goodwill*) devem ser revertidas em períodos subsequentes.\n\n**III**. A entidade deve avaliar ao fim de cada período de reporte, se há alguma indicação de que um ativo possa ter sofrido desvalorização. Se houver alguma indicação, a entidade deve estimar o valor recuperável do ativo.\n\n**Estão corretas as afirmativas**",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q01.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-recuperavel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-02",
+   "numero": 2,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**De acordo com a NBC TG 22 (R2) – Informações por segmento, um segmento operacional é um componente de entidade**:\n\n**I**. Para o qual haja informação financeira individualizada disponível.\n\n**II**. Que desenvolve atividades de negócio das quais pode obter receitas e incorrer em despesas (incluindo receitas e despesas relacionadas com transações com outros componentes da mesma entidade).\n\n**III**. Cujos resultados operacionais são regularmente revistos pelo principal gestor das operações da entidade para a tomada de decisões sobre recursos a serem alocados ao segmento e para a avaliação do seu desempenho.\n\n**Completam corretamente as informações do enunciado o disposto em**",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q02.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "nbc-tg",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 22"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-03",
+   "numero": 3,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Companhia Siderúrgica “A”, ao encerrar o exercício social de 20X1, apresentou o valor de R$ 2.750.000,00 referente ao lucro atribuível aos titulares de suas ações ordinárias. Com o objetivo de mensurar o resultado básico por ação no exercício social de 20X1, a Companhia Siderúrgica “A” levantou os seguintes dados sobre suas ações ordinárias:\n\n{{tabela:1}}\n\nCom base somente nas informações apresentadas e considerando a NBC TG 41 (R2) – Resultado por ação, assinale a alternativa que evidencia o valor mais próximo do resultado básico por ação atribuível aos titulares de ações ordinárias da Sociedade Empresária “A” no encerramento do exercício social de 20X1. Considere o exercício social de 20X1 com 365 dias e que ações em tesouraria são instrumentos patrimoniais readquiridos e mantidos pela própria entidade.",
+   "alternativas": {
+    "A": "R$ 152,00",
+    "B": "R$ 161,00",
+    "C": "R$ 200,00",
+    "D": "R$ 343,00"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Data",
+       "Descrição",
+       "Ações Emitidas",
+       "Ações em Tesouraria",
+       "Ações em Poder dos Acionistas"
+      ],
+      [
+       "",
+       "Saldo no início do exercício de 20X1",
+       "10.000",
+       "1.000",
+       "9.000"
+      ],
+      [
+       "01/04/20X1",
+       "Emissão de novas ações com recebimento em dinheiro",
+       "3.000",
+       "–",
+       "12.000"
+      ],
+      [
+       "01/07/20X1",
+       "Emissão de novas ações com recebimento em dinheiro",
+       "5.000",
+       "–",
+       "17.000"
+      ],
+      [
+       "",
+       "Saldo no final do exercício de 20X1",
+       "18.000",
+       "1.000",
+       "17.000"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2019.1/q03.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "nbc-tg",
+   "tema_relacionado": "dre",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 41"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-04",
+   "numero": 4,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No que se refere à NBC TG 29 (R2) – Ativo biológico e produto agrícola, item 43, “a entidade é encorajada a fornecer uma descrição da quantidade de cada grupo de ativos biológicos, distinguindo entre consumíveis e de produção ou entre maduros e imaturos, conforme apropriado”. Com base nessa informação e considerando a NBC TG 29 (R2) – Ativo biológico e produto agrícola, são exemplos de ativos biológicos consumíveis, EXCETO:",
+   "alternativas": {
+    "A": "Plantações de milho e trigo.",
+    "B": "Árvores para a produção de madeira.",
+    "C": "Rebanhos de animais mantidos para a produção de carne.",
+    "D": "Plantas portadoras mantidas para produzirem frutos por mais de um período."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q04.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "ativos-biologicos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 29"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-05",
+   "numero": 5,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 02/10/20X1, a Sociedade Empresária “A” adquiriu, em condições usuais e taxa de juros compostos condizentes ao mercado, um imóvel por meio de financiamento para ser liquidado em 6 prestações trimestrais, periódicas, iguais e postecipadas, com a primeira prestação após três meses da aquisição do imóvel, conforme tabela demonstrada a seguir:\n\n{{tabela:1}}\n\nA Sociedade Empresária “A” manterá esse imóvel para uso no fornecimento de suas mercadorias e espera-se que ele seja utilizado por mais de um período para geração de benefícios futuros e econômicos à entidade. Com base nas informações apresentadas e, que a Sociedade Empresária “A”, no reconhecimento inicial, aplicou a Resolução CFC nº 1.151, de 23 de janeiro de 2009 – Aprova a NBC TG 12 – Ajuste a valor presente, NBC TG 27 (R4) – Ativo imobilizado e Lei nº 6.404/76 (Lei das SAs), assinale os lançamentos contábeis que refletem corretamente, em 02/10/20X1, o registro do imóvel, das prestações e dos juros no patrimônio da Sociedade Empresária “A”. Admita que os juros estão embutidos no valor das prestações e que o exercício social da Sociedade Empresária “A” finda-se em 31 de dezembro de cada ano. A Sociedade Empresária “A” considera que os lançamentos contábeis aludidos anteriormente apresentam efeito relevante aos usuários das informações contábeis.",
+   "alternativas": {
+    "A": "{{tabela:2}}",
+    "B": "{{tabela:3}}",
+    "C": "{{tabela:4}}",
+    "D": "{{tabela:5}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Prestação",
+       "Valor da Prestação",
+       "Juros"
+      ],
+      [
+       "1",
+       "R$ 25.843,65",
+       "R$ 4.200,00"
+      ],
+      [
+       "2",
+       "R$ 25.843,65",
+       "R$ 3.550,69"
+      ],
+      [
+       "3",
+       "R$ 25.843,65",
+       "R$ 2.881,90"
+      ],
+      [
+       "4",
+       "R$ 25.843,65",
+       "R$ 2.193,05"
+      ],
+      [
+       "5",
+       "R$ 25.843,65",
+       "R$ 1.483,53"
+      ],
+      [
+       "6",
+       "R$ 25.843,65",
+       "R$ 752,73"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "D – IMÓVEIS (ATIVO IMOBILIZADO)",
+       "140.000,00"
+      ],
+      [
+       "D – ENCARGOS FINANCEIROS A TRANSCORRER (PASSIVO CIRCULANTE)",
+       "12.825,64"
+      ],
+      [
+       "D – ENCARGOS FINANCEIROS A TRANSCORRER (PASSIVO NÃO CIRCULANTE)",
+       "2.236,26"
+      ],
+      [
+       "C – FINANCIAMENTOS A PAGAR (PASSIVO CIRCULANTE)",
+       "103.374,60"
+      ],
+      [
+       "C – FINANCIAMENTOS A PAGAR (PASSIVO NÃO CIRCULANTE)",
+       "51.687,30"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "D – IMÓVEIS (ATIVO IMOBILIZADO)",
+       "140.000,00"
+      ],
+      [
+       "D – ENCARGOS FINANCEIROS A TRANSCORRER (PASSIVO CIRCULANTE)",
+       "15.061,90"
+      ],
+      [
+       "C – FINANCIAMENTOS A PAGAR (PASSIVO CIRCULANTE)",
+       "155.061,90"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "D – IMÓVEIS (ATIVO IMOBILIZADO)",
+       "140.000,00"
+      ],
+      [
+       "D – ENCARGOS FINANCEIROS A TRANSCORRER (PASSIVO NÃO CIRCULANTE)",
+       "15.061,90"
+      ],
+      [
+       "C – FINANCIAMENTOS A PAGAR (PASSIVO NÃO CIRCULANTE)",
+       "155.061,90"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "D – IMÓVEIS (ATIVO IMOBILIZADO)",
+       "140.000,00"
+      ],
+      [
+       "D – JUROS: AJUSTE A VALOR PRESENTE (RESULTADO)",
+       "12.825,64"
+      ],
+      [
+       "D – JUROS: AJUSTE A VALOR PRESENTE (RESULTADO)",
+       "2.236,26"
+      ],
+      [
+       "C – FINANCIAMENTOS A PAGAR (PASSIVO CIRCULANTE)",
+       "103.374,60"
+      ],
+      [
+       "C – FINANCIAMENTOS A PAGAR (PASSIVO NÃO CIRCULANTE)",
+       "51.687,30"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2019.1/q05.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-presente",
+   "tema_relacionado": "imobilizado",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 1.151/2009",
+    "NBC TG 12",
+    "NBC TG 27",
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-06",
+   "numero": 6,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O Ativo A apresenta os seguintes fluxos de caixa futuros possíveis no horizonte de um ano e suas respectivas probabilidades:\n\n{{tabela:1}}\n\nSabe-se que a taxa de juros livre de risco aplicável para fluxos de caixa futuros possíveis no horizonte de um ano é de 3% e o prêmio de risco sistemático para ativo com o mesmo perfil de risco é de 2%. Diante dos dados apresentados e utilizando o Método 2 da Técnica de Valor Presente Esperado apontada na NBC TG 46 (R2) – Mensuração do valor justo, qual das alternativas a seguir indica o valor mais próximo do Valor Justo do Ativo A?",
+   "alternativas": {
+    "A": "R$ 390,48",
+    "B": "R$ 402,19",
+    "C": "R$ 410,00",
+    "D": "R$ 500,00"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Fluxos de Caixa Futuros Possíveis",
+       "Probabilidades"
+      ],
+      [
+       "R$ 200,00",
+       "30%"
+      ],
+      [
+       "R$ 500,00",
+       "70%"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2019.1/q06.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-justo",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 46"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-07",
+   "numero": 7,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG 24 (R2) – Evento subsequente, as alternativas a seguir são exemplos de eventos subsequentes ao período contábil a que se referem as demonstrações contábeis. Tais eventos subsequentes exigem que a entidade ajuste os valores reconhecidos em suas demonstrações ou reconheça itens que não tenham sido previamente reconhecidos, EXCETO:",
+   "alternativas": {
+    "A": "Descoberta de fraude ou erros que mostrem que as demonstrações contábeis estavam incorretas.",
+    "B": "O declínio do valor justo de investimentos ocorrido no período compreendido entre o final do período contábil a que se referem as demonstrações e a data de autorização de emissão dessas demonstrações.",
+    "C": "Determinação, após o período contábil a que se referem as demonstrações contábeis, do custo de ativos comprados ou do valor de ativos recebidos em troca de ativos vendidos antes do final daquele período.",
+    "D": "Decisão ou pagamento em processo judicial após o final do período contábil a que se referem as demonstrações contábeis, confirmando que a entidade já tinha a obrigação presente ao final daquele período contábil."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q07.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "politicas-erros",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 24"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-08",
+   "numero": 8,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**A Sociedade Empresária “A” é do setor de varejo e comercializa suas centenas de produtos com uma garantia segundo a qual os clientes estarão cobertos pelo custo da reparação de qualquer defeito de fabricação que se tornar evidente dentro do primeiro ano após a compra. A experiência passada da Sociedade Empresária “A” e as expectativas futuras indicam que, para o próximo ano, dos seus produtos vendidos, 60% não apresentarão defeitos, 30% apresentarão defeitos menores e 10% apresentarão defeitos maiores. Outras informações: A Sociedade Empresária “A” irá incorrer**:\n\n- Em custos de reparação de R$ 800.000,00, caso sejam detectados defeitos menores em todos os seus produtos vendidos.\n- Em custos de reparação de R$ 1.500.000,00, caso sejam detectados defeitos maiores em todos os produtos vendidos.\n\n**Considerando-se apenas as informações apresentadas e a NBC TG 25 (R2) – Provisões, passivos contingentes e ativos contingentes, assinale o valor esperado do custo das reparações que a Sociedade Empresária “A” reconheceria como provisão. Admita que os valores dos custos de reparação, caso sejam detectados defeitos, e as probabilidades associadas aos possíveis desfechos, foram determinados pelo julgamento da Sociedade Empresária “A”, complementado pela experiência de transações semelhantes somado aos relatórios de peritos independentes. Ainda, admita que os critérios para reconhecimento da provisão foram atendidos conforme determina a NBC TG 25 (R2)**.",
+   "alternativas": {
+    "A": "R$ 390.000,00",
+    "B": "R$ 530.000,00",
+    "C": "R$ 920.000,00",
+    "D": "R$ 2.300.000,00"
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q08.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "provisoes",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 25"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-09",
+   "numero": 9,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 20X1 a Sociedade Empresária “A” adquiriu, por R$ 1.000.000,00, o direito de explorar a marca comercial (registrada) ABC. O direito de exploração dessa marca foi estipulado em contrato e tem vigência de 10 anos. A Sociedade Empresária “A” não pretende renovar o contrato e julga que o método de amortização linear reflete o padrão de consumo pela entidade dos benefícios econômicos futuros esperados com a exploração da marca. Com base somente nessas informações e, considerando-se a NBC TG 04 (R4) – Ativo intangível, assinale a seguir a alternativa que evidencia o valor contábil de amortização acumulada da marca comercial ABC que estará reconhecido no Balanço Patrimonial da Sociedade Empresária “A” ao encerrar o exercício social de 20X1. Admita que não há valor residual e que a marca estava disponível para uso em 01/01/20X1, momento em que a Sociedade Empresária “A” iniciou a exploração.",
+   "alternativas": {
+    "A": "R$ 8.300,00",
+    "B": "R$ 100.000,00",
+    "C": "R$ 200.000,00",
+    "D": "R$ 1.000.000,00"
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q09.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "intangivel",
+   "tema_relacionado": "depreciacao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 04"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-10",
+   "numero": 10,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Companhia Ômega adquiriu para revenda mercadorias no valor de R$ 10.000,00 em maio de 2017. Os impostos recuperáveis sobre a compra perfazem o total de R$ 1.800,00. Sobre essa compra, a Companhia Ômega também pagou frete de R$ 200,00 com impostos recuperáveis de R$ 24,00 e seguros no valor de R$ 250,00. A empresa vendeu 70% das mercadorias adquiridas no período. Sabe-se que a Companhia Ômega não tinha saldo anterior de mercadorias para revenda. É correto afirmar que o valor do Custo das Mercadorias Vendidas foi de:",
+   "alternativas": {
+    "A": "R$ 5.740,00",
+    "B": "R$ 5.863,20",
+    "C": "R$ 6.038,20",
+    "D": "R$ 8.626,00"
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q10.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": "mercadorias",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-11",
+   "numero": 11,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considere os dados extraídos da Demonstração das Mutações do Patrimônio Líquido da empresa Exemplar S.A., referente ao exercício social de 2018.\n\n{{tabela:1}}\n\nÉ correto afirmar que a variação total no Patrimônio Líquido da empresa no exercício social foi de:",
+   "alternativas": {
+    "A": "R$ 6.200,00",
+    "B": "R$ 14.200,00",
+    "C": "R$ 22.200,00",
+    "D": "R$ 28.000,00"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Saldo do Patrimônio Líquido em 31/12/2017",
+       "80.000,00"
+      ],
+      [
+       "Aumento de Capital em Dinheiro",
+       "15.000,00"
+      ],
+      [
+       "Aquisição de Ações da Própria Empresa",
+       "3.000,00"
+      ],
+      [
+       "Lucro Líquido do Exercício",
+       "8.000,00"
+      ],
+      [
+       "Reversão da Reserva de Contingência",
+       "3.000,00"
+      ],
+      [
+       "Proposta da Administração de Destinação do Lucro: Reserva Legal\nReserva Estatutária\nDividendos a Distribuir",
+       "400,00\n4.800,00\n5.800,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2019.1/q11.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-12",
+   "numero": 12,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG 26 (R5), o conjunto completo de demonstrações contábeis NÃO inclui:",
+   "alternativas": {
+    "A": "Demonstração dos fluxos de caixa do período.",
+    "B": "Demonstração do resultado abrangente do período.",
+    "C": "Demonstração das origens e aplicações dos recursos.",
+    "D": "Notas explicativas, compreendendo as políticas contábeis significativas e outras informações elucidativas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q12.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "apresentacao-demonstracoes",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 26"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "A NBC TG 51 substitui a NBC TG 26 a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-13",
+   "numero": 13,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**De acordo com a NBC TG 03 (R3), a demonstração dos fluxos de caixa deve apresentar os fluxos de caixa do período classificados por atividades operacionais, de investimento e de financiamento. Nesse sentido, identifique as atividades e classifique-as como Atividades Operacionais (AO), Atividades de Investimentos (AI) e Atividades de Financiamentos (AF)**.\n\n( ) Recebimentos de caixa resultantes da venda de ativo imobilizado, intangíveis e outros ativos de longo prazo.\n\n( ) Pagamentos de caixa a fornecedores de mercadorias e serviços.\n\n( ) Recebimentos e pagamentos de caixa de contratos mantidos para negociação imediata ou disponíveis para venda futura.\n\n( ) Pagamentos em caixa a investidores para adquirir ou resgatar ações da entidade.\n\n( ) Adiantamentos em caixa e empréstimos feitos a terceiros (exceto aqueles adiantamentos e empréstimos feitos por instituição financeira).\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "AI, AF, AI, AF, AI.",
+    "B": "AI, AO, AI, AI, AF.",
+    "C": "AI, AO, AO, AF, AI.",
+    "D": "AF, AO, AO, AF, AI."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q13.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 03"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-14",
+   "numero": 14,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**De acordo com a NBC TG 01 (R4), a Companhia G & F S.A. possui em seu ativo imobilizado uma máquina que, com o passar do tempo, verificou-se perda do valor de mercado e também de desempenho econômico. Diante disso, decidiu-se calcular o valor da possível redução ao valor recuperável desse ativo, de acordo com os dados a seguir**:\n\n- Valor Contábil da Máquina – R$ 425.000,00;\n- Valor em Uso da Máquina – R$ 414.800,00;\n- Valor Justo da Máquina – R$ 415.000,00; e,\n- Gastos para colocar a Máquina à Venda – R$ 35.000,00.\n\n**Nesse contexto, a perda por desvalorização a ser reconhecida é de**:",
+   "alternativas": {
+    "A": "R$ 10.000,00.",
+    "B": "R$ 10.200,00.",
+    "C": "R$ 45.000,00.",
+    "D": "R$ 45.200,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q14.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-recuperavel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-15",
+   "numero": 15,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O art. 176 da Lei nº 6.404/1976 estabelece que “ao fim de cada exercício social, a diretoria fará elaborar, com base na escrituração mercantil da companhia, as seguintes demonstrações financeiras, que deverão exprimir com clareza a situação do patrimônio da companhia e as mutações ocorridas no exercício […]” (BRASIL, 1976). Dentre essas demonstrações, é listada a demonstração do valor adicionado, aplicável às companhias abertas. A Demonstração do Valor Adicionado pode ser utilizada como ferramenta gerencial que serve para informar o usuário da informação contábil do(a)(s)",
+   "alternativas": {
+    "A": "contas de depreciação, correspondentes à perda do valor dos direitos que têm por objeto bens físicos sujeitos a desgaste ou perda de utilidade por uso, ação da natureza ou obsolescência.",
+    "B": "saldo inicial do período e os ajustes de exercícios anteriores; as reversões de reservas e o lucro líquido do exercício; as transferências para reservas, dividendos, parcela de lucros incorporada ao capital e saldo final do exercício.",
+    "C": "alterações ocorridas, durante o exercício, no saldo de caixa e equivalentes de caixa, uma vez que apresenta a capacidade de a entidade gerar caixa e equivalentes de caixa, bem como as necessidades da utilização desses fluxos.",
+    "D": "índice de avaliação do desempenho na geração da riqueza, ao medir a eficiência na utilização dos fatores de produção; e do desempenho social, ao demonstrar na distribuição da riqueza gerada a participação dos elementos que contribuíram para sua geração."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q15.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dva",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-16",
+   "numero": 16,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A cada exercício social a empresa apura o resultado de suas operações. De acordo com o art. 187 da Lei nº 6.404/76, deverão ser apresentadas na demonstração do resultado do exercício as informações a seguir, EXCETO:",
+   "alternativas": {
+    "A": "As despesas com as vendas.",
+    "B": "A receita bruta das vendas e serviços.",
+    "C": "A receita líquida das vendas e serviços.",
+    "D": "A segregação entre vendas no mercado doméstico e no mercado externo."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q16.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-17",
+   "numero": 17,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Lei nº 6.404/76, apresenta a ordem de classificação das contas do ativo:\n\n“*Art. 178 [...]*\n\n*§ 1º “no ativo, as contas serão classificadas em ordem decrescente de grau de liquidez*”.\n\nEssa afirmativa acarreta no fato da(s):",
+   "alternativas": {
+    "A": "Contribuição do subscritor de ações que ultrapassar o valor nominal será classificada como Reserva de Capital.",
+    "B": "Contas de Ativo Circulante serem apresentadas antes das contas que informam o Ativo Não Circulante – Imobilizado pertencente à companhia.",
+    "C": "Participações Permanentes em outras sociedades e os Direitos de qualquer natureza serem classificados no Ativo Não Circulante – Ativo Intangível.",
+    "D": "Ações em Tesouraria deverão ser destacadas no Balanço Patrimonial como dedução da conta do patrimônio líquido que registrar a origem dos recursos aplicados na sua aquisição."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q17.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": "lei-6404",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-18",
+   "numero": 18,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**A Companhia BETA fabrica um único tipo de produto e apresentou as seguintes informações em determinado período**:\n\n- Quantidade Produzida: 16.000 unidades;\n- Custos Variáveis: R$ 200.000,00;\n- Custos Fixos: R$ 120.000,00;\n- Despesas Variáveis: R$ 70.000,00;\n- Despesas Fixas: R$ 30.000,00;\n- Quantidade Vendida: 11.000 unidades; e,\n- Preço de Venda Unitário: R$ 35,00.\n\n**De acordo com as informações anteriores e considerando o custeio por absorção, assinale a alternativa correspondente ao Resultado Bruto e ao Resultado Líquido do Período, respectivamente**.",
+   "alternativas": {
+    "A": "R$ 165.000,00; R$ 27.500,00.",
+    "B": "R$ 165.000,00; R$ 65.000,00.",
+    "C": "R$ 177.500,00; R$ 27.500,00.",
+    "D": "R$ 177.500,00; R$ 65.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q18.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "absorcao-variavel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-19",
+   "numero": 19,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma indústria apresentou a seguinte relação contendo seus custos e despesas em um determinado período. Observe.\n\n{{tabela:1}}\n\nO custo de fabricação, o custo primário e o custo de transformação têm, respectivamente, os valores de:",
+   "alternativas": {
+    "A": "R$ 930.000,00; R$ 642.000,00; R$ 580.000,00.",
+    "B": "R$ 930.000,00; R$ 642.000,00; R$ 616.000,00.",
+    "C": "R$ 966.000,00; R$ 630.000,00; R$ 580.000,00.",
+    "D": "R$ 966.000,00; R$ 630.000,00; R$ 616.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Descrição",
+       "R$"
+      ],
+      [
+       "Materiais Diretos",
+       "350.000,00"
+      ],
+      [
+       "Materiais Indiretos",
+       "70.000,00"
+      ],
+      [
+       "Mão de Obra Direta",
+       "280.000,00"
+      ],
+      [
+       "Mão de Obra Indireta",
+       "45.000,00"
+      ],
+      [
+       "Aluguel da Fábrica",
+       "60.000,00"
+      ],
+      [
+       "Manutenção das Máquinas",
+       "9.000,00"
+      ],
+      [
+       "Comissão sobre Vendas",
+       "15.000,00"
+      ],
+      [
+       "Seguro da Fábrica",
+       "29.000,00"
+      ],
+      [
+       "Marketing",
+       "12.000,00"
+      ],
+      [
+       "Depreciação das Máquinas",
+       "62.000,00"
+      ],
+      [
+       "Gastos com Limpeza da Fábrica",
+       "27.000,00"
+      ],
+      [
+       "Energia Elétrica Consumida na Fábrica",
+       "34.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2019.1/q19.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-classificacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-20",
+   "numero": 20,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O controle da empresa James coletou alguns dados para duas atividades, que calcula as taxas do custo de atividades com base na capacidade do direcionador de custo.\n\n{{tabela:1}}\n\nA empresa fabrica dois produtos: Bauru e Marília. Para o ano que finda, o seguinte consumo de direcionadores de custo foi relatado. Observe.\n\n{{tabela:2}}\n\n“Os custos alocados para cada produto de cada atividade serão, respectivamente, \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ de energia e \\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_ de inspeções de qualidade.” Assinale a alternativa que completa correta e sequencialmente a afirmativa anterior.",
+   "alternativas": {
+    "A": "R$ 36.000,00 / R$ 13.000,00",
+    "B": "R$ 100.000,00 / R$ 240.000,00",
+    "C": "R$ 180.000,00 / R$ 260.000,00",
+    "D": "R$ 190.000,00 / R$ 300.000,00"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Atividade",
+       "Direcionador de Custo",
+       "Capacidade",
+       "Custo"
+      ],
+      [
+       "Energia",
+       "Quilowatt-hora",
+       "20.000 Quilowatt-hora",
+       "R$ 100.000,00"
+      ],
+      [
+       "Inspeção de Qualidade",
+       "Número de inspeções",
+       "12.000 Inspeções",
+       "R$ 240.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Produto",
+       "Quilowatt-hora",
+       "Inspeções de Qualidade"
+      ],
+      [
+       "Bauru",
+       "6.000",
+       "10.000"
+      ],
+      [
+       "Marília",
+       "30.000",
+       "3.000"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2019.1/q20.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "abc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-21",
+   "numero": 21,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma determinada fábrica de produção não deu prioridade às medidas de segurança contra incêndio exigidas pelo Corpo de Bombeiros. Assim, houve um incêndio e o fogo destruiu parte da fábrica. Porém, certos registros contábeis, mantidos em outra repartição, revelaram o período de 1º de janeiro a 26 de fevereiro de 2019:\n\n{{tabela:1}}\n\nPara saber o custo histórico dos estoques para a estimativa de financiamento, considerando os dados fornecidos anteriormente, é correto afirmar que o valor do estoque de materiais diretos em 26/02/2019 é de",
+   "alternativas": {
+    "A": "R$ 10.000,00.",
+    "B": "R$ 18.000,00.",
+    "C": "R$ 28.000,00.",
+    "D": "R$ 33.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Materiais Diretos Comprados",
+       "R$ 40.000,00"
+      ],
+      [
+       "Materiais Diretos 01/01/2019",
+       "R$ 20.000,00"
+      ],
+      [
+       "Custos Indiretos de Fabricação",
+       "R$ 27.000,00"
+      ],
+      [
+       "Mão de Obra Direta",
+       "40% do custo de conversão"
+      ],
+      [
+       "Custos Primários Utilizados no Período",
+       "R$ 50.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2019.1/q21.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custo-producao",
+   "tema_relacionado": "materiais-mao-de-obra",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-22",
+   "numero": 22,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A normatização dos procedimentos contábeis relativos a provisões, passivos contingentes e ativos contingentes foi elaborada com base na Norma Brasileira de Contabilidade Aplicada ao Setor Público, NBC TSP 03, de 21 de outubro de 2016, aprovada pelo Conselho Federal de Contabilidade e utilizada no Manual de Contabilidade Aplicada ao Setor Público (MCASP) 8ª edição para colaborar com o processo de elaboração e execução do orçamento. Segundo a NBC TPS 03 e o MCASP 8ª edição, o Passivo Contingente NÃO pode ser definido como um(a)",
+   "alternativas": {
+    "A": "obrigação presente que decorre de eventos passados, mas não é reconhecida porque não é possível fazer uma estimativa confiável do valor da obrigação.",
+    "B": "obrigação possível que resulta de eventos passados, e cuja existência será confirmada apenas pela ocorrência ou não de um ou mais eventos futuros incertos, não completamente sob o controle da entidade.",
+    "C": "obrigação presente que decorre de eventos passados, mas não é reconhecida porque é improvável que a saída de recursos que incorporam benefícios econômicos ou potencial de serviços seja exigida para liquidar a obrigação.",
+    "D": "evento não planejado ou não esperado que não esteja totalmente sob o controle da entidade e que acarreta a possibilidade de um ingresso de recursos sob a forma de benefícios econômicos ou potencial prestação de serviços à entidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q22.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-provisoes",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TSP 03",
+    "MCASP"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-23",
+   "numero": 23,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "“Os Princípios Orçamentários visam estabelecer diretrizes norteadoras básicas, a fim de conferir racionalidade, eficiência e transparência para os processos de elaboração, execução e controle do orçamento público. Válidos para os Poderes Executivo, Legislativo e Judiciário de todos os entes federativos – União, Estados, Distrito Federal e Municípios – são estabelecidos e disciplinados por normas constitucionais, infraconstitucionais e pela doutrina” (MCASP, 2019, p. 28). Considerando o seguinte enunciado “[...] cabe ao Poder Público fazer ou deixar de fazer somente aquilo que a lei expressamente autorizar, ou seja, subordina-se aos ditames da Lei”. Para o cumprimento desse princípio, o Poder Executivo deverá estabelecer o plano plurianual, as diretrizes orçamentárias e os orçamentos anuais. O enunciado refere-se ao Princípio",
+   "alternativas": {
+    "A": "da Unidade.",
+    "B": "da Legalidade.",
+    "C": "da Exclusividade.",
+    "D": "da Universalidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q23.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-principios-orcamentarios",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "MCASP"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-24",
+   "numero": 24,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**O Manual da Contabilidade Aplicada ao Setor Público estabelece os tratamentos contábeis para o ativo imobilizado das entidades do Setor Público, de forma que os usuários das demonstrações contábeis possam analisar informações consistentes acerca do ativo imobilizado no grupo do ativo não circulante. Diante do exposto, analise as afirmativas a seguir**.\n\n**I**. Compreende os bens móveis que têm existência material e que podem ser transportados por movimento próprio ou removido por força alheia sem alteração da substância ou da destinação econômico-social. (Exemplos: máquinas, veículos, dentre outros).\n\n**II**. Compreende os bens vinculados ao terreno que não podem ser retirados sem destruição ou danos. (Exemplos: imóveis comerciais, viadutos, dentre outros).\n\n**III**. O custo de um item do imobilizado deve ser reconhecido como ativo sempre que for provável que benefícios econômicos futuros ou potencial de serviços associados ao item fluirão para a entidade; e se o custo ou valor justo do item puder ser mensurado com segurança. Partindo dessa premissa, o item do imobilizado deve ter uma base monetária confiável.\n\n**IV**. Quando um item do ativo imobilizado é reavaliado, a depreciação acumulada na data da sua reavaliação deve ser eliminada contra o valor contábil bruto do ativo, atualizando-se o seu valor líquido pelo valo reavaliado. O valor do ajuste decorrente da atualização ou da eliminação da depreciação acumulada faz parte do aumento ou da diminuição no valor contábil registrado.\n\n**Estão corretas as afirmativas**",
+   "alternativas": {
+    "A": "I, II, III e IV.",
+    "B": "I e II, apenas.",
+    "C": "II e III, apenas.",
+    "D": "I, II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q24.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-imobilizado",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-25",
+   "numero": 25,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Sociedade Empresária “A” produz um único produto e sua produção atual está em 80% de sua capacidade total. Toda essa produção já foi contratada para ser vendida ao preço de R$ 1,00 por unidade para a Sociedade Empresária “B”. A Sociedade Empresária “C” mostrou-se interessada em adquirir 10.000 unidades do produto da Sociedade Empresária “A”, mas se o preço de venda fosse de R$ 0,60 por unidade. Sabe-se que os custos de produção da Sociedade Empresária “A” – independentemente de aceitar ou não a proposta de “C” – são caracterizados da seguinte maneira: Custo Fixo total R$ 25.000,00 e Custo Variável R$ 0,50 por unidade. Outra informação relevante é que a capacidade total de produção da Sociedade Empresária “A” é de 100.000 unidades. Se a Sociedade Empresária “A” aceitar a proposta da Sociedade Empresária “C”, a margem de contribuição total após o incremento de 10.000 unidades na produção atual será de",
+   "alternativas": {
+    "A": "R$ 40.000,00.",
+    "B": "R$ 41.000,00.",
+    "C": "R$ 65.000,00.",
+    "D": "R$ 70.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q25.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "margem-contribuicao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-26",
+   "numero": 26,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa produz um único produto (Produto A) e, no ano 20X1, vendeu todas as 10.000 unidades produzidas naquele ano ao preço de R$ 0,70 por unidade. Em seus relatórios, a empresa informou que ampliará sua fábrica em 20X2, e tal ampliação adicionará, em relação a 20X1, um custo fixo de R$ 2.000,00 e, consequentemente, aumentará a capacidade total de produção em 60%. Sabe-se que, em 20X1, os custos totais de produção foram: Custo Variável R$ 2.500,00 e Custo Fixo R$ 1.800,00. Considerando que a capacidade total de produção em 20X1 foi de 10.000 unidades, e em 20X2 a fábrica opere também, depois da ampliação, em sua capacidade total de produção, assinale o valor do Resultado Bruto que seria possível à empresa auferir ao vender todas as unidades produzidas do Produto A em 20X2. Adicionalmente, considere que, em 20X2, a empresa manterá o mesmo preço por unidade vendida e os Custos Variáveis crescerão na mesma proporção que o aumento na capacidade total de produção.",
+   "alternativas": {
+    "A": "R$ 2.700,00",
+    "B": "R$ 3.400,00",
+    "C": "R$ 7.200,00",
+    "D": "R$ 7.800,00"
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q26.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "margem-contribuicao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-27",
+   "numero": 27,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**A missão da controladoria é assegurar a otimização do resultado econômico da organização, com a responsabilidade de tornar as informações úteis para breves ou futuras e importantes mudanças no cenário empresarial. Em organizações descentralizadas, grande parte do poder na tomada de decisão está nas subunidades. Nesses casos, o sistema de controle gerencial frequentemente usa preços de transferência para coordenar as ações das subunidades e avaliar o desempenho. A empresa Computadores MMX Ltda., com matriz em São Francisco, fabrica e vende computadores. Ela conta com três divisões, cada uma delas localizada em um país diferente**:\n\n- Divisão da China – fabrica componentes de memória e teclados;\n- Divisão da Coreia do Sul – monta os computadores usando peças fabricadas internamente e componentes de memória e teclados da divisão da China; e,\n- Divisão dos Estados Unidos – embala e distribui os computadores.\n\n**Cada divisão é operada como um centro de lucro. Os dados para o trabalho feito em cada divisão para um único computador são**:\n\n{{tabela:1}}\n\n**Considerando o resultado das três divisões, o valor total do lucro líquido por unidade de computadores da empresa Computadores MMX Ltda. será**",
+   "alternativas": {
+    "A": "R$ 725,00.",
+    "B": "R$ 890,00.",
+    "C": "R$ 935,00.",
+    "D": "R$ 1.050,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Divisão da China",
+       "Divisão da Coreia do Sul",
+       "Divisão dos Estados Unidos (valores já convertidos para Real)"
+      ],
+      [
+       "Custo variável",
+       "1.600 yuan",
+       "300.000,00 won",
+       "R$ 150"
+      ],
+      [
+       "Custo fixo por unidade",
+       "2.000 yuan",
+       "450.000,00 won",
+       "R$ 250"
+      ],
+      [
+       "Alíquota do imposto de renda sobre o lucro das operações",
+       "40%",
+       "20%",
+       "30%"
+      ],
+      [
+       "Preço de transferência com base no mercado",
+       "5.000 yuan (China para Coreia do Sul)",
+       "1.800.000 won (Coreia do Sul para os Estados Unidos)",
+       "R$ 2.400 (preço de venda às lojas de varejo)"
+      ],
+      [
+       "Taxas de câmbio",
+       "8 yuan = R$ 1 Real",
+       "1.500 won = R$ 1 Real",
+       ""
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2019.1/q27.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "preco-venda",
+   "tema_relacionado": "ctr-desempenho",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-28",
+   "numero": 28,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "As obrigações tributárias dividem-se em principais e acessórias. Dentre as alternativas relacionadas, assinale a que corresponde a uma obrigação principal.",
+   "alternativas": {
+    "A": "Escrituração dos livros fiscais.",
+    "B": "Emissão da nota fiscal de venda de mercadoria ou serviço.",
+    "C": "Cálculo do saldo credor de ICMS por uma empresa exportadora.",
+    "D": "Pagamento dos tributos incidentes sobre a prestação de serviços de qualquer natureza."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q28.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-29",
+   "numero": 29,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O conceito de tributo pode ser encontrado no art. 3º do Código Tributário Nacional, ao exprimir que “tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada”. Ao condicionar a existência do tributo a sua instituição em lei, tal definição encontra-se amparada por qual dos princípios constitucionais?",
+   "alternativas": {
+    "A": "Isonomia.",
+    "B": "Legalidade.",
+    "C": "Anterioridade.",
+    "D": "Irretroatividade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q29.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 5.172/1966"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-30",
+   "numero": 30,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "“Espécie tributária destinada a atender às despesas extraordinárias decorrentes de calamidade pública, guerra externa ou sua iminência.” Este conceito se aplica a:",
+   "alternativas": {
+    "A": "Taxa.",
+    "B": "Imposto.",
+    "C": "Empréstimo compulsório.",
+    "D": "Contribuição de melhoria."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q30.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-31",
+   "numero": 31,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Determinado cliente captou um empréstimo de R$ 20.000,00 para ser liquidado em 4 prestações mensais, periódicas, iguais e postecipadas, à taxa de juros compostos de 2% a.m. Assim que efetuou o pagamento da 2ª prestação, o cliente informou que poderia pagar, naquela mesma data, as duas prestações que ainda restavam, mas se o banco concedesse algum desconto. O banco informou que poderia conceder 1% a.m. de desconto comercial simples sobre o valor de cada uma das duas prestações que ainda restavam. Considerando somente as informações apresentadas, assinale, entre as alternativas a seguir, o valor total mais próximo que o cliente desembolsaria para quitar, com desconto, as duas prestações que ainda restavam. Admita o mês comercial de 30 dias em todas as situações apresentadas e que os juros mensais estão embutidos no valor das prestações.",
+   "alternativas": {
+    "A": "R$ 5.252,48",
+    "B": "R$ 10.347,39",
+    "C": "R$ 15.599,87",
+    "D": "R$ 20.000,00"
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q31.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "amortizacao",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-32",
+   "numero": 32,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Durante o primeiro semestre de 2019, as Sociedades Empresárias Alfa e Beta apresentaram os seguintes valores de receitas de vendas ao mês:\n\n{{tabela:1}}\n\nConsiderando apenas as informações apresentadas, quais são os respectivos valores que mais se aproximam do desvio-padrão amostral das receitas de vendas da Sociedade Alfa e da Sociedade Beta no primeiro semestre de 2019?",
+   "alternativas": {
+    "A": "7.071,07 e 7.340,91",
+    "B": "7.340,91 e 7.071,07",
+    "C": "7.340,91 e 8.041,56",
+    "D": "7.745,97 e 8.916,28"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 2,
+     "linhas": [
+      [
+       "",
+       "Receitas de Vendas (em R$) no Primeiro Semestre/2019",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Janeiro",
+       "Fevereiro",
+       "Março",
+       "Abril",
+       "Maio",
+       "Junho"
+      ],
+      [
+       "Sociedade Alfa",
+       "20.000,00",
+       "20.000,00",
+       "15.000,00",
+       "18.000,00",
+       "30.000,00",
+       "35.000,00"
+      ],
+      [
+       "Sociedade Beta",
+       "35.000,00",
+       "35.000,00",
+       "15.000,00",
+       "18.000,00",
+       "30.000,00",
+       "20.000,00"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       1,
+       1,
+       6
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2019.1/q32.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "est-descritiva",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-33",
+   "numero": 33,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Ludícibus et al (2018) afirma que “o maior pesquisador e escritor sobre a Escola Europeia de Contabilidade foi Francisco D’Auria”. Ele abordou em seu livro “Primeiros Princípios de Contabilidade Pura”, as principais teorias que compõem a Escola Europeia de Contabilidade. Uma das principais teorias da Escola Europeia que considera a conta como o “centro de gravidade” da aplicação contábil, afirmando que ela é o raciocínio aritmético para medir a grandeza dos valores relacionados entre si e as pessoas é a teoria:",
+   "alternativas": {
+    "A": "Econômica.",
+    "B": "Patrimonial.",
+    "C": "Materialista.",
+    "D": "Matemática."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q33.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "teo-historia",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-34",
+   "numero": 34,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Depois de ganhar o concurso *America’s Next Top Model*, Fabiane Lins assinou um contrato com a *Ford Models*; foi nomeada modelo propaganda da *Cover-Girl* e firmou um contrato para uma divulgação de fotos na revista Elle. Embora a Ford não tenha revelado detalhes do contrato, em condições normais, os pagamentos seriam de R$ 500.000,00 anuais para os próximos três anos. Considere que o valor atual desses pagamentos é de R$ 1,5 milhão. Ao assinar o contrato com Fabiane, a *Ford* também a presenteia com um BMW M3 esporte conversível, avaliado em R$ 70.000,00. Em relação a reconhecimento e mensuração de ativos e passivos, é correto afirmar que a *Ford Models* deverá tratar o valor de R$ 70.000,00 no momento da assinatura como:",
+   "alternativas": {
+    "A": "Patrimônio Líquido.",
+    "B": "Somente como uma saída de caixa.",
+    "C": "Passivo, pois se trata de uma dívida da empresa para o próximo ano.",
+    "D": "Ativo, pois se trata de um adiantamento sobre contrato de R$ 70.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q34.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-elementos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-35",
+   "numero": 35,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**A história tem mostrado que, conforme ocorre o desenvolvimento econômico, a Contabilidade se torna cada vez mais importante. Em relação às escolas ou doutrinas na história da Contabilidade e sua evolução, observa-se que**:\n\n**I**. A primeira literatura contábil relevante elaborada pelo Frei Luca Pacioli, em 1494, consolida o método das partidas dobradas.\n\n**II**. A Contabilidade é uma Ciência Social Aplicada, pois é a ação humana que gera e modifica o fenômeno patrimonial.\n\n**III**. Antes da criação do método das partidas dobradas, a Contabilidade, na sua forma rudimentar, não era capaz de avaliar bens, direitos e obrigações.\n\n**IV**. No início do século XX, houve uma queda da Escola Europeia e a ascensão da Escola Norte-Americana.\n\n**V**. Hatfield escreveu três volumes entre 1909-1910, em que conceituou a contabilidade como a “Ciência Econômica das Entidades”.\n\n**Estão corretas apenas as afirmativas**",
+   "alternativas": {
+    "A": "III e IV.",
+    "B": "I, II e IV.",
+    "C": "I, III e V.",
+    "D": "I, II, III e V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q35.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "teo-historia",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-36",
+   "numero": 36,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O Patrimônio Líquido pode ser caracterizado como a diferença entre o Ativo e o Passivo. Ele mostra o valor dos recursos que os proprietários aportaram, seja pela compra de ações, seja ao reinvestir (acumular) os ativos líquidos gerados pelos lucros. No Patrimônio Líquido encontramos uma série de Teorias. A Teoria do Patrimônio Líquido que considera o Ativo como somatório das aplicações que foi possível fazer pela utilização dos recursos provindos de terceiros e de capitais próprios é chamada de teoria:",
+   "alternativas": {
+    "A": "Dos Fundos.",
+    "B": "Da Entidade.",
+    "C": "Operacional.",
+    "D": "De Comando."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q36.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "teo-elementos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-37",
+   "numero": 37,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A legislação que regula a profissão contábil estabelece diversos direitos e deveres a serem observadores pelos profissionais da classe contábil. Dentre os deveres previstos pela norma, é VEDADO ao contador:",
+   "alternativas": {
+    "A": "Publicar trabalho, científico ou técnico, assinado e sob sua responsabilidade.",
+    "B": "Indicar, em qualquer modalidade ou veículo de comunicação, os títulos e especializações por ele obtidos.",
+    "C": "Transferir o contrato de serviços a seu cargo a outro profissional, tendo a anuência por escrito do cliente.",
+    "D": "Auferir qualquer provento em função do exercício profissional que não decorra exclusivamente de sua prática lícita."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q37.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-38",
+   "numero": 38,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O plenário do Conselho Federal de Contabilidade é o órgão responsável pela aprovação do Código de Ética Profissional do Contador. Nos termos deste Código, é permitido ao contador efetuar ações publicitárias, desde que estas:",
+   "alternativas": {
+    "A": "Sejam efetuadas de forma moderada e discreta.",
+    "B": "Desenvolvam ações comerciais que iludam a boa-fé de terceiros.",
+    "C": "Façam comparações depreciativas entre o seu trabalho e o de outros.",
+    "D": "Caracterizem a mercantilização dos serviços oferecidos pelo contador."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q38.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-39",
+   "numero": 39,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O Conselho Federal de Contabilidade é uma autarquia criada e regida por lei específica: o Decreto-Lei nº 9295/45. Cabe ao Conselho Federal de Contabilidade, as atividades a seguir, EXCETO:",
+   "alternativas": {
+    "A": "Fiscalizar o exercício da profissão contábil.",
+    "B": "Lavrar autos de infração em virtude de ilícitos tributários cometidos pelos contribuintes.",
+    "C": "Decidir, em última instância, recursos de penalidade imposta pelos Conselhos Regionais.",
+    "D": "Publicar o relatório anual de seus trabalhos, em que deverá figurar a relação de todos os profissionais registrados."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q39.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "conselhos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Decreto-Lei 9.295/1946"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Conselhos: o edital atual cobra a Resolução CFC 1.612/2021.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-40",
+   "numero": 40,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O Código de Ética Profissional do Contador prevê os elementos que devem nortear o valor dos serviços a serem prestados. Ao apresentar o valor dos honorários em sua proposta de prestação de serviços profissionais, o contador deverá considerar os seguintes elementos, EXCETO:",
+   "alternativas": {
+    "A": "O tempo que será consumido para a realização do trabalho.",
+    "B": "O resultado lícito favorável que, para o contratante, advirá com o serviço prestado.",
+    "C": "A relevância, o vulto, a complexidade, os custos e a dificuldade do serviço a executar.",
+    "D": "As afirmações desproporcionais feitas sobre os serviços que oferece, a fim de que possam ser cobradas mais horas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q40.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-41",
+   "numero": 41,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O art. 2º da Resolução CFC nº 1328/11 classifica as Normas Brasileiras de Contabilidade em Profissionais e Técnicas. Qual conjunto de normas relacionado a seguir NÃO condiz com a estrutura das Normas de Contabilidade Profissionais?",
+   "alternativas": {
+    "A": "De Perícia – NBC TP: são as Normas Brasileiras de Contabilidade aplicáveis aos trabalhos de Perícia.",
+    "B": "Geral – NBC PG: são as Normas Brasileiras de Contabilidade aplicadas indistintamente a todos os profissionais de Contabilidade.",
+    "C": "Do Perito – NBC PP: são as Normas Brasileiras de Contabilidade aplicadas especificamente aos contadores que atuam como peritos contábeis.",
+    "D": "Do Auditor Independente – NBC PA: são as Normas Brasileiras de Contabilidade aplicadas, especificamente, aos contadores que atuam como auditores independentes."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q41.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "estrutura-normas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 1.328/2011"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-42",
+   "numero": 42,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com base na Resolução CFC nº 1.374/2011 – NBC TG Estrutura Conceitual, as “Demonstrações Contábeis têm por finalidade satisfazer as necessidades comuns da maioria dos seus usuários, uma vez que quase todos eles utilizam essas demonstrações contábeis para a tomada de decisões econômicas”. Considerando o disposto na referida resolução, NÃO é uma decisão econômica comum a maior parte dos usuários:",
+   "alternativas": {
+    "A": "Determinar políticas tributárias.",
+    "B": "Determinar a distribuição de lucros e dividendos.",
+    "C": "Decidir quando comprar, manter ou vender instrumentos patrimoniais.",
+    "D": "Determinar quais instrumentos de controle gerencial são melhores para mensurar o desempenho organizacional."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q42.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 1.374/2011",
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-43",
+   "numero": 43,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Com base na Resolução CFC nº 803/96, que aprova o Código de Ética Profissional do Contador, analise as afirmativas a seguir**.\n\n**I**. É dever do contador quando perito, assistente técnico, auditor ou árbitro abster-se de interpretações tendenciosas sobre a matéria que constitui objeto da perícia, mantendo absoluta independência moral e técnica na elaboração do respectivo laudo.\n\n**II**. É dever do contador quando perito, assistente técnico, auditor ou árbitro recusar sua indicação quando reconheça não se achar capacitado em face da especialização requerida.\n\n**III**. É vedado ao profissional da contabilidade contador assinar documentos ou peças contábeis elaborados por outrem alheio à sua orientação, supervisão ou revisão.\n\n**IV**. A transgressão de preceito deste Código constitui infração ética, sancionada, segundo a gravidade, com a aplicação de uma das seguintes penalidades: advertência reservada, censura reservada, ou censura pública.\n\n**Está(ão) correta(s) a(s) afirmativa(s)**",
+   "alternativas": {
+    "A": "I, II, III e IV.",
+    "B": "I, apenas.",
+    "C": "I e III, apenas.",
+    "D": "I, II e IV, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q43.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 803/1996"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-44",
+   "numero": 44,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**A NBC PG 100, de 24 de janeiro de 2014 – Aplicação Geral aos Profissionais da Contabilidade “estabelece a estrutura conceitual que o profissional da contabilidade deve aplicar para: (a) identificar ameaças ao cumprimento dos princípios éticos; (b) avaliar a importância das ameaças identificadas; e (c) aplicar salvaguardas, quando necessário, para eliminar as ameaças ou reduzi-las a um nível aceitável”. Quanto aos princípios éticos que o profissional da contabilidade deve cumprir, analise as afirmativas a seguir**.\n\n**I**. <u>Integridade</u>: ser franco e honesto em todos os relacionamentos profissionais e comerciais.\n\n**II**. <u>Objetividade</u>: cumprir as leis e o regulamento pertinentes e evitar qualquer ação que desacredite a profissão.\n\n**III**. <u>Competência profissional e devido zelo</u>: manter o conhecimento e a habilidade profissionais no nível adequado para assegurar que clientes e/ou empregador recebam serviços profissionais competentes com base em desenvolvimentos atuais da prática, legislação e técnicas, e agir diligentemente e de acordo com as normas técnicas e profissionais aplicáveis.\n\n**Está(ão) correta(s) a(s) afirmativa(s)**",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I, apenas.",
+    "C": "I e II, apenas.",
+    "D": "I e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q44.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "normas-profissionais",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PG 100"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: as NBC PG 100, 200 e 300 foram revisadas em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-45",
+   "numero": 45,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Segundo a NBC TA 620 – Utilização do Trabalho de Especialistas, o especialista do auditor é uma pessoa ou organização com especialização em área que não contabilidade ou auditoria, contratado pelo auditor, cujo trabalho nessa área é utilizado pelo auditor para ajudá-lo a obter evidência de auditoria suficiente e apropriada. O especialista do auditor pode ser interno (um sócio, ou equivalente no setor público quando relevante, ou uma pessoa que faz parte da equipe, incluindo equipe temporária, da firma do auditor ou de firma da rede), ou externo. Um especialista do auditor pode ser necessário para ajudar o auditor em um ou mais dos seguintes assuntos, EXCETO:",
+   "alternativas": {
+    "A": "Entendimento da entidade e de seu ambiente, incluindo seus controles internos.",
+    "B": "Determinação e implementação de respostas gerais aos riscos avaliados no nível de demonstrações contábeis.",
+    "C": "Avaliação da suficiência e adequação da evidência de auditoria obtida na formação de opinião sobre as demonstrações contábeis.",
+    "D": "Execução de procedimentos adicionais de auditoria para responder aos riscos avaliados no nível de afirmação, compreendendo a indagação e os procedimentos analíticos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q45.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-terceiros",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 620"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-46",
+   "numero": 46,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**A NBC TA 500 (R1) – Evidência de Auditoria descreve os procedimentos de auditoria que podem ser utilizados como procedimentos de avaliação de riscos, testes de controles ou procedimentos substantivos, dependendo do contexto em que sejam aplicados pelo auditor. Diante do exposto, analise as afirmativas, marque <u>V</u> para as verdadeiras e <u>F</u> para as falsas**.\n\n( ) <u>Inspeção</u>: envolve o exame de registros ou documentos, internos ou externos, em forma de papel, em forma eletrônica ou em outras mídias, ou o exame físico de um ativo. A inspeção de registros e documentos fornece evidência de auditoria com graus variáveis de confiabilidade, dependendo de sua natureza e fonte e, no caso de registros internos e documentos, da eficácia dos controles sobre a sua produção. Um exemplo de inspeção utilizada como teste é a inspeção de registros em busca de evidência de autorização.\n\n( ) <u>Indagação</u>: consiste na busca de informações junto a pessoas com conhecimento, financeiro e não financeiro, dentro ou fora da entidade. A indagação é utilizada extensamente em toda a auditoria, além de outros procedimentos de auditoria. As indagações podem incluir desde indagações escritas formais até indagações orais informais. A avaliação das respostas às indagações é parte integral do processo de indagação.\n\n( ) <u>Observação</u>: consiste no exame de processo ou procedimento executado por outros, por exemplo, a execução independente pelo auditor de procedimentos ou controles que foram originalmente realizados como parte do controle interno da entidade. A observação fornece evidência de auditoria a respeito da execução de processo ou procedimento, mas é limitada ao ponto no tempo em que a observação ocorre e pelo fato de que o ato de ser observado pode afetar a maneira como o processo ou procedimento é executado.\n\n( ) <u>Procedimentos analíticos</u>: consistem em avaliação das informações feitas por meio de estudo das relações plausíveis entre dados financeiros e não financeiros. Os procedimentos analíticos incluem também a investigação de flutuações e relações identificadas que sejam inconsistentes com outras informações relevantes ou que se desviem significativamente dos valores previstos.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "V, V, F, V.",
+    "B": "V, F, V, V.",
+    "C": "F, V, F, V.",
+    "D": "V, F, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q46.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-objetivos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 500"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-47",
+   "numero": 47,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TP 01 – Perícia Contábil “os procedimentos periciais contábeis visam fundamentar o laudo pericial contábil e o parecer técnico-contábil e abrangem, total ou parcialmente, segundo a natureza e a complexidade da matéria, exame, vistoria, indagação, investigação, arbitramento, mensuração, avaliação e certificação”. De acordo com a referida norma, marque a alternativa que apresenta um significado correto.",
+   "alternativas": {
+    "A": "<u>Arbitramento</u>: é a especulação de valores, quantidades ou a solução de controvérsia por critério técnico-científico.",
+    "B": "<u>Vistoria</u>: é a diligência que objetiva a verificação e a constatação de situação, coisa ou fato, de forma circunstancial.",
+    "C": "<u>Investigação</u>: é a busca de informações mediante entrevista com conhecedores do objeto ou de fato relacionado à perícia.",
+    "D": "<u>Indagação</u>: é a pesquisa que busca trazer ao laudo pericial contábil ou parecer técnico-contábil o que está oculto por quaisquer circunstâncias."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q47.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-planejamento",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TP 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-48",
+   "numero": 48,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**A NBC PP 01 – Perito Contábil apresenta diversos termos e os conceitos atribuídos a cada um. À luz da referida norma, e marque <u>V</u> para as afirmativas verdadeiras e <u>F</u> para as falsas**.\n\n( ) <u>Perito oficial</u>: é nomeado pelo juiz, árbitro, autoridade pública ou privada para exercício da perícia contábil.\n\n( ) <u>Perito-assistente</u>: é o contador, regularmente registrado em Conselho Regional de Contabilidade, que exerce a atividade pericial de forma pessoal, devendo ser profundo conhecedor, por suas qualidades e experiências, da matéria periciada.\n\n( ) <u>Perito do juízo</u>: é o investido na função por lei e pertencente a órgão especial do Estado destinado, exclusivamente, a produzir perícias e que exerce a atividade por profissão.\n\n( ) <u>Perito</u>: é o contratado e indicado pela parte em perícias contábeis.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "F, F, F, F.",
+    "B": "V, F, V, F.",
+    "C": "F, V, F, V.",
+    "D": "F, V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q48.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-perito",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PP 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-49",
+   "numero": 49,
+   "origem": "oficial",
+   "apoio_md": "**Texto para responder às questões <u>49</u> e <u>50</u>**.\n\n**<u>A língua e a cultura</u>**\n\nCada língua representa uma cultura e, por conseguinte, uma visão de mundo. Por isso, não há palavras para Natal, democracia ou microprocessador digital em ianomami. (Talvez hoje, após anos de contato com os brancos, já haja). Mas, será que a cultura determina a língua ou é a língua que determina a cultura? Segundo a tese de Sapir-Whorf [...] há uma coextensão entre língua e cultura, de tal modo que ambas se condicionam mutuamente. Não dá para saber ao certo quem nasceu primeiro, o ovo ou a galinha.\n\nNesse sentido, nenhum povo pode criar conceitos ou expressar vivências que a sua língua não permita. [...] (Segundo o biólogo americano Jared Diamond [...] as condições históricas e geográficas também influem).\n\nNão se trata de uma visão racista ou etnocêntrica [...], mas da constatação de que certas línguas oferecem mais recursos a um pensamento complexo e abstrato do que outras.\n\n[...]\n\nMas, quer tenham sido as condições naturais que determinaram o surgimento da civilização – e a consequente complexificação da linguagem – em alguns lugares do planeta e não em outros, quer tenha sido o contrário, o fato é que a complexidade linguística resultante desse processo ensejou um círculo virtuoso que prossegue até hoje. Não se trata de povos mais inteligentes do que outros, mas talvez de povos mais sortudos.\n\n(***BIZZOCCHI, Aldo. A língua e a cultura. Língua Portuguesa, ano 3, nº 27, p. 60-61, jan. 2008. Adaptado***.)",
+   "enunciado_md": "No trecho “*Não se trata de uma visão racista ou etnocêntrica [...], mas da constatação de que certas línguas oferecem mais recursos a um pensamento complexo e abstrato do que outras*. ” (3º§), o autor:",
+   "alternativas": {
+    "A": "Intensifica a credibilidade das ideias apresentadas referindo-se ao seu discurso como isento de posições pontuais, sendo estruturado em fatos que evidenciam resultados obtidos.",
+    "B": "Limita-se a esclarecer seu interlocutor de que o funcionamento de uma língua não está vinculado a quaisquer elementos externos, pois tal fato ocasionaria um preconceito linguístico inaceitável.",
+    "C": "Parte de uma negativa que tem como objetivo refutar os argumentos contrários já evidenciados nos parágrafos anteriores ao trecho selecionado, confirmando a tese defendida no desenvolvimento do texto.",
+    "D": "Esclarece que seu objetivo é convencer o leitor de que há uma polarização de pensamentos e, ainda, reforça que as ideias anteriores ao trecho selecionado são organizadas no sentido de persuadir contribuindo, positivamente, para tal convencimento."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q49.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2019.1-50",
+   "numero": 50,
+   "origem": "oficial",
+   "apoio_md": "**Texto para responder às questões <u>49</u> e <u>50</u>**.\n\n**<u>A língua e a cultura</u>**\n\nCada língua representa uma cultura e, por conseguinte, uma visão de mundo. Por isso, não há palavras para Natal, democracia ou microprocessador digital em ianomami. (Talvez hoje, após anos de contato com os brancos, já haja). Mas, será que a cultura determina a língua ou é a língua que determina a cultura? Segundo a tese de Sapir-Whorf [...] há uma coextensão entre língua e cultura, de tal modo que ambas se condicionam mutuamente. Não dá para saber ao certo quem nasceu primeiro, o ovo ou a galinha.\n\nNesse sentido, nenhum povo pode criar conceitos ou expressar vivências que a sua língua não permita. [...] (Segundo o biólogo americano Jared Diamond [...] as condições históricas e geográficas também influem).\n\nNão se trata de uma visão racista ou etnocêntrica [...], mas da constatação de que certas línguas oferecem mais recursos a um pensamento complexo e abstrato do que outras.\n\n[...]\n\nMas, quer tenham sido as condições naturais que determinaram o surgimento da civilização – e a consequente complexificação da linguagem – em alguns lugares do planeta e não em outros, quer tenha sido o contrário, o fato é que a complexidade linguística resultante desse processo ensejou um círculo virtuoso que prossegue até hoje. Não se trata de povos mais inteligentes do que outros, mas talvez de povos mais sortudos.\n\n(***BIZZOCCHI, Aldo. A língua e a cultura. Língua Portuguesa, ano 3, nº 27, p. 60-61, jan. 2008. Adaptado***.)",
+   "enunciado_md": "**Dentre as diversas estratégias que asseguram a elaboração de um texto coeso e coerente estão alguns mecanismos linguísticos, tais como o emprego de vocábulos como os destacados no trecho “Cada língua representa uma cultura e, (I) <u>por conseguinte</u>, uma visão de mundo. (II) <u>Por isso</u>, não há palavras para Natal, democracia ou microprocessador digital em ianomami. ((III) <u>Talvez</u> hoje, após anos de contato com os brancos, já haja). (IV) <u>Mas</u>, será que a cultura determina a língua ou é a língua que determina a cultura? (V) <u>Segundo</u> a tese de Sapir-Whorf [...] há uma coextensão entre língua e cultura, de tal modo que ambas se condicionam mutuamente. Não dá para saber ao certo quem nasceu primeiro, o ovo ou a galinha”. (1º§) Analise as afirmativas a seguir considerando o emprego dos vocábulos e as expressões destacadas (Observe a identificação feita por meio de algarismos romanos)**.\n\n**I**. Atribui ao enunciado um maior grau de formalismo expressando uma ideia de conclusão, sendo uma continuação lógica de um raciocínio já iniciado.\n\n**II**. Indica que a intenção discursiva do enunciador é aproximar o seu interlocutor das ideias e fatos apresentados utilizando, para isso, um adjunto conjuntivo de uso estritamente coloquial; afastando-se, assim, da norma padrão com objetivo específico.\n\n**III**. Quanto ao sentido produzido no discurso, a expressão circunstancial de dúvida introduz uma possibilidade de alteração da informação apresentada anteriormente.\n\n**IV**. Introduz um questionamento que se sobrepõe à expressão anterior, alcançando importância e lugar de destaque na atenção do leitor.\n\n**V**. No texto, a ideia de conformidade expressa e introduz um recurso que confere ao enunciado a passagem de uma ideia a outra sem que estejam relacionadas.\n\n**Estão corretas apenas as afirmativas**",
+   "alternativas": {
+    "A": "I, II e IV.",
+    "B": "I, III e IV.",
+    "C": "II, III e V.",
+    "D": "III, IV e V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2019.1/q50.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-coesao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  }
+ ]
+}

@@ -1,0 +1,2991 @@
+{
+ "edicao": {
+  "id": "2013.2",
+  "ano": 2013,
+  "numero": 2,
+  "reaplicacao": false,
+  "banca": "FBC",
+  "data_prova": "2013-09-29",
+  "status_data": "confirmada",
+  "fonte_url": "https://cfc.org.br/exame-de-suficiencia-anteriores/2o-exame-de-suficiencia-de-2013/"
+ },
+ "prova": {
+  "caderno_tipo": "único",
+  "pdf_url": "https://cfc.org.br/wp-content/uploads/2025/04/2013_2_bac_prova.pdf",
+  "pdf_hash": "f0413ac55b7da1977ff7b5fcb369b47e0d67c56307bd9fd9d6662c7f0ebcbc6a",
+  "gabarito_url": "https://web.archive.org/web/20191023180850id_/https://cfc.org.br/wp-content/uploads/2013/07/Gabaritos_ExSuf_2_2013_BACHAREL_DEFINITIVO.pdf",
+  "gabarito_origem": "arquivo",
+  "gabarito_status": "definitivo"
+ },
+ "falhas": [
+  "baixada, depois de falhar em outra fonte: gabarito https://cfc.org.br/wp-content/uploads/2013/07/Gabaritos_ExSuf_2_2013_BACHAREL_DEFINITIVO.pdf: não existe mais no site oficial"
+ ],
+ "questoes": [
+  {
+   "id": "2013.2-01",
+   "numero": 1,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou saldo inicial de caixa de R$30.000,00 e saldo final de R$22.000,00.\n\n**Assinale a opção que representa a operação efetuada pela empresa que justifica a mudança no saldo**:",
+   "alternativas": {
+    "A": "pagamento de dívidas no valor de R$6.000,00 com encargos de R$2.000,00.",
+    "B": "pagamento de dívidas no valor de R$8.000,00 com desconto de R$2.000,00.",
+    "C": "recebimento de direitos no valor de R$6.000,00 com encargos de R$2.000,00.",
+    "D": "recebimento de direitos no valor de R$8.000,00 com desconto de R$2.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q01.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": "dfc",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-02",
+   "numero": 2,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 14.11.2012, uma sociedade empresária adquiriu, a prazo, de um fornecedor situado no exterior, uma máquina para incorporar ao seu Ativo Imobilizado por 100.000,00 dólares americanos.\n\nConsiderando que a taxa de câmbio utilizada para converter um Dólar em Real, em 14.11.2012, era de R$2,06 e, em 31.12.2012, era de R$2,04, é **CORRETO** afirmar que:",
+   "alternativas": {
+    "A": "O valor que constará no Contas a Pagar da sociedade em 31.12.2012 será de R$204.000,00.",
+    "B": "O valor que constará no Contas a Pagar da sociedade em 31.12.2012 será de R$206.000,00.",
+    "C": "O valor que constará no Contas a Pagar e no Imobilizado, em 31.12.2012, será de R$204.000,00.",
+    "D": "O valor que constará no Contas a Pagar e no Imobilizado, em 31.12.2012, será de R$206.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q02.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "variacao-cambial",
+   "tema_relacionado": "imobilizado",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-03",
+   "numero": 3,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou em 31.12.2012 as seguintes informações:\n\n{{tabela:1}}\n\n**Com base nessas informações, assinale a opção que apresenta o Resultado Abrangente Total do Período**.",
+   "alternativas": {
+    "A": "R$2.320,00.",
+    "B": "R$2.720,00.",
+    "C": "R$3.520,00.",
+    "D": "R$4.320,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "CONTAS",
+       "SALDOS"
+      ],
+      [
+       "Ajuste Credor de Avaliação Patrimonial",
+       "R$400,00"
+      ],
+      [
+       "Ajuste Credor de Conversão do Período",
+       "R$400,00"
+      ],
+      [
+       "Aumento do Capital Social",
+       "R$1.600,00"
+      ],
+      [
+       "Custo da Mercadoria Vendida",
+       "R$2.400,00"
+      ],
+      [
+       "Despesa com IRPJ e CSLL",
+       "R$80,00"
+      ],
+      [
+       "ICMS Incidentes sobre Vendas",
+       "R$400,00"
+      ],
+      [
+       "Receita Bruta de Vendas",
+       "R$4.000,00"
+      ],
+      [
+       "Receitas Financeiras",
+       "R$800,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q03.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dra",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-04",
+   "numero": 4,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou o seguinte balancete de verificação levantado em 31.7.2013:\n\n**<u>SALDOS</u>**\n\n{{tabela:1}}\n\n**Com base nos dados apresentados no balancete acima e desconsiderando a incidência tributária, o valor do lucro líquido é**:",
+   "alternativas": {
+    "A": "R$5.950,00.",
+    "B": "R$6.200,00.",
+    "C": "R$6.600,00.",
+    "D": "R$6.850,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "CONTAS DEVEDORES",
+       "",
+       "CREDORES"
+      ],
+      [
+       "Bancos Conta Movimento",
+       "R$8.180,00",
+       ""
+      ],
+      [
+       "Caixa",
+       "R$3.600,00",
+       ""
+      ],
+      [
+       "Capital Social",
+       "",
+       "R$10.340,00"
+      ],
+      [
+       "Custo das Mercadorias Vendidas",
+       "R$5.200,00",
+       ""
+      ],
+      [
+       "Custo Venda Imobilizado",
+       "R$3.000,00",
+       ""
+      ],
+      [
+       "Depreciações Acumuladas",
+       "",
+       "R$2.500,00"
+      ],
+      [
+       "Despesas com Depreciação",
+       "R$1.600,00",
+       ""
+      ],
+      [
+       "Despesas com Salários",
+       "R$3.380,00",
+       ""
+      ],
+      [
+       "Despesas com Vendas",
+       "R$1.200,00",
+       ""
+      ],
+      [
+       "Despesas com Aluguéis",
+       "R$500,00",
+       ""
+      ],
+      [
+       "Despesas Financeiras",
+       "R$450,00",
+       ""
+      ],
+      [
+       "Despesas Gerais",
+       "R$1.200,00",
+       ""
+      ],
+      [
+       "Devolução de Vendas",
+       "R$250,00",
+       ""
+      ],
+      [
+       "Duplicatas a Receber",
+       "R$11.000,00",
+       ""
+      ],
+      [
+       "Duplicatas Descontadas",
+       "",
+       "R$6.370,00"
+      ],
+      [
+       "Empréstimos de Longo Prazo",
+       "",
+       "R$15.000,00"
+      ],
+      [
+       "Estoques de Mercadorias",
+       "R$7.200,00",
+       ""
+      ],
+      [
+       "Fornecedores",
+       "",
+       "R$8.250,00"
+      ],
+      [
+       "ICMS Sobre Vendas",
+       "R$3.740,00",
+       ""
+      ],
+      [
+       "Juros a Transcorrer de Longo Prazo",
+       "R$4.150,00",
+       ""
+      ],
+      [
+       "Moveis e Utensílios",
+       "R$19.430,00",
+       ""
+      ],
+      [
+       "Receita com Venda de Imobilizado",
+       "",
+       "R$3.650,00"
+      ],
+      [
+       "Receita Bruta com Vendas de Mercadorias",
+       "",
+       "R$22.000,00"
+      ],
+      [
+       "Receitas Financeiras",
+       "",
+       "R$1.470,00"
+      ],
+      [
+       "Reservas de Lucros",
+       "",
+       "R$4.500,00"
+      ],
+      [
+       "TOTAL",
+       "R$74.080,00",
+       "R$74.080,00"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       1,
+       2
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q04.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": "balancete",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-05",
+   "numero": 5,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária adota como método de avaliação de seu estoque o custo médio ponderado móvel.\n\nEm 31.12.2012, seu estoque de mercadorias para venda estava assim constituído:\n\n{{tabela:1}}\n\nNo decorrer do mês de janeiro de 2013, ocorreram as seguintes operações com mercadorias:\n\n- 3.1.2013 - Aquisição de mercadorias para revenda, conforme abaixo:\n\n{{tabela:2}}\n\n- 12.1.2013 - Venda de mercadorias, conforme abaixo:\n\n{{tabela:3}}\n\n- 22.1.2013 - Aquisição de mercadorias para revenda, conforme abaixo:\n\n{{tabela:4}}\n\n**Com base nas informações acima e desconsiderando a incidência de tributos, o custo médio unitário utilizado para a baixa do estoque em 12.1.2013 foi de**:",
+   "alternativas": {
+    "A": "R$100,00.",
+    "B": "R$102,50.",
+    "C": "R$104,06.",
+    "D": "R$105,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Estoque Inicial",
+       "R$20.000,00"
+      ],
+      [
+       "Quantidade",
+       "200 unidades"
+      ],
+      [
+       "Valor Unitário",
+       "R$100,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Quantidade",
+       "120 unidades"
+      ],
+      [
+       "Preço Unitário",
+       "R$106,67"
+      ],
+      [
+       "Frete",
+       "R$500,00"
+      ],
+      [
+       "Seguro",
+       "R$300,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Quantidade",
+       "180 unidades"
+      ],
+      [
+       "Preço Unitário",
+       "R$250,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Quantidade",
+       "150 unidades"
+      ],
+      [
+       "Preço Unitário",
+       "R$111,58"
+      ],
+      [
+       "Frete",
+       "R$350,00"
+      ],
+      [
+       "Seguro",
+       "R$200,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q05.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-06",
+   "numero": 6,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação a inclusão nas Notas Explicativas às Demonstrações Contábeis, aponte os itens abaixo, de acordo com a ITG 1000 – Modelo Contábil para Microempresa e Empresa de Pequeno Porte, que devem, obrigatoriamente, constar nas Notas Explicativas e, em seguida, assinale a opção **CORRETA**.\n\n**I**. Declaração explícita e não reservada em conformidade com a ITG 1000.\n\n**II**. Descrição resumida das operações da entidade e suas principais atividades.\n\n**III**. Referência às principais práticas contábeis adotadas na elaboração das demonstrações contábeis.\n\n**IV**. Descrição resumida das políticas contábeis significativas utilizadas pela entidade.\n\n**Esta(ão) certo(s) o(s) item(ns)**:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I, II, III e IV.",
+    "C": "II e III, apenas.",
+    "D": "III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q06.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "pme",
+   "tema_relacionado": "notas-explicativas",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "ITG 1000"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-07",
+   "numero": 7,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária foi constituída em novembro de 2012. Após a constituição, foram realizadas as seguintes transações no referido ano:\n\n{{tabela:1}}\n\n**Considerando que estas foram as únicas transações realizadas no ano de 2012 e desconsiderando a incidência de tributos sobre o Lucro, é CORRETO afirmar que na Demonstração dos Fluxos de Caixa do ano de 2012**:",
+   "alternativas": {
+    "A": "As Atividades Operacionais geraram caixa no valor de R$110.000,00; as Atividades de Investimento consumiram caixa no valor de R$50.000,00; e as Atividades de Financiamento geraram caixa no valor de R$500.000,00.",
+    "B": "As Atividades Operacionais geraram caixa no valor de R$110.000,00; as Atividades de Investimento geraram caixa no valor de R$450.000,00; e as Atividades de Financiamento não consumiram nem geraram caixa.",
+    "C": "As Atividades Operacionais geraram caixa no valor de R$60.000,00; as Atividades de Investimento não consumiram nem geraram caixa; e as Atividades de Financiamento geraram caixa no valor de R$500.000,00.",
+    "D": "As Atividades Operacionais geraram caixa no valor de R$60.000,00; as Atividades de Investimento consumiram caixa no valor de R$500.000,00; e as Atividades de Financiamento não consumiram nem geraram caixa."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Transações",
+       "Valores"
+      ],
+      [
+       "Integralização de capital pelos acionistas da empresa em dinheiro",
+       "R$500.000,00"
+      ],
+      [
+       "Valor bruto da aquisição de mercadorias, sendo 50% à vista e 50% a serem pagos em 2013",
+       "R$80.000,00"
+      ],
+      [
+       "ICMS a recuperar sobre aquisição de mercadorias",
+       "R$9.600,00"
+      ],
+      [
+       "Aquisição, à vista, de um item do Ativo Imobilizado",
+       "R$50.000,00"
+      ],
+      [
+       "Venda à vista de todas as mercadorias adquiridas no período",
+       "R$150.000,00"
+      ],
+      [
+       "Tributos incidentes sobre a venda a serem pagos em 2013",
+       "R$15.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q07.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-08",
+   "numero": 8,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Assinale a opção que apresenta apenas contas de natureza devedora passíveis de integrar o Ativo de uma empresa comercial.",
+   "alternativas": {
+    "A": "Adiantamentos a Clientes; Provisão para Riscos Fiscais; Credores por Financiamentos; Imposto de Renda Incidente sobre salários.",
+    "B": "Ágio na Emissão de Ações; Alienação de Bônus de Subscrição; Doações e Subvenções para Investimentos; Reservas de Incentivos Fiscais.",
+    "C": "Depósitos Restituíveis e Valores Vinculados; Depósitos a Prazo Fixo; Prêmios de Seguros a Apropriar; Comissões e Prêmios Pagos Antecipadamente.",
+    "D": "Perdas Estimadas na Realização de Créditos; Perdas por Redução ao Valor de Mercado; Ajuste a Valor Presente de Clientes e Depreciação Acumulada."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q08.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "contas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-09",
+   "numero": 9,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação **às** informações relativas à riqueza criada e sua distribuição apresentada na Demonstração do Valor Adicionado de uma empresa industrial, assinale a opção **INCORRETA**.",
+   "alternativas": {
+    "A": "A distribuição do valor adicionado abrange, entre outros, a remuneração direta com pessoal, benefícios, FGTS, imposto, taxas e contribuições federais, estaduais e municipais e a remuneração de capitais próprios, tais como dividendos e juros do capital próprio.",
+    "B": "A remuneração de capital de terceiros abrange, entre outros, os fornecedores, as contas a pagar, os juros passivos, as provisões judiciais e as reservas patrimoniais.",
+    "C": "O valor adicionado recebido em transferência abrange, entre outros, o resultado da equivalência patrimonial e as receitas financeiras.",
+    "D": "Os insumos adquiridos de terceiros abrangem, entre outros, os custos das matérias-primas incluídos no custo dos produtos vendidos, energia e serviços de terceiros."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q09.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dva",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-10",
+   "numero": 10,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 31.7.2013, uma sociedade empresária firmou contrato de seguros com cláusula de cobertura dos ativos para o período de 1º.8.2013 a 31.7.2014.\n\nA empresa pagou em 31.7.2013, em parcela única, o montante de R$1.200,00 referente ao prêmio de seguro.\n\nDe acordo com o contrato, em caso de sinistro, a empresa poderá receber indenização no montante de até R$100.000,00, e o valor da franquia a ser paga será de R$840,00.\n\n**No Balanço Patrimonial de 31.7.2013, a empresa apresentará a seguinte situação patrimonial**:",
+   "alternativas": {
+    "A": "Despesas Pagas Antecipadamente, no Ativo Circulante, R$1.200,00.",
+    "B": "Despesas Pagas Antecipadamente, no Ativo Não Circulante, R$360,00.",
+    "C": "Despesas Realizadas com Seguros, na Demonstração de Resultado, R$ 840,00.",
+    "D": "Seguros a Receber, no Ativo Não Circulante, R$100.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q10.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "despesas-antecipadas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-11",
+   "numero": 11,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade apresentou os seguintes dados extraídos do Balanço Patrimonial, apresentado no conjunto de suas demonstrações contábeis do ano de 2012, e da movimentação contábil do Patrimônio Líquido no período, expressos em milhares de reais:\n\n{{tabela:1}}\n\n{{tabela:2}}\n\n**Com base nos dados apresentados, considerando que a única Reserva de Lucro constituída é a Reserva Legal, a Demonstração das Mutações do Patrimônio Líquido, em milhares de reais**, **para o ano de 2012, será**:",
+   "alternativas": {
+    "A": "<u>Demonstração da Mutação do Patrimônio Líquido</u>\n\n{{tabela:3}}",
+    "B": "<u>Demonstração da Mutação do Patrimônio Líquido</u>\n\n{{tabela:4}}",
+    "C": "<u>Demonstração da Mutação do Patrimônio Líquido</u>\n\n{{tabela:5}}",
+    "D": "<u>Demonstração da Mutação do Patrimônio Líquido</u>\n\n{{tabela:6}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 2,
+     "linhas": [
+      [
+       "Saldos do Patrimônio Líquido",
+       "",
+       ""
+      ],
+      [
+       "",
+       "31.12.2012",
+       "31.12.2011"
+      ],
+      [
+       "Patrimônio Líquido",
+       "",
+       ""
+      ],
+      [
+       "Capital Social",
+       "R$1.200.000",
+       "R$1.200.000"
+      ],
+      [
+       "Reserva de Lucros",
+       "R$240.000",
+       "R$200.000"
+      ],
+      [
+       "Ajuste de Avaliação Patrimonial",
+       "R$6.500",
+       "R$5.000"
+      ],
+      [
+       "Total do Patrimônio Líquido",
+       "R$1.446.500",
+       "R$1.405.000"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Movimentação do Patrimônio Líquido",
+       ""
+      ],
+      [
+       "Constituição da Reserva Legal",
+       "R$40.000"
+      ],
+      [
+       "Lucro Líquido do Exercício",
+       "R$900.000"
+      ],
+      [
+       "Dividendos Obrigatórios do Período",
+       "R$860.000"
+      ],
+      [
+       "Ganho em Instrumento Financeiro Disponível para Venda",
+       "R$1.500"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Capital Social",
+       "Reservas de Lucros",
+       "Ajuste de avaliação Patrimonial",
+       "Lucros Acumulados",
+       "Total do Patrimônio Líquido"
+      ],
+      [
+       "Saldo do Patrimônio Líquido em 31.12.2011",
+       "R$1.200.000",
+       "R$200.000",
+       "R$5.000",
+       "",
+       "R$1.405.000"
+      ],
+      [
+       "Ganho em instrumento financeiro disponível para venda",
+       "",
+       "",
+       "R$1.500",
+       "",
+       "R$1.500"
+      ],
+      [
+       "Lucro Líquido do Exercício",
+       "",
+       "",
+       "",
+       "R$900.000",
+       "R$900.000"
+      ],
+      [
+       "Constituição da Reserva Legal",
+       "",
+       "R$40.000",
+       "",
+       "(R$40.000)",
+       "-"
+      ],
+      [
+       "Dividendos do Período",
+       "",
+       "",
+       "",
+       "(R$860.000)",
+       "(R$860.000)"
+      ],
+      [
+       "Saldo do Patrimônio Líquido em 31.12.2012",
+       "R$1.200.000",
+       "R$240.000",
+       "R$6.500",
+       "",
+       "R$1.446.500"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Capital Social",
+       "Reservas de Lucros",
+       "Ajuste de avaliação Patrimonial",
+       "Total do Patrimônio Líquido"
+      ],
+      [
+       "Saldo do Patrimônio Líquido em 31.12.2011",
+       "R$1.200.000",
+       "R$200.000",
+       "R$5.000",
+       "R$1.405.000"
+      ],
+      [
+       "Ganho em instrumento financeiro disponível para venda",
+       "",
+       "",
+       "R$1.500",
+       "R$1.500"
+      ],
+      [
+       "Constituição da Reserva Legal",
+       "",
+       "R$40.000",
+       "",
+       "R$40.000"
+      ],
+      [
+       "Saldo do Patrimônio Líquido em 31.12.2012",
+       "R$1.200.000",
+       "R$240.000",
+       "R$6.500",
+       "R$1.446.500"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Capital Social",
+       "Reservas de Lucros",
+       "Lucros Acumulados",
+       "Total do Patrimônio Líquido"
+      ],
+      [
+       "Saldo do Patrimônio Líquido em 31.12.2011",
+       "R$1.200.000",
+       "R$200.000",
+       "R$5.000",
+       "R$1.405.000"
+      ],
+      [
+       "Ganho em instrumento financeiro disponível para venda",
+       "",
+       "",
+       "R$1.500",
+       "R$1.500"
+      ],
+      [
+       "Lucro Líquido do Exercício",
+       "",
+       "",
+       "R$900.000",
+       "R$900.000"
+      ],
+      [
+       "Constituição da Reserva Legal",
+       "",
+       "R$40.000",
+       "(R$40.000)",
+       ""
+      ],
+      [
+       "Dividendos do Período",
+       "",
+       "",
+       "(R$860.000)",
+       "(R$860.000)"
+      ],
+      [
+       "Saldo do Patrimônio Líquido em 31.12.2012",
+       "R$1.200.000",
+       "R$240.000",
+       "R$6.500",
+       "R$1.446.500"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Capital Social",
+       "Reservas de Lucros",
+       "Reserva legal",
+       "Ajuste de Avaliação Patrimonial",
+       "Total do Patrimônio Líquido"
+      ],
+      [
+       "Saldo do Patrimônio Líquido em 31.12.2011",
+       "R$1.200.000",
+       "R$200.000",
+       "",
+       "R$5.000",
+       "R$1.405.000"
+      ],
+      [
+       "Ganho em instrumento financeiro disponível para venda",
+       "",
+       "",
+       "",
+       "R$1.500",
+       "R$1.500"
+      ],
+      [
+       "Lucro Líquido do Exercício",
+       "",
+       "",
+       "",
+       "R$900.000",
+       "R$900.000"
+      ],
+      [
+       "Constituição da Reserva Legal",
+       "",
+       "",
+       "R$40.000",
+       "(R$40.000)",
+       ""
+      ],
+      [
+       "Dividendos do Período",
+       "",
+       "",
+       "",
+       "(R$860.000)",
+       "(R$860.000)"
+      ],
+      [
+       "Saldo do Patrimônio Líquido em 31.12.2012",
+       "R$1.200.000",
+       "R$200.000",
+       "R$40.000",
+       "R$6.500",
+       "R$1.446.500"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q11.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Instrumentos financeiros: a NBC TG 48 passou a valer em 2018.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-12",
+   "numero": 12,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária vende mercadorias a varejo e adota o *slogan* “satisfação garantida ou o seu dinheiro de volta” apenas para o segmento de produtos de luxo, comprometendo-se a devolver aos clientes o valor pago pelas mercadorias, caso não fiquem satisfeitos. O prazo para solicitação da indenização pelo cliente é de 30 dias após a data da compra.\n\nNo mês de julho de 2013, foram realizadas vendas de mercadorias à vista e com pronta entrega no valor de R$400.000,00, dos quais R$100.000,00 referem-se ao segmento de produtos de luxo.\n\nA área de atendimento ao cliente estima, com base na experiência passada e outros fatores relevantes, que 2% do valor das vendas sujeitas à devolução de pagamento deverá ser objeto de indenização.\n\n**De acordo com a NBC TG 30 – Receitas e desconsiderando os efeitos tributários, a sociedade empresária deverá registrar**:",
+   "alternativas": {
+    "A": "Receita com vendas de R$300.000,00, em julho de 2013, e o restante apenas quando vencido o prazo para reclamação.",
+    "B": "Receita com vendas de R$300.000,00, em julho; receita com vendas de R$100.000,00; e despesa com provisão de R$2.000,00, em agosto de 2013.",
+    "C": "Receita com vendas de R$400.000,00 e despesa com provisão de R$2.000,00 em julho de 2013.",
+    "D": "Receita com vendas de R$400.000,00 e nenhuma despesa com provisão em julho de 2013."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q12.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "receitas",
+   "tema_relacionado": "provisoes",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 30"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Receita: a NBC TG 47 passou a valer em 2018.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-13",
+   "numero": 13,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma máquina tem custo de aquisição de R$100.000,00, valor residual de R$10.000,00 e vida útil de cinco anos.\n\n**Ao final do segundo ano, o saldo da depreciação acumulada, considerando o método linear e o método de soma dos dígitos dos anos, será respectivamente de**:",
+   "alternativas": {
+    "A": "R$36.000,00 e R$18.000,00.",
+    "B": "R$36.000,00 e R$54.000,00.",
+    "C": "R$40.000,00 e R$18.000,00.",
+    "D": "R$40.000,00 e R$54.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q13.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "depreciacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-14",
+   "numero": 14,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária realizou, em janeiro de 2013, as seguintes operações:\n\n- Aquisição de mercadoria para revenda por R$50.000,00, neste valor incluídos R$7.500,00 referentes aos impostos recuperáveis.\n- Das mercadorias adquiridas, 50% foram vendidas por R$102.800,00, neste valor incluídos R$25.700,00 referentes aos impostos incidentes sobre as vendas.\n\n**Considerando que não havia estoque inicial de mercadorias para revenda, na Demonstração do Valor Adicionado, o valor adicionado bruto será igual a**:",
+   "alternativas": {
+    "A": "R$55.850,00.",
+    "B": "R$60.300,00.",
+    "C": "R$77.800,00.",
+    "D": "R$81.550,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q14.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dva",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-15",
+   "numero": 15,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A respeito do Ativo Contingente, conforme a NBC TG 25 – Provisões, Passivos Contingentes e Ativos Contingentes, assinale a opção **INCORRETA**.",
+   "alternativas": {
+    "A": "A entidade não deve reconhecer um ativo contingente.",
+    "B": "O ativo contingente é divulgado em notas explicativas quando for provável a entrada de benefícios econômicos.",
+    "C": "Os ativos contingentes não são reconhecidos nas demonstrações contábeis, uma vez que pode tratar-se de resultado que nunca venha a ser realizado. Porém, quando a realização do ganho é praticamente certa, então o ativo relacionado não é um ativo contingente e o seu reconhecimento é adequado.",
+    "D": "Os ativos contingentes surgem normalmente de evento planejado ou de outros esperados que deem origem à probabilidade de entrada de benefícios econômicos para a entidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q15.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "provisoes",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 25"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-16",
+   "numero": 16,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou os seguintes saldos após a destinação do resultado de 2012:\n\n{{tabela:1}}\n\n**No Balanço Patrimonial, o Ativo Total é igual a**:",
+   "alternativas": {
+    "A": "R$135.000,00.",
+    "B": "R$158.000,00.",
+    "C": "R$183.000,00.",
+    "D": "R$185.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "CONTAS",
+       "SALDOS"
+      ],
+      [
+       "Bancos Conta Movimento",
+       "R$25.000,00"
+      ],
+      [
+       "Caixa",
+       "R$10.000,00"
+      ],
+      [
+       "Capital a Integralizar",
+       "R$50.000,00"
+      ],
+      [
+       "Capital Subscrito",
+       "R$100.000,00"
+      ],
+      [
+       "Depreciação Acumulada",
+       "R$15.000,00"
+      ],
+      [
+       "Duplicatas a Receber",
+       "R$47.000,00"
+      ],
+      [
+       "Duplicatas Descontadas",
+       "R$27.000,00"
+      ],
+      [
+       "Estoques de Mercadorias",
+       "R$28.000,00"
+      ],
+      [
+       "Fornecedores",
+       "R$70.000,00"
+      ],
+      [
+       "ICMS a Recuperar",
+       "R$2.000,00"
+      ],
+      [
+       "Investimentos em Coligadas",
+       "R$49.000,00"
+      ],
+      [
+       "Reservas de Lucros",
+       "R$38.000,00"
+      ],
+      [
+       "Veículos de Uso",
+       "R$39.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q16.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-17",
+   "numero": 17,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária recebeu por meio de cobrança bancária de clientes em 30.6.2013 duplicatas vencidas desde 31.5.2013, no valor de R$120.000,00 com juros de 10% de seu valor.\n\nO registro **CORRETO** desta operação de recebimento é:",
+   "alternativas": {
+    "A": "{{tabela:1}}",
+    "B": "{{tabela:2}}",
+    "C": "{{tabela:3}}",
+    "D": "{{tabela:4}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Duplicatas a Receber",
+       "R$120.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Juros Ativos",
+       "R$12.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Banco conta Movimento",
+       "R$132.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Banco conta Movimento",
+       "R$132.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Duplicatas a Receber",
+       "R$120.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Juros Ativos",
+       "R$12.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Duplicatas a Receber",
+       "R$132.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Juros Ativos",
+       "R$12.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Banco conta Movimento",
+       "R$120.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Banco conta Movimento",
+       "R$120.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Juros Ativos",
+       "R$12.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Duplicatas a Receber",
+       "R$132.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q17.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "escrituracao",
+   "tema_relacionado": "clientes",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-18",
+   "numero": 18,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária em seu exercício findo em 2012, apresentava os seguintes dados extraídos da Demonstração das Mutações do Patrimônio Líquido – DMPL.\n\n{{tabela:1}}\n\n**De acordo com os dados acima, a variação total do Patrimônio Líquido, apresentada na DMPL, foi de**:",
+   "alternativas": {
+    "A": "R$22.368,00.",
+    "B": "R$22.704,00.",
+    "C": "R$37.968,00.",
+    "D": "R$38.304,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Descrição",
+       "Valores"
+      ],
+      [
+       "Destinação para reserva de lucros a realizar",
+       "R$180,00"
+      ],
+      [
+       "Aquisição de ações de emissão própria",
+       "R$336,00"
+      ],
+      [
+       "Destinação para reserva legal",
+       "R$840,00"
+      ],
+      [
+       "Reversão de reservas de contingências",
+       "R$4.896,00"
+      ],
+      [
+       "Destinação para reserva estatutária",
+       "R$6.180,00"
+      ],
+      [
+       "Distribuição de dividendos obrigatórios",
+       "R$14.496,00"
+      ],
+      [
+       "Aumento de capital social com incorporação de reservas de lucros",
+       "R$15.600,00"
+      ],
+      [
+       "Lucro líquido do exercício",
+       "R$16.800,00"
+      ],
+      [
+       "Aumento de capital social com integralização em dinheiro",
+       "R$20.400,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q18.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-19",
+   "numero": 19,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com as Normas Brasileiras de Contabilidade Aplicadas ao Setor Público, inclusive a Lei **nº**. 4.320/64, são demonstrações contábeis das entidades definidas no campo da contabilidade aplicada ao setor público:",
+   "alternativas": {
+    "A": "Balanço Patrimonial, Balanço Orçamentário, Demonstração do Resultado do Exercício e Demonstração das Variações Patrimoniais.",
+    "B": "Balanço Patrimonial, Balanço Orçamentário, Demonstração do Valor Adicionado e Demonstração das Mutações do Patrimônio Líquido.",
+    "C": "Balanço Patrimonial, Balanço Orçamentário, Demonstração do Valor Abrangente e Balanço Financeiro.",
+    "D": "Balanço Patrimonial, Balanço Orçamentário, Demonstração dos Fluxos de Caixa e Demonstração das Mutações do Patrimônio Líquido."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q19.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-demonstracoes",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 4.320/1964"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-20",
+   "numero": 20,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma prefeitura de um determinado município brasileiro apresentou as seguintes informações contábeis referentes ao exercício financeiro de X1:\n\n{{tabela:1}}\n\n**Com base nessas informações e na Lei nº. 4.320/1964, o resultado da execução orçamentária, no exercício financeiro de X1, foi**",
+   "alternativas": {
+    "A": "R$500.000,00.",
+    "B": "R$1.000.000,00.",
+    "C": "R$1.200.000,00.",
+    "D": "R$1.500.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Receita prevista",
+       "R$5.000.000,00"
+      ],
+      [
+       "Receita arrecadada",
+       "R$5.500.000,00"
+      ],
+      [
+       "Despesa empenhada",
+       "R$4.500.000,00"
+      ],
+      [
+       "Despesa liquidada",
+       "R$4.300.000,00"
+      ],
+      [
+       "Despesa paga",
+       "R$4.000.000,00"
+      ],
+      [
+       "Despesa fixada",
+       "R$5.000.000,00"
+      ],
+      [
+       "Pagamento de Restos a Pagar",
+       "R$1.000.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q20.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-demonstracoes",
+   "tema_relacionado": "sp-despesa-orcamentaria",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 4.320/1964"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-21",
+   "numero": 21,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Conforme o que determina a Lei nº. 4.320/64 sobre a contabilidade aplicada às entidades públicas governamentais, assinale a opção **INCORRETA**.",
+   "alternativas": {
+    "A": "A contabilidade deverá manter os registros analíticos de todos os bens de caráter permanente, com indicação dos elementos necessários para a perfeita caracterização de cada um deles e dos agentes responsáveis pela sua guarda e administração.",
+    "B": "A Demonstração das Variações Patrimoniais evidenciará as alterações verificadas no patrimônio, resultantes ou independentes da execução orçamentária, e indicará o resultado financeiro do exercício.",
+    "C": "As autarquias devem remeter, dentro do prazo que a legislação fixar, os balanços ao órgão central de contabilidade da União, dos estados, dos municípios e do Distrito Federal, para fins de incorporação dos resultados, salvo disposição legal em contrário.",
+    "D": "Os serviços de contabilidade serão organizados de forma a permitirem o acompanhamento da execução orçamentária, o conhecimento da composição patrimonial, a determinação dos custos dos serviços industriais, o levantamento dos balanços gerais, a análise e a interpretação dos resultados econômicos e financeiros."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q21.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-legislacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 4.320/1964"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-22",
+   "numero": 22,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade industrial produz dois tipos de produtos: camisa e calça masculina. A produção se dá em dois departamentos: Corte e Costura.\n\nSua estrutura de custos em determinado período foi a seguinte:\n\nCustos diretos referentes aos produtos\n\n{{tabela:1}}\n\nCusto indireto de produção comum aos dois produtos\n\n{{tabela:2}}\n\nOutros dados coletados no período:\n\n- Área e consumo de energia de cada Departamento\n\n{{tabela:3}}\n\n- A empresa utiliza o critério de departamentalização para alocação dos custos aos produtos.\n- O aluguel é distribuído de acordo com a área e a energia elétrica é distribuída de acordo com o consumo de cada Departamento.\n- Os custos departamentais são distribuídos aos produtos nas seguintes proporções:\n\n{{tabela:4}}\n\n- Quantidade de produção\n\n{{tabela:5}}\n\n**Considerando que a empresa produziu no período 10.000 calças, o custo de produção de uma calça é de**:",
+   "alternativas": {
+    "A": "R$13,00.",
+    "B": "R$13,22.",
+    "C": "R$13,33.",
+    "D": "R$13,46."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Custos Diretos Totais"
+      ],
+      [
+       "Calça",
+       "R$126.000,00"
+      ],
+      [
+       "Camisa",
+       "R$54.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Aluguel",
+       "R$6.500,00"
+      ],
+      [
+       "Energia elétrica",
+       "R$5.800,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Departamento de Corte",
+       "Departamento de Costura",
+       "Total"
+      ],
+      [
+       "Área em m2",
+       "195",
+       "455",
+       "650"
+      ],
+      [
+       "Consumo de energia em KWH",
+       "108",
+       "432",
+       "540"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Departamento de Corte",
+       "Departamento de Costura"
+      ],
+      [
+       "Calça",
+       "40%",
+       "30%"
+      ],
+      [
+       "Camisa",
+       "60%",
+       "70%"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Quantidade Produzida"
+      ],
+      [
+       "Calça",
+       "10.000 unidades"
+      ],
+      [
+       "Camisa",
+       "7.000 unidades"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q22.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "rateio-cif",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-23",
+   "numero": 23,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma indústria, em determinado período, apresentou os seguintes dados:\n\n{{tabela:1}}\n\n**Considerando que o Estoque Final de Produtos Acabados é igual a zero, o Custo de Produção do Período é de**:",
+   "alternativas": {
+    "A": "R$33.800,00.",
+    "B": "R$35.100,00.",
+    "C": "R$36.400,00.",
+    "D": "R$42.900,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Descrição",
+       "Valores"
+      ],
+      [
+       "Compra de matéria-prima",
+       "R$15.600,00"
+      ],
+      [
+       "Custos indiretos de produção",
+       "R$10.400,00"
+      ],
+      [
+       "Despesas administrativas",
+       "R$2.600,00"
+      ],
+      [
+       "Estoque final de matéria-prima",
+       "R$9.100,00"
+      ],
+      [
+       "Estoque final de produtos em processo",
+       "R$6.500,00"
+      ],
+      [
+       "Estoque inicial de matéria-prima",
+       "R$6.500,00"
+      ],
+      [
+       "Estoque inicial de produtos acabados",
+       "R$7.800,00"
+      ],
+      [
+       "Estoque inicial de produtos em processo",
+       "R$5.200,00"
+      ],
+      [
+       "Mão de obra direta",
+       "R$13.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q23.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custo-producao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-24",
+   "numero": 24,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária prestadora de serviços apresentou os seguintes dados no mês de julho de 2013.\n\n{{tabela:1}}\n\n**De acordo com os dados fornecidos acima, o valor do custo dos serviços prestados corresponde a**:",
+   "alternativas": {
+    "A": "R$114.000,00.",
+    "B": "R$122.200,00.",
+    "C": "R$139.000,00.",
+    "D": "R$151.500,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Vendas de serviços",
+       "R$250.000,00"
+      ],
+      [
+       "Despesas financeiras",
+       "R$8.200,00"
+      ],
+      [
+       "Custo de mão de obra",
+       "R$65.000,00"
+      ],
+      [
+       "Baixa por perda de bens do imobilizado",
+       "R$25.000,00"
+      ],
+      [
+       "Depreciação de equipamento utilizado na prestação do serviço",
+       "R$4.000,00"
+      ],
+      [
+       "Impostos sobre serviços",
+       "R$12.500,00"
+      ],
+      [
+       "Custo do material aplicado",
+       "R$45.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q24.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-classificacao",
+   "tema_relacionado": "custo-producao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-25",
+   "numero": 25,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresenta os seguintes itens de custo projetado para a produção de 500 unidades do Produto A e 300 unidades do Produto B:\n\n- Aluguel do galpão da área de produção no valor de R$4.000,00 mensais.\n- Custo de matéria-prima: R$2,00 por unidade para o Produto A e R$3,00 por unidade para o produto B.\n- Custo com mão de obra direta: R$6,00 por unidade tanto para o Produto A quanto para o Produto B.\n- Custo com depreciação das máquinas utilizadas na produção de ambos os produtos, calculado pelo método linear, no valor mensal de R$1.000,00.\n\n**No que diz respeito à relação com os produtos, é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "o custo com aluguel é um custo variável e indireto.",
+    "B": "o custo com depreciação é fixo e direto.",
+    "C": "o custo com mão de obra é fixo e indireto.",
+    "D": "o custo com matéria-prima é um custo variável e direto."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q25.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-classificacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-26",
+   "numero": 26,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade elaborou o orçamento para o ano de 2013 com base em dados históricos do ano de 2012 e com base nas estimativas estabelecidas por seus gestores.\n\n- Os seguintes dados históricos foram apresentados:\n\n{{tabela:1}}\n\n- Dados estimados para o ano de 2013:\n\n{{tabela:2}}\n\n**Considera-se que a empresa estima que o giro do estoque será igual ao de 2012 e que o preço de venda é estabelecido, multiplicando-se o custo estimado da mercadoria. De acordo com o giro do estoque, pelo *Markup*, o Lucro Bruto orçado para o ano de 2013 será de**:",
+   "alternativas": {
+    "A": "R$462.000,00.",
+    "B": "R$492.800,00.",
+    "C": "R$528.000,00.",
+    "D": "R$678.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Custo das mercadorias vendidas no ano de 2012",
+       "R$1.050.000,00"
+      ],
+      [
+       "Estoque médio do ano de 2012",
+       "R$175.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Estoque médio",
+       "R$200.000,00"
+      ],
+      [
+       "Fator de multiplicação Markup",
+       "1,80"
+      ],
+      [
+       "Tributos incidentes sobre a receita",
+       "20%"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q26.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "controladoria",
+   "tema": "ctr-orcamento",
+   "tema_relacionado": "preco-venda",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-27",
+   "numero": 27,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A fórmula que calcula o índice de liquidez Geral é:",
+   "alternativas": {
+    "A": "\\(\\dfrac{\\text{Ativo Circulante + Ativo Realizável a Longo Prazo}}{\\text{Passivo Circulante + Passivo Não Circulante}}\\)",
+    "B": "\\(\\dfrac{\\text{Ativo Circulante}}{\\text{Passivo Circulante}}\\)",
+    "C": "\\(\\dfrac{\\text{Ativo Circulante – Estoques}}{\\text{Passivo Circulante}}\\)",
+    "D": "\\(\\dfrac{\\text{Disponibilidades}}{\\text{Passivo Circulante}}\\)"
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q27.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "indices",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-28",
+   "numero": 28,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária contabilizou seus lucros e prejuízos (em milhares de reais) durante os oito primeiros meses do ano de 2012, apresentando esses resultados mensais por meio do gráfico a seguir:\n\n**Com base nos resultados mensais apresentados no gráfico acima, assinale a opção INCORRETA**:",
+   "alternativas": {
+    "A": "Nos meses de abril e julho, a sociedade empresária não obteve lucro e nem prejuízo.",
+    "B": "Nos meses de janeiro, fevereiro, março e abril, a sociedade empresária apurou prejuízos.",
+    "C": "Nos meses de janeiro, fevereiro, março e agosto, isto é, antes de abril e depois de julho, a sociedade empresária apurou lucro.",
+    "D": "Nos meses de maio e junho, a sociedade empresária apurou prejuízos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q28.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "est-descritiva",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-29",
+   "numero": 29,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade aprovou a aquisição da Companhia “A” em sua Assembleia, realizada na forma da Lei **nº**. 6.404/76, e as atas foram disponibilizadas aos acionistas nos termos das normas da Comissão de Valores Mobiliários - CVM. Na referida assembleia, foi aprovada a deliberação sobre a aquisição integral das ações da Companhia “A”, que seria na sequência absorvida, integralmente, pela Sociedade compradora, cumprindo-se todos os procedimentos estabelecidos na Lei Societária.\n\n**A operação que se seguiu após a aquisição integral das ações é nominada pela Lei nº**. **6.404/76 como**:",
+   "alternativas": {
+    "A": "Cisão.",
+    "B": "Fusão.",
+    "C": "Incorporação.",
+    "D": "Transformação."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q29.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-sociedades",
+   "tema_relacionado": "lei-6404",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-30",
+   "numero": 30,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o Código Tributário Nacional, no que diz respeito ao parcelamento de débitos tributários, assinale a opção **CORRETA**.",
+   "alternativas": {
+    "A": "O parcelamento constitui uma das modalidades de extinção dos créditos tributários prescritas pelo Código Tributário Nacional.",
+    "B": "O parcelamento constitui uma das modalidades de remissão dos créditos tributários prescritas pelo Código Tributário Nacional.",
+    "C": "O parcelamento dispensa o cumprimento das obrigações acessórias a partir da data de sua concessão.",
+    "D": "O Parcelamento é uma modalidade de suspensão da exigibilidade do crédito tributário."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q30.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 5.172/1966"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-31",
+   "numero": 31,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Lei Ordinária Municipal, publicada em 1º de setembro de 2013, aumentou:\n\n- à alíquota do Imposto sobre Transmissão de Bens Intervivos – ITBI; e\n- o valor venal dos imóveis para fins de cálculo do Imposto Predial e Territorial Urbano – IPTU.\n\n**De acordo com a legislação tributária, o município poderá cobrar os tributos com base na lei aprovada, em setembro de 2013, a partir de**:",
+   "alternativas": {
+    "A": "1º de janeiro de 2014.",
+    "B": "1º de dezembro de 2013.",
+    "C": "1º de outubro de 2013.",
+    "D": "1º de setembro de 2013."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q31.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-32",
+   "numero": 32,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária investirá o valor de R$100.000,00 em um projeto que se espera gerar um retorno de R$400.000,00 ao final de dois anos.\n\n**Considerando uma taxa de juros de 3% a.a., o valor presente líquido desse investimento é de**:",
+   "alternativas": {
+    "A": "R$266.666,67.",
+    "B": "R$276.928,93.",
+    "C": "R$277.038,36.",
+    "D": "R$282.778,77."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q32.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "mat-investimentos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-33",
+   "numero": 33,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou as seguintes estimativas de vendas de computadores:\n\n{{tabela:1}}\n\n**A quantidade esperada de unidades a serem vendidas no mês é de**:",
+   "alternativas": {
+    "A": "140 unidades.",
+    "B": "164 unidades.",
+    "C": "165 unidades.",
+    "D": "660 unidades."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Quantidade a ser vendida no mês",
+       "Percentual de probabilidade"
+      ],
+      [
+       "120 unidades",
+       "10%"
+      ],
+      [
+       "140 unidades",
+       "40%"
+      ],
+      [
+       "180 unidades",
+       "35%"
+      ],
+      [
+       "220 unidades",
+       "15%"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q33.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "est-probabilidade",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-34",
+   "numero": 34,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 31.12.2012, uma Unidade Geradora de Caixa apresentava as seguintes estimativas a respeito das entradas e saídas de caixa, ao final de cada ano de sua vida útil:\n\n{{tabela:1}}\n\n**Considerando juros compostos de 10% a.a., o valor presente dos fluxos de caixa futuros, em 31.12.2012, era de**:",
+   "alternativas": {
+    "A": "R$781.818,18.",
+    "B": "R$800.461,54.",
+    "C": "R$840.000,00.",
+    "D": "R$946.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Ano",
+       "Entradas",
+       "Saídas",
+       "Fluxo de Caixa Líquido"
+      ],
+      [
+       "2013",
+       "R$320.000,00",
+       "R$78.000,00",
+       "R$242.000,00"
+      ],
+      [
+       "2014",
+       "R$346.200,00",
+       "R$80.000,00",
+       "R$266.200,00"
+      ],
+      [
+       "2015",
+       "R$632.400,00",
+       "R$100.000,00",
+       "R$532.400,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q34.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "mat-investimentos",
+   "tema_relacionado": "valor-recuperavel",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-35",
+   "numero": 35,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com base na Resolução NBC TG ESTRUTURA CONCEITUAL – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, julgue os itens sobre Manutenção de Capital como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. De acordo com o conceito de capital financeiro, tal como o dinheiro investido ou o seu poder de compra investido, o capital é sinônimo de ativos líquidos ou patrimônio líquido da entidade.\n\n**II**. De acordo com o conceito de manutenção do capital físico, o lucro é considerado auferido somente se a capacidade física produtiva da entidade no fim do período exceder a capacidade física produtiva no início do período, depois de excluídas quaisquer distribuições aos proprietários e seus aportes de capital durante o período.\n\n**III**. Todas as mudanças de preços, afetando ativos e passivos da entidade, são vistas, no conceito de manutenção de capital físico, como mudanças na mensuração da capacidade financeira da entidade, devendo ser tratadas como lucro.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, V.",
+    "B": "F, V, F.",
+    "C": "V, F, V.",
+    "D": "V, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q35.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-capital",
+   "tema_relacionado": "ec-elementos",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-36",
+   "numero": 36,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Para determinar a quantidade de contratos que terão seus cálculos revisados, em um procedimento de auditoria, o auditor utiliza a seguinte fórmula:\n\n\\(n = \\dfrac{Z^2 \\cdot \\sigma^2 \\cdot N}{d^2 \\cdot (N - 1) + Z^2 \\cdot \\sigma^2}\\)\n\nOnde:\n\nn = tamanho da amostra aleatória simples a ser selecionada da população\n\nZ = abscissa da distribuição normal padrão, fixado um nível de (1 – α)% de confiança para construção do intervalo de confiança para a média\n\nσ = desvio padrão da população\n\nN = tamanho da população\n\nd = erro amostral admitido\n\n**Em relação à quantidade de contratos a serem selecionados para revisão de cálculos, mantidos constantes os valores dos demais componentes da fórmula, é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "quanto maior for o desvio padrão da população e maior for o tamanho da população, menor será a amostra de contratos.",
+    "B": "quanto maior for o desvio padrão da população, maior será a amostra de contratos.",
+    "C": "quanto maior for o erro amostral admitido e menor for o desvio padrão da população, maior será a amostra de contratos.",
+    "D": "quanto menor for o erro amostral admitido, menor será a amostra de contratos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q36.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "est-inferencia",
+   "tema_relacionado": "aud-amostragem",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-37",
+   "numero": 37,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Ao examinar as demonstrações contábeis do ano de 2012 da Companhia “A”, os auditores verificaram que não foram observadas as determinações e orientações das seguintes normas:\n\n- NBC TG 01 – Redução ao Valor Recuperável de Ativos;\n- NBC TG 06 – Operações de Arrendamento Mercantil;\n- NBC TG 16 – Estoques; e\n- NBC TG 30 – Receitas.\n\nAo obterem evidência de auditoria apropriada e suficiente, concluíram que as distorções, quando consideradas em conjunto, são relevantes e generalizadas.\n\n**Assinale a opção que apresenta o parágrafo de opinião apropriado para a situação descrita**.",
+   "alternativas": {
+    "A": "Em nossa opinião, devido à importância do assunto discutido no parágrafo Base para Opinião Adversa, as demonstrações contábeis não apresentam, adequadamente, a posição patrimonial e financeira da Companhia “A”, em 31 de dezembro de 2012, o desempenho de suas operações e os seus fluxos de caixa para o exercício findo naquela data, de acordo com as práticas contábeis adotadas no Brasil.",
+    "B": "Em nossa opinião, devido à relevância do assunto descrito no parágrafo Base para Abstenção de Opinião, não nos foi possível fundamentar nossa opinião de auditoria. Consequentemente, não expressamos uma opinião sobre as demonstrações contábeis acima referidas.",
+    "C": "Em nossa opinião, exceto pelos efeitos do assunto descrito no parágrafo Base para Opinião com Ressalva, as demonstrações contábeis acima referidas apresentam, adequadamente, em todos os aspectos relevantes, a posição patrimonial e financeira da Companhia “A”, em 31 de dezembro de 2012, o desempenho de suas operações e os seus fluxos de caixa para o exercício findo naquela data, de acordo com as práticas contábeis adotadas no Brasil.",
+    "D": "Em nossa opinião, exceto pelos efeitos do assunto descrito no Parágrafo de Ênfase, as demonstrações contábeis acima referidas apresentam, adequadamente, a posição patrimonial e financeira da Companhia “A”, em 31 de dezembro de 2012, o desempenho de suas operações e os seus fluxos de caixa para o exercício findo naquela data, de acordo com as práticas contábeis adotadas no Brasil."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q37.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-opiniao-modificada",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 01",
+    "NBC TG 06",
+    "NBC TG 16",
+    "NBC TG 30"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Receita: a NBC TG 47 passou a valer em 2018. Auditoria: o relatório do auditor mudou para exercícios encerrados a partir de 31/12/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-38",
+   "numero": 38,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária, com filiais em todo o território brasileiro, contratou uma auditoria externa para levantamento de seus produtos entre as filiais. O procedimento que garante confirmar a quantidade dos produtos existentes em suas filiais será:",
+   "alternativas": {
+    "A": "Circularização.",
+    "B": "Indagação.",
+    "C": "Inventário físico.",
+    "D": "Revisão analítica."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q38.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-amostragem",
+   "tema_relacionado": "aud-objetivos",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-39",
+   "numero": 39,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TP 01 – Perícia Contábil, o Termo Diligência é:",
+   "alternativas": {
+    "A": "O instrumento por meio do qual o perito apresenta o seu trabalho pericial através do laudo pericial, que poderá conter anexos, apêndices e documentos que o profissional julgar necessário.",
+    "B": "O instrumento por meio do qual o perito apresenta sua proposta de honorários, devidamente fundamentada, ao juízo, podendo conter o orçamento ou este constituir-se em um documento anexo.",
+    "C": "O instrumento por meio do qual o perito requerer a liberação parcial dos honorários quando julgar necessário para o custeio de despesas durante a realização dos trabalhos.",
+    "D": "O instrumento por meio do qual o perito solicita documentos, coisas, dados, bem como quaisquer informações necessárias à elaboração do laudo pericial contábil."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q39.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-planejamento",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TP 01"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Perícia: anterior ao Código de Processo Civil atual, em vigor desde 18/03/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-40",
+   "numero": 40,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC PP 01 – Perito Contábil, relacione os tipos de impedimentos apresentados na primeira coluna com as situações descritas na segunda coluna e, em seguida, assinale a opção **CORRETA**.\n\n1 – Impedimento legal\n\n2 – Impedimento técnico-científico\n\n3 – Suspeição\n\n( ) Ser herdeiro presuntivo ou donatário de alguma das partes ou dos seus cônjuges.\n\n( ) Tiver mantido, nos últimos dois anos, ou mantenha com alguma das partes ou seus procuradores relação de trabalho como empregado.\n\n( ) A matéria em litígio não ser de sua especialidade.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "3, 2, 1.",
+    "B": "2, 3, 1.",
+    "C": "3, 1, 2.",
+    "D": "1, 3, 2"
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q40.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-perito",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PP 01"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Perícia: anterior ao Código de Processo Civil atual, em vigor desde 18/03/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-41",
+   "numero": 41,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A NBC TG 38 – Instrumentos Financeiros: Reconhecimento e Mensuração fundamenta que “se a transferência não resultar em desreconhecimento porque a entidade reteve, substancialmente, todos os riscos e benefícios da propriedade do ativo transferido, a entidade deve continuar a reconhecer o ativo transferido na sua totalidade e deve reconhecer um passivo financeiro pela retribuição recebida. Em períodos posteriores, a entidade deve reconhecer qualquer rendimento do ativo transferido e qualquer gasto incorrido como passivo financeiro”.\n\n**Essa fundamentação teórica se aplica aos casos de**:",
+   "alternativas": {
+    "A": "Depreciação Acumulada.",
+    "B": "Duplicatas Descontadas.",
+    "C": "Estoques de Mercadorias.",
+    "D": "Impostos a Recuperar."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q41.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "operacoes-financeiras",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 38"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Instrumentos financeiros: a NBC TG 48 passou a valer em 2018.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-42",
+   "numero": 42,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a ITG 1000 – Modelo Contábil para Microempresa e Empresa de Pequeno Porte, a afirmação “...*tem por objetivo salvaguardar o profissional da Contabilidade no que se refere a sua responsabilidade pela realização da escrituração contábil do período-base encerrado, segregando-a e distinguindo-a das responsabilidades da administração da entidade, sobretudo no que se refere à manutenção dos controles internos e ao acesso às informações*.” refere-se a",
+   "alternativas": {
+    "A": "Carta de Responsabilidade da Administração.",
+    "B": "Nota Fiscal de Prestação de Serviços.",
+    "C": "Proposta de Prestação de Serviços de Contabilidade.",
+    "D": "Termo de Transferência de Responsabilidade Técnica."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q42.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "pme",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "ITG 1000"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-43",
+   "numero": 43,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária contratou um seguro anual, em 1º de agosto de 2013, para cobertura de incêndio, avaliado no valor de R$180.000,00, com vigência a partir da assinatura do contrato.\n\n**O prêmio cobrado pela seguradora é equivalente a 10% do valor da cobertura e foi pago em 31 de agosto de 2013. O saldo da conta Prêmios de Seguros pagos Antecipadamente, em 31 de dezembro de 2013, de acordo com o princípio da competência, será de**:",
+   "alternativas": {
+    "A": "R$7.500,00.",
+    "B": "R$10.500,00.",
+    "C": "R$75.000,00.",
+    "D": "R$105.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q43.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "despesas-antecipadas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-44",
+   "numero": 44,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com **a** NBC TG 46 – Mensuração do Valor Justo, assinale a opção **INCORRETA**.",
+   "alternativas": {
+    "A": "O valor em uso utilizado no teste de recuperabilidade de um ativo imobilizado desconsidera na sua mensuração o Valor Justo.",
+    "B": "O valor justo caracteriza-se pelo reconhecimento de perdas estimadas nos estoques avaliados pelo valor realizável líquido.",
+    "C": "O valor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração.",
+    "D": "O valor justo é uma mensuração baseada em mercado."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q44.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-justo",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 46"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-45",
+   "numero": 45,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a Resolução CFC n°. 803/96 – Código d e Ética Profissional do Contador e suas alterações, **NÃO** é norma de conduta a ser observada, obrigatoriamente, pelo profissional da Contabilidade, com relação à classe:",
+   "alternativas": {
+    "A": "acatar as resoluções votadas pela classe contábil, inclusive quanto a honorários profissionais.",
+    "B": "prestar seu concurso moral, intelectual e material, salvo circunstâncias especiais que justifiquem a sua recusa.",
+    "C": "valer-se de agenciador de serviços, mediante participação desse nos honorários a receber.",
+    "D": "zelar pelo prestígio da classe, pela dignidade profissional e pelo aperfeiçoamento de suas instituições."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q45.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 803/1996"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-46",
+   "numero": 46,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o que determina o Código de Ética Profissional do Contador, julgue as situações hipotéticas abaixo e, em seguida, assinale a opção **CORRETA**.\n\nI. Um contador adota como estratégia de *marketing* publicar anúncios em jornal. Nos anúncios, ele faz indicação de títulos, especializações, serviços oferecidos, trabalhos realizados, além da relação dos clientes que autorizaram a publicação de seu nome.\n\nII. Um auditor, atento ao programa de educação continuada, mantém-se atualizado, participando de cursos de extensão, seminários e outros eventos.\n\nIII. Um profissional da Contabilidade que atua como consultor tributário orienta os seus clientes a manterem escrituração contábil regular, independentemente do regime tributário escolhido.\n\n**Os profissionais citados nas situações acima agiram em conformidade com o que determina o Código de Ética Profissional do Contador nos itens**:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I, II e III.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q46.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-47",
+   "numero": 47,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o que determina o Código de Ética Profissional do Contador, julgue as situações hipotéticas abaixo e, em seguida, assinale a opção **CORRETA**.\n\nI. Um contador assinou as demonstrações contábeis preparadas por seu primo, recém-formado e ainda não registrado no CRC local por não ter sido aprovado no Exame de Suficiência, cujo trabalho não orientou nem supervisionou.\n\nII. Um perito contador, indicado para atuar em um caso de apuração de haveres, recusou sua indicação por não se achar capacitado para a tarefa requerida.\n\nIII. Um técnico em contabilidade, cursando o último ano da graduação em Ciências Contábeis, apresenta-se como contador, e já fez constar esta informação também no seu cartão de visitas e no site da empresa prestadora de serviços contábeis do qual é proprietário.\n\n**Agiram em desacordo com o que determina o Código de Ética Profissional do Contador, os profissionais citados nas situações**:",
+   "alternativas": {
+    "A": "I e II.",
+    "B": "I e III.",
+    "C": "I, II e III.",
+    "D": "II e III."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2013.2/q47.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-48",
+   "numero": 48,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**Acabou o imposto invisível**\n\n**As notas fiscais vão exibir o valor dos tributos pagos na compra de mercadorias e serviços. A mudança vai dar susto em muita gente que se achava livre desses encargos**.\n\n{{tabela:1}}\n\nBianca Alvarenga. Economia. *VEJA*. Editora Abril. Ed. 2.300, ano 45, nº 51. 19 de dezembro de 2012. p. 80-83.",
+   "enunciado_md": "O texto permite inferir que:",
+   "alternativas": {
+    "A": "Haverá mais justiça no pagamento de contas pelos brasileiros a partir de 2013.",
+    "B": "Está prevista a volta do antigo conceito do “preço justo” na discriminação de impostos da nova nota fiscal.",
+    "C": "O IPVA e o IPTU integram parte dos 63 impostos pagos indiretamente pelos brasileiros.",
+    "D": "Os impostos pagos diretamente estarão identificados exatamente na nova nota fiscal."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "As contas pagas pelos brasileiros ficarão, a partir do próximo ano, mais"
+      ],
+      [
+       "2",
+       "justas. Isso não quer dizer que as pessoas pagarão por produtos e serviços o"
+      ],
+      [
+       "3",
+       "antigo “preço justo”, um dos conceitos básicos do sistema econômico que"
+      ],
+      [
+       "4",
+       "precedeu o capitalismo, o mercantilismo, em que o monarca, desconsiderando a"
+      ],
+      [
+       "5",
+       "lei de oferta e procura, arbitrava um preço fixo ao pão, à cerveja e à carne. As"
+      ],
+      [
+       "6",
+       "contas ficarão mais justas no Brasil porque elas vão conter o valor dos impostos"
+      ],
+      [
+       "7",
+       "pagos pelos consumidores, que, por enquanto, é embutido no preço final das"
+      ],
+      [
+       "8",
+       "mercadorias e serviços. É o imposto invisível. Isso vai acabar. Depois de mais de"
+      ],
+      [
+       "9",
+       "vinte anos, o Congresso finalmente regulamentou a lei que obriga à"
+      ],
+      [
+       "10",
+       "discriminação do valor dos impostos incidentes sobre cada produto e serviço"
+      ],
+      [
+       "11",
+       "listado nas notas e cupons fiscais. Sancionada pela presidente Dilma Rousseff na"
+      ],
+      [
+       "12",
+       "semana passada, a obrigatoriedade entra em vigor em junho."
+      ],
+      [
+       "13",
+       "Parte dos 63 impostos, taxas, contribuições e tributos existentes no país é"
+      ],
+      [
+       "14",
+       "paga diretamente. É o caso, por exemplo, do imposto sobre a propriedade de"
+      ],
+      [
+       "15",
+       "veículos automotores, o IPVA, e do imposto sobre a propriedade predial e"
+      ],
+      [
+       "16",
+       "territorial urbana, o IPTU. Mas muitos tributos são cobrados indiretamente. Eles"
+      ],
+      [
+       "17",
+       "se escondem no preço final. Entre os invisíveis estão o imposto sobre produtos"
+      ],
+      [
+       "18",
+       "industrializados, o IPI, e o imposto sobre a circulação de mercadorias, o ICMS."
+      ],
+      [
+       "19",
+       "As notas trarão o valor estimado de um total de sete desses tributos que antes"
+      ],
+      [
+       "20",
+       "ficavam invisíveis. [...]"
+      ],
+      [
+       "21",
+       "Alguns especialistas em tributação foram contrários à aprovação da lei,"
+      ],
+      [
+       "22",
+       "pela impossibilidade de calcular exatamente o montante de cada imposto. Os"
+      ],
+      [
+       "23",
+       "valores exibidos nas notas não serão os efetivamente pagos, mas uma"
+      ],
+      [
+       "24",
+       "aproximação, sujeita a pequenas distorções. Os defensores da norma"
+      ],
+      [
+       "25",
+       "reconhecem suas limitações, mas acreditam que ela deverá contribuir para inibir"
+      ],
+      [
+       "26",
+       "o ímpeto de criação de tributos. A simplificação do sistema tributário brasileiro,"
+      ],
+      [
+       "27",
+       "que mais uma vez está em fase de discussão entre o governo federal e os"
+      ],
+      [
+       "28",
+       "estados, é a esperança mais real e imediata para os consumidores."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q48.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-49",
+   "numero": 49,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**Acabou o imposto invisível**\n\n**As notas fiscais vão exibir o valor dos tributos pagos na compra de mercadorias e serviços. A mudança vai dar susto em muita gente que se achava livre desses encargos**.\n\n{{tabela:1}}\n\nBianca Alvarenga. Economia. *VEJA*. Editora Abril. Ed. 2.300, ano 45, nº 51. 19 de dezembro de 2012. p. 80-83.",
+   "enunciado_md": "Com base no texto, identifique o item **INCORRETO**.",
+   "alternativas": {
+    "A": "O capitalismo sucedeu o sistema econômico mercantilista.",
+    "B": "O “preço justo” era o preço fixo arbitrado pelo monarca, desconsiderando a lei da oferta e da procura dos produtos.",
+    "C": "Impostos como o ICMS e o IPI estão embutidos hoje no valor final dos serviços e das mercadorias.",
+    "D": "A presidenta da República regulamentou a lei que obriga a supressão dos impostos invisíveis que o Congresso sancionou."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "As contas pagas pelos brasileiros ficarão, a partir do próximo ano, mais"
+      ],
+      [
+       "2",
+       "justas. Isso não quer dizer que as pessoas pagarão por produtos e serviços o"
+      ],
+      [
+       "3",
+       "antigo “preço justo”, um dos conceitos básicos do sistema econômico que"
+      ],
+      [
+       "4",
+       "precedeu o capitalismo, o mercantilismo, em que o monarca, desconsiderando a"
+      ],
+      [
+       "5",
+       "lei de oferta e procura, arbitrava um preço fixo ao pão, à cerveja e à carne. As"
+      ],
+      [
+       "6",
+       "contas ficarão mais justas no Brasil porque elas vão conter o valor dos impostos"
+      ],
+      [
+       "7",
+       "pagos pelos consumidores, que, por enquanto, é embutido no preço final das"
+      ],
+      [
+       "8",
+       "mercadorias e serviços. É o imposto invisível. Isso vai acabar. Depois de mais de"
+      ],
+      [
+       "9",
+       "vinte anos, o Congresso finalmente regulamentou a lei que obriga à"
+      ],
+      [
+       "10",
+       "discriminação do valor dos impostos incidentes sobre cada produto e serviço"
+      ],
+      [
+       "11",
+       "listado nas notas e cupons fiscais. Sancionada pela presidente Dilma Rousseff na"
+      ],
+      [
+       "12",
+       "semana passada, a obrigatoriedade entra em vigor em junho."
+      ],
+      [
+       "13",
+       "Parte dos 63 impostos, taxas, contribuições e tributos existentes no país é"
+      ],
+      [
+       "14",
+       "paga diretamente. É o caso, por exemplo, do imposto sobre a propriedade de"
+      ],
+      [
+       "15",
+       "veículos automotores, o IPVA, e do imposto sobre a propriedade predial e"
+      ],
+      [
+       "16",
+       "territorial urbana, o IPTU. Mas muitos tributos são cobrados indiretamente. Eles"
+      ],
+      [
+       "17",
+       "se escondem no preço final. Entre os invisíveis estão o imposto sobre produtos"
+      ],
+      [
+       "18",
+       "industrializados, o IPI, e o imposto sobre a circulação de mercadorias, o ICMS."
+      ],
+      [
+       "19",
+       "As notas trarão o valor estimado de um total de sete desses tributos que antes"
+      ],
+      [
+       "20",
+       "ficavam invisíveis. [...]"
+      ],
+      [
+       "21",
+       "Alguns especialistas em tributação foram contrários à aprovação da lei,"
+      ],
+      [
+       "22",
+       "pela impossibilidade de calcular exatamente o montante de cada imposto. Os"
+      ],
+      [
+       "23",
+       "valores exibidos nas notas não serão os efetivamente pagos, mas uma"
+      ],
+      [
+       "24",
+       "aproximação, sujeita a pequenas distorções. Os defensores da norma"
+      ],
+      [
+       "25",
+       "reconhecem suas limitações, mas acreditam que ela deverá contribuir para inibir"
+      ],
+      [
+       "26",
+       "o ímpeto de criação de tributos. A simplificação do sistema tributário brasileiro,"
+      ],
+      [
+       "27",
+       "que mais uma vez está em fase de discussão entre o governo federal e os"
+      ],
+      [
+       "28",
+       "estados, é a esperança mais real e imediata para os consumidores."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q49.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2013.2-50",
+   "numero": 50,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**Acabou o imposto invisível**\n\n**As notas fiscais vão exibir o valor dos tributos pagos na compra de mercadorias e serviços. A mudança vai dar susto em muita gente que se achava livre desses encargos**.\n\n{{tabela:1}}\n\nBianca Alvarenga. Economia. *VEJA*. Editora Abril. Ed. 2.300, ano 45, nº 51. 19 de dezembro de 2012. p. 80-83.",
+   "enunciado_md": "Julgue os itens referentes à descrição gramatical, identificando-os como\n\nCERTOS ou ERRADOS.\n\nI. Na linha 1, empregam-se vírgulas para indicar o deslocamento por intercalação de um termo na chamada ordem direta da oração.\n\nII. O emprego de “porque”, na linha 6, indica a relação de causa e efeito entre, respectivamente, os enunciados consequente e antecedente.\n\nIII. Na linha 9, o emprego do acento grave indicativo de crase é facultativo, pois sua ausência não implica alteração do sentido do enunciado.\n\nIV. Na linha 17, flexiona-se a forma “estão” na 3ª pessoa do plural por causa da concordância com o sujeito composto.\n\n**O resultado é**:",
+   "alternativas": {
+    "A": "E, C, C, E.",
+    "B": "C, E, C, C.",
+    "C": "C, C, E, C.",
+    "D": "E, E, C, C."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "As contas pagas pelos brasileiros ficarão, a partir do próximo ano, mais"
+      ],
+      [
+       "2",
+       "justas. Isso não quer dizer que as pessoas pagarão por produtos e serviços o"
+      ],
+      [
+       "3",
+       "antigo “preço justo”, um dos conceitos básicos do sistema econômico que"
+      ],
+      [
+       "4",
+       "precedeu o capitalismo, o mercantilismo, em que o monarca, desconsiderando a"
+      ],
+      [
+       "5",
+       "lei de oferta e procura, arbitrava um preço fixo ao pão, à cerveja e à carne. As"
+      ],
+      [
+       "6",
+       "contas ficarão mais justas no Brasil porque elas vão conter o valor dos impostos"
+      ],
+      [
+       "7",
+       "pagos pelos consumidores, que, por enquanto, é embutido no preço final das"
+      ],
+      [
+       "8",
+       "mercadorias e serviços. É o imposto invisível. Isso vai acabar. Depois de mais de"
+      ],
+      [
+       "9",
+       "vinte anos, o Congresso finalmente regulamentou a lei que obriga à"
+      ],
+      [
+       "10",
+       "discriminação do valor dos impostos incidentes sobre cada produto e serviço"
+      ],
+      [
+       "11",
+       "listado nas notas e cupons fiscais. Sancionada pela presidente Dilma Rousseff na"
+      ],
+      [
+       "12",
+       "semana passada, a obrigatoriedade entra em vigor em junho."
+      ],
+      [
+       "13",
+       "Parte dos 63 impostos, taxas, contribuições e tributos existentes no país é"
+      ],
+      [
+       "14",
+       "paga diretamente. É o caso, por exemplo, do imposto sobre a propriedade de"
+      ],
+      [
+       "15",
+       "veículos automotores, o IPVA, e do imposto sobre a propriedade predial e"
+      ],
+      [
+       "16",
+       "territorial urbana, o IPTU. Mas muitos tributos são cobrados indiretamente. Eles"
+      ],
+      [
+       "17",
+       "se escondem no preço final. Entre os invisíveis estão o imposto sobre produtos"
+      ],
+      [
+       "18",
+       "industrializados, o IPI, e o imposto sobre a circulação de mercadorias, o ICMS."
+      ],
+      [
+       "19",
+       "As notas trarão o valor estimado de um total de sete desses tributos que antes"
+      ],
+      [
+       "20",
+       "ficavam invisíveis. [...]"
+      ],
+      [
+       "21",
+       "Alguns especialistas em tributação foram contrários à aprovação da lei,"
+      ],
+      [
+       "22",
+       "pela impossibilidade de calcular exatamente o montante de cada imposto. Os"
+      ],
+      [
+       "23",
+       "valores exibidos nas notas não serão os efetivamente pagos, mas uma"
+      ],
+      [
+       "24",
+       "aproximação, sujeita a pequenas distorções. Os defensores da norma"
+      ],
+      [
+       "25",
+       "reconhecem suas limitações, mas acreditam que ela deverá contribuir para inibir"
+      ],
+      [
+       "26",
+       "o ímpeto de criação de tributos. A simplificação do sistema tributário brasileiro,"
+      ],
+      [
+       "27",
+       "que mais uma vez está em fase de discussão entre o governo federal e os"
+      ],
+      [
+       "28",
+       "estados, é a esperança mais real e imediata para os consumidores."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2013.2/q50.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-morfossintaxe",
+   "tema_relacionado": "port-concordancia",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  }
+ ]
+}

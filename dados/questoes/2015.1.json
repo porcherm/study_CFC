@@ -1,0 +1,2371 @@
+{
+ "edicao": {
+  "id": "2015.1",
+  "ano": 2015,
+  "numero": 1,
+  "reaplicacao": false,
+  "banca": "FBC",
+  "data_prova": "2015-03-22",
+  "status_data": "confirmada",
+  "fonte_url": "https://cfc.org.br/exame-de-suficiencia-anteriores/1o-exame-de-suficiencia-de-2015/"
+ },
+ "prova": {
+  "caderno_tipo": "único",
+  "pdf_url": "https://cfc.org.br/wp-content/uploads/2025/03/2015_1_bac_prova.pdf",
+  "pdf_hash": "14495d830318438c85dd6338b6663c6b8efb56658ea1e80961b6a26b759d613e",
+  "gabarito_url": "https://web.archive.org/web/20191023185418id_/https://cfc.org.br/wp-content/uploads/2015/02/Gabarito_ExSuf_1_2015_BACHAREL_OFICIAL.pdf",
+  "gabarito_origem": "arquivo",
+  "gabarito_status": "definitivo"
+ },
+ "falhas": [
+  "baixada, depois de falhar em outra fonte: gabarito https://cfc.org.br/wp-content/uploads/2015/02/Gabarito_ExSuf_1_2015_BACHAREL_OFICIAL.pdf: não existe mais no site oficial"
+ ],
+ "questoes": [
+  {
+   "id": "2015.1-01",
+   "numero": 1,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com relação à situação patrimonial, assinale a opção **INCORRETA**.",
+   "alternativas": {
+    "A": "A compra de matéria-prima a prazo provoca aumento no Ativo e no Passivo.",
+    "B": "A integralização de capital em dinheiro provoca aumento no Ativo e no Patrimônio Líquido.",
+    "C": "O pagamento da compra de máquinas em dinheiro provoca redução no Ativo e aumento no Passivo.",
+    "D": "O pagamento de fornecedores em dinheiro provoca diminuição no Ativo e no Passivo."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q01.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-02",
+   "numero": 2,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou os seguintes saldos no Ativo Circulante, em 30.11.2014:\n\n{{tabela:1}}\n\nEm dezembro de 2014, foi recebido o valor de R$74.000,00 proveniente do saldo existente em novembro de 2014, e a diferença foi considerada incobrável, uma vez que foram esgotadas todas as possibilidades de recebimento.\n\n**Em relação aos efeitos dessa transação, é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "será reconhecida, adicionalmente, uma perda complementar no valor de R$4.080,00.",
+    "B": "será reconhecida, adicionalmente, uma perda complementar no valor de R$6.000,00.",
+    "C": "será reconhecido um desconto comercial no valor de R$4.080,00.",
+    "D": "será reconhecido um desconto comercial no valor de R$6.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Contas a Receber",
+       "R$80.000,00"
+      ],
+      [
+       "(-) Perdas Estimadas em Créditos de Liquidação Duvidosa",
+       "R$1.920,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q02.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "clientes",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Instrumentos financeiros: a NBC TG 48 passou a valer em 2018.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-03",
+   "numero": 3,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação aos efeitos contábeis referentes aos registros das transações de uma empresa no mês de fevereiro de 2015, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. O pagamento do aluguel do mês anterior, na data de vencimento, diminuiu o Ativo e o Passivo e não gerou nenhuma mudança no Patrimônio Líquido.\n\n**II**. A compra à vista de mercadorias não alterou o total do Ativo, não alterou o total do Passivo e não gerou nenhuma mudança no Patrimônio Líquido.\n\n**III**. A aquisição de ações de emissão da própria empresa, à vista, diminuiu o Ativo, não alterou o Passivo Exigível e aumentou o Patrimônio Líquido.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, V.",
+    "B": "F, V, F.",
+    "C": "V, F, V.",
+    "D": "V, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q03.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-04",
+   "numero": 4,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária adquiriu mercadorias para revenda, com as seguintes informações:\n\n{{tabela:1}}\n\nA empresa está sujeita à não cumulatividade do PIS e da Cofins e, ainda, tem direito ao crédito tributário referente ao ICMS pago na aquisição das mercadorias.\n\n**Conforme a NBC TG 16 (R1)** – **Estoques, o custo de aquisição total a ser reconhecido no estoque, referente a essa transação, é de**:",
+   "alternativas": {
+    "A": "R$18.437,50.",
+    "B": "R$20.750,00.",
+    "C": "R$25.000,00.",
+    "D": "R$31.562,50."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Informações",
+       "Valor Total"
+      ],
+      [
+       "Preço das mercadorias adquiridas para revenda",
+       "R$25.000,00"
+      ],
+      [
+       "PIS e Cofins recuperáveis",
+       "R$2.312,50"
+      ],
+      [
+       "ICMS de 17% incluído no preço das mercadorias",
+       "R$4.250,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q04.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": "mercadorias",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 16"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-05",
+   "numero": 5,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Assinale a opção que apresenta uma transação que retrata um lançamento contábil gerador de aumento no Ativo e no Passivo, simultaneamente.",
+   "alternativas": {
+    "A": "Aquisição à vista de mercadorias para revenda.",
+    "B": "Compra de um veículo a prazo.",
+    "C": "Pagamento de salários de funcionários.",
+    "D": "Reconhecimento da depreciação de um bem imóvel."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q05.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-06",
+   "numero": 6,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a Lei n.º 6.404/76 e suas alterações, em relação ao conteúdo das Notas Explicativas, julgue os itens abaixo e, em seguida, assinale a opção **CORRETA**.\n\n**I**. As Notas Explicativas não poderão evidenciar as políticas contábeis da empresa, quando estas já tiverem sido apresentadas no Relatório da Administração.\n\n**II**. As Notas Explicativas devem apresentar informações sobre a base de preparação das demonstrações financeiras e das práticas contábeis específicas selecionadas e aplicadas para negócios e eventos significativos.\n\n**III**. As Notas Explicativas devem apresentar informações adicionais não indicadas nas próprias demonstrações financeiras e consideradas necessárias para uma apresentação adequada.\n\n**Estão CORRETOS os itens**:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I, II e III.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q06.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "notas-explicativas",
+   "tema_relacionado": "lei-6404",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-07",
+   "numero": 7,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária adquiriu um equipamento, por R$25.000,00, para uso em suas atividades. Para deixá-lo em condições de uso, foi necessário gastar mais R$1.500,00.\n\nO equipamento ficou pronto para uso no dia 2.1.2014, e a empresa estima usar o equipamento por 5 anos.\n\nO valor residual é estimado em R$2.500,00, para qualquer método de depreciação adotado.\n\nA vida útil estimada do equipamento é de 12.000 horas.\n\nO equipamento tem capacidade para produzir 8.000 unidades de produto.\n\nO equipamento foi utilizado durante todo o ano de 2014; operou por 2.600 horas; e produziu 1.800 unidades.\n\n**Com base nos dados acima, é CORRETO afirmar que a despesa com depreciação, no ano de 2014, foi de**:",
+   "alternativas": {
+    "A": "R$4.800,00, apurados com base no Método das Quotas Constantes.",
+    "B": "R$5.416,67, apurados com base no Método das Horas de Produção.",
+    "C": "R$5.962,50, apurados com base no Método das Unidades Produzidas.",
+    "D": "R$7.500,00, apurados com base no Método da Soma dos Dígitos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q07.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "depreciacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-08",
+   "numero": 8,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Assinale a opção que apresenta apenas Ativos que podem ser objeto de Ajuste ao Valor Recuperável, na forma estabelecida pela NBC TG 01 (R2) – Redução ao Valor Recuperável de Ativos.",
+   "alternativas": {
+    "A": "Estoques de Matéria-Prima, Bancos Conta Movimento, Marcas e Patentes.",
+    "B": "Imóveis de Uso, Duplicatas a Receber, Bancos Conta Movimento.",
+    "C": "Marcas e Patentes, Imóveis de Uso, Móveis e Utensílios.",
+    "D": "Móveis e Utensílios, Duplicatas a Receber, Estoques de Matéria-Prima."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q08.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-recuperavel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-09",
+   "numero": 9,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Relacione os grupos de contas do Balanço Patrimonial de uma indústria, apresentados na primeira coluna, às contas, na segunda coluna, e, em seguida, assinale a opção **CORRETA**.\n\n(1) Patrimônio Líquido\n\n(2) Imobilizado\n\n(3) Investimentos\n\n(4) Intangível\n\n( ) Obras de Arte\n\n( ) Ações de Emissão Própria em Tesouraria\n\n( ) Reserva de Incentivos Fiscais\n\n( ) Marcas e Patentes\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "3,3,1,3.",
+    "B": "2,3,2,3.",
+    "C": "3,1,1,4.",
+    "D": "2,1,2,4."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q09.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": "contas",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-10",
+   "numero": 10,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou, em 31.12.2014, os seguintes saldos:\n\n{{tabela:1}}\n\n**Com base nas informações acima, após a apuração e antes da destinação do resultado do exercício, é CORRETO afirmar que o valor do**:",
+   "alternativas": {
+    "A": "Ativo Circulante é de R$176.900,00.",
+    "B": "Ativo Não Circulante é de R$157.300,00.",
+    "C": "Passivo Circulante é de R$89.600,00.",
+    "D": "Patrimônio Líquido é de R$230.300,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Saldos"
+      ],
+      [
+       "Banco Conta Movimento",
+       "R$22.900,00"
+      ],
+      [
+       "Caixa",
+       "R$135.000,00"
+      ],
+      [
+       "Capital Subscrito",
+       "R$225.000,00"
+      ],
+      [
+       "Custo das Mercadorias Vendidas",
+       "R$113.400,00"
+      ],
+      [
+       "Depreciação Acumulada",
+       "R$1.300,00"
+      ],
+      [
+       "Despesa com Depreciação",
+       "R$900,00"
+      ],
+      [
+       "Despesa com Férias",
+       "R$4.500,00"
+      ],
+      [
+       "Despesa com FGTS",
+       "R$5.400,00"
+      ],
+      [
+       "Despesa com Salários",
+       "R$36.000,00"
+      ],
+      [
+       "Estoques",
+       "R$11.500,00"
+      ],
+      [
+       "Fornecedores",
+       "R$83.100,00"
+      ],
+      [
+       "ICMS a Recolher",
+       "R$7.900,00"
+      ],
+      [
+       "ICMS sobre Vendas",
+       "R$49.700,00"
+      ],
+      [
+       "Máquinas e Equipamentos",
+       "R$56.600,00"
+      ],
+      [
+       "Móveis e Utensílios",
+       "R$62.000,00"
+      ],
+      [
+       "Despesa de Tributos sobre o Lucro",
+       "R$1.100,00"
+      ],
+      [
+       "Receita Bruta de Vendas de Mercadorias",
+       "R$207.500,00"
+      ],
+      [
+       "Receita Financeira",
+       "R$7.700,00"
+      ],
+      [
+       "Salários a Pagar",
+       "R$6.500,00"
+      ],
+      [
+       "Veículos",
+       "R$40.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q10.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-11",
+   "numero": 11,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária registrou as seguintes transações no exercício de 2014:\n\n- Aquisição de mercadorias, no período, ao custo de R$100.000,00.\n- Venda de 80% das mercadorias adquiridas, no período, por R$160.000,00, com incidência de tributos sobre o faturamento no valor de R$33.040,00. O custo total dessas mercadorias vendidas é de R$80.000,00.\n- Despesas comerciais, incorridas no período, no valor de R$3.000,00.\n- Despesas administrativas, incorridas no período, no valor de R$10.000,00.\n- Ganho por equivalência patrimonial, no período, no valor de R$5.000,00.\n- Receita financeira, do período, no valor de R$3.000,00.\n- Imposto de Renda e Contribuição Social incidentes sobre o lucro do período, no valor de R$7.000,00.\n- Resultado positivo de operações descontinuadas no valor de R$3.800,00, líquido dos tributos.\n\n**O resultado líquido das operações continuadas, divulgado na Demonstração do Resultado, elaborada de acordo com a NBC TG 26 (R2)** – **Apresentação das Demonstrações Contábeis, é de**:",
+   "alternativas": {
+    "A": "R$31.960,00.",
+    "B": "R$33.760,00.",
+    "C": "R$34.960,00.",
+    "D": "R$38.760,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q11.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": "mercadorias",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 26"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-12",
+   "numero": 12,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou os seguintes dados:\n\n{{tabela:1}}\n\n**Com base nos dados apresentadas, pode-se afirmar que o valor do Lucro Líquido do Exercício é de**:",
+   "alternativas": {
+    "A": "R$7.020,00.",
+    "B": "R$8.520,00.",
+    "C": "R$11.400,00.",
+    "D": "R$19.020,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Saldos"
+      ],
+      [
+       "Cofins sobre a Receita Bruta",
+       "R$600,00"
+      ],
+      [
+       "Custo das Mercadorias Vendidas",
+       "R$63.300,00"
+      ],
+      [
+       "Descontos Incondicionais Concedidos",
+       "R$12.000,00"
+      ],
+      [
+       "Despesas de Comissões Sobre Vendas",
+       "R$2.880,00"
+      ],
+      [
+       "Despesas Financeiras",
+       "R$1.440,00"
+      ],
+      [
+       "Despesas com Seguros",
+       "R$1.080,00"
+      ],
+      [
+       "Despesas Administrativas",
+       "R$24.480,00"
+      ],
+      [
+       "ICMS sobre Vendas",
+       "R$19.200,00"
+      ],
+      [
+       "PIS sobre a Receita Bruta",
+       "R$900,00"
+      ],
+      [
+       "Despesa com IR e CSLL",
+       "R$7.500,00"
+      ],
+      [
+       "Receita Bruta da Venda de Mercadorias",
+       "R$132.000,00"
+      ],
+      [
+       "Receitas Financeiras",
+       "R$8.400,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q12.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-13",
+   "numero": 13,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentava, em 1º.1.2014, os seguintes saldos em suas contas de Patrimônio Líquido:\n\n{{tabela:1}}\n\nDurante o ano de 2014, essa sociedade apresentou as seguintes movimentações:\n\n- Integralização de capital em dinheiro no montante de R$80.000,00.\n- Lucro Líquido do período no montante de R$120.000,00.\n- Destinação do lucro para dividendos obrigatórios a pagar de R$65.000,00.\n- Destinação do lucro para Reserva Legal de R$6.000,00.\n- Destinação do lucro para Reserva de Lucros para Expansão de R$49.000,00.\n\n**Considerando que houve apenas esses saldos e movimentações, o saldo do Patrimônio Líquido da empresa, em 31.12.2014, era de**:",
+   "alternativas": {
+    "A": "R$565.000,00.",
+    "B": "R$630.000,00.",
+    "C": "R$865.000,00.",
+    "D": "R$930.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Conta",
+       "Saldo",
+       "Natureza"
+      ],
+      [
+       "Capital Subscrito",
+       "R$500.000,00",
+       "Credora"
+      ],
+      [
+       "Capital a Integralizar",
+       "R$150.000,00",
+       "Devedora"
+      ],
+      [
+       "Reserva Legal",
+       "R$30.000,00",
+       "Credora"
+      ],
+      [
+       "Reserva de Lucros para Expansão",
+       "R$50.000,00",
+       "Credora"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q13.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-14",
+   "numero": 14,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação ao conteúdo da Demonstração dos Fluxos de Caixa de uma Sociedade Comercial, assinale a opção **CORRETA**.",
+   "alternativas": {
+    "A": "A integralização de capital, com a entrega de um terreno, é apresentada simultaneamente como caixa consumido na atividade de investimento e caixa gerado na atividade de financiamento.",
+    "B": "Na liquidação de um empréstimo obtido, o pagamento dos juros pode ser classificado como atividade operacional ou de financiamento, mas o principal da dívida deve ser classificado como atividade de financiamento.",
+    "C": "O lucro líquido é apresentado como componente da atividade operacional quando a Demonstração do Fluxo de Caixa é elaborada pelo método direto.",
+    "D": "O pagamento de parcela de arrendamento mercantil financeiro, realizado pelo arrendatário, deve ser classificado na atividade operacional."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q14.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-15",
+   "numero": 15,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária, tributada pelo lucro real, realizou as seguintes operações com mercadorias:\n\n- Aquisição de 400 unidades de mercadoria pelo valor total de R$80.000,00, neste valor incluídos ICMS na alíquota de 18%; e PIS e Cofins na alíquota de 1,65% e 7,6%, respectivamente.\n- Venda de 200 unidades de mercadoria por R$70.000,00.\n- Sobre a venda, incidiram tributos nas alíquotas de: ICMS – 18%; PIS – 1,65%; e Cofins – 7,6%.\n\nA empresa não apresentava estoque inicial.\n\n**A contribuição dessas transações para o Valor Adicionado a Distribuir, apurada em conformidade com a NBC TG 09** – **Demonstração do Valor Adicionado, é de**:",
+   "alternativas": {
+    "A": "R$40.900,00.",
+    "B": "R$37.200,00.",
+    "C": "R$30.000,00.",
+    "D": "R$21.825,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q15.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dva",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 09"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-16",
+   "numero": 16,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma determinada indústria iniciou suas atividades em fevereiro de 2015 e apresentou os seguintes dados, em 28.2.2015:\n\n{{tabela:1}}\n\n**Considerando o Custeio de Absorção e que não havia outros saldos, o valor de matéria-prima consumida no período é de**:",
+   "alternativas": {
+    "A": "R$15.600,00.",
+    "B": "R$22.000,00.",
+    "C": "R$37.600,00.",
+    "D": "R$63.430,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Depreciação do Equipamento de Produção",
+       "R$700,00"
+      ],
+      [
+       "Mão de Obra Indireta",
+       "R$9.400,00"
+      ],
+      [
+       "Custos Indiretos Consumidos na Fábrica",
+       "R$12.530,00"
+      ],
+      [
+       "Estoque Final de Matérias-Primas",
+       "R$15.600,00"
+      ],
+      [
+       "Mão de Obra Direta",
+       "R$18.800,00"
+      ],
+      [
+       "Estoque Final de Produtos Acabados",
+       "R$25.300,00"
+      ],
+      [
+       "Matérias-Primas Compradas",
+       "R$37.600,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q16.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custo-producao",
+   "tema_relacionado": "absorcao-variavel",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-17",
+   "numero": 17,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma determinada indústria fabrica dois produtos: A e B.\n\nNo mês de fevereiro de 2015, a indústria incorreu em Custos Indiretos de Fabricação no total de R$15.000,00.\n\nNesse mesmo mês, foram produzidas 2.000 unidades de cada produto.\n\nPara produzir o produto A, foram consumidas 3.000 horas/máquina e, para produzir o produto B, foram consumidas 7.000 horas/máquina.\n\nOs Custos Indiretos de Fabricação são apropriados aos produtos, com base nas horas/máquina consumidas.\n\nOs custos variáveis de cada um dos produtos são de R$5,00 por unidade.\n\n**Considerando os dados acima, o custo unitário total do produto A, calculado pelo Custeio por Absorção, no mês de fevereiro, é de**:",
+   "alternativas": {
+    "A": "R$7,25.",
+    "B": "R$7,50.",
+    "C": "R$8,75.",
+    "D": "R$10,25."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q17.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "absorcao-variavel",
+   "tema_relacionado": "rateio-cif",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-18",
+   "numero": 18,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O Departamento de Custos de uma sociedade industrial apresentou os seguintes dados:\n\n**I**) Referentes à produção do período:\n\n{{tabela:1}}\n\nII)Referentes à distribuição dos Custos Indiretos de Fabricação:\n\n{{tabela:2}}\n\n**Considerando que a empresa adota o Custeio Baseado em Atividades, o custo de produção do produto 1 é de**:",
+   "alternativas": {
+    "A": "R$284.040,00.",
+    "B": "R$289.625,00.",
+    "C": "R$304.850,00.",
+    "D": "R$328.720,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Produto 1",
+       "Produto 2",
+       "Total"
+      ],
+      [
+       "Produção (unidades)",
+       "10.000",
+       "200",
+       "10.200"
+      ],
+      [
+       "Custo Direto (por unidade)",
+       "R$15,00",
+       "R$10,00",
+       ""
+      ],
+      [
+       "Custo Direto Total",
+       "R$150.000,00",
+       "R$2.000,00",
+       "R$152.000,00"
+      ],
+      [
+       "Custo Indireto de Fabricação",
+       "",
+       "",
+       "R$223.400,00"
+      ],
+      [
+       "Número de lotes recebidos e produzidos",
+       "50",
+       "30",
+       "80"
+      ],
+      [
+       "Quantidade de ordens de produção",
+       "16",
+       "4",
+       "20"
+      ],
+      [
+       "Horas-máquina para operação do equipamento",
+       "900",
+       "400",
+       "1.300"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Gasto",
+       "Valor",
+       "Direcionador de custo"
+      ],
+      [
+       "Recebimento e Movimentação de Material",
+       "R$72.400,00",
+       "Número de lotes recebidos e produzidos"
+      ],
+      [
+       "Planejamento e Controle de Produção",
+       "R$47.000,00",
+       "Quantidade de ordens de produção"
+      ],
+      [
+       "Operação do Equipamento",
+       "R$104.000,00",
+       "Horas-máquina para operação do equipamento"
+      ],
+      [
+       "Total",
+       "R$223.400,00",
+       ""
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q18.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "abc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-19",
+   "numero": 19,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma determinada indústria iniciou suas atividades em fevereiro de 2015 e apresentou os seguintes dados, em 28.2.2015:\n\n{{tabela:1}}\n\n**Considerando o Método de Custeio por Absorção e que não havia outros saldos, o Custo dos Produtos Vendidos será de**:",
+   "alternativas": {
+    "A": "R$15.792,00.",
+    "B": "R$32.900,00.",
+    "C": "R$57.058,00.",
+    "D": "R$95.034,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Comissão dos vendedores",
+       "R$846,00"
+      ],
+      [
+       "Custos indiretos consumidos na fábrica",
+       "R$18.800,00"
+      ],
+      [
+       "Depreciação do equipamento de produção",
+       "R$1.034,00"
+      ],
+      [
+       "Despesas administrativas",
+       "R$8.460,00"
+      ],
+      [
+       "Estoque final de matérias-primas",
+       "R$23.500,00"
+      ],
+      [
+       "Estoque final de produtos acabados",
+       "R$37.976,00"
+      ],
+      [
+       "Mão de obra direta",
+       "R$28.200,00"
+      ],
+      [
+       "Mão de obra indireta",
+       "R$14.100,00"
+      ],
+      [
+       "Matérias-primas compradas",
+       "R$56.400,00"
+      ],
+      [
+       "Receita Bruta de Vendas",
+       "R$72.850,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q19.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "absorcao-variavel",
+   "tema_relacionado": "custo-producao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-20",
+   "numero": 20,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma prefeitura adquiriu dez ambulâncias, no valor total de R$660.000,00.\n\nApós um estudo, decidiu-se por realizar a depreciação utilizando-se o Método da Soma dos Dígitos na forma decrescente, pois esse método reflete o padrão em que os benefícios econômicos futuros e o potencial de serviços dessas ambulâncias serão consumidos pela prefeitura.\n\nInformações:\n\n- As ambulâncias entraram em operação imediatamente à sua chegada, ocorrida no dia 2.1.2014.\n- A vida útil dessas ambulâncias é de 4 (quatro) anos.\n- Foi determinado um valor residual das 10 (dez) ambulâncias, em um total de R$132.000,00.\n\n**Com base nas informações acima, o Valor Líquido Contábil, ao final do terceiro ano, será de**:",
+   "alternativas": {
+    "A": "R$475.200,00.",
+    "B": "R$184.800,00.",
+    "C": "R$132.000,00.",
+    "D": "R$105.600,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q20.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-imobilizado",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-21",
+   "numero": 21,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com as Normas Brasileiras de Contabilidade Aplicadas ao Setor Público, analise as variações patrimoniais apresentadas nos itens abaixo, ocorridas nos registros contábeis de uma prefeitura, em relação ao Patrimônio Líquido e, em seguida, assinale a opção **CORRETA**.\n\nA. Lançamento de IPTU, na data da ocorrência do fato gerador.\n\nB. Aquisição de veículo a prazo.\n\nC. Contratação de operação de crédito.\n\nD. Reconhecimento, em Regime de Competência mensal, do 13º salário a ser pago no final do ano.\n\n**Classificam-se como Variações Patrimoniais Qualitativas aquelas descritas nos itens**:",
+   "alternativas": {
+    "A": "C e D.",
+    "B": "B e C.",
+    "C": "A e D.",
+    "D": "A e B."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q21.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-22",
+   "numero": 22,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC T 16.2 – Patrimônio e Sistemas Contábeis, o sistema contábil está estruturado em subsistemas de informações.\n\nRelacione o tipo do subsistema, apresentado na primeira coluna, ao seu respectivo objetivo, apresentado na segunda coluna, e, em seguida, assinale a opção **CORRETA**.\n\n(1) Subsistema Orçamentário\n\n(2) Subsistema Patrimonial\n\n(3) Subsistema de Custos\n\n(4) Subsistema Compensação\n\n( ) Registrar, processar e evidenciar os atos de gestão cujos efeitos possam produzir modificações no patrimônio da entidade do setor público, bem como aqueles com funções específicas de controle.\n\n( ) Registrar, processar e evidenciar os atos e os fatos relacionados ao planejamento e à execução orçamentária.\n\n( ) Registrar, processar e evidenciar os custos dos bens e serviços, produzidos e ofertados à sociedade pela entidade pública.\n\n( ) Registrar, processar e evidenciar os fatos financeiros e não financeiros relacionados às variações qualitativas e quantitativas do patrimônio público.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "1, 3, 2, 4.",
+    "B": "2, 4, 1, 3.",
+    "C": "3, 2, 4, 1.",
+    "D": "4, 1, 3, 2."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q22.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-pcasp",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC T 16.2"
+   ],
+   "vigencia": "desatualizada",
+   "vigencia_motivo": "Cita as NBC T 16.1 a 16.5, revogadas pela NBC TSP Estrutura Conceitual em 2016. Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-23",
+   "numero": 23,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma indústria apresentou os seguintes dados de produção em determinado período:\n\n{{tabela:1}}\n\n**Considerando que o preço de venda unitário é de R$1.200,00, é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "o Ponto de Equilíbrio Financeiro é de 36.000 unidades no período.",
+    "B": "a Margem de Segurança no período é de R$16.200.000,00.",
+    "C": "a Margem de Contribuição Unitária é de R$450,00.",
+    "D": "o Ponto de Equilíbrio Contábil é de 22.500 unidades no período."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Custos fixos totais no período",
+       "R$1.800.000,00"
+      ],
+      [
+       "Depreciação (já inclusa nos Custos Fixos Totais)",
+       "R$585.000,00"
+      ],
+      [
+       "Custos variáveis totais no período",
+       "R$27.000.000,00"
+      ],
+      [
+       "Produção acabada e vendida no período",
+       "36.000 unidades"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q23.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ponto-equilibrio",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-24",
+   "numero": 24,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma indústria compra matéria-prima a prazo. Após o recebimento da matéria-prima, a indústria a armazena, em média, por 7 (sete) dias, antes de encaminhá-la para a área de produção, onde ficará 4 (quatro) dias em processo.\n\nApós a conclusão da manufatura, a indústria mantém o produto acabado em estoque por um tempo médio de 21 dias, antes de vendê-lo.\n\nAs vendas são efetuadas com prazo médio de recebimento de 35 dias.\n\nO pagamento ao fornecedor se dá em 17 dias após a compra da matéria-prima.\n\n**Acerca da situação acima, o Ciclo Operacional Total é de**:",
+   "alternativas": {
+    "A": "39 dias.",
+    "B": "46 dias.",
+    "C": "60 dias.",
+    "D": "67 dias."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q24.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ciclos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-25",
+   "numero": 25,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma indústria compra matéria-prima a prazo. Após o recebimento da matéria-prima, a indústria a armazena, em média, por 7 (sete) dias, antes de encaminhá-la para a área de produção, onde ficará 4 (quatro) dias em processo.\n\nApós a conclusão da manufatura, a indústria mantém o produto acabado em estoque por um tempo médio de 21 dias, antes de vendê-lo.\n\nAs vendas são efetuadas com prazo médio de recebimento de 35 dias.\n\nO pagamento ao fornecedor se dá em 17 dias após a compra da matéria-prima.\n\n**Acerca da situação acima, o Ciclo Financeiro é de**:",
+   "alternativas": {
+    "A": "17 dias.",
+    "B": "29 dias.",
+    "C": "50 dias.",
+    "D": "56 dias."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q25.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ciclos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-26",
+   "numero": 26,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma indústria está lançando no mercado um produto com os seguintes dados de custos:\n\n{{tabela:1}}\n\n**Com base nos dados apresentados, é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "a Margem de Segurança é de R$12,50 por unidade.",
+    "B": "o Ponto de Equilíbrio Contábil é de 20.000 unidades.",
+    "C": "a Margem de Contribuição é de R$20,00 por unidade.",
+    "D": "o Ponto de Equilíbrio Econômico é de 23.000 unidades."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Custos indiretos fixos totais",
+       "R$650.000,00"
+      ],
+      [
+       "Depreciação incluída nos custos indiretos fixos totais",
+       "R$32.500,00"
+      ],
+      [
+       "Montante de lucro desejado",
+       "R$97.500,00"
+      ],
+      [
+       "Custo direto variável unitário",
+       "R$12,50"
+      ],
+      [
+       "Preço de venda unitário",
+       "R$32,50"
+      ],
+      [
+       "Expectativa de venda mensal",
+       "35.000 unidades"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q26.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ponto-equilibrio",
+   "tema_relacionado": "preco-venda",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-27",
+   "numero": 27,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a Consolidação das Leis do Trabalho–CLT, no que se refere às situações em que o empregado poderá deixar de comparecer ao serviço sem prejuízo do salário, julgue os itens abaixo e, em seguida, assinale a opção **CORRETA**.\n\n**I**. O empregado poderá ausentar-se do trabalho até 5 (cinco) dias consecutivos, em caso de falecimento de cônjuge, ascendente, descendente, irmão ou pessoa que, declarada em sua Carteira de Trabalho e Previdência Social, viva sob sua dependência econômica.\n\n**II**. O empregado poderá ausentar-se do trabalho até 5 (cinco) dias, a cada 12 (doze) meses de trabalho, em caso de doação voluntária de sangue devidamente comprovada.\n\n**III**. O empregado poderá ausentar-se do trabalho nos dias em que estiver, comprovadamente, realizando provas de exame vestibular para ingresso em estabelecimento de ensino superior.\n\n**IV**. O empregado poderá ausentar-se do trabalho pelo tempo que se fizer necessário, quando, na qualidade de representante de entidade sindical, estiver participando de reunião oficial de organismo internacional do qual o Brasil seja membro.\n\n**Estão CORRETOS os itens**:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I, II, III e IV.",
+    "C": "II e III, apenas.",
+    "D": "III e IV, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q27.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-trabalho",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Decreto-Lei 5.452/1943"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Direito do trabalho: anterior à reforma da Lei 13.467/2017.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-28",
+   "numero": 28,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o que estabelece o Código Civil, a respeito da Empresa Individual de Responsabilidade Limitada–Eireli, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. A empresa individual de responsabilidade limitada será constituída por uma única pessoa, titular da totalidade do capital social, devidamente integralizado, que não será inferior a cem vezes o maior salário mínimo vigente no País.\n\n**II**. A pessoa natural que constituir empresa individual de responsabilidade limitada somente poderá figurar em uma única empresa dessa modalidade.\n\n**III**. As regras previstas para as sociedades limitadas aplicam-se, no que couber, à empresa individual de responsabilidade limitada.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, V, F.",
+    "B": "V, F, V.",
+    "C": "F, F, F.",
+    "D": "V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q28.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-sociedades",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 10.406/2002"
+   ],
+   "vigencia": "desatualizada",
+   "vigencia_motivo": "Trata da EIRELI, extinta pela Lei 14.195/2021.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-29",
+   "numero": 29,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o Código Tributário Nacional–CTN, assinale a opção que apresenta apenas hipóteses de suspensão do crédito tributário.",
+   "alternativas": {
+    "A": "O pagamento, o parcelamento e a prescrição.",
+    "B": "A moratória, o depósito do montante integral do crédito e a concessão de liminar em mandato de segurança.",
+    "C": "A moratória, o pagamento e as reclamações e os recursos, nos termos das leis reguladoras do processo tributário administrativo.",
+    "D": "A transação, a remissão e o depósito do montante integral."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q29.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 5.172/1966"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-30",
+   "numero": 30,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O custo total de uma empresa, representado por “y”, é determinado por uma equação linear em que o intercepto representa o Custo Fixo da empresa; o coeficiente angular representa o Custo Variável por unidade; e “x” representa a quantidade produzida.\n\nPara efeito de determinação da equação linear, foram apresentados os seguintes dados:\n\n{{tabela:1}}\n\n**A equação linear que representa o custo total da empresa é**:",
+   "alternativas": {
+    "A": "y = 15.000 + 500x",
+    "B": "y = 30x",
+    "C": "x = 15.000 + 500y",
+    "D": "x = 30y"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Custo Fixo",
+       "R$15.000,00"
+      ],
+      [
+       "Custo Variável",
+       "R$500,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q30.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "est-regressao",
+   "tema_relacionado": "custos-classificacao",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-31",
+   "numero": 31,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária não conseguiu liquidar uma duplicata dentro do prazo de vencimento, e o fornecedor enviou a duplicata para cobrança em cartório.\n\nForam cobrados juros simples à taxa de 1% ao mês, além de uma taxa de cobrança no valor de R$150,00.\n\nA duplicata venceu há 14 meses.\n\nO valor da duplicata era de R$12.000,00 na data de vencimento.\n\n**Considerando os dados acima, o valor atualizado da duplicata, a ser pago no cartório, é de**:",
+   "alternativas": {
+    "A": "R$13.680,00.",
+    "B": "R$13.743,69.",
+    "C": "R$13.830,00.",
+    "D": "R$13.943,69."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q31.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "juros",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-32",
+   "numero": 32,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa adquiriu um bem destinado ao imobilizado por meio de uma transação de financiamento. O financiamento será pago em duas prestações de R$150.000,00, cada, vencíveis ao final de cada ano. A taxa de juros compostos pactuada para a operação foi de 4% ao ano.\n\n**O valor presente na data em que foi efetuada a transação de financiamento é de, aproximadamente**:",
+   "alternativas": {
+    "A": "R$277.778,.",
+    "B": "R$282.914,.",
+    "C": "R$283.120,.",
+    "D": "R$294.231,."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q32.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "juros",
+   "tema_relacionado": "valor-presente",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-33",
+   "numero": 33,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG Estrutura Conceitual – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, as características qualitativas são atributos que tornam as demonstrações contábil-financeiras úteis para seus usuários.\n\n**Assinale a opção que apresenta as Características Qualitativas de Melhoria**.",
+   "alternativas": {
+    "A": "comparabilidade, verificabilidade, tempestividade e compreensibilidade.",
+    "B": "compreensibilidade, relevância, confiabilidade e comparabilidade.",
+    "C": "relevância, materialidade, comparabilidade e compreensibilidade.",
+    "D": "tempestividade, confiabilidade, relevância e comparabilidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q33.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-34",
+   "numero": 34,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo a NBC TG Estrutura Conceitual – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, assinale a opção que apresenta o tratamento contábil **CORRETO** à situação descrita.",
+   "alternativas": {
+    "A": "Uma Sociedade Comercial efetuou um pedido de fornecimento de mercadorias ao fornecedor, adiantando 20% do valor. As mercadorias serão fabricadas e entregues pelo fornecedor no mês seguinte. Tendo em vista que existe a intenção de adquirir as mercadorias, 100% do pedido foi registrado como Estoque de Mercadorias.",
+    "B": "Uma Sociedade Empresária realizou gastos iniciais com um projeto de pesquisa para desenvolver um novo produto. Como não há uma expectativa provável de que o produto é viável e será produzido, o gasto foi registrado como despesa.",
+    "C": "Uma Sociedade Empresária recebeu um terreno como doação da prefeitura. O valor de mercado do terreno é de R$1.000.000,00 e satisfaz à definição de Ativo. Como não foi feito nenhum pagamento, o terreno não foi reconhecido como Ativo.",
+    "D": "Uma Sociedade Industrial realizou, na qualidade de arrendatária, um contrato de arrendamento mercantil financeiro de uma máquina, para uso na produção. Como a nota fiscal de compra da máquina foi emitida em nome do banco arrendador, a indústria não reconheceu a máquina em seu ativo."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q34.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-elementos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-35",
+   "numero": 35,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo a NBC TG Estrutura Conceitual – Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro, com relação às características qualitativas da informação contábil, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. A informação necessita, concomitantemente, ser relevante e representar com fidedignidade a realidade reportada para ser útil. Nem a representação fidedigna de fenômeno irrelevante, tampouco a representação não fidedigna de fenômeno relevante auxiliam os usuários a tomarem boas decisões.\n\n**II**. Comparabilidade, verificabilidade, tempestividade e compreensibilidade são características qualitativas que melhoram a utilidade da informação que é relevante e que é representada com fidedignidade. As características qualitativas de melhoria podem também auxiliar a determinar qual de duas alternativas, que sejam consideradas equivalentes em termos de relevância e fidedignidade de representação, deve ser usada para retratar um fenômeno.\n\n**III**. O custo de gerar a informação é uma restrição sempre presente na entidade, no processo de elaboração e divulgação de relatório contábil-financeiro. O processo de elaboração e divulgação de relatório contábil-financeiro impõe custos, e é importante que tais custos sejam justificados pelos benefícios gerados pela divulgação da informação.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, V, F.",
+    "B": "V, F, V.",
+    "C": "F, F, F.",
+    "D": "V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q35.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-36",
+   "numero": 36,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma construtora firmou um contrato de construção, na modalidade de preço fixo, para construir uma ponte, receberá por isso a remuneração de R$12 milhões. O prazo estimado para a construção era de três anos. Na data da assinatura do contrato, a construtora estimava os custos totais em R$9 milhões.\n\nNa data da assinatura do contrato e durante todo o tempo gasto na construção, a empresa avaliou que a conclusão do contrato podia ser estimada com confiabilidade.\n\nA construtora apresentou os seguintes gastos atribuíveis ao contrato, efetuados no primeiro, segundo e terceiro anos:\n\n{{tabela:1}}\n\nAo final do Ano 2, os gastos efetuados pela construtora incluíam R$450 mil referentes a materiais adquiridos e estocados no local da obra, que foram utilizados no Ano 3.\n\nA construtora determina o estágio de execução das obras, calculando a proporção dos custos incorridos relacionados aos trabalhos executados em relação ao custo total.\n\n**Diante das informações acima, o valor da receita, de acordo com a NBC TG 17** – **Contrato de Construção, é de**:",
+   "alternativas": {
+    "A": "R$12 milhões no Ano 1.",
+    "B": "R$12 milhões no Ano 3.",
+    "C": "R$3 milhões no Ano 1; R$3 milhões no Ano 2; e R$6 milhões no Ano 3.",
+    "D": "R$3 milhões no Ano 1; R$3,6 milhões no Ano 2; e R$5,4 milhões no Ano 3."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Ano",
+       "Gastos efetuados no período"
+      ],
+      [
+       "Ano 1",
+       "R$2,25 milhões"
+      ],
+      [
+       "Ano 2",
+       "R$2,7 milhões"
+      ],
+      [
+       "Ano 3",
+       "R$4,05 milhões"
+      ],
+      [
+       "Total",
+       "R$9 milhões"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q36.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "receitas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 17"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Receita: a NBC TG 47 passou a valer em 2018.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-37",
+   "numero": 37,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considerando o que estabelece a NBC TG 46 (R1) – Mensuração do Valor Justo, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. A entidade deve mensurar o valor justo de um ativo ou passivo, utilizando as premissas que os participantes do mercado usariam ao precificar o ativo ou o passivo, presumindo-se que os participantes do mercado ajam em seu melhor interesse econômico.\n\n**II**. A mensuração a valor justo está condicionada à existência de um preço de mercado diretamente observável em um mercado ativo.\n\n**III**. O valor justo é definido como o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "V, F, V.",
+    "B": "V, V, F.",
+    "C": "F, F, F.",
+    "D": "V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q37.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-justo",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 46"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-38",
+   "numero": 38,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG 27 (R2) – Ativo Imobilizado, assinale a opção que apresenta os custos diretamente atribuíveis a um ativo imobilizado.",
+   "alternativas": {
+    "A": "Custos administrativos e custos de abertura de nova instalação.",
+    "B": "Custos da transferência das atividades para novo local ou para nova categoria de clientes.",
+    "C": "Custos de instalação e montagem e custos de preparação do local.",
+    "D": "Custos incorridos na introdução de novo produto ou serviço."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q38.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "imobilizado",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 27"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-39",
+   "numero": 39,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa está ingressando em um novo ramo de atuação e adquirindo, à vista, materiais para estocar.\n\nNo momento da aquisição desses novos materiais, o valor original da transação era de R$32.100,00; o valor realizável líquido era de R$32.500,00; o valor justo dos materiais era de R$31.900,00; e o valor de venda era de R$33.700,00.\n\n**De acordo com a Resolução CFC n.º 750/93 e alterações posteriores, a transação deverá ser contabilizada pelo valor de**:",
+   "alternativas": {
+    "A": "R$31.900,00.",
+    "B": "R$32.100,00.",
+    "C": "R$32.500,00.",
+    "D": "R$33.700,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q39.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "principios",
+   "tema_relacionado": "estoques",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 750/1993"
+   ],
+   "vigencia": "desatualizada",
+   "vigencia_motivo": "Trata dos Princípios de Contabilidade da Resolução CFC 750/1993, revogada em 2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-40",
+   "numero": 40,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o disposto no Código de Ética Profissional do Contador, aprovado pela Resolução CFC n.º 803/96 e alterações posteriores, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. O profissional da contabilidade poderá transferir, parcialmente, a execução dos serviços a seu cargo a outro profissional, mantendo sempre como sua a responsabilidade técnica.\n\n**II**. O espírito de solidariedade, mesmo na condição de empregado, não induz nem justifica a participação ou conivência com o erro ou com os atos infringentes de normas éticas ou legais que regem o exercício da profissão.\n\n**III**. Caso um profissional da contabilidade desista de determinado trabalho para preservar a dignidade ou os interesses da profissão ou da classe, é facultado a outro profissional da contabilidade aceitar esse mesmo trabalho, ainda que permaneçam as mesmas condições que ditaram o referido procedimento.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "V, V, F.",
+    "B": "V, F, V.",
+    "C": "F, V, F.",
+    "D": "F, F, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q40.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 803/1996"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-41",
+   "numero": 41,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com base na NBC PG 100 – Aplicação Geral aos Profissionais da Contabilidade, relacione os princípios éticos elencados na primeira coluna às respectivas descrições na segunda coluna e, em seguida, assinale a opção **CORRETA**.\n\n(1) Integridade\n\n(2) Objetividade\n\n(3) Comportamento profissional\n\n( ) Obrigação de ser direto e honesto em todos os relacionamentos profissionais e comerciais.\n\n( ) Obrigação de não comprometer seu julgamento profissional ou do negócio em decorrência de comportamento tendencioso.\n\n( ) Obrigação de cumprir as leis e os regulamentos pertinentes e evitar qualquer ação que o profissional da contabilidade sabe ou deveria saber possa desacreditar a profissão.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "1, 2, 3.",
+    "B": "2, 1, 3.",
+    "C": "2, 3, 1.",
+    "D": "3, 2, 1."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q41.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "normas-profissionais",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PG 100"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-42",
+   "numero": 42,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o Código de Ética Profissional do Contador, no que se refere à aplicação das sanções éticas, **NÃO** pode ser considerado(a) como atenuante o(a):",
+   "alternativas": {
+    "A": "ação desenvolvida em defesa de prerrogativa profissional.",
+    "B": "ausência de punição ética anterior.",
+    "C": "exercício profissional por um prazo inferior a um ano.",
+    "D": "prestação de relevantes serviços à Contabilidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q42.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-43",
+   "numero": 43,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Um auditor, tendo obtido evidência de auditoria apropriada e suficiente, conclui que as distorções, individualmente ou em conjunto, são relevantes e generalizadas para as demonstrações contábeis.\n\n**Diante dessas circunstâncias, deve o auditor**:",
+   "alternativas": {
+    "A": "abster-se de expressar uma opinião.",
+    "B": "expressar uma opinião adversa.",
+    "C": "declarar-se impedido de expressar uma opinião.",
+    "D": "expressar uma opinião com ressalva."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q43.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-opiniao-modificada",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Auditoria: o relatório do auditor mudou para exercícios encerrados a partir de 31/12/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-44",
+   "numero": 44,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o que estabelece a NBC TA 530 – Amostragem em Auditoria, assinale a opção **INCORRETA**.",
+   "alternativas": {
+    "A": "Ao considerar as características da população da qual a amostra será extraída, o auditor pode determinar que a estratificação ou a seleção com base em valores é apropriada.",
+    "B": "Ao definir uma amostra, o auditor determina a distorção tolerável, para avaliar o risco de que o conjunto de distorções individualmente irrelevantes possa fazer com que as demonstrações contábeis apresentem distorções relevantes e forneça margem para possíveis distorções não detectadas.",
+    "C": "O tamanho da amostra é diretamente proporcional ao risco que o auditor está disposto a aceitar, ou seja, quanto menor o risco desejado, menor deve ser o tamanho da amostra.",
+    "D": "O tamanho da amostra pode ser determinado mediante aplicação de fórmula com base em estatística ou por meio do exercício do julgamento profissional."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q44.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-amostragem",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 530"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-45",
+   "numero": 45,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o que estabelece a NBC TA 200 – Objetivos Gerais do Auditor Independente Auditoria de Demonstrações Contábeis e a Condução da Auditoria, julgue os itens abaixo, como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis por parte dos usuários, mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis foram elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro aplicável.\n\n**II**. As demonstrações contábeis sujeitas à auditoria são as da entidade, elaboradas pela sua administração, com supervisão geral dos responsáveis pela governança. A auditoria das demonstrações contábeis não exime dessas responsabilidades a administração ou os responsáveis pela governança.\n\n**III**. O conceito de materialidade é aplicado pelo auditor no planejamento e na execução da auditoria; e na avaliação do efeito de distorções identificadas sobre a auditoria, e de distorções não corrigidas, se houver, sobre as demonstrações contábeis.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, V, F.",
+    "B": "F, V, V.",
+    "C": "V, F, V.",
+    "D": "V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q45.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-objetivos",
+   "tema_relacionado": "aud-materialidade",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 200"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-46",
+   "numero": 46,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC PP 01 – Perito Contábil, em relação ao levantamento dos honorários e execução de honorários periciais, julgue os itens abaixo e, em seguida, assinale a opção **CORRETA**.\n\n**I**. O perito-contador deve requerer o levantamento dos honorários periciais, previamente depositados, na mesma petição em que requerer a juntada do laudo pericial aos autos.\n\n**II**. O perito-contador deve requerer a liberação parcial dos honorários, quando julgar necessário, para o custeio de despesas durante a realização dos trabalhos.\n\n**III**. Quando os honorários periciais forem fixados por decisão judicial, esses podem ser executados, judicialmente, pelo perito-contador, em conformidade com os dispositivos do Código de Processo Civil–CPC.\n\n**Está(ão) CORRETO(S) o(s) item(ns)**:",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e II, apenas.",
+    "C": "III, apenas.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q46.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-honorarios",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PP 01",
+    "Código de Processo Civil"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Perícia: anterior ao Código de Processo Civil atual, em vigor desde 18/03/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-47",
+   "numero": 47,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o Código de Processo Civil–CPC, julgue os itens abaixo e, em seguida, assinale a opção **CORRETA**.",
+   "alternativas": {
+    "A": "Compete aos assistentes técnicos das partes indeferir quesitos impertinentes e formular os que entender necessários ao esclarecimento da causa.",
+    "B": "Compete aos advogados das partes indeferir quesitos impertinentes e formular os que entender necessários ao esclarecimento da causa.",
+    "C": "Compete ao perito-contador indeferir quesitos impertinentes e formular os que entender necessários ao esclarecimento da causa.",
+    "D": "Compete ao juiz indeferir quesitos impertinentes e formular os que entender necessários ao esclarecimento da causa."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.1/q47.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-normas",
+   "tema_relacionado": "per-perito",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Código de Processo Civil"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Perícia: anterior ao Código de Processo Civil atual, em vigor desde 18/03/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-48",
+   "numero": 48,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**5 passos para o sucesso**\n\nAutor revela perfil do profissional que faz a diferença e é fonte de inspiração.\n\nConheça as atitudes que você precisa tomar para se tornar um deles\n\n{{tabela:1}}\n\nSarita Gonzáles. Comportamento. *Correio Braziliense*. Brasília, domingo, 10 de novembro de 2013.",
+   "enunciado_md": "De acordo com o texto, todos os itens descrevem requisitos do profissional de sucesso, EXCETO:",
+   "alternativas": {
+    "A": "conhecimento de *marketing* e recursos humanos.",
+    "B": "determinação e superação individual.",
+    "C": "autoconhecimento.",
+    "D": "vocação."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "Profissionais produtivos, que alcançam ótimos resultados, satisfeitos"
+      ],
+      [
+       "",
+       "com suas conquistas e que se destacam na multidão. Você conhece alguém"
+      ],
+      [
+       "",
+       "com esse perfil? Ao longo da carreira, o especialista em marketing e recursos"
+      ],
+      [
+       "",
+       "humanos Sérgio Mena Barreto conheceu milhares de profissionais, mas"
+      ],
+      [
+       "5",
+       "percebeu que apenas 5% deles são brilhantes, incomuns e sabem aonde"
+      ],
+      [
+       "",
+       "querem chegar. Para quem não se encaixa neste grupo, Barreto classifica no"
+      ],
+      [
+       "",
+       "livro Top Five – Cinco atitudes que podem mudar sua vida e alavancar sua"
+      ],
+      [
+       "",
+       "carreira o caminho aos profissionais que querem transformar a própria história."
+      ],
+      [
+       "",
+       "Ao contrário do que se pode pensar, o profissional “top Five” – conceito"
+      ],
+      [
+       "10",
+       "criado pelo autor – nem sempre teve a carreira dos sonhos, mas, em vez de"
+      ],
+      [
+       "",
+       "desanimar ou desistir, desenvolveu um espírito de determinação e superação"
+      ],
+      [
+       "",
+       "pessoal. “Diante do primeiro problema, muita gente tende a acreditar que aquilo"
+      ],
+      [
+       "",
+       "é o seu ‘destino’, e que o jeito é baixar a cabeça e aceitar o curso natural da"
+      ],
+      [
+       "",
+       "vida. É preciso quebrar esse determinismo com ações concretas”, explica"
+      ],
+      [
+       "15",
+       "Barreto."
+      ],
+      [
+       "",
+       "Outra característica do profissional destacado no livro é o"
+      ],
+      [
+       "",
+       "autoconhecimento. Na opinião do autor, pessoas que escolhem a carreira sem"
+      ],
+      [
+       "",
+       "ter vocação, apenas em busca de estabilidade ou de uma boa remuneração,"
+      ],
+      [
+       "",
+       "têm grandes chances de se tornar infelizes. “A vida é muito curta. De que vale"
+      ],
+      [
+       "20",
+       "passar este tempo fazendo algo de que não se gosta? Será que vale a pena"
+      ],
+      [
+       "",
+       "trocar grande parte da vida por um valor específico, mesmo que expressivo?”,"
+      ],
+      [
+       "",
+       "questiona. Segundo Barreto, quem está prestes a escolher a carreira deve ficar"
+      ],
+      [
+       "",
+       "atento ao que diz o coração, além de fazer uma lista das atividades que"
+      ],
+      [
+       "",
+       "considerar mais atraentes. “É preciso entender o que provoca paixão, aquilo"
+      ],
+      [
+       "25",
+       "que vai fazer você levantar toda segunda-feira para mergulhar de cabeça e"
+      ],
+      [
+       "",
+       "voltar para casa realizado no fim do dia”, aconselha."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q48.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-49",
+   "numero": 49,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**5 passos para o sucesso**\n\nAutor revela perfil do profissional que faz a diferença e é fonte de inspiração.\n\nConheça as atitudes que você precisa tomar para se tornar um deles\n\n{{tabela:1}}\n\nSarita Gonzáles. Comportamento. *Correio Braziliense*. Brasília, domingo, 10 de novembro de 2013.",
+   "enunciado_md": "Conforme o texto, é CORRETO afirmar que:",
+   "alternativas": {
+    "A": "a quase totalidade dos profissionais é inteligente, extravagante e determinada.",
+    "B": "a maioria dos profissionais “top Five” consegue escolher a carreira por vocação.",
+    "C": "aceitar o determinismo da carreira e do destino no curso da vida leva ao sucesso e à satisfação profissional.",
+    "D": "a escolha bem sucedida implica paixão no exercício profissional."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "Profissionais produtivos, que alcançam ótimos resultados, satisfeitos"
+      ],
+      [
+       "",
+       "com suas conquistas e que se destacam na multidão. Você conhece alguém"
+      ],
+      [
+       "",
+       "com esse perfil? Ao longo da carreira, o especialista em marketing e recursos"
+      ],
+      [
+       "",
+       "humanos Sérgio Mena Barreto conheceu milhares de profissionais, mas"
+      ],
+      [
+       "5",
+       "percebeu que apenas 5% deles são brilhantes, incomuns e sabem aonde"
+      ],
+      [
+       "",
+       "querem chegar. Para quem não se encaixa neste grupo, Barreto classifica no"
+      ],
+      [
+       "",
+       "livro Top Five – Cinco atitudes que podem mudar sua vida e alavancar sua"
+      ],
+      [
+       "",
+       "carreira o caminho aos profissionais que querem transformar a própria história."
+      ],
+      [
+       "",
+       "Ao contrário do que se pode pensar, o profissional “top Five” – conceito"
+      ],
+      [
+       "10",
+       "criado pelo autor – nem sempre teve a carreira dos sonhos, mas, em vez de"
+      ],
+      [
+       "",
+       "desanimar ou desistir, desenvolveu um espírito de determinação e superação"
+      ],
+      [
+       "",
+       "pessoal. “Diante do primeiro problema, muita gente tende a acreditar que aquilo"
+      ],
+      [
+       "",
+       "é o seu ‘destino’, e que o jeito é baixar a cabeça e aceitar o curso natural da"
+      ],
+      [
+       "",
+       "vida. É preciso quebrar esse determinismo com ações concretas”, explica"
+      ],
+      [
+       "15",
+       "Barreto."
+      ],
+      [
+       "",
+       "Outra característica do profissional destacado no livro é o"
+      ],
+      [
+       "",
+       "autoconhecimento. Na opinião do autor, pessoas que escolhem a carreira sem"
+      ],
+      [
+       "",
+       "ter vocação, apenas em busca de estabilidade ou de uma boa remuneração,"
+      ],
+      [
+       "",
+       "têm grandes chances de se tornar infelizes. “A vida é muito curta. De que vale"
+      ],
+      [
+       "20",
+       "passar este tempo fazendo algo de que não se gosta? Será que vale a pena"
+      ],
+      [
+       "",
+       "trocar grande parte da vida por um valor específico, mesmo que expressivo?”,"
+      ],
+      [
+       "",
+       "questiona. Segundo Barreto, quem está prestes a escolher a carreira deve ficar"
+      ],
+      [
+       "",
+       "atento ao que diz o coração, além de fazer uma lista das atividades que"
+      ],
+      [
+       "",
+       "considerar mais atraentes. “É preciso entender o que provoca paixão, aquilo"
+      ],
+      [
+       "25",
+       "que vai fazer você levantar toda segunda-feira para mergulhar de cabeça e"
+      ],
+      [
+       "",
+       "voltar para casa realizado no fim do dia”, aconselha."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q49.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.1-50",
+   "numero": 50,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**5 passos para o sucesso**\n\nAutor revela perfil do profissional que faz a diferença e é fonte de inspiração.\n\nConheça as atitudes que você precisa tomar para se tornar um deles\n\n{{tabela:1}}\n\nSarita Gonzáles. Comportamento. *Correio Braziliense*. Brasília, domingo, 10 de novembro de 2013.",
+   "enunciado_md": "A propósito da estrutura gramatical, identifique o item INCORRETO.",
+   "alternativas": {
+    "A": "Em “Profissionais produtivos, que alcançam ótimos resultados, satisfeitos com suas conquistas e que se destacam na multidão.” (l. 1-2), as duas ocorrências de “que” referem-se a “Profissionais produtivos”.",
+    "B": "Em “apenas 5% deles são brilhantes, incomuns e sabem aonde querem chegar.” (l. 5-6), as formas verbais sublinhadas concordam com a noção de plural contida em “5%”.",
+    "C": "Por similaridade com “segunda-feira” (l. 25), o vocábulo “autoconhecimento” (l. 17) também admite a grafia com hífen, para obedecer ao novo Acordo Ortográfico, de 1990.",
+    "D": "As aspas encontradas nas linhas 19 a 21 indicam uma citação literal do questionamento do especialista Sérgio Mena Barreto, tanto quanto aquelas empregadas na linha 9 marcam a reprodução rigorosa do conceito por ele criado."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "Profissionais produtivos, que alcançam ótimos resultados, satisfeitos"
+      ],
+      [
+       "",
+       "com suas conquistas e que se destacam na multidão. Você conhece alguém"
+      ],
+      [
+       "",
+       "com esse perfil? Ao longo da carreira, o especialista em marketing e recursos"
+      ],
+      [
+       "",
+       "humanos Sérgio Mena Barreto conheceu milhares de profissionais, mas"
+      ],
+      [
+       "5",
+       "percebeu que apenas 5% deles são brilhantes, incomuns e sabem aonde"
+      ],
+      [
+       "",
+       "querem chegar. Para quem não se encaixa neste grupo, Barreto classifica no"
+      ],
+      [
+       "",
+       "livro Top Five – Cinco atitudes que podem mudar sua vida e alavancar sua"
+      ],
+      [
+       "",
+       "carreira o caminho aos profissionais que querem transformar a própria história."
+      ],
+      [
+       "",
+       "Ao contrário do que se pode pensar, o profissional “top Five” – conceito"
+      ],
+      [
+       "10",
+       "criado pelo autor – nem sempre teve a carreira dos sonhos, mas, em vez de"
+      ],
+      [
+       "",
+       "desanimar ou desistir, desenvolveu um espírito de determinação e superação"
+      ],
+      [
+       "",
+       "pessoal. “Diante do primeiro problema, muita gente tende a acreditar que aquilo"
+      ],
+      [
+       "",
+       "é o seu ‘destino’, e que o jeito é baixar a cabeça e aceitar o curso natural da"
+      ],
+      [
+       "",
+       "vida. É preciso quebrar esse determinismo com ações concretas”, explica"
+      ],
+      [
+       "15",
+       "Barreto."
+      ],
+      [
+       "",
+       "Outra característica do profissional destacado no livro é o"
+      ],
+      [
+       "",
+       "autoconhecimento. Na opinião do autor, pessoas que escolhem a carreira sem"
+      ],
+      [
+       "",
+       "ter vocação, apenas em busca de estabilidade ou de uma boa remuneração,"
+      ],
+      [
+       "",
+       "têm grandes chances de se tornar infelizes. “A vida é muito curta. De que vale"
+      ],
+      [
+       "20",
+       "passar este tempo fazendo algo de que não se gosta? Será que vale a pena"
+      ],
+      [
+       "",
+       "trocar grande parte da vida por um valor específico, mesmo que expressivo?”,"
+      ],
+      [
+       "",
+       "questiona. Segundo Barreto, quem está prestes a escolher a carreira deve ficar"
+      ],
+      [
+       "",
+       "atento ao que diz o coração, além de fazer uma lista das atividades que"
+      ],
+      [
+       "",
+       "considerar mais atraentes. “É preciso entender o que provoca paixão, aquilo"
+      ],
+      [
+       "25",
+       "que vai fazer você levantar toda segunda-feira para mergulhar de cabeça e"
+      ],
+      [
+       "",
+       "voltar para casa realizado no fim do dia”, aconselha."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.1/q50.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-morfossintaxe",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  }
+ ]
+}

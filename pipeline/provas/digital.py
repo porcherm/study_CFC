@@ -39,6 +39,12 @@ def _so_marca(item: Item) -> bool:
     return _tem_marca(item) and len(item.palavras) == 1
 
 
+def sem_opcoes(regiao: list[Item]) -> list[Item]:
+    """Número e enunciado, sem as opções, que no original vêm com a resposta marcada."""
+    corte = next((i for i, it in enumerate(regiao) if isinstance(it, Linha) and _OPCOES.match(it.texto)), None)
+    return regiao[:corte] if corte else regiao[:1]
+
+
 def _limpar(bloco: list[Item]) -> tuple[list[Item], bool]:
     """Tira a marca e o aviso "Resposta correta:"; diz se o aviso estava ali."""
     saida, correta = [], False

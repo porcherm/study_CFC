@@ -1,0 +1,2148 @@
+{
+ "edicao": {
+  "id": "2018.1",
+  "ano": 2018,
+  "numero": 1,
+  "reaplicacao": false,
+  "banca": "Consulplan",
+  "data_prova": "2018-06-17",
+  "status_data": "confirmada",
+  "fonte_url": "https://cfc.org.br/exame-de-suficiencia-anteriores/1o-exame-de-suficiencia-de-2018/"
+ },
+ "prova": {
+  "caderno_tipo": "1",
+  "pdf_url": "https://cfc.org.br/wp-content/uploads/2018/06/01_exame_branca.pdf",
+  "pdf_hash": "e875f11d57270ce51cce4cfebf1915859c9d78e7943b02db8e25f1e9de2d6f8c",
+  "gabarito_url": "https://cdnsite.consulplan.net/concursos/494/24_366145.pdf",
+  "gabarito_origem": "oficial",
+  "gabarito_status": "definitivo"
+ },
+ "falhas": [],
+ "questoes": [
+  {
+   "id": "2018.1-01",
+   "numero": 1,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 31/03/2018, uma Sociedade Empresária contratou um seguro para veículos utilizados em atividades administrativas pelo valor total de R$ 12.000,00 para vigência de 12 meses a partir da mesma data. O contrato determinava que 25% do prêmio deveria ser pago à vista e o restante em três parcelas iguais, mensais e consecutivas. Conforme o contrato, a Sociedade Empresária pagou os 25% do prêmio na mesma data de contração.\n\n**Considerando-se apenas as informações apresentadas, assinale, entre as opções a seguir, o lançamento contábil a ser feito pela Sociedade Empresária que reflete o registro dos fatos ocorridos em 31/03/2018**.",
+   "alternativas": {
+    "A": "{{tabela:1}}",
+    "B": "{{tabela:2}}",
+    "C": "{{tabela:3}}",
+    "D": "{{tabela:4}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: DESPESAS COM SEGUROS – RESULTADO",
+       "R$ 9.000,00"
+      ],
+      [
+       "Débito: CAIXA – ATIVO CIRCULANTE",
+       "R$ 3.000,00"
+      ],
+      [
+       "Crédito: SEGUROS A PAGAR – PASSIVO CIRCULANTE",
+       "R$ 12.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: PRÊMIOS DE SEGURO A APROPRIAR – ATIVO CIRCULANTE",
+       "R$ 9.000,00"
+      ],
+      [
+       "Débito: CAIXA – ATIVO CIRCULANTE",
+       "R$ 3.000,00"
+      ],
+      [
+       "Crédito: SEGUROS A PAGAR – PASSIVO CIRCULANTE",
+       "R$ 12.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: PRÊMIOS DE SEGURO A APROPRIAR – ATIVO CIRCULANTE",
+       "R$ 12.000,00"
+      ],
+      [
+       "Crédito: CAIXA – ATIVO CIRCULANTE",
+       "R$ 3.000,00"
+      ],
+      [
+       "Crédito: SEGUROS A PAGAR – PASSIVO CIRCULANTE",
+       "R$ 9.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: DESPESAS COM SEGUROS – RESULTADO",
+       "R$ 12.000,00"
+      ],
+      [
+       "Crédito: CAIXA – ATIVO CIRCULANTE",
+       "R$ 3.000,00"
+      ],
+      [
+       "Crédito: SEGUROS A PAGAR – PASSIVO CIRCULANTE",
+       "R$ 9.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q01.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "despesas-antecipadas",
+   "tema_relacionado": "escrituracao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-02",
+   "numero": 2,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Observe a seguir as representações gráficas da situação patrimonial das empresas Alfa e Beta em dois momentos subsequentes**.\n\n{{figura:1}}\n\n**Considerando as modificações nos elementos básicos dos balanços patrimoniais representados anteriormente, marque <u>V</u> para as afirmativas verdadeiras e <u>F</u> para as falsas**.\n\n( ) No momento 2 a empresa Alfa reverteu um passivo contingente que estava anteriormente reconhecido no momento 1.\n\n( ) No momento 2 a empresa Beta realizou uma operação de financiamento para aquisição de novos ativos.\n\n( ) Ao contrário da empresa Alfa, a empresa Beta reduziu significativamente seu endividamento em relação ao Patrimônio Líquido.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "V, V, F.",
+    "B": "V, F, V.",
+    "C": "F, V, F.",
+    "D": "F, F, V."
+   },
+   "tabelas": [],
+   "figuras": [
+    {
+     "alt": "Balanços das empresas Alfa e Beta em dois momentos, cada um com um retângulo de Ativo (A) à esquerda e outro dividido em Passivo (P) e Patrimônio Líquido (PL) à direita. O Ativo tem o mesmo tamanho nos dois momentos. Alfa: no momento 1, P e PL são quase iguais; no momento 2, P ocupa a maior parte e PL é pequeno. Beta: no momento 1, P ocupa a maior parte e PL é pequeno; no momento 2, P é pequeno e PL ocupa a maior parte.",
+     "url": "2018.1/q02-fig1.webp"
+    }
+   ],
+   "recorte_url": "2018.1/q02.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "patrimonio",
+   "tema_relacionado": "indices",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-03",
+   "numero": 3,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Em 06/11/2017, uma Sociedade Empresária vendeu mercadorias para revenda com as seguintes condições de pagamento**:\n\n- 60% do valor da venda foi recebido à vista, em dinheiro.\n- o restante do valor da venda foi a prazo, com parcelamento em três prestações mensais, iguais e consecutivas de R$ 300,00 com a primeira prestação devendo ser quitada um mês após a venda.\n\n**Informações adicionais**:\n\n- a Sociedade Empresária exigiu o pagamento de 1,2% ao mês de taxa de juros compostos na fatia que representa a venda parcelada.\n- o Custo das Mercadorias Vendidas na transação de venda foi R$ 878,82.\n\n**Com base nas informações apresentadas e desconsiderando-se a incidência de impostos, assinale os lançamentos contábeis que refletem corretamente o registro da venda realizada pela Sociedade Empresária em 06/11/2017. Admita que os lançamentos contábeis foram efetuados com valores aproximados e que a Sociedade Empresária adota o mês comercial de 30 dias em suas vendas parceladas**.",
+   "alternativas": {
+    "A": "{{tabela:1}}",
+    "B": "{{tabela:2}}",
+    "C": "{{tabela:3}}",
+    "D": "{{tabela:4}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: CAIXA – ATIVO CIRCULANTE",
+       "R$ 1.318,23"
+      ],
+      [
+       "Débito: DUPLICATAS A RECEBER – ATIVO CIRCULANTE",
+       "R$ 900,00"
+      ],
+      [
+       "Crédito: RECEITA DE VENDAS – RESULTADO",
+       "R$ 2.197,05"
+      ],
+      [
+       "Crédito: JUROS A APROPRIAR – ATIVO CIRCULANTE",
+       "R$ 21,18"
+      ],
+      [
+       "Débito: CUSTO DAS MERCADORIAS VENDIDAS",
+       "R$ 878,82"
+      ],
+      [
+       "Crédito: MERCADORIAS PARA REVENDA – ATIVO CIRCULANTE",
+       "R$ 878,82"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: CAIXA – ATIVO CIRCULANTE",
+       "R$ 1.318,23"
+      ],
+      [
+       "Débito: DUPLICATAS A RECEBER – ATIVO CIRCULANTE",
+       "R$ 900,00"
+      ],
+      [
+       "Crédito: RECEITA DE VENDAS – RESULTADO",
+       "R$ 2.218,23"
+      ],
+      [
+       "Débito: CUSTO DAS MERCADORIAS VENDIDAS",
+       "R$ 878,82"
+      ],
+      [
+       "Crédito: MERCADORIAS PARA REVENDA – ATIVO CIRCULANTE",
+       "R$ 878,82"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: CAIXA – ATIVO CIRCULANTE",
+       "R$ 1.350,00"
+      ],
+      [
+       "Débito: DUPLICATAS A RECEBER – ATIVO CIRCULANTE",
+       "R$ 900,00"
+      ],
+      [
+       "Crédito: RECEITA DE VENDAS – RESULTADO",
+       "R$ 2.250,00"
+      ],
+      [
+       "Débito: CUSTO DAS MERCADORIAS VENDIDAS",
+       "R$ 878,82"
+      ],
+      [
+       "Crédito: MERCADORIAS PARA REVENDA – ATIVO CIRCULANTE",
+       "R$ 878,82"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: CAIXA – ATIVO CIRCULANTE",
+       "R$ 1.318,23"
+      ],
+      [
+       "Débito: DUPLICATAS A RECEBER – ATIVO CIRCULANTE",
+       "R$ 900,00"
+      ],
+      [
+       "Crédito: RECEITA DE VENDAS – RESULTADO",
+       "R$ 2.197,05"
+      ],
+      [
+       "Crédito: JUROS RECEBIDOS DE CLIENTES – RESULTADO",
+       "R$ 21,18"
+      ],
+      [
+       "Débito: CUSTO DAS MERCADORIAS VENDIDAS",
+       "R$ 878,82"
+      ],
+      [
+       "Crédito: MERCADORIAS PARA REVENDA – ATIVO CIRCULANTE",
+       "R$ 878,82"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q03.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-presente",
+   "tema_relacionado": "mercadorias",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-04",
+   "numero": 4,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Analise as informações a seguir**.\n\n- A Companhia B, em 29/12/2017, vendeu mercadorias para a Companhia A ao valor de R$ 200.000,00. Essa transação gerou um lucro de R$ 80.000,00 para a Companhia B.\n- A Companhia A, na apuração do Balanço Patrimonial do exercício social de 2017, constatou que permaneciam em seus Estoques todas aquelas mercadorias que foram adquiridas da Companhia B no dia 29/12/2017.\n- A única mutação no Patrimônio Líquido da Companhia B, no exercício social de 2017, foi o valor do Lucro Líquido de R$ 120.000,00.\n- A Companhia A tem influência significativa sobre a Companhia B, mesmo sem controlá-la. O percentual de participação da Companhia A na Companhia B é de 40%.\n\n**Com base nas informações apresentadas e desconsiderando-se os aspectos tributários, assinale o Resultado da Equivalência Patrimonial relativo à participação da Companhia A na Companhia B**.",
+   "alternativas": {
+    "A": "R$ 16.000,00.",
+    "B": "R$ 32.000,00.",
+    "C": "R$ 40.000,00.",
+    "D": "R$ 80.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q04.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "equivalencia-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-05",
+   "numero": 5,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**O departamento contábil da Companhia Alfa apresentou as seguintes transações com mercadorias ao longo do mês de abril de 2018**:\n\n<u>Dia 10</u>: Compra de mercadorias para revenda à vista ao valor de R$ 10.000,00. Além desse valor, foi pago R$ 500,00, em dinheiro, referente ao frete cobrado para que a transportadora entregasse as mercadorias na Companhia Alfa.\n\n<u>Dia 16</u>: Venda de mercadorias para revenda à vista ao valor de R$ 7.000,00.\n\n<u>Dia 23</u>: Devolução de 30% da venda realizada em 16/04. O cliente foi reembolsado em dinheiro no momento da devolução. <u>Dia 30</u>: Devolução de 50% da compra realizada em 10/04. A Companhia Alfa foi reembolsada em dinheiro no momento da devolução.\n\n**Nesse mesmo mês**:\n\n- o saldo inicial em caixa: R$ 11.000,00;\n- as despesas administrativas: R$ 160,00;\n- o estoque inicial de mercadorias para revenda: R$ 12.000,00;\n- o estoque final de mercadorias para revenda: R$ 14.560,00;\n\n**Com base somente nas informações apresentadas e desconsiderando-se qualquer incidência de tributos, assinale o lucro líquido registrado em abril 2018**.",
+   "alternativas": {
+    "A": "R$ 460,00.",
+    "B": "R$ 1.800,00.",
+    "C": "R$ 2.560,00.",
+    "D": "R$ 2.940,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q05.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": "dre",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-06",
+   "numero": 6,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma academia de ginástica incorreu em gastos internos para o funcionamento de seu *website*, criado, somente e basicamente, para promoção e publicidade dos serviços que ela tem a oferecer. Estes gastos englobaram**:\n\n- Pagamento de profissionais para fazerem toda a atualização de gráficos e revisão do conteúdo do *website* → R$ 10.000,00 que saíram do caixa.\n\n**Considerando-se apenas as informações apresentadas e a NBC TG 04 (R4) – ATIVO INTANGÍVEL, assinale o lançamento contábil a ser feito pela academia de ginástica para registrar o fato ocorrido**.",
+   "alternativas": {
+    "A": "{{tabela:1}}",
+    "B": "{{tabela:2}}",
+    "C": "{{tabela:3}}",
+    "D": "{{tabela:4}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: INTANGÍVEL WEBSITE (ATIVO NÃO CIRCULANTE)",
+       "R$ 10.000,00"
+      ],
+      [
+       "Crédito: CAIXA (ATIVO CIRCULANTE)",
+       "R$ 10.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: INTANGÍVEL WEBSITE EM DESENVOLVIMENTO (ATIVO NÃO CIRCULANTE)",
+       "R$ 10.000,00"
+      ],
+      [
+       "Crédito: CAIXA (ATIVO CIRCULANTE)",
+       "R$ 10.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: INVESTIMENTO WEBSITE (ATIVO NÃO CIRCULANTE)",
+       "R$ 10.000,00"
+      ],
+      [
+       "Crédito: CAIXA (ATIVO CIRCULANTE)",
+       "R$ 10.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Débito: PROPAGANDA E PUBLICIDADE (OUTRAS DESPESAS COMERCIAIS)",
+       "R$ 10.000,00"
+      ],
+      [
+       "Crédito: CAIXA (ATIVO CIRCULANTE)",
+       "R$ 10.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q06.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "intangivel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 04"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-07",
+   "numero": 7,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma companhia tem como objeto social a produção e comercialização de cana-de-açúcar. Para tanto, consta em seu balanço patrimonial algumas lavouras de cana-de-açúcar registradas no grupo Ativos Biológicos. Em seu último exercício social, a companhia divulgou que aplicou, de maneira consistente, as seguintes políticas contábeis**:\n\n**I**. A cana colhida foi mensurada ao valor justo menos as despesas de venda no ponto da colheita e reconhecida nos Estoques de Produtos Agrícolas (Ativo Circulante).\n\n**II**. Os estoques de adubos, fertilizantes e defensivos agrícolas foram avaliados pelo custo de aquisição, haja vista que o valor de custo é menor que o valor realizável líquido.\n\n**III**. As lavouras de cana-de-açúcar foram mensuradas pelo valor justo, utilizando a abordagem de preços de mercado dessa *commodity*, deduzido das despesas com vendas e custos a incorrer, a partir da pré-colheita.\n\n**Considerando-se apenas as informações apresentadas, é correto afirmar que essa companhia atendeu ao que dispõe as normas NBC TG 29 (R2) – ATIVO BIOLÓGICO E PRODUTO AGRÍCOLA e NBC TG 16 (R2) – ESTOQUES no que consta em**:",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I, apenas.",
+    "C": "II, apenas.",
+    "D": "I e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q07.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "ativos-biologicos",
+   "tema_relacionado": "estoques",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 29",
+    "NBC TG 16"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-08",
+   "numero": 8,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**As informações a seguir foram disponibilizadas pelo Departamento Contábil de uma Sociedade Anônima que atua no setor de comércio**.\n\n{{tabela:1}}\n\n{{tabela:2}}\n\n- Em 2017 foram pagos dividendos no valor de R$ 700.000,00.\n\n**Considerando-se as informações apresentadas e a NBC TG 03 (R3) – DEMONSTRAÇÃO DOS FLUXOS DE CAIXA, assinale o valor que representa o Caixa Líquido Gerado pelas Atividades Operacionais dessa companhia**.",
+   "alternativas": {
+    "A": "(R$ 2.400.000,00).",
+    "B": "(R$ 1.200.000,00).",
+    "C": "R$ 800.000,00.",
+    "D": "R$ 2.400.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Balanço Patrimonial 31.12.2016",
+       "Balanço Patrimonial 31.12.2017"
+      ],
+      [
+       "ATIVO",
+       "21.000.000",
+       "34.600.000"
+      ],
+      [
+       "ATIVO CIRCULANTE",
+       "14.000.000",
+       "16.100.000"
+      ],
+      [
+       "CAIXA",
+       "8.000.000",
+       "5.600.000"
+      ],
+      [
+       "DUPLICATAS A RECEBER",
+       "2.000.000",
+       "5.500.000"
+      ],
+      [
+       "MERCADORIAS PARA REVENDA",
+       "4.000.000",
+       "5.000.000"
+      ],
+      [
+       "ATIVO NÃO CIRCULANTE",
+       "7.000.000",
+       "18.500.000"
+      ],
+      [
+       "IMOBILIZADO",
+       "7.000.000",
+       "18.500.000"
+      ],
+      [
+       "EDIFICAÇÕES",
+       "10.000.000",
+       "22.500.000"
+      ],
+      [
+       "(-) DEPRECIAÇÃO ACUMULADA EDIFICAÇÕES",
+       "(3.000.000)",
+       "(4.000.000)"
+      ],
+      [
+       "PASSIVO",
+       "21.000.000",
+       "34.600.000"
+      ],
+      [
+       "PASSIVO CIRCULANTE",
+       "4.500.000",
+       "16.800.000"
+      ],
+      [
+       "FORNECEDORES NACIONAIS",
+       "4.000.000",
+       "6.200.000"
+      ],
+      [
+       "SALÁRIOS A PAGAR",
+       "500.000",
+       "600.000"
+      ],
+      [
+       "FINANCIAMENTOS A PAGAR",
+       "---",
+       "10.000.000"
+      ],
+      [
+       "PATRIMÔNIO LÍQUIDO",
+       "16.500.000",
+       "17.800.000"
+      ],
+      [
+       "CAPITAL SOCIAL",
+       "15.000.000",
+       "15.000.000"
+      ],
+      [
+       "RESERVAS",
+       "1.500.000",
+       "2.800.000"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 2,
+     "linhas": [
+      [
+       "Demonstração do Resultado",
+       ""
+      ],
+      [
+       "",
+       "31.12.2017"
+      ],
+      [
+       "RECEITA DE VENDAS",
+       "12.500.000"
+      ],
+      [
+       "(-) CUSTO DAS MERCADORIAS VENDIDAS",
+       "(6.000.000)"
+      ],
+      [
+       "LUCRO BRUTO",
+       "6.500.000"
+      ],
+      [
+       "DESPESAS ADMINISTRATIVAS",
+       "(4.500.000)"
+      ],
+      [
+       "(-) SALÁRIOS E ORDENADOS",
+       "(2.400.000)"
+      ],
+      [
+       "(-) DEPRECIAÇÃO E AMORTIZAÇÃO",
+       "(1.000.000)"
+      ],
+      [
+       "(-) DESPESAS ADMINISTRATIVAS GERAIS",
+       "(1.100.000)"
+      ],
+      [
+       "LUCRO LÍQUIDO",
+       "2.000.000"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       1,
+       2
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q08.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 03"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-09",
+   "numero": 9,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Os seguintes saldos em Duplicatas a Receber e Perdas Estimadas com Créditos de Liquidação Duvidosa (PECLD) constavam no Ativo Circulante do Balanço Patrimonial de uma Sociedade Anônima.\n\n{{tabela:1}}\n\nSabe-se que, após esgotadas diversas tentativas de cobrança sem sucesso, inclusive utilizando-se de meios judiciais, o departamento jurídico informou ao departamento contábil que havia evidências significativas e objetivas de que o Cliente B não pagaria a dívida de R$ 30.000,00. Considerando-se somente as informações apresentadas, e que os relatórios contábil-financeiros devem representar fidedignamente a realidade econômica da entidade, assinale o valor da perda incorrida com o Cliente B que a Sociedade Anônima deveria reconhecer no resultado do exercício.",
+   "alternativas": {
+    "A": "R$ 1.500,00.",
+    "B": "R$ 1.700,00.",
+    "C": "R$ 28.500,00.",
+    "D": "R$ 30.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Duplicatas a Receber R$",
+       "PECLD R$"
+      ],
+      [
+       "Cliente A",
+       "10.000,00",
+       "(200,00)"
+      ],
+      [
+       "Cliente B",
+       "30.000,00",
+       "(1.500,00)"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q09.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "clientes",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-10",
+   "numero": 10,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**A empresa Exemplo S.A. apresentou, em 31 de dezembro de 2016, o total do Patrimônio Líquido no valor de R$ 150.000,00. Durante o ano de 2017, a empresa apresentou as seguintes movimentações no seu Patrimônio Líquido**:\n\n{{tabela:1}}\n\n**O total do Patrimônio Líquido da empresa Exemplo S.A. em 31 de dezembro de 2017 foi de**:",
+   "alternativas": {
+    "A": "R$ 235.000,00.",
+    "B": "R$ 245.000,00.",
+    "C": "R$ 240.000,00.",
+    "D": "R$ 250.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Integralização de Capital em dinheiro",
+       "R$ 10.000,00"
+      ],
+      [
+       "Incorporação de Reservas ao Capital",
+       "R$ 10.000,00"
+      ],
+      [
+       "Lucro Líquido do Período",
+       "R$ 100.000,00"
+      ],
+      [
+       "Destinação do lucro para reserva legal",
+       "R$ 5.000,00"
+      ],
+      [
+       "Destinação do lucro para reserva para contingência",
+       "R$ 15.000,00"
+      ],
+      [
+       "Destinação do lucro para dividendos obrigatórios",
+       "R$ 20.000,00"
+      ],
+      [
+       "Aquisição de ações da própria companhia",
+       "R$ 5.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q10.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-11",
+   "numero": 11,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em determinado período, a empresa Dom Casmurro Comercial apresentou a seguinte estrutura patrimonial:\n\n{{tabela:1}}\n\nCom base nos dados anteriores, os valores de Ativo Circulante, Passivo Não Circulante e Patrimônio Líquido são, respectivamente:",
+   "alternativas": {
+    "A": "R$ 686.000,00; R$ 100.000,00; e, R$ 262.000,00.",
+    "B": "R$ 304.000,00; R$ 100.000,00; e, R$ 424.000,00.",
+    "C": "R$ 304.000,00; R$ 100.000,00; e, R$ 262.000,00.",
+    "D": "R$ 686.000,00; R$ 124.000,00; e, R$ 262.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Capital Social – R$ 262.000,00",
+       "Duplicatas a receber – R$ 84.500,00"
+      ],
+      [
+       "Fornecedores – R$ 300.000,00",
+       "Banco – R$ 99.500,00"
+      ],
+      [
+       "Caixa – R$ 50.000,00",
+       "Móveis e utensílios – R$ 19.000,00"
+      ],
+      [
+       "Empréstimos a pagar (Longo Prazo) – R$ 100.000,00",
+       "Estoques – R$ 70.000,00"
+      ],
+      [
+       "Salários a pagar – R$ 24.000,00",
+       "Veículo – R$ 45.000,00"
+      ],
+      [
+       "Terrenos – R$ 230.000,00",
+       "Edificações – R$ 88.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q11.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-12",
+   "numero": 12,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Os atos praticados pelos administradores ou donos da empresa, que afetam o Patrimônio empresarial, são denominados Fatos Administrativos ou Contábeis. Tais fatos geram transações que necessitam ser registradas por meio de lançamentos contábeis. Em determinado período, a empresa Madame *Bovary* apresentou alguns fatos contábeis:\n\n{{tabela:1}}\n\nCom base nos dados anteriores, os valores de Ativo, Passivo e Patrimônio Líquido são, respectivamente:",
+   "alternativas": {
+    "A": "R$ 3.200,00; R$ 400,00; e, R$ 2.800,00.",
+    "B": "R$ 3.200,00; R$ 2.800,00; e, R$ 400,00.",
+    "C": "R$ 3.200,00; R$ 400,00; e, R$ 1.000,00.",
+    "D": "R$ 2.800,00; R$ 3.200,00; e, R$ 1.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Fato",
+       "Valor"
+      ],
+      [
+       "Entrada de Capital inicial em dinheiro",
+       "1.800,00"
+      ],
+      [
+       "Depósito bancário",
+       "800,00"
+      ],
+      [
+       "Compra de estoques para revenda, a prazo",
+       "600,00"
+      ],
+      [
+       "Pago fornecedores com transferência bancária",
+       "200,00"
+      ],
+      [
+       "Aumento de capital com terreno",
+       "1.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q12.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": "balanco-patrimonial",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-13",
+   "numero": 13,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a Estrutura Conceitual Básica da contabilidade brasileira, um ativo pode ser considerado como circulante em determinadas ocasiões. Das situações a seguir, qual NÃO condiz com a classificação de ativo circulante?",
+   "alternativas": {
+    "A": "Quando o ativo está mantido essencialmente com o propósito de ser negociado.",
+    "B": "Quando espera-se que o ativo seja realizado, ou pretende-se que seja vendido ou consumido no decurso normal do ciclo operacional da entidade.",
+    "C": "Quando o ativo é caixa ou equivalente de caixa, a menos que sua troca ou uso para liquidação de passivo se encontre vedada durante pelo menos doze meses após a data do balanço.",
+    "D": "Quando o ativo representar direitos que tenham por objeto bens corpóreos destinados à manutenção das atividades da companhia ou da empresa ou exercidos com essa finalidade, inclusive os decorrentes de operações que transfiram à companhia os benefícios, riscos e controle desses bens."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q13.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-14",
+   "numero": 14,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma prestadora de serviços de consultoria obteve no exercício de 2016 um prejuízo fiscal acumulado no seu LALUR no valor de R$ 250.000. No exercício de 2017, a empresa apresentou na Demonstração de Resultado um lucro de R$ 450.000, assim distribuídos:\n\n{{tabela:1}}\n\nConsiderando as informações anteriores, qual seria o valor do imposto de renda anual a pagar?",
+   "alternativas": {
+    "A": "R$ 90.000,00.",
+    "B": "R$ 126.000,00.",
+    "C": "R$ 127.500,00.",
+    "D": "R$ 169.750,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Despesas Operacionais",
+       "R$ 50.000"
+      ],
+      [
+       "Resultado Positivo da Equivalência Patrimonial",
+       "R$ 500.000"
+      ],
+      [
+       "Custos dos Serviços Prestados",
+       "R$ 19.100.000"
+      ],
+      [
+       "Receitas de Serviços de Consultoria",
+       "R$ 20.000.000"
+      ],
+      [
+       "Provisão para Crédito de Liquidação Duvidosa (Não Realizada)",
+       "R$ 900.000"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q14.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "tributos-lucro",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-15",
+   "numero": 15,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Companhia Alfa realizou a venda de produtos para sua controladora por R$ 600.000,00, gerando um custo de venda de R$ 530.000,00. No final do exercício, remanescia no estoque da controladora 50% das mercadorias adquiridas da controlada. O valor do ajuste referente ao lucro não realizado, para fins de cálculo da equivalência patrimonial, é de:",
+   "alternativas": {
+    "A": "R$ 17.500,00.",
+    "B": "R$ 32.500,00.",
+    "C": "R$ 35.000,00.",
+    "D": "R$ 265.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q15.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "equivalencia-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-16",
+   "numero": 16,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa Exemplo Ltda. obtém um empréstimo bancário em uma instituição financeira, no valor de R$ 120.000,00, a ser pago em 120 parcelas de R$ 1.000,00. O primeiro pagamento será efetuado no prazo de 30 dias, e os demais seguirão nos meses seguintes. A empresa efetua o registro contábil da operação de empréstimo na data da operação. Qual o efeito do registro contábil na data da operação?",
+   "alternativas": {
+    "A": "Diminui o Ativo.",
+    "B": "Mantém inalterado o Ativo.",
+    "C": "Altera o resultado do Exercício.",
+    "D": "Mantém inalterado o Patrimônio Líquido da empresa."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q16.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": "operacoes-financeiras",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-17",
+   "numero": 17,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa Exemplo Ltda. adquiriu para revenda mercadorias no valor de R$ 10.000,00 em maio de 2017. Os impostos recuperáveis sobre a compra perfazem o total de R$ 1.200,00. Todas as mercadorias foram vendidas no mesmo período, ou seja, em maio de 2017, pelo valor de R$ 22.000,00. Os impostos sobre as vendas de maio foram de R$ 2.600,00. As comissões e fretes sobre as vendas de maio de 2017 foram no valor de R$ 1.000,00. Ao elaborar a Demonstração do Resultado do Período, o Lucro Bruto apresentado é de:",
+   "alternativas": {
+    "A": "R$ 8.400,00.",
+    "B": "R$ 9.600,00.",
+    "C": "R$ 10.600,00.",
+    "D": "R$ 12.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q17.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mercadorias",
+   "tema_relacionado": "dre",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-18",
+   "numero": 18,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Analise as afirmativas a seguir**.\n\n**I**. A Demonstração dos Fluxos de Caixa tem como objetivo prover os usuários com informações relevantes sobre os pagamentos e recebimentos, em dinheiro, de uma empresa, ocorridos durante um determinado período.\n\n**II**. Os equivalentes de caixa são aplicações financeiras de longo prazo, de curta liquidez, que são prontamente conversíveis em montante conhecido de caixa e que estão sujeitas a um significante risco de mudança de valor.\n\n**III**. O Método Indireto de elaboração da Demonstração dos Fluxos de Caixa faz a conciliação entre o lucro líquido e o caixa gerado pelas operações, por isso é também chamado de método da conciliação.\n\n**Estão corretas as afirmativas**",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q18.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-19",
+   "numero": 19,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa agroindustrial que tem o real como moeda funcional importou uma colheitadeira no valor de US$ 10.000,00 (dez mil dólares). Por ocasião do desembaraço aduaneiro, efetuado no dia 30 de abril, foram pagos tributos não recuperáveis no montante de R$ 2.000,00 (dois mil reais). A colheitadeira foi usada ao longo do mês de maio. O pagamento foi acordado para ser efetuado em 30 de junho, ao final da colheita da safra.\n\nAs cotações hipotéticas do dólar no período são:\n\n{{tabela:1}}\n\nTendo em vista as informações apresentadas anteriormente bem como o disposto nas Normas Brasileiras de Contabilidade sobre conversão de demonstrações contábeis e ativo imobilizado, é correto afirmar que deverá ser registrado o valor desta colheitadeira em 30 de abril:",
+   "alternativas": {
+    "A": "R$ 33.000,00 (trinta e três mil reais).",
+    "B": "R$ 35.000,00 (trinta e cinco mil reais).",
+    "C": "R$ 36.000,00 (trinta e seis mil reais).",
+    "D": "R$ 40.000,00 (quarenta mil reais)."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Data",
+       "Cotação do dólar"
+      ],
+      [
+       "30 de abril",
+       "US$ 1 = R$ 3,30"
+      ],
+      [
+       "30 de maio",
+       "US$ 1 = R$ 3,60"
+      ],
+      [
+       "30 de junho",
+       "US$ 1 = R$ 4,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q19.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "variacao-cambial",
+   "tema_relacionado": "imobilizado",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-20",
+   "numero": 20,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A definição de moeda funcional é detalhada no Pronunciamento Técnico CPC (02). A entidade deve considerar os seguintes fatores na determinação de sua moeda funcional, EXCETO:",
+   "alternativas": {
+    "A": "O ambiente econômico principal no qual a entidade opera.",
+    "B": "Se é a que mais influencia os custos para o fornecimento de produtos ou serviços.",
+    "C": "Que esta determinação pode ser livremente alterada pela Administração da Sociedade.",
+    "D": "Se é aquela por meio da qual são originados recursos das atividades de financiamento da Sociedade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q20.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "variacao-cambial",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 02"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-21",
+   "numero": 21,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com as normas vigentes no Brasil, a relevância é uma das características qualitativas obrigatoriamente presentes nas Demonstrações Contábeis. Dentre os seus requisitos, tem-se que a relevância auxilia o usuário da informação contábil em todos os itens a seguir, EXCETO:",
+   "alternativas": {
+    "A": "Auxiliar na previsão de eventos futuros.",
+    "B": "Fazer a diferença na tomada de decisões.",
+    "C": "Ajudar na avaliação de eventos passados.",
+    "D": "Demonstrar que tanto itens materiais quanto imateriais devem ser considerados."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q21.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-22",
+   "numero": 22,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No mês de fevereiro de 2018, foi iniciada a produção de 5.000 unidades de um determinado produto, na empresa “Bem Aventurança S/A”. Ao final do mês, 4.000 unidades estavam totalmente concluídas e restaram 1.000 unidades em processo. O percentual de conclusão das unidades em processo é de 50%. O custo total de produção do período foi de R$ 900.000,00. O Custo de Produção dos Produtos Acabados e o Custo de Produção dos Produtos em Processo são, respectivamente:",
+   "alternativas": {
+    "A": "R$ 800.000,00 e R$ 100.000,00.",
+    "B": "R$ 720.000,00 e R$ 180.000,00.",
+    "C": "R$ 900.000,00 e R$ 0,00.",
+    "D": "R$ 900.000,00 e R$ 100.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q22.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "equivalentes-producao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-23",
+   "numero": 23,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Considere os seguintes dados da empresa Liberati S/A**:\n\n- Quantidade vendida = 258 u.\n- Custos e despesas variáveis = R$ 350,00/u.\n- Custos e despesas fixos = R$ 56.000,00/mês.\n- Preço de venda = R$ 600,00/u.\n\n**A margem de segurança operacional, em unidades, é de**:",
+   "alternativas": {
+    "A": "34 unidades.",
+    "B": "38 unidades.",
+    "C": "224 unidades.",
+    "D": "258 unidades."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q23.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ponto-equilibrio",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-24",
+   "numero": 24,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma empresa está fabricando e vendendo 5 mil unidades mensais de seu produto X. Seus custos e despesas mensais são**:\n\n- Fixos: R$ 80.000,00.\n- Variáveis: R$ 300.000,00.\n\n**Determine o preço de venda unitário que a empresa deveria praticar, mantendo a mesma quantidade fabricada e vendida, bem como os custos atuais, para obter o lucro operacional de 20% do preço de venda**.",
+   "alternativas": {
+    "A": "R$ 91,50.",
+    "B": "R$ 92,50.",
+    "C": "R$ 95,00.",
+    "D": "R$ 93,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q24.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "preco-venda",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-25",
+   "numero": 25,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TSP Estrutura Conceitual – Estrutura Conceitual para Elaboração e Divulgação de Informação Contábil de Propósito Geral pelas Entidades do Setor Público, as características qualitativas da informação incluída nos relatórios contábeis de propósito geral são atributos que tornam a informação útil para os usuários e dão suporte ao cumprimento dos objetivos da informação contábil. Assinale a alternativa correta em relação a uma das características qualitativas da informação.",
+   "alternativas": {
+    "A": "A comparabilidade se refere à utilização dos mesmos princípios ou políticas contábeis e da mesma base de elaboração em diferentes períodos na entidade.",
+    "B": "A tempestividade significa ter informação disponível para os usuários antes que ela perca a sua capacidade de ser útil para fins de prestação de contas e responsabilização e tomada de decisão.",
+    "C": "A compreensibilidade implica que uma informação complexa e de difícil entendimento para usuários com conhecimento técnico e que conhecem as atividades da entidade deve ser excluída dos relatórios contábeis de propósito geral.",
+    "D": "A informação é material se a sua omissão ou distorção puder influenciar o cumprimento do dever de prestação de contas e responsabilização, ou as decisões que os usuários tomam com base nos relatórios contábeis de propósito geral elaborados para aquele exercício."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q25.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-estrutura-conceitual",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TSP Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-26",
+   "numero": 26,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Um estoque é mantido em uma entidade pública com o objetivo de distribuição gratuita para a população carente. De acordo com a NBC TSP 04 – Estoque, este estoque deve ser mensurado pelo menor valor entre o custo e o",
+   "alternativas": {
+    "A": "valor justo.",
+    "B": "valor realizável líquido.",
+    "C": "custo histórico corrigido.",
+    "D": "custo corrente de reposição."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q26.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-estoques",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TSP 04"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-27",
+   "numero": 27,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "As despesas do setor público podem ser classificadas como despesas de capital e despesas correntes. De acordo com a Lei nº 4.320/1964, as dotações destinadas à aquisição de imóveis ou de bens de capital que estão em utilização devem ser classificadas como:",
+   "alternativas": {
+    "A": "Despesas de capital – investimentos.",
+    "B": "Despesas correntes – despesas de custeio.",
+    "C": "Despesas de capital – inversões financeiras.",
+    "D": "Despesas correntes – transferências correntes."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q27.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-despesa-orcamentaria",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 4.320/1964"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-28",
+   "numero": 28,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma entidade produz, utilizando a mesma matéria-prima, os produtos “Tipo A”, “Tipo B” e “Tipo C”. Essa entidade apresentou, em maio de 2018, os seguintes dados relacionados à produção**:\n\n{{tabela:1}}\n\n- Os custos da matéria-prima processada no período foram de R$ 1.200,00.\n- Os custos indiretos de produção no período foram de R$ 960,00.\n- O rejeito gerado na produção é considerado um subproduto, sendo comercializado ao valor líquido de R$ 1,00 por kg.\n- A entidade rateia os custos indiretos com base na quantidade líquida produzida.\n\n**Considerando-se apenas as informações apresentadas, o custo unitário por kg de cada produto dessa entidade no período foi**:",
+   "alternativas": {
+    "A": "Tipo A R$ 26; Tipo B R$ 23; Tipo C R$ 21.",
+    "B": "Tipo A R$ 20; Tipo B R$ 40; Tipo C R$ 60.",
+    "C": "Tipo A R$ 12; Tipo B R$ 30; Tipo C R$ 54.",
+    "D": "Tipo A R$ 21; Tipo B R$ 23; Tipo C R$ 26."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Produto",
+       "Matéria-Prima Processada (kg)",
+       "Quantidade Líquida Produzida (kg)",
+       "Rejeito (kg)"
+      ],
+      [
+       "Tipo A",
+       "20kg",
+       "12kg",
+       "8kg"
+      ],
+      [
+       "Tipo B",
+       "40kg",
+       "30kg",
+       "10kg"
+      ],
+      [
+       "Tipo C",
+       "60kg",
+       "54kg",
+       "6kg"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2018.1/q28.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-conjuntos",
+   "tema_relacionado": "rateio-cif",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-29",
+   "numero": 29,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma indústria produz apenas um produto e utiliza apenas uma matéria-prima em sua fabricação. A equipe de Contabilidade Gerencial efetua mensalmente uma confrontação entre o custo real e o custo padrão. A análise da variação (desvio) ocorrida entre o custo padrão e o custo real da matéria-prima é parte relevante do controle de custos. A análise da variação é feita seguindo os parâmetros ilustrados na figura a seguir**.\n\n{{figura:1}}\n\nO custo-padrão da matéria-prima para uma unidade do produto é dado por: CP (Matéria-Prima) =1.100 kg x R$ 150,00/kg = R$ 165.000,00. Para o mês de maio de 2018, a indústria apurou que o custo da matéria-prima para uma unidade do produto foi igual a R$ 198.000,00. Sabe-se que em maio de 2018 o preço da matéria sofreu um aumento de 10% em relação ao padrão e que a quantidade real por unidade de produto foi igual a 1.200 kg.\n\n**Considerando-se apenas as informações apresentadas, a variação (desvio) desfavorável no custo matéria-prima no mês de maio de 2018 devido ao aumento no preço foi de**:",
+   "alternativas": {
+    "A": "R$ 1.500,00.",
+    "B": "R$ 15.000,00.",
+    "C": "R$ 16.500,00.",
+    "D": "R$ 33.000,00."
+   },
+   "tabelas": [],
+   "figuras": [
+    {
+     "alt": "Gráfico com Preço (R$) no eixo vertical e Quantidade no horizontal. O retângulo CP, junto à origem, é o custo-padrão. Acima dele fica w, variação de preço. À direita dele fica z, variação de quantidade. No canto superior direito fica y, variação mista.",
+     "url": "2018.1/q29-fig1.webp"
+    }
+   ],
+   "recorte_url": "2018.1/q29.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "variacoes-custo",
+   "tema_relacionado": "custo-padrao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-30",
+   "numero": 30,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considerando que <u>Informação</u> é o dado que foi processado e armazenado de forma compreensível para seu receptor e que apresenta valor real ou percebido para suas decisões correntes ou prospectivas. <u>Dado</u> é o registro puro, ainda não interpretado, analisado e processado. <u>Comunicação</u> é o processo de transmissão de informação e de compreensão que somente se efetiva mediante uso de símbolos comuns.\n\n**Nesse contexto, analise as afirmativas a seguir**.\n\n**I**. A informação deve provocar um retorno satisfatório para os propósitos dos agentes tomadores de decisões, concernentes ao que foi delineado pelo modelo de gestão adotado na organização.\n\n**II**. A gestão da informação é a principal ferramenta para o controle de todos os recursos que entram que são transformados e saem de uma organização, considerando-a, também, como elemento fundamental para a tomada de decisão.\n\n**III**. É de caráter secundário que os sistemas de informações sejam integrados aos sistemas gestão empresarial.\n\n**Estão corretas as afirmativas**",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q30.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "controladoria",
+   "tema": "ctr-sistemas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-31",
+   "numero": 31,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o a Lei nº 5.172/1.966 (Código Tributário Nacional), um dos elementos da obrigação tributária é a sujeição ativa. De acordo com a definição prevista pelo Código Tributário Nacional podem ser sujeitos ativos da obrigação tributária os entes denominados a seguir, EXCETO:",
+   "alternativas": {
+    "A": "União.",
+    "B": "Estados.",
+    "C": "Municípios.",
+    "D": "Contribuintes."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q31.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 5.172/1966"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-32",
+   "numero": 32,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A reorganização societária é uma realidade presente no mundo empresarial por diversos motivos, dentre os quais podem ser citados: a otimização de recursos, a redução legal de carga tributária e a busca de sinergias. A operação pela qual uma ou mais sociedades são absorvidas por outra, que lhes sucede em todos os direitos e obrigações é denominada:",
+   "alternativas": {
+    "A": "Cisão.",
+    "B": "Fusão.",
+    "C": "Reconvenção.",
+    "D": "Incorporação."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q32.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-sociedades",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-33",
+   "numero": 33,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "As espécies tributárias são definidas pelo Código Tributário Nacional (Lei nº 5.172/1966). Na hipótese em que a Secretaria de Obras do Município pavimente uma determinada rua e desse fato seja gerada valorização imobiliária aos moradores daquela rua, a cobrança de qual dos tributos a seguir poderia ser ensejada pelo Município?",
+   "alternativas": {
+    "A": "Taxa.",
+    "B": "Imposto.",
+    "C": "Empréstimo compulsório.",
+    "D": "Contribuição de melhoria."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q33.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 5.172/1966"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-34",
+   "numero": 34,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma indústria produz um único produto e adota a análise de regressão linear para estimar os custos indiretos de manutenção fixos e variáveis. Ela fundamenta-se em dados históricos da sua capacidade normal de produção e utiliza a seguinte Função de Regressão Amostral (FRA)**:\n\n\\(Y = \\hat{\\beta}_1 + \\hat{\\beta}_2 x + \\hat{u}\\)\n\n**Onde**:\n\n\\(Y\\) = total dos custos indiretos de manutenção.\n\n\\(\\hat{\\beta}_1\\) = intercepto.\n\n\\(\\hat{\\beta}_2\\) = coeficiente angular.\n\n\\(x\\) = volume de produção em unidades do produto.\n\n\\(\\hat{u}\\) = termo de erro aleatório.\n\n**É sabido que o setor da indústria passa por um momento de retração e a mesma vem produzindo, há vários meses, menos de 50% da capacidade normal, sem, no entanto, reduzir sua estrutura de custos fixos. No mês de maio de 2018, a indústria produziu 2.000 unidades de seu produto, equivalente a 40% da capacidade normal de produção. O total dos custos indiretos de manutenção incorridos no mesmo mês foi de R$ 1.700.000,00. Em sua última estimação baseada em uma série histórica com dados mensais de produção em nível de capacidade normal, a indústria encontrou** \\(\\hat{\\beta}_1 = 1.000.000\\) **e** \\(\\hat{\\beta}_2 = 350\\), **sendo estes dados utilizados para alocação de custos no mês de maio de 2018. Considerando-se apenas as informações apresentadas e de acordo com a NBC TG 16 (R2) – Estoques, assinale, entre as opções a seguir, o valor dos custos indiretos de manutenção fixos não alocados aos produtos que deve ser reconhecido diretamente como despesa no mês de maio de 2018**.",
+   "alternativas": {
+    "A": "R$ 0,00.",
+    "B": "R$ 350.000,00.",
+    "C": "R$ 600.000,00.",
+    "D": "R$ 1.000.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q34.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "est-regressao",
+   "tema_relacionado": "estoques",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 16"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-35",
+   "numero": 35,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Em 04/04/2018, os clientes A e B compareceram à empresa Alfa e efetuaram compras de mercadorias. Essas compras foram realizadas da seguinte forma**:\n\n<u>Cliente A</u>: o valor à vista de suas compras ficaria em R$ 3.000,00, mas ele optou em pagar uma entrada de R$ 289,25 e financiar o restante do valor da compra com acréscimo de juros compostos de 5,2% ao mês, ficando obrigado a pagar o valor nominal da dívida por meio de uma única duplicata com vencimento em 04/06/2018.\n\n<u>Cliente B</u>: o valor à vista de suas compras ficaria em R$ 6.000,00, mas ele também escolheu por pagar parcelado, no entanto, ficou obrigado a liquidar uma única duplicata com vencimento para 04/07/2018. A empresa Alfa cobrou 6,5% ao mês de juros compostos para o pagamento parcelado.\n\n**Em 04/05/2018, a empresa Alfa foi ao Banco Beta e descontou as duas duplicatas informadas nas vendas acima. O Banco Beta utilizou a taxa de desconto racional composto (desconto financeiro) de 2,81% ao mês sobre o valor nominal de cada um desses dois títulos e, então, liberou à Empresa Alfa o valor deduzido os descontos. Com base somente nas informações apresentadas e desconsiderando-se a incidência de tributos, assinale, entre as opções a seguir, o valor líquido aproximado liberado pelo Banco Beta em 04/05/2018. Admita o mês comercial de 30 dias em todas as situações apresentadas**.",
+   "alternativas": {
+    "A": "R$ 9.695,18.",
+    "B": "R$ 9.774,92.",
+    "C": "R$ 9.967,60.",
+    "D": "R$ 10.086,29."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q35.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "descontos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-36",
+   "numero": 36,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**As características qualitativas da informação contábil-financeira útil traduzem os tipos de informação requeridas e consideradas mais úteis pelos usuários (investidores, credores por empréstimos, governo, funcionários, entre outros), existentes ou em potencial, para tomada de decisões acerca da entidade analisada. Nesse contexto, para ser útil a informação contábil-financeira necessita ser relevante e representar fidedignamente o que se propõe a representar e a utilidade da informação contábil-financeira é melhorada se ela for comparável, verificável, tempestiva e compreensível. De acordo com essa breve contextualização, analise as afirmativas, referentes às características qualitativas da informação contábil útil, marque <u>V</u> para as verdadeiras e <u>F</u> para as falsas**.\n\n( ) Para ser representação perfeitamente fidedigna, a realidade contábil-financeira retratada precisa ter três atributos. Ela tem que ser completa, neutra e livre de erro.\n\n( ) Tempestividade é a característica qualitativa que permite que os usuários identifiquem e compreendam similaridades dos itens e diferenças entre eles.\n\n( ) A verificabilidade significa que diferentes observadores, cônscios e independentes, podem chegar a um consenso, embora não cheguem necessariamente a um completo acordo.\n\n( ) Os custos decorrentes da informação devem exceder os benefícios de produzi-la.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "V, V, V, F.",
+    "B": "V, V, V, V.",
+    "C": "V, F, V, F.",
+    "D": "V, F, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q36.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-37",
+   "numero": 37,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Analise as asserções a seguir**.\n\n**I**. “Ativo é um recurso controlado pela entidade como resultado de eventos passados e do qual se espera que fluam futuros benefícios econômicos para a entidade.”\n\n**PORQUE**\n\n**II**. “Ao avaliar se um item se enquadra na definição de ativo, deve-se atentar para a sua essência subjacente e realidade econômica e não apenas para sua forma legal.”\n\n**Assinale a alternativa correta**.",
+   "alternativas": {
+    "A": "As assertivas I e II são falsas.",
+    "B": "As assertivas I e II são proposições excludentes.",
+    "C": "A assertiva II contraria a ideia expressa na assertiva I.",
+    "D": "As duas assertivas são verdadeiras e a segunda afirmativa justifica e complementa a primeira."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q37.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-elementos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-38",
+   "numero": 38,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "As características qualitativas de melhoria são atributos que melhoram a utilidade da informação que é relevante e que é representada com fidedignidade. As características qualitativas de melhoria podem também auxiliar a determinar qual de duas alternativas que sejam consideradas equivalentes em termos de relevância e fidedignidade de representação deve ser usada para retratar um fenômeno. Nesse sentido, pode-se afirmar que fora desse contexto conceitual encontra-se:",
+   "alternativas": {
+    "A": "Verificabilidade.",
+    "B": "Comparabilidade.",
+    "C": "Conservadorismo.",
+    "D": "Compreensibilidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q38.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-39",
+   "numero": 39,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Lei nº 6.404/76, art. 179, item IV, conceitua como contas a serem classificadas no Ativo Imobilizado: “os direitos que tenham por objeto bens corpóreos destinados à manutenção das atividades da companhia ou da empresa ou exercidos com essa finalidade, inclusive os decorrentes de operações que transfiram à companhia os benefícios, riscos e controle desses bens”. Trata-se de qual pressuposto contábil?",
+   "alternativas": {
+    "A": "Entidade.",
+    "B": "Competência.",
+    "C": "Continuidade.",
+    "D": "Primazia da essência sobre a forma."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q39.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": "principios",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-40",
+   "numero": 40,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considere a hipótese em que um profissional contábil, com inscrição principal no Conselho Regional de Contabilidade do Rio de Janeiro, tenha praticado ato destinado a fraudar rendas pública no Município de São Paulo. Considerando as normas da Resolução CFC nº 1.370/2011, a base territorial para instauração do processo administrativo de apuração da infração será:",
+   "alternativas": {
+    "A": "São Paulo.",
+    "B": "Rio de Janeiro.",
+    "C": "Distrito Federal.",
+    "D": "De livre escolha do CRC."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q40.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "conselhos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 1.370/2011"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Conselhos: o edital atual cobra a Resolução CFC 1.612/2021.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-41",
+   "numero": 41,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Nos termos do Código de ética profissional vigente, no desempenho de suas funções, é VEDADO ao contabilista:",
+   "alternativas": {
+    "A": "Publicar ou distribuir trabalho científico ou técnico do qual tenha participado como coautor.",
+    "B": "Reter, em qualquer circunstância, livros, papéis ou documentos, comprovadamente confiados a sua guarda.",
+    "C": "Guardar sigilo sobre o que souber em razão do exercício profissional lícito, inclusive no âmbito do serviço público.",
+    "D": "Assinar documentos ou peças contábeis elaboradas por outrem, alheio a sua orientação, supervisão e fiscalização."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q41.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-42",
+   "numero": 42,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 02/04/2014, uma empresa adquiriu um computador para ser utilizado por sua secretária por R$ 8.000. Na data, a empresa pagou R$ 100,00 de frete, R$ 300,00 para instalação dos programas necessários ao funcionamento do computador e R$ 200,00 para contratar um antivírus anual. Além disso, o computador veio com garantia de um ano e a empresa adquiriu garantia estendida por mais um ano, por R$ 100,00. A vida útil econômica do computador no momento da compra era de oito anos. No entanto, a empresa esperava utilizá-lo por cinco anos e depois doá-lo. Em 31/12/2016, a administração da empresa realizou o teste de recuperabilidade de seu computador. Nesta avaliação, ela constatou que o valor presente dos fluxos de caixa futuros esperados pelo uso do computador era de R$ 2.970. Já o valor líquido de venda na data era de R$ 3.240,00. Assinale a alternativa que indica o valor contábil do computador em 31/12/2017 com base nas informações anteriores e de acordo com a NBC TG 27 (R4) – Ativo Imobilizado e a NBC TG 01 (R4) – Redução ao Valor Recuperável de Ativos.",
+   "alternativas": {
+    "A": "R$ 1.620,00.",
+    "B": "R$ 1.800,00.",
+    "C": "R$ 2.100,00.",
+    "D": "R$ 3.240,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q42.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-recuperavel",
+   "tema_relacionado": "depreciacao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 27",
+    "NBC TG 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-43",
+   "numero": 43,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma entidade apresentava em 31/12/2016 o seguinte Balanço Patrimonial**:\n\nCaixa 100.000 Capital Social 100.000\n\n**Durante o ano de 2017, aconteceram os seguintes fatos na entidade**:\n\n- Compra à vista de estoque por R$ 20.000.\n- Compra de moto para entregas por R$ 30.000. Metade do valor foi pago à vista e o restante será pago em 2018.\n- Pagamento do seguro da moto com vigência de dois anos, a partir de janeiro de 2017, no valor de R$ 4.800.\n- Os sócios integralizaram capital social em dinheiro, no valor de R$ 18.000.\n- Contração de empréstimo bancário no valor de R$ 5.000.\n- Pagamento de juros sobre o empréstimo bancário no valor de R$ 250.\n- Empréstimo feito à empresa controlada no valor de R$ 35.000.\n- Venda de metade do estoque por R$ 40.000 para recebimento em 2018.\n- Reconhecimento de despesas diversas no valor de R$ 30.000 para pagamento em 2018.\n\n**Com base na NBC TG 03 (R3) – Demonstração dos Fluxos de Caixa, assinale a alternativa correta em relação à Demonstração dos Fluxos de Caixa da entidade em 31/12/2017, admitindo que ela siga os encorajamentos estabelecidos pela norma**.",
+   "alternativas": {
+    "A": "A atividade operacional consumiu R$ 20.000.",
+    "B": "A atividade operacional consumiu R$ 24.800.",
+    "C": "A atividade de investimento consumiu R$ 50.000.",
+    "D": "A atividade de investimento consumiu R$ 54.800."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q43.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 03"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-44",
+   "numero": 44,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Uma entidade efetuou as seguintes operações em 2017**:\n\n- Receita de vendas: R$600.000.\n- Custo das mercadorias vendidas: R$250.000.\n- Receita com a venda de ativo imobilizado: R$80.000.\n- Custo do ativo imobilizado vendido: R$70.000.\n- Receita de equivalência patrimonial: R$150.000.\n- Despesa de salários de funcionários próprios: R$100.000.\n- Despesa de salários de funcionários terceirizados: R$40.000.\n- Despesa de aluguel: R$36.000.\n\n**Com base nas informações acima e na NBC TG 09 – Demonstração do Valor Adicionado, assinale a alternativa que indica o valor adicionado total a distribuir, apresentado na Demonstração do Valor Adicionado da entidade em 31/12/2017**.",
+   "alternativas": {
+    "A": "R$ 320.000.",
+    "B": "R$ 410.000.",
+    "C": "R$ 434.000.",
+    "D": "R$ 470.000."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q44.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dva",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 09"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-45",
+   "numero": 45,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**A NBC TA 705 – Modificações na Opinião do Auditor Independente apresenta a determinação do tipo de modificação na opinião do auditor. Sobre este assunto, analise as afirmativas, marque <u>V</u> para as verdadeiras e <u>F</u> para as falsas**.\n\n( ) O auditor deve expressar uma opinião com ressalva quando, tendo obtido evidência de auditoria apropriada e suficiente, concluir que as distorções, individualmente ou em conjunto, são relevantes e generalizadas para as demonstrações contábeis.\n\n( ) O auditor deve se abster de expressar uma opinião quando, em circunstâncias extremamente raras envolvendo diversas incertezas, concluir que, independentemente de ter obtido evidência de auditoria apropriada e suficiente sobre cada uma das incertezas, não é possível expressar uma opinião sobre as demonstrações contábeis devido à possível interação das incertezas e seu possível efeito cumulativo sobre essas demonstrações contábeis.\n\n( ) O auditor deve expressar uma opinião adversa quando, tendo obtido evidência de auditoria apropriada e suficiente, concluir que as distorções, individualmente ou em conjunto, são relevantes e generalizadas nas demonstrações contábeis; ou não é possível para ele obter evidência apropriada e suficiente de auditoria para fundamentar sua opinião, mas ele conclui que os possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis, se houver, poderiam ser relevantes, mas não generalizados.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "F, V, F.",
+    "B": "V, F, V.",
+    "C": "F, F, V.",
+    "D": "V, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q45.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-opiniao-modificada",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 705"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-46",
+   "numero": 46,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**As Sociedades de Grande Porte definidas pela Lei nº 11.638/07 devem ter as suas demonstrações contábeis auditadas por auditor independente registrado na Comissão de Valores Mobiliários. O interessado em obter o registro junto a esta autarquia deverá atender aos requisitos da Instrução CVM nº 308/99 e às alterações subsequentes. Com base no exposto, análise as afirmativas, marque <u>V</u> para as verdadeiras e <u>F</u> para as falsas em relação às formas de comprovação do exercício da atividade de auditoria admissíveis pela CVM para fins de concessão do registro**.\n\n( ) Cópia do registro individual de empregado ou declaração da sociedade de auditoria registrada na CVM, firmada por seu sócio representante, e cópia da carteira de trabalho do profissional. Deverá ser comprovado o exercício, pelo prazo de cinco anos, em cargo de direção, gerência ou supervisão na área de auditoria de demonstrações contábeis, a partir da data do registro na categoria de contador. A comprovação do prazo poderá ser feita por períodos parciais, consecutivos ou não, desde que o somatório do período de exercício de atividade não seja inferior a cinco anos.\n\n( ) Cópia autenticada do contrato de prestação de serviço firmado entre o auditor e a empresa de auditoria independente registrada na CVM. A Lei nº 13.429/17 permite a terceirização da atividade-fim e, assim, não há incompatibilidade entre a lei e a norma de registro. O interessado deverá comprovar que atuou por cinco anos na área de auditoria de demonstrações contábeis, consecutivos ou não, a partir da data do registro na categoria de contador, ainda que a relação tenha se perfazido na forma de prestação de serviço.\n\n( ) Contador com titulação de Mestre ou Doutor em Contabilidade ou área afim, uma vez que a auditoria independente é considerada uma atividade intelectual. Além disso, a auditoria é prerrogativa do contador legalmente habilitado e registrado em Conselho Regional de Contabilidade. Assim como nas demais áreas do saber, o conhecimento é considerado pela CVM um fator importante para a realização de auditoria independente por envolver julgamentos e riscos.\n\n( ) Declaração de entidade governamental, companhia aberta ou empresa reconhecida de grande porte, firmada por seu representante legal, na qual deverão constar todas as informações pertinentes ao vínculo de emprego, atestando haver o mesmo exercido cargo ou função de auditoria de demonstrações contábeis.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "V, F, F, F.",
+    "B": "V, V, F, F.",
+    "C": "V, V, V, F.",
+    "D": "V, V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q46.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-conceitos",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.7,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 11.638/2007",
+    "Instrução CVM 308/1999",
+    "Lei 13.429/2017"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-47",
+   "numero": 47,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TP 01 – Perícia Contábil, o planejamento da perícia é a etapa do trabalho pericial que antecede diligências, pesquisas, cálculos e respostas aos quesitos, na qual o perito do juízo estabelece a metodologia dos procedimentos periciais a serem aplicados, elaborando-o a partir do conhecimento do objeto da perícia. Em relação aos objetivos do planejamento da perícia, assinale uma alternativa INCORRETA.",
+   "alternativas": {
+    "A": "Definir a natureza, a oportunidade e a extensão dos procedimentos a serem aplicados, em consonância com o objeto da perícia.",
+    "B": "Estabelecer como ocorrerá a divisão das tarefas entre os membros da equipe de trabalho, sempre que o perito necessitar de auxiliares.",
+    "C": "Conhecer o objeto e a finalidade da perícia, a fim de permitir a adoção de procedimentos que conduzam à revelação da verdade, a qual subsidiará o juízo, o árbitro ou o interessado a tomar a decisão a respeito da lide.",
+    "D": "Identificar e avaliar riscos de distorções relevantes que possam comprometer o andamento normal dos trabalhos de forma a não comprometer a emissão de opinião sobre as demonstrações contábeis e/ou laudo pericial."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q47.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-planejamento",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TP 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-48",
+   "numero": 48,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "**Segundo a NBC TP 01 – Perícia Contábil, ao ser intimado para dar início aos trabalhos periciais, o perito do juízo deve comunicar às partes e aos assistentes técnicos: a data e o local de início da produção da prova pericial contábil, exceto se designados pelo juízo. Sobre este assunto, analise as afirmativas marque <u>V</u> para as verdadeiras e <u>F</u> para as falsas**.\n\n( ) Caso não haja, nos autos, dados suficientes para a localização dos assistentes técnicos, a comunicação deve ser feita diretamente às partes e/ou ao Juízo.\n\n( ) O perito-assistente pode, tão logo tenha conhecimento da perícia, manter contato com o perito do juízo, colocando-se à disposição para a execução da perícia em conjunto.\n\n( ) Na impossibilidade da execução da perícia em conjunto, o perito do juízo deve permitir aos peritos-assistentes o acesso aos autos e aos elementos de prova arrecadados durante a perícia, indicando local e hora para exame pelo perito-assistente.\n\n( ) O perito-assistente pode entregar ao perito do juízo cópia do seu parecer técnico-contábil, previamente elaborado, planilhas ou memórias de cálculo, informações e demonstrações que possam esclarecer ou auxiliar o trabalho a ser desenvolvido pelo perito do juízo.\n\n**A sequência está correta em**",
+   "alternativas": {
+    "A": "F, F, F, V.",
+    "B": "F, F, V, V.",
+    "C": "F, V, V, V.",
+    "D": "V, V, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q48.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-planejamento",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TP 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-49",
+   "numero": 49,
+   "origem": "oficial",
+   "apoio_md": "**Texto para responder às questões <u>49</u> e <u>50</u>**.\n\n**<u>A uberização do trabalho no século XXI</u>**\n\n*Tarefas sob demanda ganham espaço em um mercado transformado pela automação e pela inteligência artificial*\n\nNa primeira metade do século XXI, o mundo do trabalho está em ebulição. Os impactos das transformações provocadas pela automação acentuada e pela inteligência artificial ainda são difíceis de mensurar – as previsões vão de cortes de 10% a 40% dos empregos atuais. Uma situação, porém, já faz parte do presente: as tarefas sob demanda, tendência já batizada de uberização do trabalho. A carreira dentro de uma única empresa ficou para trás, e as funções de média gerência estão desaparecendo num processo considerado sem volta. O designer Wallace Vianna, de 50 anos, viveu 13 anos sob o regime da carteira de trabalho, nascido com a Consolidação das Leis do Trabalho (CLT), com horário fixo, férias e 13º salário. Atualmente, é empregado de si mesmo, administra quatro contratos simultaneamente, convivendo com oscilação de renda de um salário mínimo (R$ 954) a cinco salários (R$ 4.770).\n\n“Sou técnico, publicitário, contato, cuido da parte financeira e administrativa. Costumo oferecer um leque de opções para o cliente, como *web designer*, professor de *design*, cubro férias de profissionais da área. O trabalho pode ser com carteira assinada ou não. Depende do que aparecer”, afirmou o profissional, formado em *design* pela Universidade do Estado do Rio de Janeiro (Uerj).\n\nNesse novo mundo do trabalho, os empregos típicos da classe média vão diminuir, dizem analistas. Até mesmo profissões com status de doutor, como a de advogado ou médico, vão sofrer baques na empregabilidade. Leitura de peças processuais e análise de exames clínicos se darão com base em gigantescos bancos de dados, o *big* data, eliminando uma etapa da preparação do processo na Justiça e no diagnóstico do paciente.\n\n“Está se criando um fosso entre os altamente qualificados e os de baixa qualificação. Cada vez se necessita menos dos médios qualificados. Onde havia gerentes que nos atendiam em agências de turismo e companhias aéreas, há sistemas. O trabalho das 9 horas às 18 horas tende a desaparecer. Vai ser controlado à distância, numa contratação mais precária, em prazos menores e com menos segurança”, disse o procurador do Trabalho Rodrigo Carelli, professor de Direito do Trabalho e de Direito e Sociedade da Universidade Federal do Rio de Janeiro (UFRJ).\n\nAtualmente, no Brasil, de um total de 8,2 milhões de empresas, 4,2 milhões não têm empregados. No setor de serviços, onde o trabalho de autônomos é mais intenso, esses negócios individuais chegam a representar 59,2%. Nesses casos, as relações de trabalho viraram relações empresariais.\n\n(***Cássia Almeida, com reportagem de Madson Gama. 28/05/2018. Disponível em: https://epoca.globo.com/tecnologia/noticia/2018/05/uberizacao-do-trabalho-no-seculo-xxi.html***.)",
+   "enunciado_md": "**O texto apresentado é construído a partir de elementos que se articulam de forma a obter um resultado comunicacional satisfatório considerando-se a situação de comunicação em que está inserido. Tendo em vista os aspectos linguísticos empregados e a produção de sentido que emerge a partir dos mesmos, analise as afirmativas a seguir**.\n\n**I**. Recorre-se à utilização de estratégias que conferem credibilidade ao texto de modo recorrente.\n\n**II**. A criação de neologismo pelo autor demonstra uma crítica à nova demanda de que trata o texto que afeta o mercado de trabalho convencional.\n\n**III**. A utilização de verbos empregados predominantemente no presente do indicativo tem sua função relacionada à estrutura textual apresentada e seu objetivo comunicacional.\n\n**IV**. Pode-se afirmar que a sequência textual dominante se desenvolve a partir de argumentos que somados expressam um ponto de vista claro e definido em relação ao assunto apresentado.\n\n**São consideradas corretas de acordo com o texto apenas**",
+   "alternativas": {
+    "A": "I e III.",
+    "B": "II e III.",
+    "C": "I, II e IV.",
+    "D": "II, III e IV."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q49.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2018.1-50",
+   "numero": 50,
+   "origem": "oficial",
+   "apoio_md": "**Texto para responder às questões <u>49</u> e <u>50</u>**.\n\n**<u>A uberização do trabalho no século XXI</u>**\n\n*Tarefas sob demanda ganham espaço em um mercado transformado pela automação e pela inteligência artificial*\n\nNa primeira metade do século XXI, o mundo do trabalho está em ebulição. Os impactos das transformações provocadas pela automação acentuada e pela inteligência artificial ainda são difíceis de mensurar – as previsões vão de cortes de 10% a 40% dos empregos atuais. Uma situação, porém, já faz parte do presente: as tarefas sob demanda, tendência já batizada de uberização do trabalho. A carreira dentro de uma única empresa ficou para trás, e as funções de média gerência estão desaparecendo num processo considerado sem volta. O designer Wallace Vianna, de 50 anos, viveu 13 anos sob o regime da carteira de trabalho, nascido com a Consolidação das Leis do Trabalho (CLT), com horário fixo, férias e 13º salário. Atualmente, é empregado de si mesmo, administra quatro contratos simultaneamente, convivendo com oscilação de renda de um salário mínimo (R$ 954) a cinco salários (R$ 4.770).\n\n“Sou técnico, publicitário, contato, cuido da parte financeira e administrativa. Costumo oferecer um leque de opções para o cliente, como *web designer*, professor de *design*, cubro férias de profissionais da área. O trabalho pode ser com carteira assinada ou não. Depende do que aparecer”, afirmou o profissional, formado em *design* pela Universidade do Estado do Rio de Janeiro (Uerj).\n\nNesse novo mundo do trabalho, os empregos típicos da classe média vão diminuir, dizem analistas. Até mesmo profissões com status de doutor, como a de advogado ou médico, vão sofrer baques na empregabilidade. Leitura de peças processuais e análise de exames clínicos se darão com base em gigantescos bancos de dados, o *big* data, eliminando uma etapa da preparação do processo na Justiça e no diagnóstico do paciente.\n\n“Está se criando um fosso entre os altamente qualificados e os de baixa qualificação. Cada vez se necessita menos dos médios qualificados. Onde havia gerentes que nos atendiam em agências de turismo e companhias aéreas, há sistemas. O trabalho das 9 horas às 18 horas tende a desaparecer. Vai ser controlado à distância, numa contratação mais precária, em prazos menores e com menos segurança”, disse o procurador do Trabalho Rodrigo Carelli, professor de Direito do Trabalho e de Direito e Sociedade da Universidade Federal do Rio de Janeiro (UFRJ).\n\nAtualmente, no Brasil, de um total de 8,2 milhões de empresas, 4,2 milhões não têm empregados. No setor de serviços, onde o trabalho de autônomos é mais intenso, esses negócios individuais chegam a representar 59,2%. Nesses casos, as relações de trabalho viraram relações empresariais.\n\n(***Cássia Almeida, com reportagem de Madson Gama. 28/05/2018. Disponível em: https://epoca.globo.com/tecnologia/noticia/2018/05/uberizacao-do-trabalho-no-seculo-xxi.html***.)",
+   "enunciado_md": "**<u>O novo perfil de uma das profissões mais estáveis do Brasil</u>**\n\nSão Paulo – Faça chuva ou faça sol na economia do país, quem trabalha com contabilidade parece estar sempre a salvo de turbulências. Mas toda essa lendária estabilidade da carreira não se traduz em ausência de novidades – ou de mudanças.\n\nA chegada de novas tecnologias está alterando a antiga profissão, e quem não acompanhar esse ritmo acabará ficando para trás, diz o professor Bruno Salotti, coordenador da graduação em ciências contábeis da FEA-USP\n\n(Faculdade de Economia, Administração e Contabilidade da Universidade de São Paulo).\n\nFoi-se o tempo em que o contador era o mero encarregado de registrar manualmente em livros cada ocorrência contábil do negócio. As atividades burocráticas da área passaram a ser cada vez menos feitas por humanos com a chegada da informática e, mais tarde, dos softwares especializados.\n\n“O profissional deixou de produzir os dados e passou a analisá-los, com o objetivo de prever o impacto contábil de cada decisão de negócios”, diz Salotti. Nesse sentido, deixou de olhar para o passado da empresa – o dinheiro que entrou e que saiu no mês anterior, por exemplo –, e passou a fazer projeções para seu futuro.\n\nA automatização de processos em contabilidade transformou um trabalho burocrático em analítico, o que também abriu espaço para que ele pudesse se tornar gerencial: há anos, grandes empresas já contam com a figura do CAO (Chief\n\nAccounting Officer), uma posição de diretoria alternativa à do tradicional CFO (Chief Financial Officer).\n\n“O contador tem sido trazido para o âmbito da gestão”, afirma o professor da USP. “Ele agora ajuda a desenhar operações para gerar economia fiscal, identificar as melhores áreas geográficas para expandir o negócio e delinear as estratégias da companhia de forma geral”.\n\n**(*GASPARINI, Claudia. 18/12/2017. Disponível em: https://exame.abril.com.br/carreira/o-novo-perfil-de-uma-das-profissoes-mais-estaveis-do-brasil/*.) Confrontando os textos apresentados “*A uberização do trabalho no século XXI*” , denominado o primeiro texto, e “*O novo perfil de uma das profissões mais estáveis do Brasil*”, denominado o segundo texto, é correto afirmar que**:",
+   "alternativas": {
+    "A": "A citação de discurso alheio apresenta-se sob forma diversa e com propósitos distintos em ambos os textos, que em nada podem ser equiparados.",
+    "B": "Os sentidos dos textos apresentados, expressos a partir de informações consistentes, permitem que haja equivalência sobre determinado ponto de vista acerca dos assuntos tratados.",
+    "C": "Tendo em vista os meios de circulação explicitados nos dois textos, pode-se afirmar que tanto a situação de comunicação quanto a linguagem utillizada distinguem-se em virtude do nível de formalidade exigido para cada um deles.",
+    "D": "A compreensão dos conteúdos apresentados conduz ao entendimento de que há uma relação explícita entre um e outro, revelando que os procedimentos argumentativos utilizados no segundo texto expressam uma refutação em relação aos apresentados no primeiro texto."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2018.1/q50.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  }
+ ]
+}

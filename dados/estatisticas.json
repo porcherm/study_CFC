@@ -1,0 +1,1208 @@
+{
+ "base_dos_pesos": [
+  "2026.3",
+  "2026.2",
+  "2026.1",
+  "2025.2",
+  "2025.1",
+  "2024.2",
+  "2024.1",
+  "2024.1-RS"
+ ],
+ "pesos": {
+  "contabilidade-geral": {
+   "inicial": 18,
+   "calculado": 20
+  },
+  "custos": {
+   "inicial": 5,
+   "calculado": 3
+  },
+  "setor-publico": {
+   "inicial": 3,
+   "calculado": 3
+  },
+  "gerencial": {
+   "inicial": 2,
+   "calculado": 4
+  },
+  "controladoria": {
+   "inicial": 1,
+   "calculado": 1
+  },
+  "direito": {
+   "inicial": 3,
+   "calculado": 3
+  },
+  "matematica-estatistica": {
+   "inicial": 2,
+   "calculado": 2
+  },
+  "teoria": {
+   "inicial": 4,
+   "calculado": 4
+  },
+  "etica": {
+   "inicial": 2,
+   "calculado": 3
+  },
+  "principios-nbc": {
+   "inicial": 4,
+   "calculado": 1
+  },
+  "auditoria": {
+   "inicial": 2,
+   "calculado": 2
+  },
+  "pericia": {
+   "inicial": 2,
+   "calculado": 2
+  },
+  "portugues": {
+   "inicial": 2,
+   "calculado": 2
+  }
+ },
+ "questoes_por_disciplina": {
+  "2026.3": {
+   "contabilidade-geral": 24,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 2,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 1,
+   "etica": 4,
+   "principios-nbc": 0,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2026.2": {
+   "contabilidade-geral": 18,
+   "custos": 3,
+   "setor-publico": 4,
+   "gerencial": 4,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 5,
+   "etica": 3,
+   "principios-nbc": 0,
+   "auditoria": 3,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2026.1": {
+   "contabilidade-geral": 20,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 4,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 4,
+   "etica": 2,
+   "principios-nbc": 1,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2025.2": {
+   "contabilidade-geral": 22,
+   "custos": 3,
+   "setor-publico": 3,
+   "gerencial": 3,
+   "controladoria": 2,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 4,
+   "etica": 2,
+   "principios-nbc": 0,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2025.1": {
+   "contabilidade-geral": 17,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 3,
+   "controladoria": 2,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 4,
+   "etica": 2,
+   "principios-nbc": 4,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2024.2": {
+   "contabilidade-geral": 21,
+   "custos": 3,
+   "setor-publico": 3,
+   "gerencial": 2,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 4,
+   "etica": 4,
+   "principios-nbc": 1,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2024.1": {
+   "contabilidade-geral": 21,
+   "custos": 1,
+   "setor-publico": 3,
+   "gerencial": 5,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 4,
+   "etica": 3,
+   "principios-nbc": 1,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2024.1-RS": {
+   "contabilidade-geral": 20,
+   "custos": 1,
+   "setor-publico": 3,
+   "gerencial": 5,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 4,
+   "etica": 3,
+   "principios-nbc": 2,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2023.2": {
+   "contabilidade-geral": 23,
+   "custos": 2,
+   "setor-publico": 3,
+   "gerencial": 2,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 1,
+   "teoria": 2,
+   "etica": 7,
+   "principios-nbc": 0,
+   "auditoria": 3,
+   "pericia": 1,
+   "portugues": 2
+  },
+  "2023.1": {
+   "contabilidade-geral": 23,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 4,
+   "controladoria": 0,
+   "direito": 4,
+   "matematica-estatistica": 1,
+   "teoria": 1,
+   "etica": 4,
+   "principios-nbc": 0,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2022.2": {
+   "contabilidade-geral": 22,
+   "custos": 5,
+   "setor-publico": 4,
+   "gerencial": 1,
+   "controladoria": 1,
+   "direito": 1,
+   "matematica-estatistica": 2,
+   "teoria": 3,
+   "etica": 4,
+   "principios-nbc": 1,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2022.1": {
+   "contabilidade-geral": 22,
+   "custos": 3,
+   "setor-publico": 3,
+   "gerencial": 4,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 1,
+   "teoria": 2,
+   "etica": 4,
+   "principios-nbc": 1,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2021.2": {
+   "contabilidade-geral": 24,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 2,
+   "controladoria": 1,
+   "direito": 1,
+   "matematica-estatistica": 2,
+   "teoria": 1,
+   "etica": 4,
+   "principios-nbc": 2,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2021.1": {
+   "contabilidade-geral": 25,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 3,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 1,
+   "etica": 4,
+   "principios-nbc": 1,
+   "auditoria": 0,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2020.2": {
+   "contabilidade-geral": 25,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 2,
+   "controladoria": 1,
+   "direito": 4,
+   "matematica-estatistica": 2,
+   "teoria": 0,
+   "etica": 4,
+   "principios-nbc": 0,
+   "auditoria": 1,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2020.1": {
+   "contabilidade-geral": 18,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 2,
+   "controladoria": 1,
+   "direito": 4,
+   "matematica-estatistica": 2,
+   "teoria": 3,
+   "etica": 3,
+   "principios-nbc": 4,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2019.2": {
+   "contabilidade-geral": 24,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 2,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 2,
+   "etica": 4,
+   "principios-nbc": 0,
+   "auditoria": 1,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2019.1": {
+   "contabilidade-geral": 15,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 3,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 5,
+   "etica": 6,
+   "principios-nbc": 3,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2018.2": {
+   "contabilidade-geral": 21,
+   "custos": 3,
+   "setor-publico": 3,
+   "gerencial": 3,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 4,
+   "etica": 4,
+   "principios-nbc": 0,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2018.1": {
+   "contabilidade-geral": 23,
+   "custos": 2,
+   "setor-publico": 3,
+   "gerencial": 3,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 5,
+   "etica": 2,
+   "principios-nbc": 0,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2017.2": {
+   "contabilidade-geral": 26,
+   "custos": 3,
+   "setor-publico": 3,
+   "gerencial": 2,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 2,
+   "teoria": 3,
+   "etica": 2,
+   "principios-nbc": 0,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2017.1": {
+   "contabilidade-geral": 27,
+   "custos": 2,
+   "setor-publico": 3,
+   "gerencial": 3,
+   "controladoria": 1,
+   "direito": 2,
+   "matematica-estatistica": 2,
+   "teoria": 2,
+   "etica": 2,
+   "principios-nbc": 0,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2016.2": {
+   "contabilidade-geral": 28,
+   "custos": 3,
+   "setor-publico": 3,
+   "gerencial": 2,
+   "controladoria": 2,
+   "direito": 2,
+   "matematica-estatistica": 0,
+   "teoria": 2,
+   "etica": 1,
+   "principios-nbc": 1,
+   "auditoria": 2,
+   "pericia": 3,
+   "portugues": 1
+  },
+  "2016.1": {
+   "contabilidade-geral": 24,
+   "custos": 3,
+   "setor-publico": 3,
+   "gerencial": 3,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 1,
+   "teoria": 2,
+   "etica": 3,
+   "principios-nbc": 1,
+   "auditoria": 3,
+   "pericia": 2,
+   "portugues": 2
+  },
+  "2015.2": {
+   "contabilidade-geral": 18,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 4,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 3,
+   "teoria": 2,
+   "etica": 3,
+   "principios-nbc": 2,
+   "auditoria": 3,
+   "pericia": 2,
+   "portugues": 3
+  },
+  "2015.1": {
+   "contabilidade-geral": 18,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 4,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 3,
+   "teoria": 3,
+   "etica": 3,
+   "principios-nbc": 1,
+   "auditoria": 3,
+   "pericia": 2,
+   "portugues": 3
+  },
+  "2014.2": {
+   "contabilidade-geral": 18,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 4,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 3,
+   "teoria": 1,
+   "etica": 3,
+   "principios-nbc": 3,
+   "auditoria": 3,
+   "pericia": 2,
+   "portugues": 3
+  },
+  "2014.1": {
+   "contabilidade-geral": 19,
+   "custos": 5,
+   "setor-publico": 3,
+   "gerencial": 3,
+   "controladoria": 0,
+   "direito": 4,
+   "matematica-estatistica": 3,
+   "teoria": 2,
+   "etica": 3,
+   "principios-nbc": 0,
+   "auditoria": 3,
+   "pericia": 2,
+   "portugues": 3
+  },
+  "2013.2": {
+   "contabilidade-geral": 20,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 1,
+   "controladoria": 1,
+   "direito": 3,
+   "matematica-estatistica": 5,
+   "teoria": 1,
+   "etica": 3,
+   "principios-nbc": 2,
+   "auditoria": 2,
+   "pericia": 2,
+   "portugues": 3
+  },
+  "2013.1": {
+   "contabilidade-geral": 18,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 4,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 3,
+   "teoria": 2,
+   "etica": 3,
+   "principios-nbc": 2,
+   "auditoria": 3,
+   "pericia": 2,
+   "portugues": 3
+  },
+  "2012.2": {
+   "contabilidade-geral": 21,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 4,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 3,
+   "teoria": 1,
+   "etica": 3,
+   "principios-nbc": 0,
+   "auditoria": 3,
+   "pericia": 2,
+   "portugues": 3
+  },
+  "2012.1": {
+   "contabilidade-geral": 14,
+   "custos": 4,
+   "setor-publico": 4,
+   "gerencial": 5,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 3,
+   "teoria": 2,
+   "etica": 3,
+   "principios-nbc": 2,
+   "auditoria": 4,
+   "pericia": 3,
+   "portugues": 3
+  },
+  "2011.2": {
+   "contabilidade-geral": 14,
+   "custos": 4,
+   "setor-publico": 3,
+   "gerencial": 3,
+   "controladoria": 3,
+   "direito": 3,
+   "matematica-estatistica": 4,
+   "teoria": 2,
+   "etica": 3,
+   "principios-nbc": 2,
+   "auditoria": 4,
+   "pericia": 2,
+   "portugues": 3
+  },
+  "2011.1": {
+   "contabilidade-geral": 13,
+   "custos": 6,
+   "setor-publico": 2,
+   "gerencial": 5,
+   "controladoria": 0,
+   "direito": 3,
+   "matematica-estatistica": 5,
+   "teoria": 3,
+   "etica": 2,
+   "principios-nbc": 3,
+   "auditoria": 3,
+   "pericia": 2,
+   "portugues": 3
+  }
+ },
+ "questoes_por_tema": {
+  "patrimonio": {
+   "todas": 9,
+   "fgv": 2
+  },
+  "fatos-contabeis": {
+   "todas": 25,
+   "fgv": 3
+  },
+  "contas": {
+   "todas": 9,
+   "fgv": 3
+  },
+  "escrituracao": {
+   "todas": 11,
+   "fgv": 3
+  },
+  "balancete": {
+   "todas": 1,
+   "fgv": 1
+  },
+  "valor-justo": {
+   "todas": 7,
+   "fgv": 1
+  },
+  "valor-presente": {
+   "todas": 13,
+   "fgv": 2
+  },
+  "valor-recuperavel": {
+   "todas": 28,
+   "fgv": 9
+  },
+  "equivalencia-patrimonial": {
+   "todas": 20,
+   "fgv": 6
+  },
+  "provisoes": {
+   "todas": 27,
+   "fgv": 9
+  },
+  "variacao-cambial": {
+   "todas": 20,
+   "fgv": 2
+  },
+  "depreciacao": {
+   "todas": 30,
+   "fgv": 7
+  },
+  "operacoes-financeiras": {
+   "todas": 13,
+   "fgv": 1
+  },
+  "clientes": {
+   "todas": 8,
+   "fgv": 0
+  },
+  "mercadorias": {
+   "todas": 27,
+   "fgv": 0
+  },
+  "estoques": {
+   "todas": 64,
+   "fgv": 18
+  },
+  "despesas-antecipadas": {
+   "todas": 22,
+   "fgv": 6
+  },
+  "mantido-para-venda": {
+   "todas": 8,
+   "fgv": 4
+  },
+  "imobilizado": {
+   "todas": 24,
+   "fgv": 8
+  },
+  "intangivel": {
+   "todas": 16,
+   "fgv": 6
+  },
+  "propriedade-investimento": {
+   "todas": 9,
+   "fgv": 3
+  },
+  "ativos-biologicos": {
+   "todas": 6,
+   "fgv": 0
+  },
+  "combinacao-negocios": {
+   "todas": 7,
+   "fgv": 1
+  },
+  "arrendamentos": {
+   "todas": 9,
+   "fgv": 2
+  },
+  "folha-pagamento": {
+   "todas": 16,
+   "fgv": 3
+  },
+  "receitas": {
+   "todas": 18,
+   "fgv": 6
+  },
+  "subvencoes": {
+   "todas": 3,
+   "fgv": 0
+  },
+  "tributos-lucro": {
+   "todas": 10,
+   "fgv": 2
+  },
+  "destinacao-resultado": {
+   "todas": 9,
+   "fgv": 2
+  },
+  "politicas-erros": {
+   "todas": 5,
+   "fgv": 2
+  },
+  "balanco-patrimonial": {
+   "todas": 51,
+   "fgv": 11
+  },
+  "dre": {
+   "todas": 42,
+   "fgv": 6
+  },
+  "dra": {
+   "todas": 8,
+   "fgv": 3
+  },
+  "dmpl": {
+   "todas": 22,
+   "fgv": 0
+  },
+  "dfc": {
+   "todas": 42,
+   "fgv": 10
+  },
+  "dva": {
+   "todas": 29,
+   "fgv": 9
+  },
+  "notas-explicativas": {
+   "todas": 10,
+   "fgv": 2
+  },
+  "consolidacao": {
+   "todas": 21,
+   "fgv": 6
+  },
+  "apresentacao-demonstracoes": {
+   "todas": 4,
+   "fgv": 2
+  },
+  "lei-6404": {
+   "todas": 3,
+   "fgv": 2
+  },
+  "custos-conceitos": {
+   "todas": 7,
+   "fgv": 6
+  },
+  "custos-classificacao": {
+   "todas": 22,
+   "fgv": 3
+  },
+  "custo-producao": {
+   "todas": 19,
+   "fgv": 0
+  },
+  "materiais-mao-de-obra": {
+   "todas": 4,
+   "fgv": 0
+  },
+  "rateio-cif": {
+   "todas": 19,
+   "fgv": 4
+  },
+  "equivalentes-producao": {
+   "todas": 8,
+   "fgv": 1
+  },
+  "custos-conjuntos": {
+   "todas": 2,
+   "fgv": 0
+  },
+  "absorcao-variavel": {
+   "todas": 21,
+   "fgv": 3
+  },
+  "abc": {
+   "todas": 11,
+   "fgv": 3
+  },
+  "rkw": {
+   "todas": 1,
+   "fgv": 0
+  },
+  "custos-acumulacao": {
+   "todas": 2,
+   "fgv": 0
+  },
+  "custo-padrao": {
+   "todas": 4,
+   "fgv": 3
+  },
+  "sp-estrutura-conceitual": {
+   "todas": 7,
+   "fgv": 3
+  },
+  "sp-caixa": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "sp-estoques": {
+   "todas": 3,
+   "fgv": 0
+  },
+  "sp-ativo-biologico": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "sp-propriedade-investimento": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "sp-coligadas": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "sp-imobilizado": {
+   "todas": 12,
+   "fgv": 2
+  },
+  "sp-receita-sem-contraprestacao": {
+   "todas": 1,
+   "fgv": 1
+  },
+  "sp-receita-com-contraprestacao": {
+   "todas": 2,
+   "fgv": 1
+  },
+  "sp-valor-recuperavel": {
+   "todas": 2,
+   "fgv": 1
+  },
+  "sp-provisoes": {
+   "todas": 7,
+   "fgv": 3
+  },
+  "sp-concessoes": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "sp-mensuracao": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "sp-arrendamentos": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "sp-pcasp": {
+   "todas": 11,
+   "fgv": 1
+  },
+  "sp-principios-orcamentarios": {
+   "todas": 5,
+   "fgv": 3
+  },
+  "sp-receita-orcamentaria": {
+   "todas": 6,
+   "fgv": 2
+  },
+  "sp-despesa-orcamentaria": {
+   "todas": 9,
+   "fgv": 4
+  },
+  "sp-patrimonial": {
+   "todas": 10,
+   "fgv": 3
+  },
+  "sp-especificos": {
+   "todas": 2,
+   "fgv": 0
+  },
+  "sp-demonstracoes": {
+   "todas": 22,
+   "fgv": 1
+  },
+  "sp-legislacao": {
+   "todas": 5,
+   "fgv": 0
+  },
+  "margem-contribuicao": {
+   "todas": 18,
+   "fgv": 4
+  },
+  "ponto-equilibrio": {
+   "todas": 24,
+   "fgv": 5
+  },
+  "preco-venda": {
+   "todas": 8,
+   "fgv": 1
+  },
+  "comprar-fabricar": {
+   "todas": 3,
+   "fgv": 2
+  },
+  "variacoes-custo": {
+   "todas": 7,
+   "fgv": 1
+  },
+  "analise-vertical-horizontal": {
+   "todas": 5,
+   "fgv": 3
+  },
+  "indices": {
+   "todas": 23,
+   "fgv": 9
+  },
+  "ciclos": {
+   "todas": 18,
+   "fgv": 3
+  },
+  "ctr-funcao": {
+   "todas": 5,
+   "fgv": 4
+  },
+  "ctr-orcamento": {
+   "todas": 10,
+   "fgv": 4
+  },
+  "ctr-gestao": {
+   "todas": 1,
+   "fgv": 0
+  },
+  "ctr-desempenho": {
+   "todas": 7,
+   "fgv": 2
+  },
+  "ctr-sistemas": {
+   "todas": 3,
+   "fgv": 0
+  },
+  "dir-nocoes": {
+   "todas": 1,
+   "fgv": 1
+  },
+  "dir-constitucional": {
+   "todas": 1,
+   "fgv": 1
+  },
+  "dir-administrativo": {
+   "todas": 11,
+   "fgv": 10
+  },
+  "dir-civil": {
+   "todas": 5,
+   "fgv": 2
+  },
+  "dir-trabalho": {
+   "todas": 18,
+   "fgv": 2
+  },
+  "dir-previdencia": {
+   "todas": 1,
+   "fgv": 1
+  },
+  "dir-sociedades": {
+   "todas": 16,
+   "fgv": 0
+  },
+  "dir-falencia": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "dir-ctn": {
+   "todas": 34,
+   "fgv": 6
+  },
+  "dir-tributos": {
+   "todas": 8,
+   "fgv": 0
+  },
+  "dir-simples": {
+   "todas": 5,
+   "fgv": 1
+  },
+  "dir-reforma": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "juros": {
+   "todas": 16,
+   "fgv": 2
+  },
+  "descontos": {
+   "todas": 3,
+   "fgv": 0
+  },
+  "taxas": {
+   "todas": 7,
+   "fgv": 1
+  },
+  "amortizacao": {
+   "todas": 9,
+   "fgv": 3
+  },
+  "mat-inflacao": {
+   "todas": 2,
+   "fgv": 2
+  },
+  "mat-investimentos": {
+   "todas": 12,
+   "fgv": 2
+  },
+  "est-descritiva": {
+   "todas": 10,
+   "fgv": 1
+  },
+  "est-probabilidade": {
+   "todas": 12,
+   "fgv": 5
+  },
+  "est-inferencia": {
+   "todas": 2,
+   "fgv": 0
+  },
+  "est-regressao": {
+   "todas": 4,
+   "fgv": 0
+  },
+  "est-aplicada": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "ec-caracteristicas": {
+   "todas": 34,
+   "fgv": 11
+  },
+  "ec-elementos": {
+   "todas": 31,
+   "fgv": 13
+  },
+  "ec-mensuracao": {
+   "todas": 9,
+   "fgv": 3
+  },
+  "ec-capital": {
+   "todas": 6,
+   "fgv": 3
+  },
+  "teo-elementos": {
+   "todas": 1,
+   "fgv": 0
+  },
+  "teo-historia": {
+   "todas": 6,
+   "fgv": 0
+  },
+  "etica-geral": {
+   "todas": 7,
+   "fgv": 2
+  },
+  "codigo-etica": {
+   "todas": 63,
+   "fgv": 15
+  },
+  "normas-profissionais": {
+   "todas": 28,
+   "fgv": 5
+  },
+  "conselhos": {
+   "todas": 12,
+   "fgv": 1
+  },
+  "estrutura-normas": {
+   "todas": 5,
+   "fgv": 2
+  },
+  "principios": {
+   "todas": 15,
+   "fgv": 0
+  },
+  "nbc-tg": {
+   "todas": 13,
+   "fgv": 7
+  },
+  "pme": {
+   "todas": 5,
+   "fgv": 0
+  },
+  "entidades-especificas": {
+   "todas": 1,
+   "fgv": 0
+  },
+  "sustentabilidade": {
+   "todas": 1,
+   "fgv": 0
+  },
+  "aud-conceitos": {
+   "todas": 2,
+   "fgv": 1
+  },
+  "aud-asseguracao": {
+   "todas": 1,
+   "fgv": 1
+  },
+  "aud-objetivos": {
+   "todas": 22,
+   "fgv": 5
+  },
+  "aud-fraude": {
+   "todas": 7,
+   "fgv": 1
+  },
+  "aud-planejamento": {
+   "todas": 2,
+   "fgv": 1
+  },
+  "aud-riscos": {
+   "todas": 2,
+   "fgv": 0
+  },
+  "aud-analiticos": {
+   "todas": 2,
+   "fgv": 1
+  },
+  "aud-opiniao": {
+   "todas": 2,
+   "fgv": 0
+  },
+  "aud-opiniao-modificada": {
+   "todas": 12,
+   "fgv": 3
+  },
+  "aud-enfase": {
+   "todas": 4,
+   "fgv": 1
+  },
+  "aud-documentacao": {
+   "todas": 4,
+   "fgv": 0
+  },
+  "aud-materialidade": {
+   "todas": 2,
+   "fgv": 0
+  },
+  "aud-amostragem": {
+   "todas": 8,
+   "fgv": 0
+  },
+  "aud-eventos": {
+   "todas": 4,
+   "fgv": 1
+  },
+  "aud-terceiros": {
+   "todas": 2,
+   "fgv": 1
+  },
+  "aud-governanca": {
+   "todas": 1,
+   "fgv": 1
+  },
+  "aud-interna": {
+   "todas": 1,
+   "fgv": 0
+  },
+  "aud-sustentabilidade": {
+   "todas": 0,
+   "fgv": 0
+  },
+  "per-conceitos": {
+   "todas": 2,
+   "fgv": 1
+  },
+  "per-planejamento": {
+   "todas": 20,
+   "fgv": 3
+  },
+  "per-laudo": {
+   "todas": 10,
+   "fgv": 4
+  },
+  "per-honorarios": {
+   "todas": 6,
+   "fgv": 2
+  },
+  "per-perito": {
+   "todas": 14,
+   "fgv": 0
+  },
+  "per-lides": {
+   "todas": 11,
+   "fgv": 3
+  },
+  "per-normas": {
+   "todas": 6,
+   "fgv": 3
+  },
+  "port-interpretacao": {
+   "todas": 40,
+   "fgv": 8
+  },
+  "port-morfossintaxe": {
+   "todas": 15,
+   "fgv": 3
+  },
+  "port-concordancia": {
+   "todas": 5,
+   "fgv": 2
+  },
+  "port-pontuacao": {
+   "todas": 4,
+   "fgv": 0
+  },
+  "port-coesao": {
+   "todas": 13,
+   "fgv": 3
+  },
+  "port-ortografia": {
+   "todas": 0,
+   "fgv": 0
+  }
+ }
+}

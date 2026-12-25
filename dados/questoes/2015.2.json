@@ -1,0 +1,2756 @@
+{
+ "edicao": {
+  "id": "2015.2",
+  "ano": 2015,
+  "numero": 2,
+  "reaplicacao": false,
+  "banca": "FBC",
+  "data_prova": "2015-09-20",
+  "status_data": "confirmada",
+  "fonte_url": "https://cfc.org.br/exame-de-suficiencia-anteriores/2o-exame-de-suficiencia-de-2015/"
+ },
+ "prova": {
+  "caderno_tipo": "único",
+  "pdf_url": "https://cfc.org.br/wp-content/uploads/2025/03/2015_2_bac_prova.pdf",
+  "pdf_hash": "ebddd41557bdaa205f0036f75ef7b756cf58ca346009d3c6e6c8ed9ae299b34f",
+  "gabarito_url": "https://cfc.org.br/wp-content/uploads/2025/03/2015_2_bac_gabarito.pdf",
+  "gabarito_origem": "oficial",
+  "gabarito_status": "definitivo"
+ },
+ "falhas": [],
+ "questoes": [
+  {
+   "id": "2015.2-01",
+   "numero": 1,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou, em 31.12.2014, os saldos, abaixo, extraídos do Balancete de Verificação.\n\n{{tabela:1}}\n\n**Com base nos dados apresentados e desconsiderando-se os tributos sobre o lucro, o Resultado Líquido do período é de**:",
+   "alternativas": {
+    "A": "R$75.450,00.",
+    "B": "R$76.000,00.",
+    "C": "R$80.650,00.",
+    "D": "R$90.650,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Saldos"
+      ],
+      [
+       "Banco Conta Movimento",
+       "R$40.000,00"
+      ],
+      [
+       "Estoque de Mercadorias",
+       "R$90.000,00"
+      ],
+      [
+       "Receita Bruta de Vendas",
+       "R$420.000,00"
+      ],
+      [
+       "Custo das Mercadorias Vendidas",
+       "R$170.000,00"
+      ],
+      [
+       "ICMS sobre Vendas",
+       "R$71.400,00"
+      ],
+      [
+       "PIS sobre Faturamento",
+       "R$6.930,00"
+      ],
+      [
+       "Cofins sobre Faturamento",
+       "R$31.920,00"
+      ],
+      [
+       "ICMS a Recuperar",
+       "R$20.000,00"
+      ],
+      [
+       "PIS a Recuperar",
+       "R$500,00"
+      ],
+      [
+       "Cofins a Recuperar",
+       "R$2.000,00"
+      ],
+      [
+       "Devolução de Vendas",
+       "R$10.000,00"
+      ],
+      [
+       "Duplicatas a Receber",
+       "R$86.500,00"
+      ],
+      [
+       "Duplicatas a Pagar",
+       "R$120.000,00"
+      ],
+      [
+       "Despesas com Salários",
+       "R$32.000,00"
+      ],
+      [
+       "Comissões de Vendedores",
+       "R$18.000,00"
+      ],
+      [
+       "Despesas de Juros",
+       "R$1.700,00"
+      ],
+      [
+       "Receitas de Juros",
+       "R$2.600,00"
+      ],
+      [
+       "Seguros Pagos Antecipadamente",
+       "R$4.650,00"
+      ],
+      [
+       "Imóveis de Uso",
+       "R$75.000,00"
+      ],
+      [
+       "Capital a Integralizar",
+       "R$10.000,00"
+      ],
+      [
+       "Reserva de Lucros",
+       "R$30.000,00"
+      ],
+      [
+       "Capital Subscrito",
+       "R$98.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q01.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-02",
+   "numero": 2,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação à Demonstração das Mutações do Patrimônio Líquido – DMPL, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\nI. A Demonstração das Mutações do Patrimônio Líquido – DMPL é uma demonstração de apresentação obrigatória pela Lei das Sociedades por Ações.\n\nII. A Demonstração das Mutações do Patrimônio Líquido – DMPL poderá substituir a Demonstração de Lucros e Prejuízos Acumulados – DLPA, pois as informações apresentadas na DLPA fazem parte da DMPL.\n\nIII. A Demonstração das Mutações do Patrimônio Líquido – DMPL evidencia quais contas sofreram alterações e os respectivos montantes, que deram origem às transformações ocorridas no Patrimônio Líquido.\n\nIV. A Demonstração das Mutações do Patrimônio Líquido – DMPL deve evidenciar apenas as alterações ocorridas no Patrimônio Líquido relativas à parte dos acionistas não controladores.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, V, F, V.",
+    "B": "F, V, V, F.",
+    "C": "V, F, F, V.",
+    "D": "V, F, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q02.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-03",
+   "numero": 3,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou os seguintes dados que foram extraídos de sua contabilidade:\n\n{{tabela:1}}\n\nA movimentação do estoque é composta por compras e baixa por vendas.\n\nTodas as compras foram efetuadas a prazo.\n\nA movimentação de fornecedores corresponde à contrapartida de compras e pagamentos.\n\nA Demonstração dos Fluxos de Caixa é elaborada pelo Método Direto.\n\n**Com base nos dados apresentados, o caixa consumido para pagamento de fornecedores é de**:",
+   "alternativas": {
+    "A": "R$40.000,00.",
+    "B": "R$60.000,00.",
+    "C": "R$410.000,00.",
+    "D": "R$450.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Estoque em 31.12.2013",
+       "R$140.000,00"
+      ],
+      [
+       "Estoque em 31.12.2014",
+       "R$80.000,00"
+      ],
+      [
+       "Saldo de Fornecedores em 31.12.2013",
+       "R$60.000,00"
+      ],
+      [
+       "Saldo de Fornecedores em 31.12.2014",
+       "R$20.000,00"
+      ],
+      [
+       "Custo das Mercadorias Vendidas",
+       "R$470.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q03.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-04",
+   "numero": 4,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A NBC TG 26 (R2) – Apresentação das Demonstrações Contábeis estabelece que as notas explicativas devem apresentar informação acerca das políticas contábeis específicas utilizadas na elaboração das demonstrações contábeis.\n\n**Acerca desse assunto, assinale a opção que apresenta o exemplo de divulgação de política contábil aplicada aos estoques que contemple apenas os requisitos de divulgação, de acordo com as Normas Brasileiras de Contabilidade**.",
+   "alternativas": {
+    "A": "Os estoques foram adquiridos e incorporados ao ativo da companhia a partir de um processo de compra, devidamente atestado pela área de controle interno da companhia. Periodicamente é avaliada a existência de itens a serem colocados em liquidação. O preço de venda é determinado a partir da identificação das despesas variáveis e fixas.",
+    "B": "Os estoques foram mensurados pelo custo de aquisição ou pelo valor realizável líquido, o que for menor. Para efeito de determinação do custo, a empresa adotou a média ponderada. Periodicamente, é avaliada a existência de perdas na realização dos estoques por quebras, danos, prazo de validade ou outros fatores.",
+    "C": "Os estoques são contabilizados diariamente, de acordo com as entradas no local de destinação para venda. As notas fiscais equivalentes a cada estocagem são contabilizadas, verificando-se a existência de tributos recuperáveis, fretes ou outros custos adicionais. Em média, as mercadorias são adquiridas para pagamento em 40 dias e são negociadas em um prazo médio de 20 dias.",
+    "D": "Os estoques são demonstrados pelo custo de aquisição líquido das perdas por realização identificadas, quando o valor do custo de aquisição for superior ao valor justo dos itens estocados. As perdas estimadas são calculadas e reconhecidas pelo Regime de Competência. A baixa do estoque é calculada por um dos métodos de valoração permitidos pelas Normas Brasileiras de Contabilidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q04.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "notas-explicativas",
+   "tema_relacionado": "estoques",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 26"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "A NBC TG 51 substitui a NBC TG 26 a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-05",
+   "numero": 5,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Industrial, ao analisar um determinado Ativo Imobilizado, identificou as seguintes evidências, em 31.12.2014:\n\n{{tabela:1}}\n\nSaldos contábeis:\n\n{{tabela:2}}\n\n**De acordo com a NBC TG 27 (R2) – Ativo Imobilizado, a perda por redução ao valor recuperável complementar a ser reconhecida no resultado, ao final do período de 2014, é de**:",
+   "alternativas": {
+    "A": "R$120.000,00.",
+    "B": "R$240.000,00.",
+    "C": "R$1.040.000,00.",
+    "D": "R$1.200.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Informações:",
+       ""
+      ],
+      [
+       "Valor líquido de venda",
+       "R$2.040.000,00"
+      ],
+      [
+       "Valor em uso",
+       "R$2.000.000,00"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Valor contábil bruto – custo de aquisição",
+       "R$3.200.000,00"
+      ],
+      [
+       "Depreciações acumuladas",
+       "R$800.000,00"
+      ],
+      [
+       "Perda estimada em valor não recuperável",
+       "R$240.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q05.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-recuperavel",
+   "tema_relacionado": "imobilizado",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 27"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-06",
+   "numero": 6,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária assina um contrato de longo prazo, para a construção de um navio. O preço atual do navio é de R$390.000,00, e o custo estimado da obra é de R$285.000,00.\n\nNo primeiro ano, a Sociedade Empresária incorre em custos, no valor de R$67.500,00, diretamente vinculados à produção do navio.\n\n**Com base nos dados apresentados e considerando-se a NBC TG 30 – Receitas e a NBC TG 17 – Contratos de Construção, especificamente, Método da Percentagem Completada, o valor do Lucro Bruto a ser apresentado pela empresa no primeiro ano é de**:",
+   "alternativas": {
+    "A": "R$11.682,69.",
+    "B": "R$15.986,84.",
+    "C": "R$24.868,42.",
+    "D": "R$92.368,42."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q06.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "receitas",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 30",
+    "NBC TG 17"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Receita: a NBC TG 47 passou a valer em 2018.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-07",
+   "numero": 7,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Um posto de combustível comercializa, por mês, aproximadamente 100.000 litros de etanol. Em determinado momento, constatou um índice de evaporação de 0,5% desse produto. O Conselho Nacional do Petróleo considera normal um índice de até 0,6% de evaporação.\n\n**Segundo a NBC TG 16 (R1) – Estoques, o valor decorrente da evaporação é considerado**:",
+   "alternativas": {
+    "A": "um desperdício e não pode ser contabilizado, exceto por determinação judicial.",
+    "B": "um passivo a ser reembolsado pelo fornecedor, visto que a evaporação é conhecida até pelo Código Tributário Nacional.",
+    "C": "uma perda de operações descontinuadas, e só pode ser contabilizada no período em que for formalmente confirmada a evaporação, por meio de medição.",
+    "D": "uma redução no resultado do período, visto que a evaporação é considerada normal e deve ser baixada do estoque periodicamente."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q07.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 16",
+    "Lei 5.172/1966"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-08",
+   "numero": 8,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Acerca da NBC TG 25 (R1) – Provisões, Passivos Contingentes e Ativos Contingentes, julgue os itens abaixo e, em seguida, assinale a opção **CORRETA**.\n\nI. Presumindo-se que possa ser feita uma estimativa confiável, as provisões são reconhecidas como passivo porque são obrigações presentes, e é provável que uma saída de recursos que incorporam benefícios econômicos seja necessária para liquidar a obrigação.\n\nII. Passivos Contingentes não são reconhecidos como passivo porque são obrigações possíveis, visto que ainda há de ser confirmado se a entidade tem, ou não, uma obrigação presente que possa conduzir a uma saída de recursos que incorporam benefícios econômicos ou obrigações presentes que não satisfazem aos critérios de reconhecimento da NBC TG 25 (R1).\n\nIII. Os Ativos Contingentes são reconhecidos nas demonstrações contábeis, pois tratam-se de resultados que virão a ser realizados.\n\n**Estão CORRETOS os itens**:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I, II e III.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q08.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "provisoes",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 25"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-09",
+   "numero": 9,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária iniciou suas atividades em 2.1.2014 e, ao final do ano, apresentou os saldos abaixo.\n\n{{tabela:1}}\n\n**Com base nos saldos apresentados, é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "o valor do Ativo Circulante é de R$537.233,00.",
+    "B": "o valor do Ativo Não Circulante é de R$401.642,00.",
+    "C": "o valor do Passivo Circulante é de R$276.496,00.",
+    "D": "o valor do Patrimônio Líquido é de R$369.714,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Saldos em 31.12.2014"
+      ],
+      [
+       "Ações de Emissão Própria em Tesouraria",
+       "R$2.239,00"
+      ],
+      [
+       "Caixa e Equivalente de Caixa",
+       "R$57.583,00"
+      ],
+      [
+       "Capital a Integralizar",
+       "R$24.592,00"
+      ],
+      [
+       "Capital Subscrito",
+       "R$331.991,00"
+      ],
+      [
+       "Contas a Pagar",
+       "R$8.067,00"
+      ],
+      [
+       "Depreciação Acumulada",
+       "R$62.896,00"
+      ],
+      [
+       "Dividendos a Pagar",
+       "R$174.272,00"
+      ],
+      [
+       "Duplicatas a Receber",
+       "R$170.875,00"
+      ],
+      [
+       "Duplicatas a Receber de Longo Prazo",
+       "R$56.960,00"
+      ],
+      [
+       "Estoque de Mercadorias para Revenda",
+       "R$282.985,00"
+      ],
+      [
+       "Financiamentos a Pagar de Longo Prazo",
+       "R$113.915,00"
+      ],
+      [
+       "Fornecedores",
+       "R$202.663,00"
+      ],
+      [
+       "Imóveis de Uso",
+       "R$405.339,00"
+      ],
+      [
+       "Reserva Estatutária",
+       "R$51.384,00"
+      ],
+      [
+       "Reserva Legal",
+       "R$13.170,00"
+      ],
+      [
+       "Salários a Pagar",
+       "R$65.766,00"
+      ],
+      [
+       "Títulos a Receber",
+       "R$23.551,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q09.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-10",
+   "numero": 10,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou os seguintes dados para a elaboração da Demonstração do Valor Adicionado em 2014:\n\n{{tabela:1}}\n\n{{tabela:2}}\n\n{{tabela:3}}\n\n**Considerando-se que houve apenas esses saldos e movimentações, o Valor Adicionado Bruto, na Demonstração do Valor Adicionado, é igual a**:",
+   "alternativas": {
+    "A": "R$28.300,00.",
+    "B": "R$40.000,00.",
+    "C": "R$70.000,00.",
+    "D": "R$110.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Valor bruto das vendas de mercadorias",
+       "R$110.000,00"
+      ],
+      [
+       "PIS sobre vendas",
+       "R$4.015,00"
+      ],
+      [
+       "Cofins sobre vendas",
+       "R$8.360,00"
+      ],
+      [
+       "ICMS sobre vendas",
+       "R$19.800,00"
+      ],
+      [
+       "Valor líquido das vendas",
+       "R$77.825,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Valor bruto das compras de mercadorias",
+       "R$70.000,00"
+      ],
+      [
+       "PIS sobre compras a recuperar",
+       "R$2.555,00"
+      ],
+      [
+       "Cofins sobre compras a recuperar",
+       "R$5.320,00"
+      ],
+      [
+       "ICMS sobre compras a recuperar",
+       "R$12.600,00"
+      ],
+      [
+       "Valor líquido das compras",
+       "R$49.525,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Estoque Inicial de Mercadorias",
+       "0,00"
+      ],
+      [
+       "Estoque Final de Mercadorias",
+       "0,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q10.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dva",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-11",
+   "numero": 11,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou, em 31.12.2014, os seguintes saldos, após o encerramento e destinação do resultado do período:\n\n{{tabela:1}}\n\n**Com base nessas informações, o total do Patrimônio Líquido, em 31.12.2014, é de**:",
+   "alternativas": {
+    "A": "R$167.000,00.",
+    "B": "R$166.000,00.",
+    "C": "R$138.000,00.",
+    "D": "R$136.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Saldos"
+      ],
+      [
+       "Ações de Emissão Própria em Tesouraria",
+       "R$1.000,00"
+      ],
+      [
+       "Aplicações Financeiras de Liquidez Imediata",
+       "R$28.000,00"
+      ],
+      [
+       "Caixa e Equivalente de Caixa",
+       "R$17.000,00"
+      ],
+      [
+       "Capital a Integralizar",
+       "R$15.000,00"
+      ],
+      [
+       "Capital Subscrito",
+       "R$110.000,00"
+      ],
+      [
+       "Depreciação Acumulada",
+       "R$14.000,00"
+      ],
+      [
+       "Duplicatas a Receber",
+       "R$31.000,00"
+      ],
+      [
+       "Edificações de Uso",
+       "R$50.000,00"
+      ],
+      [
+       "Estoques de Mercadorias para Revenda",
+       "R$64.000,00"
+      ],
+      [
+       "Fornecedores de Curto Prazo",
+       "R$47.000,00"
+      ],
+      [
+       "ICMS a Recolher",
+       "R$25.000,00"
+      ],
+      [
+       "Investimentos Avaliados pelo Método da Equivalência Patrimonial",
+       "R$42.000,00"
+      ],
+      [
+       "Reserva Legal",
+       "R$13.000,00"
+      ],
+      [
+       "Reservas Estatutárias",
+       "R$29.000,00"
+      ],
+      [
+       "Salários e Encargos a Pagar",
+       "R$22.000,00"
+      ],
+      [
+       "Terrenos para Uso",
+       "R$12.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q11.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": "patrimonio",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-12",
+   "numero": 12,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária Investidora apresentava, em 31.12.2014, as seguintes informações relativas às suas participações societárias.\n\n{{tabela:1}}\n\nNo ano de 2014, não existiam resultados não realizados de transações entre a sociedade e suas investidas, e não foi observada nenhuma outra movimentação no Patrimônio Líquido das investidas, além do Lucro ou Prejuízo apurado em 31.12.2014.\n\n**Considerando-se os dados informados, o Resultado de Equivalência Patrimonial apurado pela Investidora, em 31.12.2014, é de**:",
+   "alternativas": {
+    "A": "R$660.000,00.",
+    "B": "R$610.000,00.",
+    "C": "R$540.000,00.",
+    "D": "R$520.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Empresa",
+       "Tipo de Participação",
+       "Participação no Capital da Investida",
+       "Resultado da Investida, apurado em 31.12.2014"
+      ],
+      [
+       "B",
+       "Sem influência significativa",
+       "15%",
+       "R$600.000,00"
+      ],
+      [
+       "C",
+       "Coligada",
+       "25%",
+       "(R$200.000,00)"
+      ],
+      [
+       "D",
+       "Controlada",
+       "60%",
+       "R$900.000,00"
+      ],
+      [
+       "E",
+       "Coligada",
+       "30%",
+       "R$100.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q12.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "equivalencia-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-13",
+   "numero": 13,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária adquiriu, em 30.11.2014, uma máquina por R$39.000,00. Para deixar a máquina em condição de funcionamento, foi necessária a instalação, que foi feita pelo vendedor, sem custo adicional, em 31.12.2014. A vida útil da máquina foi estimada em 150 meses; e o valor residual é de R$6.000,00. Para o cálculo da depreciação, foi adotado o Método das Quotas Constantes.\n\n**Considerando-se os dados informados, o saldo da conta Depreciação Acumulada, em 31.8.2015, é de**:",
+   "alternativas": {
+    "A": "R$1.760,00.",
+    "B": "R$1.980,00.",
+    "C": "R$2.080,00.",
+    "D": "R$2.340,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q13.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "depreciacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-14",
+   "numero": 14,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária importou mercadoria por um valor equivalente a R$21.400,00. Foram gastos mais R$2.421,00 com seguro e tarifas aduaneiras. Além dos valores citados, a Sociedade Empresária incorreu nos seguintes tributos, dos quais apenas o Imposto de Importação não é recuperável:\n\n{{tabela:1}}\n\n**Considerando-se os dados informados, o custo de aquisição das mercadorias é igual a**:",
+   "alternativas": {
+    "A": "R$29.737,35.",
+    "B": "R$31.416,12.",
+    "C": "R$32.158,35.",
+    "D": "R$42.195,13."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Tributo",
+       "Valor"
+      ],
+      [
+       "Imposto de Importação",
+       "R$8.337,35"
+      ],
+      [
+       "ICMS",
+       "R$7.595,12"
+      ],
+      [
+       "PIS",
+       "R$393,05"
+      ],
+      [
+       "Cofins",
+       "R$2.048,61"
+      ],
+      [
+       "Total dos Tributos",
+       "R$18.374,13"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q14.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": "mercadorias",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-15",
+   "numero": 15,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 30.11.2014, a Sociedade Empresária 1 vendeu, por R$100.000,00, mercadorias para sua controlada, a Sociedade Empresária 2.\n\nO custo das mercadorias vendidas nessa transação foi de R$60.000,00.\n\nEm 31.12.2014, a Sociedade Empresária 2 mantinha 100% das mercadorias adquiridas em Estoque de Mercadorias.\n\nA Sociedade Empresária 1 detém 75% do Capital da Sociedade Empresária 2.\n\nNos balanços individuais, as empresas apresentaram, em 31.12.2014, os seguintes saldos de Estoque de Mercadorias:\n\n{{tabela:1}}\n\n**Considerando-se os dados informados e desconsiderando-se a incidência de tributos, no Balanço Patrimonial Consolidado, o saldo da conta de Estoque de Mercadorias será de**:",
+   "alternativas": {
+    "A": "R$310.000,00.",
+    "B": "R$330.000,00.",
+    "C": "R$340.000,00.",
+    "D": "R$370.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Sociedade Empresária 1:",
+       "R$270.000,00"
+      ],
+      [
+       "Sociedade Empresária 2:",
+       "R$100.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q15.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "consolidacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-16",
+   "numero": 16,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária realizou gastos para tentar a descoberta da cura de determinada doença.\n\n- Os relatórios da tesouraria indicam que os gastos foram pagos à vista e podem ser mensurados com confiabilidade.\n- Os relatórios da controladoria registram que os gastos foram devidamente aprovados pela direção.\n- Os relatórios da equipe técnica apontam que foram realizados grandes avanços na direção desejada e que é possível que os primeiros sinais de viabilidade técnica venham a ser coletados entre dois e cinco anos.\n\n**Diante da situação exposta e considerando-se apenas esse fato, é CORRETO afirmar que, no encerramento do exercício, ocorreram os seguintes efeitos sobre os respectivos registros contábeis da entidade que realizou os gastos**:",
+   "alternativas": {
+    "A": "Aumento e redução no Ativo.",
+    "B": "Aumento no Ativo e no Patrimônio Líquido.",
+    "C": "Redução no Ativo e no Passivo Exigível.",
+    "D": "Redução no Ativo e no Patrimônio Líquido."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q16.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "intangivel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-17",
+   "numero": 17,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Indústria apresenta os seguintes custos de produção referentes ao mês de janeiro de 2015:\n\n{{tabela:1}}\n\nOs Custos Fixos do mês totalizaram R$6.500,00. Esses custos fixos são indiretos e distribuídos entre os produtos na proporção da matéria-prima consumida, nos casos em que o critério exige alocação de tais custos.\n\n**Com base nos dados acima, é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "o custo do produto A, calculado com base no Custeio Variável, é de R$21.100,00.",
+    "B": "o custo do produto A, calculado com base no Custeio Variável, é de R$25.650,00.",
+    "C": "o custo do produto B, calculado com base no Custeio por Absorção, é de R$5.600,00.",
+    "D": "o custo do produto C, calculado com base no Custeio por Absorção, é de R$3.300,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Produtos",
+       "Matéria-Prima",
+       "Mão de Obra"
+      ],
+      [
+       "A",
+       "R$9.100,00",
+       "R$12.000,00"
+      ],
+      [
+       "B",
+       "R$2.600,00",
+       "R$3.000,00"
+      ],
+      [
+       "C",
+       "R$1.300,00",
+       "R$2.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q17.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "rateio-cif",
+   "tema_relacionado": "absorcao-variavel",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-18",
+   "numero": 18,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 15.12.2014, uma Sociedade Empresária, cuja moeda funcional é o Real, adquiriu mercadoria para revenda importada, a prazo, com pagamento previsto para 15.1.2015, com base na cotação de uma moeda estrangeira – nesse caso, hipotética e denominada Estrangeiro (ES$)\\* –, no montante de ES$10.000,00. Sabe-se que a mercadoria não havia sido revendida nem o pagamento efetuado até 31.12.2014. As taxas de câmbio do Estrangeiro (ES$), em relação ao Real (R$), estão apresentadas na tabela a seguir:\n\n{{tabela:1}}\n\nEm 31.12.2014, o preço de venda estimado para a mercadoria mencionada era de R$26.000,00, e a despesa para vender era de R$2.000,00.\n\n**Considerando-se que não havia saldos anteriores de estoque, com base apenas nas informações ora apresentadas e desconsiderando-se os aspectos tributários, o valor dessa mercadoria a ser apresentado no Balanço Patrimonial, encerrado em 31.12.2014, é de**:",
+   "alternativas": {
+    "A": "R$18.000,00.",
+    "B": "R$20.000,00.",
+    "C": "R$21.000,00.",
+    "D": "R$24.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Data",
+       "Estrangeiro (ES$)*",
+       "Real (R$)"
+      ],
+      [
+       "15.12.2014",
+       "1,00",
+       "1,80"
+      ],
+      [
+       "31.12.2014",
+       "1,00",
+       "2,00"
+      ],
+      [
+       "15.1.2015",
+       "1,00",
+       "2,10"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q18.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "variacao-cambial",
+   "tema_relacionado": "estoques",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-19",
+   "numero": 19,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou os seguintes gastos mensais:\n\n{{tabela:1}}\n\n**Considerando-se as terminologias utilizadas em custos, assinale a opção CORRETA**.",
+   "alternativas": {
+    "A": "O total dos investimentos é de R$60.000,00; e o total das despesas é de R$32.000,00.",
+    "B": "O total dos investimentos é de R$60.000,00; o total dos custos é de R$25.000,00; e o total das despesas é de R$7.000,00.",
+    "C": "O total dos investimentos é de R$85.000,00; e o total das despesas é de R$7.000,00.",
+    "D": "O total dos investimentos é de R$85.000,00; o total dos custos é de R$2.000,00; e o total das despesas é de R$5.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Aquisição de matéria-prima no período",
+       "R$25.000,00"
+      ],
+      [
+       "Comissão devida aos vendedores pela venda de produtos no mês",
+       "R$5.000,00"
+      ],
+      [
+       "Tributos sobre o lucro",
+       "R$2.000,00"
+      ],
+      [
+       "Imobilizado adquirido a prazo",
+       "R$60.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q19.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-classificacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-20",
+   "numero": 20,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou, no mês de agosto de 2015, os saldos abaixo:\n\n{{tabela:1}}\n\n**Informações adicionais**:\n\n- Os custos de mão de obra direta foram de R$22.500,00.\n- Os custos indiretos de fabricação foram de R$27.000,00.\n- Não foram feitas compras de matérias-primas no período.\n- Não houve registros de perdas por redução ao valor realizado líquido ou de outras perdas em estoque.\n\n**O custo dos produtos vendidos no período foi de**:",
+   "alternativas": {
+    "A": "R$20.250,00.",
+    "B": "R$24.750,00.",
+    "C": "R$49.500,00.",
+    "D": "R$58.500,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Inicial",
+       "Final"
+      ],
+      [
+       "Estoque de Matéria-Prima",
+       "R$18.000,00",
+       "R$13.500,00"
+      ],
+      [
+       "Estoque de Produtos em Elaboração",
+       "R$9.000,00",
+       "R$11.250,00"
+      ],
+      [
+       "Estoque de Produtos Acabados",
+       "R$6.750,00",
+       "R$33.750,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q20.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custo-producao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-21",
+   "numero": 21,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Indústria produz apenas um produto. No mês de agosto de 2015, produziu e vendeu 300 unidades desse produto.\n\nOs custos e as despesas para produzir e vender os produtos foram os seguintes:\n\n- R$10,00 por unidade de custos variáveis.\n- R$8,00 por unidade de despesas variáveis.\n- R$12,00 por unidade de custos fixos.\n- R$7,00 por unidade de despesas fixas.\n\n**Com base nos dados acima e considerando-se que não havia saldo inicial, o custo total dos produtos produzidos e vendidos, utilizando-se o Custeio por Absorção, foi de**:",
+   "alternativas": {
+    "A": "R$5.700,00.",
+    "B": "R$6.600,00.",
+    "C": "R$8.100,00.",
+    "D": "R$11.100,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q21.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "absorcao-variavel",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-22",
+   "numero": 22,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC T 16 – Normas Brasileiras de Contabilidade Aplicadas ao Setor Público, especificamente à Depreciação, Amortização e Exaustão, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\nI. Depreciação é a redução do valor dos bens tangíveis pelo desgaste ou perda de utilidade por uso, ação da natureza ou obsolescência.\n\nII. Valor residual é o montante líquido que a entidade, com razoável segurança, espera obter por um ativo no fim de sua vida útil econômica, deduzidos os gastos esperados para sua alienação.\n\nIII. Amortização é a redução do valor aplicado na aquisição de direitos de propriedade e quaisquer outros, inclusive ativos intangíveis, com existência ou exercício de duração limitada, ou cujo objeto sejam bens de utilização por prazo legal ou contratualmente limitado.\n\nIV. Valor líquido contábil é o valor do bem registrado na Contabilidade, em determinada data, deduzido da correspondente depreciação, amortização ou exaustão acumulada.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, F, V.",
+    "B": "F, V, F, V.",
+    "C": "V, F, V, F.",
+    "D": "V, V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q22.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-imobilizado",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC T 16"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-23",
+   "numero": 23,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considerando-se a Lei n.º 4.320/1964, a Lei Complementar n.º 101/2000 e as Normas Brasileiras de Contabilidade Aplicadas ao Setor Público, em relação às Demonstrações Contábeis Aplicadas ao Setor Público, assinale a opção **INCORRETA**.",
+   "alternativas": {
+    "A": "A Demonstração das Variações Patrimoniais evidenciará as alterações verificadas no patrimônio, resultantes ou independentes da execução orçamentária, e indicará o resultado patrimonial do exercício.",
+    "B": "A redução por dividendos, o acréscimo por doações e subvenções para investimentos recebidos e o acréscimo por subscrição e integralização de capital são exemplos de itens que afetam o Patrimônio Líquido e, conjuntamente, o Ativo e o Passivo, apresentados na Demonstração das Mutações do Patrimônio Líquido.",
+    "C": "O Balanço Financeiro demonstra receitas e despesas previstas em confronto com as realizadas em sua estrutura; evidencia as receitas e as despesas orçamentárias por categoria econômica; confronta o orçamento inicial e as suas alterações com a execução; demonstra o resultado orçamentário; e discrimina as receitas por fonte e as despesas por grupo de natureza.",
+    "D": "O Balanço Patrimonial demonstrará o Ativo Financeiro, o Ativo Permanente, o Passivo Financeiro, o Passivo Permanente, o Saldo Patrimonial e as Contas de Compensação."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q23.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-demonstracoes",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 4.320/1964",
+    "Lei Complementar 101/2000"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Instrumentos financeiros: a NBC TG 48 passou a valer em 2018. Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-24",
+   "numero": 24,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC T 16.10 – Avaliação e Mensuração de Ativos e Passivos em Entidades do Setor Público, em relação aos Estoques, assinale a opção **INCORRETA**.",
+   "alternativas": {
+    "A": "Deve ser adotado o método UEPS para mensuração e avaliação das saídas do almoxarifado.",
+    "B": "Deve ser adotado o valor de mercado, se o valor de aquisição, de produção ou de construção for superior ao valor de mercado.",
+    "C": "Os estoques são mensurados ou avaliados com base no valor de aquisição ou no valor de produção ou de construção.",
+    "D": "Os resíduos e os refugos devem ser mensurados, na falta de critério mais adequado, pelo valor realizável líquido."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q24.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-estoques",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC T 16.10"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-25",
+   "numero": 25,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Comercial informa que o seu ciclo operacional é, em média, de 50 dias; o prazo médio de rotação de estoque é de 20 dias; o prazo médio de recebimento é de 30 dias; e o prazo médio de pagamento dos fornecedores é de 15 dias.\n\n**Com base nos dados apresentados, assinale a opção CORRETA**.",
+   "alternativas": {
+    "A": "Como o ciclo operacional da empresa é, em média, de 50 dias, e o prazo médio de recebimento é de 30 dias, a empresa permanece, em média, 20 dias sem cobertura de fontes operacionais.",
+    "B": "Como o ciclo operacional da empresa é, em média, de 50 dias, o prazo médio de recebimento é de 30 dias, e o prazo de pagamento de fornecedores é de 15 dias, a empresa permanece, em média, 5 dias sem cobertura de fontes operacionais.",
+    "C": "Como o prazo de rotação de estoque conjugado com o de recebimento das vendas ocorrerá, em média, 35 dias depois do prazo médio de pagamento dos fornecedores, a empresa permanece, em média, 35 dias sem cobertura de fontes operacionais.",
+    "D": "Como o prazo de rotação de estoque conjugado com o de recebimento das vendas ocorrerá, em média, em 30 dias, e o prazo médio de pagamento de fornecedores é de 15 dias, a empresa permanece, em média, 15 dias sem cobertura de fontes operacionais."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q25.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ciclos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-26",
+   "numero": 26,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade apresentou os seguintes dados, para efeito de planejamento de vendas para o mês de setembro de 2015:\n\n{{tabela:1}}\n\n**Com base nos dados apresentados, é CORRETO afirmar que o Ponto de Equilíbrio Contábil é de**:",
+   "alternativas": {
+    "A": "1.500 unidades.",
+    "B": "1.700 unidades.",
+    "C": "600 unidades.",
+    "D": "680 unidades."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Dados",
+       "Valor"
+      ],
+      [
+       "Custos e Despesas Variáveis",
+       "R$300,00 por unidade"
+      ],
+      [
+       "Custos e Despesas Fixos",
+       "R$600.000,00 ao mês"
+      ],
+      [
+       "Preço de Venda",
+       "R$700,00 por unidade"
+      ],
+      [
+       "Lucro desejado",
+       "R$80.000,00 no período"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q26.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ponto-equilibrio",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-27",
+   "numero": 27,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Indústria fabrica quatro tipos de produtos e obtém as margens de contribuição a seguir discriminadas:\n\n{{tabela:1}}\n\nNa fabricação dos quatro produtos, é utilizado um mesmo tipo de material secundário, nas seguintes quantidades:\n\n{{tabela:2}}\n\nNo mês de julho, ocorreu uma escassez do material secundário no mercado. A indústria identificou que não dispõe, em seus estoques, de materiais em quantidade suficiente para fabricar os produtos e atender à demanda pelos quatro produtos.\n\n**Considerando-se as informações fornecidas e que o mercado absorve todas as unidades produzidas, é CORRETO afirmar que, diante da escassez de material secundário, a indústria deverá priorizar a fabricação do**:",
+   "alternativas": {
+    "A": "produto 1, pois é o que apresenta maior margem de contribuição por fator limitativo da produção.",
+    "B": "produto 2, pois é o que apresenta menor margem de contribuição unitária.",
+    "C": "produto 3, pois é o que apresenta menor quantidade de material secundário por unidade produzida.",
+    "D": "produto 4, pois é o que apresenta maior preço de venda por produto."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Produto 1",
+       "Produto 2",
+       "Produto 3",
+       "Produto 4"
+      ],
+      [
+       "Preço de Venda",
+       "R$150,00",
+       "R$300,00",
+       "R$200,00",
+       "R$350,00"
+      ],
+      [
+       "Custos Variáveis",
+       "R$80,00",
+       "R$180,00",
+       "R$170,00",
+       "R$290,00"
+      ],
+      [
+       "Margem de Contribuição unitária",
+       "R$70,00",
+       "R$120,00",
+       "R$ 30,00",
+       "R$60,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Produto 1",
+       "Produto 2",
+       "Produto 3",
+       "Produto 4"
+      ],
+      [
+       "Quantidades de material secundário necessárias à fabricação de uma unidade de produto",
+       "2",
+       "5",
+       "1",
+       "3"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q27.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "margem-contribuicao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-28",
+   "numero": 28,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresenta os seguintes dados:\n\n{{tabela:1}}\n\n**Com base nos dados informados, o preço de venda mínimo do produto deve ser de, aproximadamente**:",
+   "alternativas": {
+    "A": "R$13,63.",
+    "B": "R$18,18.",
+    "C": "R$26,08.",
+    "D": "R$29,99."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Custo de Aquisição dos produtos",
+       "R$10,00"
+      ],
+      [
+       "ICMS sobre a venda",
+       "18,00%"
+      ],
+      [
+       "PIS sobre a venda",
+       "0,65%"
+      ],
+      [
+       "Cofins sobre a venda",
+       "3,00%"
+      ],
+      [
+       "Comissão sobre as vendas",
+       "5,00%"
+      ],
+      [
+       "Margem líquida desejada",
+       "40,00%"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q28.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "preco-venda",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-29",
+   "numero": 29,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o Código Tributário Nacional, considere as situações que extinguem o crédito tributário, apresentadas nos itens abaixo, e, em seguida, assinale a opção **CORRETA**.\n\nI. O pagamento antecipado e a homologação do lançamento.\n\nII. A decisão judicial passada em julgado.\n\nIII. A consignação em pagamento.\n\nIV. A concessão de medida liminar em mandado de segurança.\n\n**Estão CORRETAS as situações apresentadas nos itens**:",
+   "alternativas": {
+    "A": "I e II.",
+    "B": "I, II e III.",
+    "C": "I, III e IV.",
+    "D": "II, III e IV."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q29.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 5.172/1966"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-30",
+   "numero": 30,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação aos direitos trabalhistas dos empregados, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\nI. Todo empregado tem direito ao repouso semanal remunerado. A remuneração correspondente a esse repouso pode ser descontada quando o empregado não tiver frequência integral na semana.\n\nII. Os empregadores devem continuar a realizar o depósito na conta vinculada do FGTS ao empregado afastado para prestação do serviço militar obrigatório.\n\nIII. A remuneração do trabalho noturno nas atividades urbanas, realizado entre as 18h de um dia e as 6h do dia seguinte, terá um acréscimo de 10%, calculado sobre o valor do salário mínimo.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, V, F.",
+    "B": "F, V, V.",
+    "C": "V, F, V.",
+    "D": "V, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q30.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-trabalho",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Direito do trabalho: anterior à reforma da Lei 13.467/2017.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-31",
+   "numero": 31,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considerando-se o que dispõe o Código Civil para a Empresa Individual de Responsabilidade Limitada – EIRELI, assinale a opção **INCORRETA**.",
+   "alternativas": {
+    "A": "A Empresa Individual de Responsabilidade Limitada – EIRELI também poderá resultar da concentração das quotas de outra modalidade societária em um único sócio, independentemente das razões que motivaram tal concentração.",
+    "B": "A pessoa natural que constituir Empresa Individual de Responsabilidade Limitada – EIRELI poderá figurar em mais de uma empresa dessa modalidade, sendo permitida a adesão de apenas mais um sócio, desde que este seja especialista na atividade-fim da empresa.",
+    "C": "O nome empresarial deverá ser formado pela inclusão da expressão “EIRELI” após a firma ou da denominação social da empresa individual de responsabilidade limitada.",
+    "D": "Poderá ser atribuída à Empresa Individual de Responsabilidade Limitada – EIRELI, constituída para a prestação de serviços de qualquer natureza, a remuneração decorrente da cessão de direitos patrimoniais de autor ou de imagem, nome, marca ou voz de que seja detentor o titular da pessoa jurídica, vinculados à atividade profissional."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q31.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-sociedades",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 10.406/2002"
+   ],
+   "vigencia": "desatualizada",
+   "vigencia_motivo": "Trata da EIRELI, extinta pela Lei 14.195/2021.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-32",
+   "numero": 32,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária financia a compra de uma máquina de costura em três prestações mensais iguais, no valor de R$573,50, com a primeira prestação com vencimento um mês após a compra.\n\n**Considerando-se uma taxa de juros composta de 5% ao mês, o valor presente da máquina é de, aproximadamente**:",
+   "alternativas": {
+    "A": "R$1.991,69.",
+    "B": "R$1.720,50.",
+    "C": "R$1.634,48.",
+    "D": "R$1.561,78."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q32.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "amortizacao",
+   "tema_relacionado": "mat-investimentos",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-33",
+   "numero": 33,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária obteve uma receita total, no ano de 2014, no valor de R$31.200,00, distribuída mensalmente como segue:\n\n{{tabela:1}}\n\n**Analisando-se os dados e calculando-se as medidas de tendência central, pode-se afirmar que a mediana é de**:",
+   "alternativas": {
+    "A": "R$1.450,00.",
+    "B": "R$1.850,00.",
+    "C": "R$2.600,00.",
+    "D": "R$2.700,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Mês",
+       "Receita"
+      ],
+      [
+       "Janeiro",
+       "R$1.000,00"
+      ],
+      [
+       "Fevereiro",
+       "R$15.000,00"
+      ],
+      [
+       "Março",
+       "R$1.200,00"
+      ],
+      [
+       "Abril",
+       "R$1.500,00"
+      ],
+      [
+       "Maio",
+       "R$1.800,00"
+      ],
+      [
+       "Junho",
+       "R$2.700,00"
+      ],
+      [
+       "Julho",
+       "R$1.000,00"
+      ],
+      [
+       "Agosto",
+       "R$1.600,00"
+      ],
+      [
+       "Setembro",
+       "R$1.100,00"
+      ],
+      [
+       "Outubro",
+       "R$1.600,00"
+      ],
+      [
+       "Novembro",
+       "R$1.400,00"
+      ],
+      [
+       "Dezembro",
+       "R$1.300,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q33.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "est-descritiva",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-34",
+   "numero": 34,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Determinada empresa contratou empréstimo a juros compostos de 23,144% ao ano.\n\n**A taxa trimestral equivalente é de, aproximadamente**:",
+   "alternativas": {
+    "A": "7,715%.",
+    "B": "7,186%.",
+    "C": "5,786%.",
+    "D": "5,342%."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q34.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "taxas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-35",
+   "numero": 35,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG Estrutura Conceitual, no que se refere à inclusão na definição de Ativo, analise as condições apresentadas nos itens abaixo e, em seguida, assinale a opção **CORRETA**.\n\nI. Recurso com característica tangível.\n\nII. Recurso controlado pela entidade.\n\nIII. Recurso de propriedade da entidade.\n\nIV. Recurso do qual se espera que fluam benefícios econômicos futuros para a entidade.\n\nV. Recurso resultante de eventos passados.\n\n**De acordo com a NBC TG Estrutura Conceitual, são condições necessárias para o reconhecimento do Ativo os requisitos apresentados apenas nos itens**:",
+   "alternativas": {
+    "A": "I e III.",
+    "B": "I, III e IV.",
+    "C": "II, IV e V.",
+    "D": "III e V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q35.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-elementos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-36",
+   "numero": 36,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a definição de Ativo, constante na NBC TG Estrutura Conceitual, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\nI. Um bem do imobilizado que não tenha mais condição de ser usado e nenhum interesse do mercado por sua aquisição, sob qualquer forma, deve ser mantido no Ativo até que seja descartado fisicamente.\n\nII. Bens sob arrendamento financeiro não devem ser reconhecidos nas demonstrações do arrendatário, mas nas demonstrações do arrendador, devido ao fato de não haver ocorrido a transferência legal do bem, sendo facultado ao arrendatário apenas o seu uso e, não, a possibilidade de vendê-lo até que se obtenha a propriedade.\n\nIII. A alteração no uso de um ativo pode provocar alteração na sua capacidade de geração de fluxos de caixa futuros. Esse fato, todavia, não deve ensejar revisão de seu valor recuperável, uma vez que não lhe foi provocado nenhum dano, e os ativos são mensurados com base no custo histórico.\n\nIV. Considerando-se que um dos principais recursos capazes de gerar benefícios econômicos futuros são os conhecimentos das pessoas e ainda que, atualmente, há possibilidade de se reconhecerem ativos intangíveis. Se uma determinada empresa tiver desenvolvido uma equipe com forte capacidade de sinergia com o mercado, que lhe permita gerar diferencial competitivo, deve reconhecer esse item em seu ativo, já que é resultado de eventos passados.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, F, F.",
+    "B": "F, V, F, V.",
+    "C": "V, F, V, F.",
+    "D": "V, V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q36.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-elementos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-37",
+   "numero": 37,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a Resolução n.º 750/93, com redação dada pela Resolução CFC n.º 1.282/10, relacione os Princípios de Contabilidade, elencados na primeira coluna, com a respectiva descrição, apresentada na segunda coluna, e, em seguida, assinale a opção **CORRETA**.\n\n1 Princípio da Competência\n\n2 Princípio da Entidade\n\n3 Princípio da Oportunidade\n\n( ) Refere-se ao processo de mensuração e apresentação dos componentes patrimoniais para produzir informações íntegras e tempestivas.\n\n( ) O reconhecimento de receitas e despesas deve ocorrer nos períodos a que se referem, independentemente do recebimento ou pagamento.\n\n( ) Reconhece o patrimônio como objeto da contabilidade e afirma a autonomia patrimonial, a diferenciação de um patrimônio particular, entre outros patrimônios existentes.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "3, 1, 2.",
+    "B": "1, 3, 2.",
+    "C": "2, 1, 3.",
+    "D": "1, 2, 3."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q37.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "principios",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 750/1993",
+    "Resolução CFC 1.282/2010"
+   ],
+   "vigencia": "desatualizada",
+   "vigencia_motivo": "Trata dos Princípios de Contabilidade da Resolução CFC 750/1993, revogada em 2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-38",
+   "numero": 38,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o disposto na NBC TG 23 (R1) – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro, julgue os itens abaixo e, em seguida, assinale a opção **CORRETA**.\n\nI. O efeito da mudança de estimativa comporta aplicação retrospectiva, no caso de aplicação praticável, resultando no ajuste dos saldos anteriores impactados pela mudança.\n\nII. A mudança na estimativa de vida útil de um ativo depreciável deve ser tratada como mudança de política contábil com aplicação retrospectiva, quando praticável.\n\nIII. Na aplicação da mudança de uma política contábil de forma retrospectiva, quando for exigida e praticável, a entidade deve ajustar o saldo de abertura de cada componente do patrimônio líquido afetado para o período anterior mais antigo apresentado.\n\n**Está(ão) CORRETO(S) o(s) item(ns)**:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I, II e III.",
+    "D": "III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q38.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "politicas-erros",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 23"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-39",
+   "numero": 39,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a Resolução CFC n.º 750/93, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\nI. Os Princípios de Contabilidade representam a essência das doutrinas e teorias relativas à Ciência da Contabilidade, consoante o entendimento predominante nos universos científico e profissional do País.\n\nII. Os Princípios de Contabilidade representam as normas essenciais que determinam a ética no comportamento profissional.\n\nIII. Os Princípios de Contabilidade definem o Valor Justo como base universal para mensuração inicial para todos os componentes patrimoniais.\n\nIV. Os Princípios de Contabilidade concernem à Contabilidade no seu sentido mais amplo de ciência social, cujo objeto é o patrimônio das entidades.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, V, F, V.",
+    "B": "F, V, V, F.",
+    "C": "V, F, F, V.",
+    "D": "V, V, F, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q39.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "principios-nbc",
+   "tema": "principios",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 750/1993"
+   ],
+   "vigencia": "desatualizada",
+   "vigencia_motivo": "Trata dos Princípios de Contabilidade da Resolução CFC 750/1993, revogada em 2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-40",
+   "numero": 40,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considerando-se o Código de Ética Profissional do Contador, julgue os itens abaixo e, em seguida, assinale a opção **CORRETA**.\n\nI. No desempenho de suas funções, é vedado ao profissional da contabilidade exercer a profissão quando impedido ou facilitar, por qualquer meio, o seu exercício aos não habilitados ou impedidos.\n\nII. No desempenho de suas funções, é vedado ao profissional da contabilidade manter organização contábil sob forma não autorizada pela legislação pertinente.\n\nIII. No desempenho de suas funções, é permitido ao profissional da contabilidade valer-se de agenciador de serviços, mediante participação desse nos honorários a receber.\n\n**Estão CORRETOS os itens**:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I e III, apenas.",
+    "C": "I, II e III.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q40.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-41",
+   "numero": 41,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação ao Código de Ética Profissional do Contador, assinale a opção **CORRETA**.",
+   "alternativas": {
+    "A": "A transgressão aos preceitos do Código de Ética Profissional do Contador será julgada, originariamente, e em única instância, pelo Conselho Federal de Contabilidade, na condição de Tribunal Superior de Ética.",
+    "B": "Na aplicação dos diversos tipos de sanções éticas, a ação desenvolvida em defesa de prerrogativa profissional poderá ser considerada como agravante, o que implicará o aumento da pena a ser aplicada ao profissional.",
+    "C": "O Código de Ética Profissional do Contador é a norma de conduta que dá suporte ao exercício dos profissionais da contabilidade no exercício de sua função.",
+    "D": "O recebimento de denúncia de infração ao Código de Ética Profissional do Contador, pelo Conselho Federal de Contabilidade, suceder-se-á de comunicação ao denunciante, no prazo de 90 dias."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q41.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-42",
+   "numero": 42,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Na busca da expansão de seu escritório contábil, um contador divulgou, em jornal especializado, que possui qualificação técnica para avaliação de empresas e de haveres, bem como apresentou, com a devida autorização, a lista de seus principais clientes.\n\n**Considerando-se o que está estabelecido no Código de Ética Profissional do Contador, é CORRETO afirmar que a atitude do contador**:",
+   "alternativas": {
+    "A": "está em conformidade com o Código de Ética Profissional do Contador, pois é permitido divulgar lista que contenha o nome de seus clientes, se por estes autorizado, e fazer referências à qualificação técnica e conhecimentos específicos.",
+    "B": "está, parcialmente, em conformidade com o Código de Ética Profissional do Contador, pois, em nenhuma hipótese, é permitido divulgar a lista com o nome de seus clientes.",
+    "C": "está, parcialmente, em conformidade com o Código de Ética Profissional do Contador, pois, em nenhuma hipótese, é permitido fazer referências à qualificação técnica e conhecimentos específicos.",
+    "D": "não está em conformidade com o Código de Ética Profissional do Contador, pois não é permitido divulgar a lista com o nome de seus clientes nem fazer referências à qualificação técnica e conhecimentos específicos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q42.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-43",
+   "numero": 43,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TA 200 – Objetivos Gerais do Auditor Independente e a Condução da Auditoria em Conformidade com Normas de Auditoria, Risco de Detecção é:",
+   "alternativas": {
+    "A": "o risco de que o auditor expresse uma opinião de auditoria inadequada quando as demonstrações contábeis contiverem distorção relevante.",
+    "B": "o risco de que os procedimentos executados pelo auditor, para reduzir o risco de auditoria a um nível aceitavelmente baixo, não detectem uma distorção existente que possa ser relevante, individualmente ou em conjunto com outras distorções.",
+    "C": "o risco inerente à suscetibilidade de uma afirmação a respeito de uma transação, saldo contábil ou divulgação, a uma distorção que possa ser relevante, individualmente ou em conjunto com outras distorções, antes da consideração de quaisquer controles relacionados.",
+    "D": "o risco que uma distorção pode causar em uma afirmação sobre uma classe de transação, saldo contábil ou divulgação, e que possa ser relevante, individualmente ou em conjunto com outras distorções."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q43.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-objetivos",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 200"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-44",
+   "numero": 44,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Os Sócios \"A\", \"C\" e \"D\" de uma Sociedade Empresária decidiram excluir o Sócio \"B\" da sociedade.\n\nPara esse fim, solicitaram que o contador da empresa apresentasse o Balanço Patrimonial Especial em 31 de agosto de 2015, visando demonstrar ao Sócio \"B\" a sua parte nos haveres.\n\nO quadro de participação societária era assim constituído:\n\n{{tabela:1}}\n\nApós os ajustes, foi apresentado o Balanço Patrimonial Especial. O Patrimônio Líquido ficou assim representado:\n\n{{tabela:2}}\n\n**Com base nos dados acima, em uma Perícia Contábil de Apuração de Haveres, o valor apurado para ser pago ao Sócio \"B\" é de**:",
+   "alternativas": {
+    "A": "R$9.660,00.",
+    "B": "R$31.260,00.",
+    "C": "R$37.260,00.",
+    "D": "R$42.060,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Sócio “A”",
+       "23,00%"
+      ],
+      [
+       "Sócio “B”",
+       "12,00%"
+      ],
+      [
+       "Sócio “C”",
+       "25,00%"
+      ],
+      [
+       "Sócio “D”",
+       "40,00%"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Capital Subscrito",
+       "R$220.000,00"
+      ],
+      [
+       "Reservas de Lucro",
+       "R$50.000,00"
+      ],
+      [
+       "Prejuízos Acumulados",
+       "(R$40.000,00)"
+      ],
+      [
+       "Lucro apurado até 31.8.2015",
+       "R$80.500,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q44.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-lides",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Perícia: anterior ao Código de Processo Civil atual, em vigor desde 18/03/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-45",
+   "numero": 45,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária foi citada para apresentar os cálculos periciais referentes a um processo trabalhista.\n\nA sentença proferida em 1º grau, às folhas 59 a 67 dos autos, condenou a reclamada a pagar ao reclamante:\n\n- Horas extras diurnas, com 50% de acréscimo, 35 horas em outubro/2013, com integração no Repouso Semanal Remunerado – RSR.\n- Atualização monetária pelo índice fixo de 27%, abrangendo todo o período da verba reclamada até a data do laudo.\n- Juros de mora a contar da propositura da ação, que ocorreu em 1º de abril de 2015.\n\n**Informações Adicionais**:\n\n- A jornada de trabalho do reclamante era de 220 horas mensais.\n- A propositura da ação ocorreu em 1º de abril de 2015.\n- O laudo foi finalizado em 31 de julho de 2015.\n- Os Juros de Mora sobre o valor atualizado serão de 1% ao mês, regime de capitalização simples.\n- O salário, a quantidade de dias úteis e os domingos e feriados estão apresentados no quadro abaixo:\n\n{{tabela:1}}\n\n**De acordo com os dados apresentados, o valor total devido ao reclamante é de**:",
+   "alternativas": {
+    "A": "R$369,89.",
+    "B": "R$393,99.",
+    "C": "R$469,76.",
+    "D": "R$488,55."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Mês/Ano",
+       "Salário Base",
+       "Dias Úteis/ Domingos e Feriados"
+      ],
+      [
+       "Out/2013",
+       "R$1.250,00",
+       "25 dias úteis e 6 domingos/feriados."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q45.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-lides",
+   "tema_relacionado": "dir-trabalho",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Perícia: anterior ao Código de Processo Civil atual, em vigor desde 18/03/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-46",
+   "numero": 46,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TA 210 – Concordância com os Termos do Trabalho de Auditoria, analise os requisitos apresentados nos itens abaixo, quanto à obrigatoriedade de sua inclusão na carta de contratação de auditoria, e, em seguida, assinale a opção **CORRETA**.\n\nI. Objetivo e alcance da auditoria das demonstrações contábeis.\n\nII. Identificação da estrutura de relatório financeiro aplicável para a elaboração das demonstrações contábeis.\n\nIII. Referência à forma e ao conteúdo esperados de quaisquer relatórios a serem emitidos pelo auditor, e uma declaração de que existem circunstâncias em que um relatório pode ter forma e conteúdo diferentes do esperado.\n\nIV. As responsabilidades do auditor e as responsabilidades da administração, quanto ao trabalho de auditoria.\n\n**Devem ser incluídos na carta de contratação de auditoria os requisitos apresentados nos itens**:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I, II, III e IV.",
+    "C": "II e III, apenas.",
+    "D": "III e IV, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q46.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-documentacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 210"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-47",
+   "numero": 47,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TA 240 – Responsabilidade do Auditor em Relação a Fraude no Contexto da Auditoria de Demonstrações Contábeis, **NÃO** constitui aspecto do qual decorre informação contábil fraudulenta:",
+   "alternativas": {
+    "A": "a aplicação incorreta intencional dos princípios contábeis relativos a valores, classificação, forma de apresentação ou divulgação.",
+    "B": "a manipulação, falsificação ou alteração de registros contábeis que serviram de base à elaboração de demonstrações contábeis.",
+    "C": "a mentira ou omissão intencional nas demonstrações contábeis de eventos, operações ou outras informações significativas.",
+    "D": "a utilização não intencional de processos matemáticos imprecisos para a realização de estimativas relacionadas a ajustes contábeis."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2015.2/q47.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-fraude",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 240"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-48",
+   "numero": 48,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**Em Roma, faça como os brasileiros**\n\nOs romanos vivem a primeira hiperinflação da história. Os alemães batem a marca de 1.000% ao mês. Os húngaros, a de 1.000.000%. Mesmo assim, só existe um Pelé no mundo da inflação: o Brasil.\n\n{{tabela:1}}",
+   "enunciado_md": "Com base no texto, é INCORRETO afirmar que:",
+   "alternativas": {
+    "A": "o Brasil é único nos índices de inflação.",
+    "B": "a economia pode ser compreendida por meio da analogia com a vida no mar.",
+    "C": "expressões como “segurar as pontas” (l. 14) e “não deu outra” (l. 27) são comuns na linguagem informal, típicas de situações coloquiais de comunicação.",
+    "D": "as metáforas “O dinheiro é a ração da economia.” (l. 5), “souberam manter o peixinho da economia saudável.” (l. 9) e “o peixe da economia acabou sufocado” (l. 15-16) são exemplos de linguagem figurada."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "A economia é burra. Ou, pelo menos, mais simples do que parece. Tão"
+      ],
+      [
+       "",
+       "simples quanto um aquário de um peixe só. Se você jogar ração de menos ali, o"
+      ],
+      [
+       "",
+       "bichinho morre de fome; se der de mais, a ração rouba oxigênio da água, e o"
+      ],
+      [
+       "",
+       "peixe sufoca."
+      ],
+      [
+       "5",
+       "O dinheiro é a ração da economia. Se o governo imprimir de menos,"
+      ],
+      [
+       "",
+       "ela morre de fome – ninguém produz mais nada, porque ninguém vai ter"
+      ],
+      [
+       "",
+       "dinheiro para comprar mais nada. Só que, se você dá de mais, ela afoga de"
+      ],
+      [
+       "",
+       "tanta moeda. A inflação sufoca a economia."
+      ],
+      [
+       "",
+       "Na Grécia Antiga, souberam manter o peixinho da economia saudável."
+      ],
+      [
+       "10",
+       "Na hora em que a economia deu sinais de fome, eles aumentaram a quantidade"
+      ],
+      [
+       "",
+       "de dinheiro. E o Estado cortou um pouco a quantidade de prata em cada moeda"
+      ],
+      [
+       "",
+       "para ter como produzir mais moeda."
+      ],
+      [
+       "",
+       "Se exagerassem na dose, o remédio seria tão ruim quanto a doença."
+      ],
+      [
+       "",
+       "Mas souberam segurar as pontas. Em Roma, porém, a história foi diferente."
+      ],
+      [
+       "15",
+       "Quando tentaram a mesma solução por lá, o peixe da economia acabou"
+      ],
+      [
+       "",
+       "sufocado, e a consequência desse assassinato foi trágica: um período de"
+      ],
+      [
+       "",
+       "estagnação econômica que você conhece como Idade Média."
+      ],
+      [
+       "",
+       "E tudo tinha começado tão bem... Roma nasceu no século VIII a.C."
+      ],
+      [
+       "",
+       "como uma aldeiazinha. Em 500 a.C. já era uma república, com senado e tudo."
+      ],
+      [
+       "20",
+       "Mas ainda não usavam moedas por lá. O dinheiro ainda eram barras de cobre,"
+      ],
+      [
+       "",
+       "sacas de trigo, pepitas de sal grosso. A ideia de cunhar discos de metal só"
+      ],
+      [
+       "",
+       "chegaria por volta de 300 a.C. Foi mais uma coisa que eles copiaram dos"
+      ],
+      [
+       "",
+       "gregos, além do Panteão divino e da ideia de ter um governo mais ou menos"
+      ],
+      [
+       "",
+       "democrático. Era natural: cidades bem próximas de Roma, como Nápoles e"
+      ],
+      [
+       "25",
+       "outras do sul da Península Itálica, eram gregas antes de serem anexadas pelos"
+      ],
+      [
+       "",
+       "romanos. Então já usavam dracmas, a moeda helênica. Como ideia boa pega,"
+      ],
+      [
+       "",
+       "não deu outra: Roma começou a cunhar seu próprio dinheiro."
+      ],
+      [
+       "",
+       "Foi a melhor atitude que poderiam ter tomado. A introdução do dinheiro"
+      ],
+      [
+       "",
+       "serviu de combustível para a expansão das fronteiras do futuro império mais"
+      ],
+      [
+       "30",
+       "importante da história. [...]"
+      ],
+      [
+       "",
+       "Alexandre Versignassi. Crash: uma breve história da economia"
+      ],
+      [
+       "",
+       "– da Grécia Antiga ao século XXI. São Paulo: Leya, 2011. p. 49."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q48.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-49",
+   "numero": 49,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**Em Roma, faça como os brasileiros**\n\nOs romanos vivem a primeira hiperinflação da história. Os alemães batem a marca de 1.000% ao mês. Os húngaros, a de 1.000.000%. Mesmo assim, só existe um Pelé no mundo da inflação: o Brasil.\n\n{{tabela:1}}",
+   "enunciado_md": "De acordo com o texto, é INCORRETO afirmar que:",
+   "alternativas": {
+    "A": "o emprego de formas verbais “souberam”, “aumentaram”, “exagerassem” e “tentaram”, no terceiro e no quarto parágrafos, revela que o conceito de “Estado”, no singular, requer a ideia de plural.",
+    "B": "o uso do diminutivo, em “aldeiazinha” (l. 19), aumenta a ideia de pequenez e simplicidade que marcou o nascimento de Roma.",
+    "C": "a cunhagem de moedas é anterior à República romana.",
+    "D": "a introdução do dinheiro alimentou a expansão do império romano."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "A economia é burra. Ou, pelo menos, mais simples do que parece. Tão"
+      ],
+      [
+       "",
+       "simples quanto um aquário de um peixe só. Se você jogar ração de menos ali, o"
+      ],
+      [
+       "",
+       "bichinho morre de fome; se der de mais, a ração rouba oxigênio da água, e o"
+      ],
+      [
+       "",
+       "peixe sufoca."
+      ],
+      [
+       "5",
+       "O dinheiro é a ração da economia. Se o governo imprimir de menos,"
+      ],
+      [
+       "",
+       "ela morre de fome – ninguém produz mais nada, porque ninguém vai ter"
+      ],
+      [
+       "",
+       "dinheiro para comprar mais nada. Só que, se você dá de mais, ela afoga de"
+      ],
+      [
+       "",
+       "tanta moeda. A inflação sufoca a economia."
+      ],
+      [
+       "",
+       "Na Grécia Antiga, souberam manter o peixinho da economia saudável."
+      ],
+      [
+       "10",
+       "Na hora em que a economia deu sinais de fome, eles aumentaram a quantidade"
+      ],
+      [
+       "",
+       "de dinheiro. E o Estado cortou um pouco a quantidade de prata em cada moeda"
+      ],
+      [
+       "",
+       "para ter como produzir mais moeda."
+      ],
+      [
+       "",
+       "Se exagerassem na dose, o remédio seria tão ruim quanto a doença."
+      ],
+      [
+       "",
+       "Mas souberam segurar as pontas. Em Roma, porém, a história foi diferente."
+      ],
+      [
+       "15",
+       "Quando tentaram a mesma solução por lá, o peixe da economia acabou"
+      ],
+      [
+       "",
+       "sufocado, e a consequência desse assassinato foi trágica: um período de"
+      ],
+      [
+       "",
+       "estagnação econômica que você conhece como Idade Média."
+      ],
+      [
+       "",
+       "E tudo tinha começado tão bem... Roma nasceu no século VIII a.C."
+      ],
+      [
+       "",
+       "como uma aldeiazinha. Em 500 a.C. já era uma república, com senado e tudo."
+      ],
+      [
+       "20",
+       "Mas ainda não usavam moedas por lá. O dinheiro ainda eram barras de cobre,"
+      ],
+      [
+       "",
+       "sacas de trigo, pepitas de sal grosso. A ideia de cunhar discos de metal só"
+      ],
+      [
+       "",
+       "chegaria por volta de 300 a.C. Foi mais uma coisa que eles copiaram dos"
+      ],
+      [
+       "",
+       "gregos, além do Panteão divino e da ideia de ter um governo mais ou menos"
+      ],
+      [
+       "",
+       "democrático. Era natural: cidades bem próximas de Roma, como Nápoles e"
+      ],
+      [
+       "25",
+       "outras do sul da Península Itálica, eram gregas antes de serem anexadas pelos"
+      ],
+      [
+       "",
+       "romanos. Então já usavam dracmas, a moeda helênica. Como ideia boa pega,"
+      ],
+      [
+       "",
+       "não deu outra: Roma começou a cunhar seu próprio dinheiro."
+      ],
+      [
+       "",
+       "Foi a melhor atitude que poderiam ter tomado. A introdução do dinheiro"
+      ],
+      [
+       "",
+       "serviu de combustível para a expansão das fronteiras do futuro império mais"
+      ],
+      [
+       "30",
+       "importante da história. [...]"
+      ],
+      [
+       "",
+       "Alexandre Versignassi. Crash: uma breve história da economia"
+      ],
+      [
+       "",
+       "– da Grécia Antiga ao século XXI. São Paulo: Leya, 2011. p. 49."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q49.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-morfossintaxe",
+   "tema_relacionado": "port-interpretacao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2015.2-50",
+   "numero": 50,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir para responder às próximas perguntas**.\n\n**Em Roma, faça como os brasileiros**\n\nOs romanos vivem a primeira hiperinflação da história. Os alemães batem a marca de 1.000% ao mês. Os húngaros, a de 1.000.000%. Mesmo assim, só existe um Pelé no mundo da inflação: o Brasil.\n\n{{tabela:1}}",
+   "enunciado_md": "A respeito das justificativas para o emprego de sinais de pontuação, identifique o item INCORRETO.",
+   "alternativas": {
+    "A": "O uso do ponto-e vírgula, na linha 3, indica a oposição entre as ideias por ele separadas.",
+    "B": "Na linha 6, o emprego do travessão contribui para a construção dos sentidos de efeito e causa que culminam no segundo enunciado.",
+    "C": "Na linha 18, o uso de reticências marca enumeração inconclusa.",
+    "D": "O emprego dos dois-pontos na linha 24 introduz o esclarecimento ou a explicação do que se disse na oração anterior."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "A economia é burra. Ou, pelo menos, mais simples do que parece. Tão"
+      ],
+      [
+       "",
+       "simples quanto um aquário de um peixe só. Se você jogar ração de menos ali, o"
+      ],
+      [
+       "",
+       "bichinho morre de fome; se der de mais, a ração rouba oxigênio da água, e o"
+      ],
+      [
+       "",
+       "peixe sufoca."
+      ],
+      [
+       "5",
+       "O dinheiro é a ração da economia. Se o governo imprimir de menos,"
+      ],
+      [
+       "",
+       "ela morre de fome – ninguém produz mais nada, porque ninguém vai ter"
+      ],
+      [
+       "",
+       "dinheiro para comprar mais nada. Só que, se você dá de mais, ela afoga de"
+      ],
+      [
+       "",
+       "tanta moeda. A inflação sufoca a economia."
+      ],
+      [
+       "",
+       "Na Grécia Antiga, souberam manter o peixinho da economia saudável."
+      ],
+      [
+       "10",
+       "Na hora em que a economia deu sinais de fome, eles aumentaram a quantidade"
+      ],
+      [
+       "",
+       "de dinheiro. E o Estado cortou um pouco a quantidade de prata em cada moeda"
+      ],
+      [
+       "",
+       "para ter como produzir mais moeda."
+      ],
+      [
+       "",
+       "Se exagerassem na dose, o remédio seria tão ruim quanto a doença."
+      ],
+      [
+       "",
+       "Mas souberam segurar as pontas. Em Roma, porém, a história foi diferente."
+      ],
+      [
+       "15",
+       "Quando tentaram a mesma solução por lá, o peixe da economia acabou"
+      ],
+      [
+       "",
+       "sufocado, e a consequência desse assassinato foi trágica: um período de"
+      ],
+      [
+       "",
+       "estagnação econômica que você conhece como Idade Média."
+      ],
+      [
+       "",
+       "E tudo tinha começado tão bem... Roma nasceu no século VIII a.C."
+      ],
+      [
+       "",
+       "como uma aldeiazinha. Em 500 a.C. já era uma república, com senado e tudo."
+      ],
+      [
+       "20",
+       "Mas ainda não usavam moedas por lá. O dinheiro ainda eram barras de cobre,"
+      ],
+      [
+       "",
+       "sacas de trigo, pepitas de sal grosso. A ideia de cunhar discos de metal só"
+      ],
+      [
+       "",
+       "chegaria por volta de 300 a.C. Foi mais uma coisa que eles copiaram dos"
+      ],
+      [
+       "",
+       "gregos, além do Panteão divino e da ideia de ter um governo mais ou menos"
+      ],
+      [
+       "",
+       "democrático. Era natural: cidades bem próximas de Roma, como Nápoles e"
+      ],
+      [
+       "25",
+       "outras do sul da Península Itálica, eram gregas antes de serem anexadas pelos"
+      ],
+      [
+       "",
+       "romanos. Então já usavam dracmas, a moeda helênica. Como ideia boa pega,"
+      ],
+      [
+       "",
+       "não deu outra: Roma começou a cunhar seu próprio dinheiro."
+      ],
+      [
+       "",
+       "Foi a melhor atitude que poderiam ter tomado. A introdução do dinheiro"
+      ],
+      [
+       "",
+       "serviu de combustível para a expansão das fronteiras do futuro império mais"
+      ],
+      [
+       "30",
+       "importante da história. [...]"
+      ],
+      [
+       "",
+       "Alexandre Versignassi. Crash: uma breve história da economia"
+      ],
+      [
+       "",
+       "– da Grécia Antiga ao século XXI. São Paulo: Leya, 2011. p. 49."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2015.2/q50.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-pontuacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  }
+ ]
+}

@@ -1,0 +1,2290 @@
+{
+ "edicao": {
+  "id": "2017.2",
+  "ano": 2017,
+  "numero": 2,
+  "reaplicacao": false,
+  "banca": "FBC",
+  "data_prova": "2017-10-01",
+  "status_data": "confirmada",
+  "fonte_url": "https://cfc.org.br/exame-de-suficiencia-anteriores/2o-exame-de-suficiencia-de-2017/"
+ },
+ "prova": {
+  "caderno_tipo": "único",
+  "pdf_url": "https://cfc.org.br/wp-content/uploads/2025/03/2017_2_bac_prova.pdf",
+  "pdf_hash": "a0e0ac96d271cc73025068c9f368ee500f49cf1d34e345aa63f9571dbb68c0a3",
+  "gabarito_url": "https://cfc.org.br/wp-content/uploads/2025/03/2017_2_bac_gabarito.pdf",
+  "gabarito_origem": "oficial",
+  "gabarito_status": "definitivo"
+ },
+ "falhas": [],
+ "questoes": [
+  {
+   "id": "2017.2-01",
+   "numero": 1,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG ESTRUTURA CONCEITUAL – ESTRUTURA CONCEITUAL PARA ELABORAÇÃO E DIVULGAÇÃO DE RELATÓRIO CONTÁBIL-FINANCEIRO, os elementos diretamente relacionados com a mensuração da posição patrimonial e financeira são os ativos, os passivos e o patrimônio líquido.\n\nConsiderando-se essa afirmativa, julgue os itens relativos aos ativos, passivos e ao patrimônio líquido como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a alternativa **CORRETA**.\n\n**I**. Ativo é um recurso controlado pela entidade como resultado de eventos passados e do qual se espera que fluam futuros benefícios econômicos para a entidade.\n\n**II**. Passivo é uma obrigação presente da entidade, derivada de eventos passados, cuja liquidação se espera que resulte na saída de recursos da entidade capazes de gerar benefícios econômicos.\n\n**III**. Patrimônio Líquido é o interesse residual nos ativos da entidade depois de deduzidos todos os seus passivos.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, V.",
+    "B": "F, V, F.",
+    "C": "V, V, V.",
+    "D": "V, F, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q01.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-elementos",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-02",
+   "numero": 2,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária foi constituída, em 10.12.2016, com a subscrição de 200.000 ações pelo valor nominal de R$3,50 cada uma.\n\nParte do Capital Subscrito foi integralizado, na mesma data, mediante 20% em dinheiro, 15% em mercadorias para revenda e 35% em veículos.\n\n**Considerando-se apenas as informações apresentadas é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "o Capital Integralizado é de R$210.000,00.",
+    "B": "o Capital Investido é de R$210.000,00.",
+    "C": "o Passivo Exigível é de R$490.000,00.",
+    "D": "o Patrimônio Líquido é de R$490.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q02.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "patrimonio",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-03",
+   "numero": 3,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou as seguintes informações referentes ao mês de dezembro de 2016:\n\n{{tabela:1}}\n\nNão há incidência de tributos e nem de acréscimos financeiros.\n\n**Considerando-se apenas as informações apresentadas e de acordo com a NBC TG ESTRUTURA CONCEITUAL – ESTRUTURA CONCEITUAL PARA ELABORAÇÃO E DIVULGAÇÃO DE RELATÓRIO CONTÁBIL-FINANCEIRO, a Sociedade Empresária apurou, no mês de dezembro de 2016**:",
+   "alternativas": {
+    "A": "Prejuízo de R$117.000,00.",
+    "B": "Prejuízo de R$35.000,00.",
+    "C": "Lucro de R$30.000,00.",
+    "D": "Lucro de R$66.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Despesa de dezembro de 2016, paga em janeiro de 2017",
+       "R$34.000,00"
+      ],
+      [
+       "Despesa de janeiro de 2017, paga em dezembro de 2016",
+       "R$48.000,00"
+      ],
+      [
+       "Despesa de dezembro de 2016, paga em dezembro de 2016",
+       "R$74.000,00"
+      ],
+      [
+       "Receita de dezembro de 2016, recebida em janeiro de 2017",
+       "R$99.000,00"
+      ],
+      [
+       "Receita de janeiro de 2017, recebida em dezembro de 2016",
+       "R$84.000,00"
+      ],
+      [
+       "Receita de dezembro de 2016, recebida em dezembro de 2016",
+       "R$39.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q03.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "despesas-antecipadas",
+   "tema_relacionado": "dre",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-04",
+   "numero": 4,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou, em 31.12.2016, as seguintes informações de grupos de contas em valores líquidos, após a apuração e distribuição de resultados:\n\n{{tabela:1}}\n\nSabe-se que a relação de saldos não está completa e que o saldo da conta Capital Social não foi informado.\n\n**Considerando-se apenas as informações apresentadas, os valores do Patrimônio Líquido e do Capital Social são, respectivamente**:",
+   "alternativas": {
+    "A": "R$3.537.500,00 e R$3.012.500,00.",
+    "B": "R$3.537.500,00 e R$3.512.500,00.",
+    "C": "R$3.500.000,00 e R$3.475.000,00.",
+    "D": "R$3.500.000,00 e R$2.975.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Ativo Imobilizado",
+       "R$3.250.000,00"
+      ],
+      [
+       "Bancos Conta Movimento",
+       "R$375.000,00"
+      ],
+      [
+       "Clientes",
+       "R$3.000.000,00"
+      ],
+      [
+       "Contas a Pagar",
+       "R$2.750.000,00"
+      ],
+      [
+       "Créditos Fiscais e Tributários",
+       "R$37.500,00"
+      ],
+      [
+       "Empréstimos Bancários",
+       "R$2.500.000,00"
+      ],
+      [
+       "Estoques",
+       "R$2.125.000,00"
+      ],
+      [
+       "Reserva de Lucros",
+       "R$25.000,00"
+      ],
+      [
+       "Reservas de Capital",
+       "R$500.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q04.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": "patrimonio",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-05",
+   "numero": 5,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária foi constituída em 2.1.2017. O estatuto fixou o valor de R$1.000.000,00 como capital social a ser integralizado 40% no ano de 2017 e 60% no ano de 2018.\n\nNo ato da constituição, 40% do capital subscrito foi integralizado da seguinte forma:\n\n- Integralização em dinheiro mediante depósito bancário: R$300.000,00\n- Integralização em móveis de uso avaliados, na forma da Lei n.º 6.404/76, em R$100.000,00\n\n**Considerando-se apenas as informações apresentadas, após o registro contábil da subscrição do capital e da integralização, é CORRETO afirmar que, em janeiro de 2017, a Sociedade Empresária apresenta no Patrimônio Líquido**:",
+   "alternativas": {
+    "A": "um saldo credor no grupo Capital Social no valor de R$1.000.000,00, um saldo credor na conta de Capital Subscrito no valor de R$600.000,00 e um saldo credor na conta de Capital a Integralizar no valor de R$400.000,00.",
+    "B": "um saldo credor no grupo Capital Social no valor de R$1.000.000,00 e um saldo devedor na conta de Capital a Integralizar no valor de R$600.000,00.",
+    "C": "um saldo credor no grupo Capital Social no valor de R$400.000,00 e um saldo credor na conta de Capital Subscrito no valor de R$400.000,00.",
+    "D": "um saldo credor no grupo Capital Social no valor de R$400.000,00, um saldo credor na conta de Capital Subscrito no valor de R$1.000.000,00 e um saldo devedor na conta de Capital a Integralizar no valor de R$600.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q05.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "patrimonio",
+   "tema_relacionado": "escrituracao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-06",
+   "numero": 6,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária adquiriu, à vista, mercadorias para revenda. O valor total da Nota Fiscal, emitida pelo fornecedor, foi de R$200.000,00. Neste valor estão incluídos R$34.000,00 referentes a ICMS a recuperar.\n\nAdicionalmente, pagou R$1.500,00, referentes ao transporte das mercadorias até o seu estabelecimento, sem incidência de ICMS na transação de frete.\n\n**Considerando-se apenas as informações apresentadas e de acordo com a NBC TG 16 (R1) – ESTOQUES, o lançamento contábil que representa adequadamente o reconhecimento da transação é**:",
+   "alternativas": {
+    "A": "{{tabela:1}}",
+    "B": "{{tabela:2}}",
+    "C": "{{tabela:3}}",
+    "D": "{{tabela:4}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Mercadorias para Revenda – Estoque",
+       "R$167.500,00"
+      ],
+      [
+       "DÉBITO",
+       "ICMS a Recuperar",
+       "R$34.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Caixa",
+       "R$201.500,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Mercadorias para Revenda – Estoque",
+       "R$200.000,00"
+      ],
+      [
+       "DÉBITO",
+       "ICMS a Recuperar",
+       "R$34.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Fretes e Carretos – Despesa Administrativa",
+       "R$1.500,00"
+      ],
+      [
+       "CRÉDITO",
+       "Caixa",
+       "R$201.500,00"
+      ],
+      [
+       "CRÉDITO",
+       "ICMS a Recolher",
+       "R$34.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Mercadorias para Revenda – Estoque",
+       "R$166.000,00"
+      ],
+      [
+       "DÉBITO",
+       "ICMS a Recuperar",
+       "R$34.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Fretes e Carretos – Despesa Administrativa",
+       "R$1.500,00"
+      ],
+      [
+       "CRÉDITO",
+       "Caixa",
+       "R$201.500,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Mercadorias para Revenda – Estoque",
+       "R$167.500,00"
+      ],
+      [
+       "DÉBITO",
+       "ICMS – Despesas Tributárias",
+       "R$34.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Fretes e Carretos – Despesa Administrativa",
+       "R$1.500,00"
+      ],
+      [
+       "CRÉDITO",
+       "Caixa",
+       "R$203.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q06.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mercadorias",
+   "tema_relacionado": "escrituracao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 16"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-07",
+   "numero": 7,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária, com um único estabelecimento, apresentou um saldo final de R$1.200,00 de ICMS a Recuperar, em julho de 2017.\n\nEm agosto de 2017, realizou as seguintes transações:\n\n- Aquisição de mercadorias por R$80.000,00. Neste valor está incluído Imposto sobre Circulação de Mercadorias e Serviços – ICMS recuperável no valor de R$9.600,00.\n- Devolução de 10% das mercadorias adquiridas no mês de agosto de 2017.\n- Venda, por R$50.000,00, de 50% das mercadorias adquiridas. Sobre o valor da venda, incide ICMS à alíquota de 12%.\n\n**Considerando-se que estas foram as únicas transações efetuadas no mês, após o registro contábil de apuração do ICMS, em 31.8.2017, a Sociedade Empresária apresentará um saldo de ICMS a Recuperar no valor de**:",
+   "alternativas": {
+    "A": "R$3.600,00.",
+    "B": "R$3.840,00.",
+    "C": "R$4.800,00.",
+    "D": "R$5.760,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q07.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mercadorias",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-08",
+   "numero": 8,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou o seguinte balancete, após a apuração e destinação do resultado, para elaboração do Balanço Patrimonial de 31.12.2016:\n\n{{tabela:1}}\n\n**Considerando-se apenas as informações apresentadas, o total do Ativo é de**:",
+   "alternativas": {
+    "A": "R$331.100,00.",
+    "B": "R$331.600,00.",
+    "C": "R$340.000,00.",
+    "D": "R$342.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Saldo em 31.12.2016"
+      ],
+      [
+       "13º Salário a Pagar",
+       "R$15.000,00"
+      ],
+      [
+       "Adiantamento de Cliente – Curto Prazo",
+       "R$4.000,00"
+      ],
+      [
+       "Adiantamento de Salários – Curto Prazo",
+       "R$1.000,00"
+      ],
+      [
+       "Bancos conta Movimento",
+       "R$12.000,00"
+      ],
+      [
+       "Capital Subscrito",
+       "R$100.000,00"
+      ],
+      [
+       "Depreciação Acumulada de Máquinas e Equipamentos",
+       "R$2.000,00"
+      ],
+      [
+       "Dividendo Adicional Proposto",
+       "R$6.400,00"
+      ],
+      [
+       "Duplicatas a Receber – Curto Prazo",
+       "R$60.000,00"
+      ],
+      [
+       "Empréstimos a Pagar – Longo Prazo",
+       "R$40.000,00"
+      ],
+      [
+       "Encargos Financeiros a Transcorrer de Empréstimos – Longo Prazo",
+       "R$1.500,00"
+      ],
+      [
+       "Férias a Pagar",
+       "R$18.000,00"
+      ],
+      [
+       "FGTS a Recolher",
+       "R$2.700,00"
+      ],
+      [
+       "Fornecedores – Curto Prazo",
+       "R$133.000,00"
+      ],
+      [
+       "ICMS a Recuperar – Curto Prazo",
+       "R$2.000,00"
+      ],
+      [
+       "INSS a Recolher",
+       "R$9.000,00"
+      ],
+      [
+       "Máquinas e Equipamentos – Bens em Operação",
+       "R$12.000,00"
+      ],
+      [
+       "Mercadorias para Revenda",
+       "R$170.000,00"
+      ],
+      [
+       "Participações em Coligadas",
+       "R$75.000,00"
+      ],
+      [
+       "Perda Estimada com Créditos de Liquidação Duvidosa – Curto Prazo",
+       "R$8.400,00"
+      ],
+      [
+       "Prêmios de Seguro a Apropriar – Curto Prazo",
+       "R$10.000,00"
+      ],
+      [
+       "Reserva Legal",
+       "R$5.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q08.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Instrumentos financeiros: a NBC TG 48 passou a valer em 2018.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-09",
+   "numero": 9,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresenta as seguintes informações, referentes ao período de janeiro a dezembro de 2016, extraídas do seu balancete de verificação em 31.12.2016, das contas de resultado referentes a operações continuadas:\n\n{{tabela:1}}\n\n**Considerando-se apenas as informações apresentadas e de acordo com a NBC TG 26 (R4) – APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS, o valor do Resultado antes das Receitas e Despesas Financeiras a ser evidenciado na Demonstração do Resultado do período é de**:",
+   "alternativas": {
+    "A": "R$19.000,00.",
+    "B": "R$22.000,00.",
+    "C": "R$59.000,00.",
+    "D": "R$62.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Custo com Venda do Imobilizado",
+       "R$17.000,00"
+      ],
+      [
+       "Custo das Mercadorias Vendidas",
+       "R$260.000,00"
+      ],
+      [
+       "Despesas Administrativas",
+       "R$15.000,00"
+      ],
+      [
+       "Despesas Comerciais",
+       "R$45.000,00"
+      ],
+      [
+       "Faturamento Bruto de Vendas",
+       "R$400.000,00"
+      ],
+      [
+       "ICMS sobre Vendas",
+       "R$48.000,00"
+      ],
+      [
+       "Receita com Venda de Imobilizado",
+       "R$14.000,00"
+      ],
+      [
+       "Receita de Aluguéis",
+       "R$40.000,00"
+      ],
+      [
+       "Receita Financeira",
+       "R$20.000,00"
+      ],
+      [
+       "Vendas Canceladas",
+       "R$10.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q09.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 26"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-10",
+   "numero": 10,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Assinale, entre as opções a seguir, aquela que apresenta a **CORRETA** relação entre o tipo de ativo e o exemplo de item a ser considerado na mensuração inicial como componente do seu custo.",
+   "alternativas": {
+    "A": "Ativo Imobilizado: custos incorridos na introdução de novo produto ou serviço no mercado, incluindo propaganda e atividades promocionais.",
+    "B": "Ativo Intangível: honorários profissionais diretamente relacionados para que o ativo fique em condições operacionais.",
+    "C": "Estoque: despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.",
+    "D": "Propriedade para Investimento: perdas operacionais incorridas antes de a propriedade para investimento ter atingido o nível de ocupação previsto."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q10.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "imobilizado",
+   "tema_relacionado": "intangivel",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-11",
+   "numero": 11,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG 16 (R1) – ESTOQUES, o Valor Realizável Líquido é um parâmetro para a mensuração subsequente desse grupo de ativos.\n\nO Valor Realizável Líquido de um estoque de Produtos em Elaboração é apurado pelo modelo apresentado a seguir:\n\n<u>Preço de venda estimado no curso normal dos negócios</u>\n\n(-) ............................................................................................\n\n(-) <u>Gastos estimados necessários para se concretizar a venda</u>\n\n= Valor realizável líquido\n\n**Assinale a opção que contém a descrição CORRETA do componente da linha pontilhada, omitido no modelo apresentado**.",
+   "alternativas": {
+    "A": "Custos de ociosidade.",
+    "B": "Custos de oportunidade.",
+    "C": "Custos estimados para reinvestimento.",
+    "D": "Custos estimados para sua conclusão."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q11.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 16"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-12",
+   "numero": 12,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária extraiu os seguintes saldos entre as contas de resultado que virão a ser apresentadas em sua Demonstração do Resultado do período:\n\n{{tabela:1}}\n\nAs siglas IRPJ e CSLL referem-se, respectivamente, ao Imposto de Renda – Pessoa Jurídica e à Contribuição Social sobre o Lucro Líquido.\n\n**Considerando-se apenas as informações apresentadas e de acordo com a NBC TG 26 (R4) – APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS e a NBC TG 32 (R3) – TRIBUTOS SOBRE O LUCRO, a Despesa com Tributos sobre o Lucro é de**:",
+   "alternativas": {
+    "A": "R$495.994.170,25.",
+    "B": "R$710.559.261,91.",
+    "C": "R$846.555.235,16.",
+    "D": "R$982.551.208,41."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "CÓDIGO",
+       "CONTA",
+       "VALOR",
+       "NATUREZA DO SALDO"
+      ],
+      [
+       "3.06.01.01.001",
+       "IRPJ CORRENTE",
+       "R$595.990.143,50",
+       "DEVEDOR"
+      ],
+      [
+       "3.06.01.01.002",
+       "IRPJ DIFERIDO",
+       "R$99.995.973,25",
+       "CREDOR"
+      ],
+      [
+       "3.06.01.01.003",
+       "CSLL CORRENTE",
+       "R$250.565.091,66",
+       "DEVEDOR"
+      ],
+      [
+       "3.06.01.01.004",
+       "CSLL DIFERIDA",
+       "R$36.000.000,00",
+       "CREDOR"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q12.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "tributos-lucro",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 26",
+    "NBC TG 32"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "A NBC TG 51 substitui a NBC TG 26 a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-13",
+   "numero": 13,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou as seguintes informações quanto aos saldos de suas contas patrimoniais em 31.12.2016:\n\n{{tabela:1}}\n\n**Considerando-se apenas as informações apresentadas, é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "o saldo do Ativo Circulante é de R$234.895,00.",
+    "B": "o saldo do Ativo Não Circulante é de R$166.525,00.",
+    "C": "o saldo do Passivo Circulante é de R$174.678,00.",
+    "D": "o saldo do Patrimônio Líquido é de R$179.282,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Bancos Conta Movimento",
+       "R$24.083,00"
+      ],
+      [
+       "Caixa",
+       "R$2.043,00"
+      ],
+      [
+       "Capital a Integralizar",
+       "R$11.158,00"
+      ],
+      [
+       "Capital Subscrito",
+       "R$150.625,00"
+      ],
+      [
+       "Depreciação Acumulada de Edificações de Uso",
+       "R$28.537,00"
+      ],
+      [
+       "Duplicatas a Receber – Curto Prazo",
+       "R$77.527,00"
+      ],
+      [
+       "Duplicatas Descontadas – Curto Prazo",
+       "R$32.000,00"
+      ],
+      [
+       "Edificações de Uso",
+       "R$183.904,00"
+      ],
+      [
+       "Empréstimos a Pagar – Curto Prazo",
+       "R$79.068,00"
+      ],
+      [
+       "Empréstimos a Pagar – Longo Prazo",
+       "R$17.621,00"
+      ],
+      [
+       "Encargos Financeiros a Transcorrer – decorrente de Duplicatas Descontadas – Curto Prazo",
+       "R$2.161,00"
+      ],
+      [
+       "Fornecedores – Curto Prazo",
+       "R$91.950,00"
+      ],
+      [
+       "ICMS a Recuperar – Curto Prazo",
+       "R$2.851,00"
+      ],
+      [
+       "Mercadorias para Revenda",
+       "R$128.391,00"
+      ],
+      [
+       "Reservas para Contingências",
+       "R$28.657,00"
+      ],
+      [
+       "Telefone a Pagar – Curto Prazo",
+       "R$3.660,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q13.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-14",
+   "numero": 14,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "As normas contábeis, atualmente em vigor no Brasil, requerem, nas Demonstrações Contábeis Consolidadas, a identificação da Participação de Não Controladores.\n\n**Considerando-se o que dispõe a NBC TG 36 (R3) – DEMONSTRAÇÕES CONSOLIDADAS, a participação de não controlador é**:",
+   "alternativas": {
+    "A": "a parte do ativo da controlada não atribuível, direta ou indiretamente, à controladora.",
+    "B": "a parte do ativo da controladora não atribuível, direta ou indiretamente, à controlada.",
+    "C": "a parte do patrimônio líquido da controladora não atribuível, direta ou indiretamente, à controlada.",
+    "D": "a parte do patrimônio líquido da controlada não atribuível, direta ou indiretamente, à controladora."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q14.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "consolidacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 36"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-15",
+   "numero": 15,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG 26 (R4) – APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS, a apresentação das despesas na Demonstração do Resultado do período poderá utilizar uma classificação com base na sua natureza, se permitida legalmente, ou na sua função dentro da entidade.\n\n**Assinale a opção que contém apenas exemplos de despesas classificadas por Natureza**:",
+   "alternativas": {
+    "A": "Despesas Administrativas, Despesas com Depreciação e Despesas com Vendas.",
+    "B": "Despesas com Benefícios a Empregados, Despesas com Publicidade e Despesas com Depreciação.",
+    "C": "Despesas com Benefícios a Empregados, Custo dos Produtos Vendidos e Despesas Administrativas.",
+    "D": "Despesas com Vendas, Despesas com Depreciação e Custo dos Produtos Vendidos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q15.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 26"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-16",
+   "numero": 16,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentava em seu Balanço Patrimonial de 31.12.2016, diante da presença de indicativo de perda para um determinado ativo imobilizado – mas antes da realização do Teste de Redução ao Valor Recuperável –, um imobilizado registrado pelo valor contábil de R$20.000.000,00, o qual era composto pelos seguintes valores:\n\n- Custo de Aquisição: R$24.000.000,00.\n- Depreciação Acumulada: R$4.000.000,00.\n\nApós realizar o Teste de Redução ao Valor Recuperável para este ativo imobilizado, a Sociedade Empresária obteve as seguintes informações:\n\n- Valor em uso do imobilizado: R$21.000.000,00.\n- Valor justo líquido das despesas de venda do imobilizado: R$19.000.000,00.\n\n**Considerando-se apenas as informações apresentadas e o que dispõe a NBC TG 01 (R3) – REDUÇÃO AO VALOR RECUPERÁVEL DE ATIVOS, para a correta evidenciação dos fatos apresentados nas Demonstrações Contábeis do ano de 2016, a Sociedade Empresária deve**:",
+   "alternativas": {
+    "A": "manter o valor contábil de R$20.000.000,00 no Balanço Patrimonial apresentado ao final do ano de 2016.",
+    "B": "reconhecer uma perda estimada para redução ao valor recuperável, na Demonstração do Resultado do período, no valor de R$1.000.000,00.",
+    "C": "reconhecer, no resultado do ano de 2016, uma perda estimada para redução ao valor recuperável no valor de R$3.000.000,00.",
+    "D": "reverter parcialmente a Depreciação Acumulada e reconhecer um ganho, na Demonstração do Resultado do período, de R$1.000.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q16.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-recuperavel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-17",
+   "numero": 17,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 1º.7.2017, uma Academia de Ginástica inaugurou suas instalações com o lançamento de uma campanha que consiste em que seus alunos paguem o pacote trimestral promocional no valor de R$375,00, à vista, no ato da matrícula.\n\nAderindo a esse pacote, o contrato firmado entre as partes garante ao aluno o direito de frequentar a Academia em qualquer horário, durante três meses, sete dias da semana.\n\nO contrato prevê que, independentemente da frequência do contratante, ao fim de cada mês o valor proporcional é considerado devido e não mais passível de devolução.\n\nNo mesmo dia da inauguração, a Academia de Ginástica efetuou a matrícula de 20 alunos e registrou o recebimento, em dinheiro, em seu Caixa no valor de R$7.500,00.\n\nDurante todo o mês de julho, a Academia de Ginástica não efetuou mais nenhuma matrícula e funcionou regularmente. Ao final do mês, apurou que, em média, o comparecimento dos alunos foi de 50%.\n\nA Academia de Ginástica apura mensalmente suas receitas e despesas, em atendimento ao Regime de Competência.\n\n**Considerando-se apenas as informações apresentadas e o que dispõe a NBC TG 30 – RECEITAS; e desconsiderando-se os aspectos tributários, o valor da receita que deve ser reconhecida no mês de julho de 2017 é de**:",
+   "alternativas": {
+    "A": "R$1.250,00.",
+    "B": "R$2.500,00.",
+    "C": "R$3.750,00.",
+    "D": "R$7.500,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q17.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "receitas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 30"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Receita: a NBC TG 47 passou a valer em 2018.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-18",
+   "numero": 18,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 31.12.2016, uma Sociedade Empresária adquiriu o direito de uso de uma patente por R$1.800.000,00; pagou 80% à vista e o restante com vencimento em 31.1.2017. Para fins de registro contábil do ativo, o efeito do valor do dinheiro no tempo foi considerado imaterial.\n\nEssa patente permite à Sociedade Empresária fabricar e comercializar, durante os próximos 6 anos, um produto exclusivo e de grande aceitação no mercado.\n\nA projeção de produção e comercialização desse produto é apresentada a seguir:\n\n{{tabela:1}}\n\nInformações Adicionais:\n\n- A Sociedade Empresária utiliza, como Critério de Amortização, o Método de Unidades Produzidas.\n- Ao final do 6º ano de utilização, a patente tem valor residual estimado igual a zero.\n- Conforme projetado, no 1º ano foram produzidas e vendidas 100.000 unidades e não houve alteração do volume de produção previsto para os anos seguintes.\n\n**Considerando-se apenas as informações apresentadas e o que dispõe a NBC TG 04 (R3) – ATIVO INTANGÍVEL, o valor contábil do grupo Ativo Não Circulante – Intangível, ao final do 1º ano, será de**:",
+   "alternativas": {
+    "A": "R$1.440.000,00.",
+    "B": "R$1.500.000,00.",
+    "C": "R$1.650.000,00.",
+    "D": "R$1.800.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "ANO",
+       "VOLUME DE PRODUÇÃO E VENDAS"
+      ],
+      [
+       "1",
+       "100.000 unidades"
+      ],
+      [
+       "2",
+       "200.000 unidades"
+      ],
+      [
+       "3",
+       "300.000 unidades"
+      ],
+      [
+       "4",
+       "350.000 unidades"
+      ],
+      [
+       "5",
+       "200.000 unidades"
+      ],
+      [
+       "6",
+       "50.000 unidades"
+      ],
+      [
+       "TOTAL",
+       "1.200.000 unidades"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q18.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "intangivel",
+   "tema_relacionado": "depreciacao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 04"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-19",
+   "numero": 19,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária, em 31.12.2016, apresentou os seguintes saldos em seu Balanço Patrimonial:\n\n{{tabela:1}}\n\nNo mês de janeiro de 2017, ocorreu um único fato: o fornecedor entregou mercadorias destinadas a revenda, no valor de R$12.500,00, que já haviam sido pagas antecipadamente.\n\n**Considerando-se apenas as informações apresentadas e desconsiderando-se os efeitos tributários, o total do Ativo em 31.1.2017 é de**:",
+   "alternativas": {
+    "A": "R$63.700,00.",
+    "B": "R$69.400,00.",
+    "C": "R$70.800,00.",
+    "D": "R$83.300,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Saldos"
+      ],
+      [
+       "Adiantamento a Empregados",
+       "R$5.700,00"
+      ],
+      [
+       "Adiantamento de Cliente",
+       "R$13.900,00"
+      ],
+      [
+       "Adiantamentos a Fornecedores",
+       "R$12.500,00"
+      ],
+      [
+       "Caixa",
+       "R$51.200,00"
+      ],
+      [
+       "Capital a Integralizar",
+       "R$59.500,00"
+      ],
+      [
+       "Capital Subscrito",
+       "R$115.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q19.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": "balanco-patrimonial",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-20",
+   "numero": 20,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No Brasil, conforme disposto pela Lei n.º 6.404/76 e alterações posteriores, o Patrimônio Líquido é dividido nos seguintes grupos:",
+   "alternativas": {
+    "A": "Capital Social, Reservas de Capital, Ajustes de Avaliação Patrimonial, Reservas de Lucros, Ações em Tesouraria e Prejuízos Acumulados.",
+    "B": "Capital Social, Reservas de Reavaliação, Reservas de Contingência, Reservas de Lucros, Ações em Tesouraria e Prejuízos Acumulados.",
+    "C": "Capital Subscrito, Reservas de Capital, Ajustes de Avaliação Patrimonial, Reservas de Lucros, Ações em Tesouraria e Dividendo Mínimo Obrigatório.",
+    "D": "Capital Subscrito, Reservas de Capital, Juros sobre o Capital Próprio, Reservas de Lucros, Ações em Tesouraria e Lucros Acumulados."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q20.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": "lei-6404",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-21",
+   "numero": 21,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Lei n.° 6.404/76 estabelece que a Demonstração de Lucros ou Prejuízos Acumulados discriminará:\n\nI. o saldo do início do período, os ajustes de exercícios anteriores e a correção monetária do saldo inicial;\n\nII. as reversões de reservas e o lucro líquido do exercício; e\n\nIII. as transferências para reservas, os dividendos, a parcela dos lucros incorporada ao capital e o saldo ao fim do período.\n\n**Considerando-se o que dispõe a Lei n.° 6.404/76, no que se refere à Demonstração de Lucros ou Prejuízos Acumulados, assinale a alternativa CORRETA**.",
+   "alternativas": {
+    "A": "A Demonstração de Lucros ou Prejuízos Acumulados deverá indicar o montante do dividendo por ação do Capital Social e poderá ser incluída na Demonstração do Valor Adicionado, se elaborada e publicada pela companhia.",
+    "B": "A Demonstração de Lucros ou Prejuízos Acumulados poderá indicar o montante do dividendo por ação do Capital Social e deverá ser incluída na Demonstração de Resultado do período, a ser elaborada e publicada pela companhia.",
+    "C": "Na Demonstração de Lucros ou Prejuízos Acumulados, como ajustes de exercícios anteriores, serão considerados apenas os decorrentes de efeitos da mudança de critério contábil, ou da retificação de erro imputável a determinado exercício anterior, e que não possam ser atribuídos a fatos subsequentes.",
+    "D": "Na Demonstração de Lucros ou Prejuízos Acumulados, como ajustes de exercícios anteriores, serão considerados apenas os decorrentes de efeitos da mudança de avaliação de ativos, ou da retificação de erro imputável a determinado exercício anterior, desde que possam ser atribuídos a fatos subsequentes."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q21.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": "lei-6404",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-22",
+   "numero": 22,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária adquiriu, em 31.12.2015, um caminhão, por R$700.000,00, à vista, e o registrou como um Ativo Imobilizado.\n\nA Sociedade Empresária definiu a vida útil do caminhão em 600.000 km e o valor esperado de venda para esse caminhão, ao final de sua vida útil, foi estimado em R$100.000,00.\n\nEm 30.6.2017, a Sociedade Empresária vendeu o caminhão por R$415.000,00, à vista.\n\nSabe-se, ainda, que a Sociedade Empresária calcula a depreciação de acordo com a quilometragem percorrida pelo caminhão e que, até o momento da venda, o caminhão havia percorrido 300.000 km.\n\nA estimativa de vida útil e o valor residual não sofreram alterações.\n\n**Considerando-se apenas as informações apresentadas e o que dispõe a NBC TG 27 (R3) – ATIVO IMOBILIZADO, no que se refere à apuração do Resultado Líquido relativo à baixa do Ativo Imobilizado – Veículo de Uso, a Sociedade Empresária incorreu em**:",
+   "alternativas": {
+    "A": "ganho de R$115.000,00.",
+    "B": "ganho de R$15.000,00.",
+    "C": "perda de R$115.000.00.",
+    "D": "perda de R$15.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q22.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "imobilizado",
+   "tema_relacionado": "depreciacao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 27"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-23",
+   "numero": 23,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Conforme a terminologia aplicável na Contabilidade de Custos, a aquisição de matéria prima para utilização futura e o consumo de material secundário utilizado na produção são classificados, respectivamente, como:",
+   "alternativas": {
+    "A": "custo e custo.",
+    "B": "custo e investimento.",
+    "C": "investimento e custo.",
+    "D": "investimento e investimento."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q23.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-classificacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-24",
+   "numero": 24,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária apresentou as seguintes informações relativas à produção do Produto **A**, no mês de julho de 2017:\n\n{{tabela:1}}\n\n**Considerando-se apenas as informações apresentadas e utilizando-se o Custeio por Absorção, o Custo dos Produtos Acabados, em julho de 2017, é de**:",
+   "alternativas": {
+    "A": "R$125.000,00.",
+    "B": "R$131.000,00.",
+    "C": "R$135.000,00.",
+    "D": "R$150.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Estoque Inicial de Produtos em Elaboração",
+       "R$25.000,00"
+      ],
+      [
+       "Estoque Final de Produtos em Elaboração",
+       "R$10.000,00"
+      ],
+      [
+       "Matéria Prima Consumida",
+       "R$90.000,00"
+      ],
+      [
+       "Mão de Obra Direta",
+       "R$26.000,00"
+      ],
+      [
+       "Custos Indiretos de Fabricação alocados ao Produto A",
+       "R$19.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q24.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custo-producao",
+   "tema_relacionado": "absorcao-variavel",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-25",
+   "numero": 25,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 30.6.2016, uma Indústria que atua no ramo de confecção adquiriu 5.000 metros de tecido por R$50.000,00. Incorreu também em frete para transporte desse tecido, no valor de R$10.000,00.\n\nDurante o mês de julho de 2017, fabricou 2.000 unidades de um único produto, com 4.000 metros de tecido.\n\nAlém do tecido, também foram aplicados à produção os seguintes custos:\n\n- Mão de obra direta das costureiras: R$18,00 por unidade produzida.\n- Depreciação das máquinas: R$1.000,00 no mês, calculada pelo Método Linear.\n- Mão de obra do supervisor de produção: R$16.000,00 no mês.\n- Aluguel mensal da área de produção: R$3.000,00.\n\n**Considerando-se apenas as informações apresentadas e desconsiderando-se os aspectos tributários, o total de Custos Variáveis aplicados a produção das 2.000 unidades, no mês de julho de 2017, foi de**:",
+   "alternativas": {
+    "A": "R$76.000,00.",
+    "B": "R$80.000,00.",
+    "C": "R$84.000,00.",
+    "D": "R$96.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q25.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custo-producao",
+   "tema_relacionado": "custos-classificacao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-26",
+   "numero": 26,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considerando-se o disposto no Manual de Contabilidade Aplicada ao Setor Público – MCASP, o registro contábil da constituição de uma provisão será efetuado a crédito de conta de Provisões e a débito de conta pertencente ao grupo de:",
+   "alternativas": {
+    "A": "Créditos Empenhados a Liquidar.",
+    "B": "Créditos Empenhados em Liquidação.",
+    "C": "Variações Patrimoniais Aumentativas.",
+    "D": "Variações Patrimoniais Diminutivas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q26.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-provisoes",
+   "tema_relacionado": "sp-pcasp",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "MCASP"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-27",
+   "numero": 27,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A fim de garantir a integridade dos procedimentos contábeis, assim como a qualidade, consistência e transparência das informações geradas pela Contabilidade Pública, o Manual de Contabilidade Aplicada ao Setor Público – MCASP dispõe sobre regras de integridade relativas ao Plano de Contas Aplicado ao Setor Público – PCASP.\n\nUma das regras de integridade refere-se aos Lançamentos Contábeis, sendo que o MCASP destaca que o registro contábil deve ser feito pelo método das partidas dobradas e os lançamentos devem debitar e creditar contas que apresentem a mesma natureza de informação.\n\nO PCASP está dividido em oito classes, a saber: 1 – Ativo; 2 – Passivo;\n\n3 – Variações Patrimoniais Diminutivas; 4 – Variações Patrimoniais Aumentativas; 5 – Controle e Aprovação do Planejamento e Orçamento;\n\n6 – Controle e Execução do Planejamento e Orçamento; 7 – Controles Devedores e 8 – Controles Credores.\n\n**Considerando-se o que estabelece o Manual de Contabilidade Aplicada ao Setor Público sobre as regras de integridade do PCASP, assinale a afirmativa CORRETA em relação aos lançamentos contábeis**.",
+   "alternativas": {
+    "A": "Lançamentos de natureza orçamentária debitam e creditam contas das classes 5 e 6, apenas.",
+    "B": "Lançamentos de natureza orçamentária debitam e creditam contas das classes 7 e 8, apenas.",
+    "C": "Lançamentos de natureza patrimonial debitam e creditam contas das classes 1, 2 e 7, apenas.",
+    "D": "Lançamentos de natureza patrimonial debitam e creditam contas das classes 1, 2 e 5, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q27.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-pcasp",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "MCASP"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-28",
+   "numero": 28,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O Plano de Contas Aplicado ao Setor Público – PCASP distingue a dívida ativa quanto à origem, conforme previsto na Lei n.º 4.320/1964: dívida ativa tributária e dívida ativa não tributária.\n\n**Considerando-se o que estabelece a Lei n.º 4.320/64, assinale a opção que contenha apenas itens que podem dar origem à inscrição em Dívida Ativa Tributária**.",
+   "alternativas": {
+    "A": "Empréstimos compulsórios, contribuições estabelecidas em lei, multa de qualquer origem ou natureza.",
+    "B": "Foros, laudêmios, aluguéis ou taxas de ocupação, custas processuais, preços de serviços prestados por estabelecimentos públicos.",
+    "C": "Impostos, taxas, contribuição de melhoria e os respectivos adicionais e multas.",
+    "D": "Indenizações e créditos decorrentes de obrigações em moeda estrangeira."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q28.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-especificos",
+   "tema_relacionado": "sp-legislacao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 4.320/1964"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-29",
+   "numero": 29,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Indústria produz um único produto e adota como método de custeamento o Custeio Variável. Essa Indústria apresentou, em 31.8.2017, a seguinte Demonstração de Resultado para fins gerenciais, referente ao mês de agosto, equivalente à produção e venda de 500 unidades:\n\n**Demonstração de Resultado para fins gerenciais**\n\n{{tabela:1}}\n\nPara o mês de setembro de 2017, a Indústria estima produzir e vender 400 unidades desse mesmo produto, nas mesmas condições e com a mesma estrutura disponível em agosto de 2017.\n\n**Considerando-se apenas as informações apresentadas, a Margem de Contribuição Total da Indústria, prevista para setembro de 2017, é de**:",
+   "alternativas": {
+    "A": "R$151.000,00.",
+    "B": "R$120.800,00.",
+    "C": "R$117.200,00.",
+    "D": "R$104.600,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Receita Bruta com Venda de Produtos",
+       "R$450.000,00"
+      ],
+      [
+       "(-) Tributos sobre Vendas",
+       "(R$81.000,00)"
+      ],
+      [
+       "(-) Comissão sobre Vendas",
+       "(R$18.000,00)"
+      ],
+      [
+       "(-) Custos Variáveis",
+       "(R$200.000,00)"
+      ],
+      [
+       "= Margem de Contribuição",
+       "R$151.000,00"
+      ],
+      [
+       "(-) Custos Fixos",
+       "(R$85.000,00)"
+      ],
+      [
+       "(-) Despesas Fixas",
+       "(R$34.000,00)"
+      ],
+      [
+       "= Resultado do Período",
+       "R$32.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q29.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "margem-contribuicao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-30",
+   "numero": 30,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No mês de agosto de 2017, uma Indústria produziu e vendeu 5.000 unidades de um único produto e apresentou a seguinte Demonstração de Resultado para fins gerenciais, de acordo com o método de Custeio Variável:\n\n**Demonstração do Resultado para fins gerenciais**\n\n{{tabela:1}}\n\nInformação Adicional:\n\n- No valor dos Custos Fixos está incluído o valor de R$117.500,00 referente à depreciação das máquinas e equipamentos da Indústria.\n\n**Considerando-se apenas as informações apresentadas, em relação ao ponto de equilíbrio, assinale a alternativa INCORRETA**.",
+   "alternativas": {
+    "A": "Se a Indústria produzir e vender 5.100 unidades mensais, terá prejuízo de R$23.500,00.",
+    "B": "Se a Indústria produzir e vender 5.500 unidades mensais, atingirá o ponto de equilíbrio financeiro.",
+    "C": "Se a Indústria produzir e vender 6.000 unidades mensais, atingirá o ponto de equilíbrio contábil.",
+    "D": "Se a Indústria produzir e vender 6.400 unidades mensais, terá lucro de R$94.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Receita Bruta com Venda de Produtos",
+       "R$2.500.000,00"
+      ],
+      [
+       "(-) Tributos sobre Vendas",
+       "(R$450.000,00)"
+      ],
+      [
+       "= Receita Líquida de Vendas",
+       "R$2.050.000,00"
+      ],
+      [
+       "(-) Custos Variáveis",
+       "(R$750.000,00)"
+      ],
+      [
+       "(-) Comissão sobre Vendas",
+       "(R$125.000,00)"
+      ],
+      [
+       "= Margem de Contribuição",
+       "R$1.175.000,00"
+      ],
+      [
+       "(-) Custos Fixos",
+       "(R$1.222.000,00)"
+      ],
+      [
+       "(-) Despesas Fixas",
+       "(R$188.000,00)"
+      ],
+      [
+       "= Resultado do Período",
+       "(R$235.000,00)"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q30.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ponto-equilibrio",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-31",
+   "numero": 31,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o que estabelece o Código Tributário Nacional a respeito da interpretação e integração da legislação tributária, é **CORRETO** afirmar que:",
+   "alternativas": {
+    "A": "a legislação tributária que disponha sobre suspensão ou exclusão do crédito tributário; a outorga de isenção; e a dispensa do cumprimento de obrigações tributárias acessórias, é interpretada literalmente.",
+    "B": "em caso de dúvida quanto à autoria, imputabilidade ou punibilidade, interpreta-se a lei tributária que define infrações, ou lhe comina penalidades, da maneira menos favorável ao acusado.",
+    "C": "na ausência de disposição expressa, para aplicar a legislação tributária a autoridade competente utilizará, sucessivamente, na ordem indicada: os princípios gerais de direito privado; a equidade; a ampla defesa.",
+    "D": "o emprego da analogia e da equidade na interpretação da legislação tributária deverão resultar, respectivamente, em exigência de tributo não previsto em lei e na dispensa do pagamento de tributo devido."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q31.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 5.172/1966"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-32",
+   "numero": 32,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Lei n.º 6.404/76 estabeleceu, em seu art. 15, que: as ações, conforme a natureza dos direitos ou vantagens que confiram a seus titulares, são ordinárias, preferenciais, ou de fruição.\n\nA Seção IV, art. 20, da mesma lei, estabelece a forma pela qual essas ações podem ser constituídas.\n\n**Considerando-se apenas as informações apresentadas e de acordo com o texto atual da Lei n.º 6.404/76, quanto à forma, as ações devem ser**:",
+   "alternativas": {
+    "A": "endossáveis apenas.",
+    "B": "nominativas apenas.",
+    "C": "endossáveis ou ao portador.",
+    "D": "nominativas, endossáveis ou ao portador."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q32.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-sociedades",
+   "tema_relacionado": "lei-6404",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-33",
+   "numero": 33,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O art. 966 da Lei n.º 10.406, de 10.1.2002, que institui o Código Civil, afirma: “Considera-se empresário quem exerce profissionalmente atividade econômica organizada para a produção ou a circulação de bens ou de serviços.”\n\nEm relação à capacidade do empresário, julgue as afirmativas a seguir, classificando-as como Verdadeiras (V) ou Falsas (F), e, em seguida, assinale a opção **CORRETA**:\n\n**I**. Podem exercer a atividade de empresário os que estiverem em pleno gozo da capacidade civil e não forem legalmente impedidos. A pessoa legalmente impedida de exercer a atividade de empresário, se a exercer, responderá pelas obrigações contraídas.\n\n**II**. O incapaz, mesmo que por meio de representante legal ou devidamente assistido, não poderá continuar a sociedade empresária, e sua participação no capital social da empresa deverá ser transferida para um tutor nomeado judicialmente.\n\n**III**. Os cônjuges casados em regime da comunhão universal de bens podem contratar sociedade entre si, sendo vedada a alienação dos imóveis que integrem o patrimônio da empresa sem a outorga conjugal.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, F.",
+    "B": "F, V. V.",
+    "C": "V, F, F.",
+    "D": "V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q33.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-sociedades",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Lei 10.406/2002"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-34",
+   "numero": 34,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária tomou um empréstimo de R$60.000,00, a ser pago em três parcelas anuais e consecutivas.\n\nA taxa de juros contratada na operação foi de 14,4% ao ano.\n\nO sistema de amortização do contrato é o Sistema Price, ou seja, as prestações são iguais, periódicas e consecutivas, determinadas de acordo com a fórmula a seguir.\n\n\\(PMT = PV \\times \\left[\\dfrac{(1 + i)^n \\times i}{(1 + i)^n - 1}\\right]\\)\n\nOnde:\n\nPMT = Valor da prestação\n\nPV = Valor presente\n\nn = Número de períodos\n\ni = Taxa de juros\n\n**Considerando-se apenas as informações apresentadas, o valor desembolsado anualmente para pagamento de cada prestação será de, aproximadamente**:",
+   "alternativas": {
+    "A": "R$29.943,88.",
+    "B": "R$26.017,52.",
+    "C": "R$22.880,00.",
+    "D": "R$20.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q34.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "amortizacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-35",
+   "numero": 35,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 30.6.2017, uma Sociedade Empresária tomou um empréstimo bancário no valor de R$100.000,00 que deverá ser pago em 30.12.2017.\n\nA taxa de juros composta para a operação foi fixada pelo banco em 3% ao mês, capitalizada mensalmente.\n\nNa data da liberação da operação, o banco cobrou uma taxa administrativa de liberação de contrato no valor de R$2.000,00, e o valor creditado na conta corrente bancária da Sociedade Empresária foi de R$98.000,00.\n\n**Considerando-se apenas as informações apresentadas, o valor que mais se aproxima do valor a ser pago pela Sociedade Empresária em 30.12.2017 é**:",
+   "alternativas": {
+    "A": "R$115.640,00.",
+    "B": "R$117.017,13.",
+    "C": "R$118.000,00.",
+    "D": "R$119.405,23."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q35.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "juros",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-36",
+   "numero": 36,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A NBC TG – ESTRUTURA CONCEITUAL – ESTRUTURA CONCEITUAL PARA ELABORAÇÃO E DIVULGAÇÃO DE RELATÓRIO CONTÁBIL-FINANCEIRO, ao dispor sobre as características qualitativas da informação contábil-financeira útil, estabelece que, para a informação contábil-financeira ser útil, ela precisa ser relevante e representar com fidedignidade o que se propõe a representar.\n\nCom relação a essas características qualitativas fundamentais da informação contábil-financeira, julgue os itens a seguir como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a alternativa **CORRETA**.\n\n**I**. A informação contábil-financeira relevante é apenas aquela cujo montante monetário é elevado.\n\n**II**. Informação contábil-financeira relevante apresenta valor preditivo, confirmatório ou ambos.\n\n**III**. Para ser representação perfeitamente fidedigna, a realidade retratada precisa ter três atributos: ser completa, neutra e livre de erro.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, V, V.",
+    "B": "F, F, V.",
+    "C": "V, F, F.",
+    "D": "V, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q36.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-37",
+   "numero": 37,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o que define a NBC TG ESTRUTURA CONCEITUAL – ESTRUTURA CONCEITUAL PARA ELABORAÇÃO E DIVULGAÇÃO DE RELATÓRIO CONTÁBIL-FINANCEIRO, em relação às características qualitativas de melhoria das informações contábeis, assinale a alternativa **INCORRETA**.",
+   "alternativas": {
+    "A": "A Comparabilidade permite que os diferentes usuários das informações contábeis identifiquem e compreendam similaridades dos itens e diferenças entre eles.",
+    "B": "A Verificabilidade indica que a entidade deve fornecer informações exclusivas aos diferentes usuários da informação contábil, de acordo com os seus interesses.",
+    "C": "Compreensibilidade consiste em classificar, caracterizar e apresentar a informação com clareza e concisão tornando-a compreensível.",
+    "D": "Tempestividade significa ter informação disponível para tomadores de decisão a tempo de poder influenciá-los em suas decisões."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q37.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-38",
+   "numero": 38,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o Código de Ética Profissional do Contador, julgue os itens a seguir como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. A advertência reservada é uma das penalidades previstas pelo Código de\n\nÉtica Profissional do Contador.\n\n**II**. Na aplicação das sanções éticas, pode ser considerada como atenuante a existência de punição ética anterior transitada em julgado.\n\n**III**. O Profissional da Contabilidade poderá requerer desagravo público ao\n\nConselho Regional de Contabilidade, quando atingido, pública e injustamente, no exercício de sua profissão.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, F.",
+    "B": "F, V, F.",
+    "C": "V, F, V.",
+    "D": "V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q38.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-39",
+   "numero": 39,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com o Código de Ética Profissional do Contador, assinale a alternativa **INCORRETA**.",
+   "alternativas": {
+    "A": "No desempenho de suas funções, é vedado ao Profissional da Contabilidade valer-se de agenciador de serviços, mediante participação desse nos honorários a receber.",
+    "B": "O Profissional da Contabilidade não poderá transferir parcialmente a execução dos serviços a seu cargo a outro profissional, mesmo que mantenha como sua a responsabilidade técnica.",
+    "C": "O Profissional da Contabilidade poderá transferir o contrato de serviços a seu cargo a outro profissional, com a anuência do cliente, sempre por escrito, de acordo com as normas expedidas pelo Conselho Federal de Contabilidade.",
+    "D": "O Profissional da Contabilidade, quando substituído em suas funções, deve informar ao substituto sobre fatos que devam chegar ao conhecimento desse, a fim de habilitá-lo para o bom desempenho das funções a serem exercidas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q39.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-40",
+   "numero": 40,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com relação à obrigatoriedade de apresentação da Demonstração dos Lucros ou Prejuízos Acumulados, de acordo com a NBC TG 26 (R4) – APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS, NBC TG 1000 (R1) – CONTABILIDADE PARA PEQUENAS E MÉDIAS EMPRESAS e ITG 1000 – MODELO CONTÁBIL PARA MICROEMPRESA E EMPRESA DE PEQUENO PORTE, julgue os itens a seguir como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. A NBC TG 26 (R4) estabelece que a Demonstração dos Lucros ou\n\nPrejuízos Acumulados integra o conjunto completo das Demonstrações\n\nFinanceiras.\n\n**II**. A ITG 1000 estabelece que a entidade deve elaborar obrigatoriamente a\n\nDemonstração dos Lucros ou Prejuízos Acumulados, juntamente com o\n\nBalanço Patrimonial, a Demonstração do Resultado e as Notas\n\nExplicativas ao final de cada exercício social.\n\n**III**. A NBC TG 1000 (R1) estabelece que a entidade pode apresentar uma única Demonstração dos Lucros ou Prejuízos Acumulados no lugar da\n\nDemonstração do Resultado Abrangente e da Demonstração das\n\nMutações do Patrimônio Líquido, se as únicas alterações no Patrimônio\n\nLíquido durante os períodos para os quais as demonstrações contábeis são apresentadas derivarem do resultado, de distribuição de lucro, de correção de erros de períodos anteriores e de mudanças de políticas contábeis.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, V.",
+    "B": "F, V, V.",
+    "C": "V, F, F.",
+    "D": "V, V, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q40.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 26",
+    "NBC TG 1000",
+    "ITG 1000"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "A NBC TG 51 substitui a NBC TG 26 a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-41",
+   "numero": 41,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Os ativos biológicos são definidos pela NBC TG 29 (R2) – ATIVO BIOLÓGICO E PRODUTO AGRÍCOLA como “um animal e/ou uma planta, vivos”.\n\nA mesma Norma define produção agrícola como “produto colhido de ativo biológico da entidade”.\n\nO ponto de colheita ou abate é o momento em que o ativo em questão passará a estar sob o escopo da NBC TG 16 (R1) – ESTOQUES, deixando de estar sob o escopo da NBC TG 29 (R2) – ATIVO BIOLÓGICO E PRODUTO AGRÍCOLA. Esse ponto é, portanto, o último em que o elemento será mensurado de acordo com o critério previsto na NBC TG 29 (R2).\n\n**Considerando-se o que dispõe a NBC TG 29 (R2) – ATIVO BIOLÓGICO E PRODUTO AGRÍCOLA e atendidos os requisitos de reconhecimento, o produto agrícola colhido de ativos biológicos da entidade deve ser mensurado**:",
+   "alternativas": {
+    "A": "alternativamente, ao custo ou ao Valor Realizável Líquido, dos dois o menor.",
+    "B": "alternativamente, ao custo ou ao Valor Reavaliado, dos dois o maior.",
+    "C": "obrigatoriamente, ao custo menos a exaustão.",
+    "D": "obrigatoriamente, ao valor justo, menos a despesa de venda."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q41.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "ativos-biologicos",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 29",
+    "NBC TG 16"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-42",
+   "numero": 42,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considerando-se apenas o disposto na NBC TG 09 – DEMONSTRAÇÃO DO VALOR ADICIONADO, a distribuição da riqueza criada deve ser detalhada, minimamente, da seguinte forma:",
+   "alternativas": {
+    "A": "custos com aquisição de matéria-prima de terceiros; insumos adquiridos de terceiros.",
+    "B": "materiais, energia e outros; serviços de terceiros, comissões líquidas; variação das despesas de comercialização diferidas; perda e recuperação de valores ativos.",
+    "C": "pessoal e encargos; impostos, taxas e contribuições; juros e aluguéis; juros sobre o capital próprio e dividendos; lucros retidos/prejuízos do exercício.",
+    "D": "resultado de equivalência patrimonial; receitas financeiras; outras receitas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q42.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dva",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 09"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-43",
+   "numero": 43,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma Sociedade Empresária tem uma política ambiental extensamente conhecida, na qual realiza a limpeza de toda a contaminação que venha a causar. Sabe-se que essa Sociedade Empresária apresenta boa reputação quanto ao cumprimento dessa política.\n\nNão há nenhuma legislação ambiental na jurisdição que determine responsabilidade em caso de danos ambientais.\n\nDurante uma atividade naval desenvolvida pela Sociedade Empresária, uma embarcação foi danificada e derramou uma quantidade substancial de óleo no mar.\n\nA Sociedade Empresária concorda em pagar pelos custos da limpeza imediata e os custos contínuos de monitoramento e assistência aos pássaros e animais marinhos.\n\nNo momento, a Sociedade Empresária não consegue programar a data exata em que serão desembolsados os custos mencionados, mas consegue estimá-los com confiabilidade.\n\n**Considerando-se apenas as informações apresentadas e o que dispõe a NBC TG 25 (R1) – PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES, assinale a alternativa que indica a atitude CORRETA que a Sociedade Empresária deve tomar em relação ao registro contábil do dano ambiental por ela causado**.",
+   "alternativas": {
+    "A": "A Sociedade Empresária deve reconhecer um passivo contingente, uma vez que existe uma obrigação presente que resulta de eventos passados, mas que não pode ser reconhecida porque o valor da obrigação não pode ser mensurado com suficiente confiabilidade e não existe uma obrigação legal ou contratual formalizada.",
+    "B": "A Sociedade Empresária deve reconhecer um passivo contingente, uma vez que existe uma obrigação presente que resulta de eventos passados, mas que não pode ser reconhecida porque não é provável que uma saída de recursos que incorporam benefícios econômicos seja exigida para liquidar a obrigação.",
+    "C": "A Sociedade Empresária deve reconhecer uma provisão, pois sua reputação cria para ela uma obrigação não formalizada quanto ao cumprimento de sua política.",
+    "D": "A Sociedade Empresária não deve reconhecer uma provisão em função de não existir nenhuma obrigação formalizada em contratos ou leis ou acordos escritos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q43.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "provisoes",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 25"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-44",
+   "numero": 44,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No início do mês de julho de 2017, os auditores internos de uma Sociedade Empresária verificaram as informações constantes nas Demonstrações Contábeis encerradas em 30.6.2017. Ao verificar os controles do Setor Financeiro, receberam as seguintes informações para análise:\n\n**Controle de emissão de cheques**\n\n{{tabela:1}}\n\n**Extrato da Conta Corrente Bancária**\n\n{{tabela:2}}\n\nEm seguida, os auditores solicitaram o razão analítico para o Setor de Contabilidade, que apresentou os seguintes registros:\n\n**Razão Analítico da Conta Corrente Bancária**\n\n{{tabela:3}}\n\nInformação Adicional:\n\n- Em 3.7.2017, o cheque n.º 001, no valor de R$4.200,00, foi compensado pelo banco.\n\n**Considerando-se apenas as informações apresentadas, os auditores devem indicar que o saldo contábil que deve ser apresentado no Razão Analítico da Conta Corrente Bancária em 30.6.2017 é de**:",
+   "alternativas": {
+    "A": "R$12.467,00.",
+    "B": "R$17.515,00.",
+    "C": "R$21.715,00.",
+    "D": "R$24.865,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Cheque n.º",
+       "Data de Emissão",
+       "Valor"
+      ],
+      [
+       "001",
+       "9.6.2017",
+       "R$4.200,00"
+      ],
+      [
+       "002",
+       "12.6.2017",
+       "R$7.350,00"
+      ],
+      [
+       "003",
+       "30.6.2017",
+       "R$917,00"
+      ],
+      [
+       "",
+       "TOTAL",
+       "R$12.467,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Data",
+       "Histórico",
+       "Valor",
+       "Saldo"
+      ],
+      [
+       "1.6.2017",
+       "Saldo Anterior",
+       "",
+       "R$30.000,00 C"
+      ],
+      [
+       "5.6.2017",
+       "Tarifa de emissão de cheques",
+       "R$18,00 D",
+       "R$29.982,00 C"
+      ],
+      [
+       "20.6.2017",
+       "Cheque compensado n.º 002",
+       "R$7.350,00 D",
+       "R$22.632,00 C"
+      ],
+      [
+       "30.6.2017",
+       "Cheque compensado n.º 003",
+       "R$917,00 D",
+       "R$21.715,00 C"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Data",
+       "Histórico",
+       "Débito",
+       "Crédito",
+       "Saldo"
+      ],
+      [
+       "1.6.2017",
+       "Saldo Anterior",
+       "",
+       "",
+       "R$30.000,00 D"
+      ],
+      [
+       "5.6.2017",
+       "Tarifa Bancária",
+       "",
+       "R$18,00",
+       "R$29.982,00 D"
+      ],
+      [
+       "12.6.2017",
+       "Cheque n.º 001",
+       "",
+       "R$4.200,00",
+       "R$25.782,00 D"
+      ],
+      [
+       "30.6.2017",
+       "Cheque n.º 003",
+       "",
+       "R$917,00",
+       "R$24.865,00 D"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2017.2/q44.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "escrituracao",
+   "tema_relacionado": "aud-interna",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-45",
+   "numero": 45,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TA 200 (R1) – OBJETIVOS GERAIS DO AUDITOR INDEPENDENTE E A CONDUÇÃO DA AUDITORIA EM CONFORMIDADE COM NORMAS DE AUDITORIA, risco de detecção é:",
+   "alternativas": {
+    "A": "o risco de que as demonstrações contábeis contenham distorção relevante antes da auditoria.",
+    "B": "o risco de que o auditor expresse uma opinião de auditoria inadequada quando as demonstrações contábeis contiverem distorção relevante.",
+    "C": "o risco de que os procedimentos executados pelo auditor para reduzir o risco de auditoria a um nível aceitavelmente baixo não detectem uma distorção existente que possa ser relevante, individualmente ou em conjunto com outras distorções.",
+    "D": "o risco de que uma distorção que possa ocorrer em uma afirmação sobre uma classe de transação, saldo contábil ou divulgação e que possa ser relevante, individualmente ou em conjunto com outras distorções, não seja prevenida, detectada e corrigida tempestivamente pelo controle interno da entidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q45.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-objetivos",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 200"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-46",
+   "numero": 46,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Ao realizar uma auditoria das Demonstrações Contábeis em uma instituição financeira, o auditor verificou a existência de fraude contra o Sistema Financeiro Nacional, praticada por empregados com funções significativas no Controle Interno.\n\n**Considerando-se o que estabelece a NBC TA 240 (R1) – RESPONSABILIDADE DO AUDITOR EM RELAÇÃO A FRAUDE, NO CONTEXTO DA AUDITORIA DE DEMONSTRAÇÕES CONTÁBEIS, assinale a opção CORRETA em relação à comunicação que o auditor deve fazer ao identificar a fraude**.",
+   "alternativas": {
+    "A": "O auditor deve comunicar a descoberta da fraude aos responsáveis pela governança apenas, os quais deverão tomar todas as medidas cabíveis para a responsabilização dos fraudadores nos âmbitos administrativo, cível e penal, ficando o auditor, a partir da comunicação, isento de qualquer possibilidade de responsabilização legal.",
+    "B": "O auditor deve comunicar a descoberta da fraude somente aos fraudadores e aos gestores da empresa, uma vez que essa atitude preserva o princípio do contraditório e da ampla defesa, assegurados constitucionalmente a todos os cidadãos.",
+    "C": "O auditor deve comunicar a fraude ao Conselho Federal de Contabilidade e discutir com esse órgão a natureza, época e extensão dos procedimentos de auditoria necessários para concluir a auditoria.",
+    "D": "O auditor deve comunicar a fraude às agências reguladoras e de controle, pois, embora o dever profissional do auditor seja o de manter a confidencialidade da informação do cliente, as responsabilidades legais do auditor podem sobrepor-se ao dever de confidencialidade em situações que possam resultar em danos à sociedade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q46.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-fraude",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 240"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-47",
+   "numero": 47,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TP 01 – PERÍCIA CONTÁBIL, julgue os itens a seguir como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. O laudo pericial contábil e o parecer técnico-contábil têm por limite o próprio objeto da perícia deferida ou contratada.\n\n**II**. A perícia contábil é de competência exclusiva de contador em situação regular perante o Conselho Regional de Contabilidade de sua jurisdição.\n\n**III**. Os procedimentos periciais contábeis visam a fundamentar o laudo pericial contábil e o parecer técnico-contábil e abrangem, total ou parcialmente, segundo a natureza e a complexidade da matéria, exame, vistoria, indagação, investigação, arbitramento, mensuração, avaliação e certificação.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "V, V, V.",
+    "B": "V, F, F.",
+    "C": "F, V, V.",
+    "D": "F, F, F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q47.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-planejamento",
+   "tema_relacionado": "per-normas",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TP 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-48",
+   "numero": 48,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Considerando-se o que estabelece a NBC TP 01 – PERÍCIA CONTÁBIL, é **CORRETO** afirmar que:",
+   "alternativas": {
+    "A": "Em relação à execução da perícia contábil, o perito-assistente não pode, em nenhuma hipótese, manter contato com o advogado da parte que o contratou.",
+    "B": "Os peritos não são obrigados a consignar as suas conclusões no final do laudo pericial contábil ou do parecer técnico-contábil, visto que em várias situações o laudo pode ser inconclusivo.",
+    "C": "Quando se tratar de laudo pericial contábil, assinado em conjunto pelos peritos, a responsabilidade caberá apenas ao perito assistente.",
+    "D": "Termo de diligência é o instrumento por meio do qual o perito solicita documentos, coisas, dados e informações necessárias à elaboração do laudo pericial contábil e do parecer técnico-contábil."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q48.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-planejamento",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TP 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-49",
+   "numero": 49,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir, sobre o qual versam as questões 49 e 50**.\n\n**Maior participação feminina no mercado de trabalho injetaria 382 bilhões de reais na economia** por Dimalice Nunes\n\nEm 2014, os líderes do G20 se comprometeram a reduzir em 25% a diferença nas taxas de participação entre homens e mulheres até 2025. O relatório da OIT estima que, se esse objetivo fosse alcançado em nível global, ele teria o potencial de adicionar 5,8 trilhões de dólares à economia de todo o mundo, além de gerar grandes receitas fiscais em potencial.\n\nPor exemplo, a receita global de impostos poderia aumentar em 1,5 trilhão de dólares, a maior parte em países emergentes (990 bilhões de dólares) e desenvolvidos (530 bilhões de dólares). A África do Norte, os Estados Árabes e o Sul da Ásia teriam os maiores benefícios, já que nessas regiões as diferenças nas taxas de participação entre homens e mulheres superam os 50 pontos percentuais.\n\nDe acordo com a OIT, a desigualdade de gênero continua a ser um dos desafios mais urgentes que o mundo do trabalho enfrenta. As mulheres são substancialmente menos propensas do que os homens a participar do mercado de trabalho e, uma vez no mercado de trabalho, elas têm menor probabilidade do que os homens de encontrar emprego, afirma o relatório. Além disso, a qualidade desse emprego ainda preocupa.\n\n**Desemprego maior para elas**\n\nQuando as mulheres participam do mercado de trabalho, elas têm maior probabilidade de estarem desempregadas do que os homens. Globalmente, a taxa de desemprego para as mulheres em 2017 é de 6,2%, representando uma diferença de 0,7 ponto percentual com relação à taxa de desemprego dos homens, de 5,5%.\n\nNo Brasil, entre 2012 e 2016, com a retração econômica, o índice de desemprego medido pelo Instituto Brasileiro de Geografia e Estatística (IBGE) subiu de 7,9% para 12% – 13,6% na medida mais recente – enquanto a taxa de ocupação da população caiu de 56,3% em 2012 para 54% em 2016. Entre as mulheres o desemprego no fim de 2016 era de 13,8% enquanto atingiu 10,7% para os homens.\n\nEm 2018, a OIT espera que as taxas de desemprego permaneçam relativamente inalteradas, o que manterá a desigualdade no atual patamar, sem nenhuma melhora esperada antes de 2021, com base nas tendências atuais.\n\nEntre as mulheres empregadas em todo o mundo, quase 15% são trabalhadoras familiares não remuneradas, em comparação com mais de 5% dos homens. Nos países em desenvolvimento, onde cerca de 36,6% das mulheres e apenas 17,2% dos homens são empregados como trabalhadores familiares não remunerados, a diferença é maior, de 19 pontos percentuais.\n\n**Mudança cultural**\n\nA preferência e a decisão da mulher de participar no mercado de trabalho e seu acesso a empregos de qualidade podem ser afetados por uma série de fatores, incluindo discriminação, educação, tarefas de cuidado não remuneradas, equilíbrio entre trabalho e família e estado civil.\n\nA conformidade do papel de gênero também afeta a restrição das oportunidades de trabalho decente para as mulheres. O relatório mostra que 20% dos homens e 14% das mulheres pensam que não é aceitável para uma mulher trabalhar fora de casa.\n\nAlém dos benefícios econômicos, um maior engajamento feminino na força de trabalho teria um impacto positivo no seu bem-estar, já que a maioria das mulheres gostaria de trabalhar, 58%.\n\nO relatório recomenda medidas abrangentes para melhorar a igualdade das condições de trabalho e reformular os papéis de gênero, como promover a igualdade de remuneração; abordar as causas da segregação ocupacional e setorial; reconhecer, reduzir e redistribuir as tarefas de cuidado não remuneradas; e transformar as instituições para prevenir e eliminar a discriminação, a violência e o assédio no mundo do trabalho.\n\nPolíticas públicas são essenciais para amparar a entrada e a permanência das mulheres no mercado de trabalho, mas as empresas podem e devem ser agentes de mudança cultural. A *startup* ImpulsoBeta se propõe a criar estratégias e colocar em prática ações para promover a diversidade de gênero dentro das empresas.\n\nA sócia-fundadora da empresa, Renata Moraes, explica que, mesmo entre as grandes empresas, poucas têm de fato estratégias de recursos humanos para a valorização do capital humano. “Os princípios teóricos já estão estabelecidos, há diretrizes da ONU Mulheres. O desafio é convencer os CEOs de que isso (a inclusão e retenção de mulheres) é um valor para o negócio\", afirma.\n\nRenata explica que existem crenças profundamente arraigadas nas empresas, como a de que mulheres serão menos comprometidas que os homens em determinadas fases da vida, como quando têm filhos. \"A cultura do trabalho não é a cultura da diversidade. Ainda se vê valor na disponibilidade 24 por 7, mas homens mais jovens também não estão mais dispostos a isso\", lembra. \"As empresas se dizem meritocráticas, mas não observam de fato os resultados. A definição do que é talento e comprometimento replicam ideais que são contraditórios\", conclui.\n\nA OIT prevê que essas taxas permanecerão inalteradas em 2018. No Brasil, mulheres são 56% da força de trabalho, índice melhor que a média global, mas ainda assim 22,1 pontos percentuais menor que a masculina, estimada em 78,2%.\n\nDimalice Nunes in Revista Carta Capital, — publicado 26/06/2017 00h16, última modificação 23/06/2017 17h2, https://www.cartacapital.com.br/sociedade/maior-participacao-feminina-no-mercado-de-trabalho-injetaria-382-bilhoes-de-reais-na-economia (texto adaptado)",
+   "enunciado_md": "Segundo Luiz Carlos Travaglia, Professor de Língua Portuguesa e Linguística e pesquisador do Instituto de Letras e Linguística da Universidade Federal de Uberlândia, o **Gênero Textual** se caracteriza por exercer uma função social específica. Para ele, essas funções sociais são pressentidas e vivenciadas pelos usuários. Isso equivale dizer que, intuitivamente, sabemos que gênero usar em momentos específicos de interação, de acordo com a função social dele. Quando vamos escrever um e-mail, sabemos que ele pode apresentar características que farão com que ele “funcione” de maneira diferente. Assim, escrever um e-mail para um amigo não é o mesmo que escrever um e-mail para uma universidade, pedindo informações sobre um concurso público, por exemplo.\n\n(http://www.unicamp.br/iel/site/alunos/publicacoes/textos/g00003.ht)\n\n**Sobre o texto em estudo, está CORRETA a afirmativa**:",
+   "alternativas": {
+    "A": "Trata-se de um texto cuja intenção é informar sobre a participação das mulheres no mercado global de trabalho e, para isso, usa predominantemente a denotação.",
+    "B": "Publicado em uma revista semanal jornalística, suporte com predominância de notícias e reportagens, apresenta número significativo de metáforas, o que deixa o texto mais acessível ao leitor.",
+    "C": "Com predomínio da linguagem informal, o texto garante, pela coloquialidade, o alcance de seu público alvo, interessado em atualidades e exigente pouco afeito a linguagens rebuscadas.",
+    "D": "Apresenta-se predominantemente expositivo, o que se garante pelo tom opinativo acerca dos dados apresentados, promovendo a qualidade do trabalho feminino em favor do crescimento global."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q49.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2017.2-50",
+   "numero": 50,
+   "origem": "oficial",
+   "apoio_md": "**Leia o texto a seguir, sobre o qual versam as questões 49 e 50**.\n\n**Maior participação feminina no mercado de trabalho injetaria 382 bilhões de reais na economia** por Dimalice Nunes\n\nEm 2014, os líderes do G20 se comprometeram a reduzir em 25% a diferença nas taxas de participação entre homens e mulheres até 2025. O relatório da OIT estima que, se esse objetivo fosse alcançado em nível global, ele teria o potencial de adicionar 5,8 trilhões de dólares à economia de todo o mundo, além de gerar grandes receitas fiscais em potencial.\n\nPor exemplo, a receita global de impostos poderia aumentar em 1,5 trilhão de dólares, a maior parte em países emergentes (990 bilhões de dólares) e desenvolvidos (530 bilhões de dólares). A África do Norte, os Estados Árabes e o Sul da Ásia teriam os maiores benefícios, já que nessas regiões as diferenças nas taxas de participação entre homens e mulheres superam os 50 pontos percentuais.\n\nDe acordo com a OIT, a desigualdade de gênero continua a ser um dos desafios mais urgentes que o mundo do trabalho enfrenta. As mulheres são substancialmente menos propensas do que os homens a participar do mercado de trabalho e, uma vez no mercado de trabalho, elas têm menor probabilidade do que os homens de encontrar emprego, afirma o relatório. Além disso, a qualidade desse emprego ainda preocupa.\n\n**Desemprego maior para elas**\n\nQuando as mulheres participam do mercado de trabalho, elas têm maior probabilidade de estarem desempregadas do que os homens. Globalmente, a taxa de desemprego para as mulheres em 2017 é de 6,2%, representando uma diferença de 0,7 ponto percentual com relação à taxa de desemprego dos homens, de 5,5%.\n\nNo Brasil, entre 2012 e 2016, com a retração econômica, o índice de desemprego medido pelo Instituto Brasileiro de Geografia e Estatística (IBGE) subiu de 7,9% para 12% – 13,6% na medida mais recente – enquanto a taxa de ocupação da população caiu de 56,3% em 2012 para 54% em 2016. Entre as mulheres o desemprego no fim de 2016 era de 13,8% enquanto atingiu 10,7% para os homens.\n\nEm 2018, a OIT espera que as taxas de desemprego permaneçam relativamente inalteradas, o que manterá a desigualdade no atual patamar, sem nenhuma melhora esperada antes de 2021, com base nas tendências atuais.\n\nEntre as mulheres empregadas em todo o mundo, quase 15% são trabalhadoras familiares não remuneradas, em comparação com mais de 5% dos homens. Nos países em desenvolvimento, onde cerca de 36,6% das mulheres e apenas 17,2% dos homens são empregados como trabalhadores familiares não remunerados, a diferença é maior, de 19 pontos percentuais.\n\n**Mudança cultural**\n\nA preferência e a decisão da mulher de participar no mercado de trabalho e seu acesso a empregos de qualidade podem ser afetados por uma série de fatores, incluindo discriminação, educação, tarefas de cuidado não remuneradas, equilíbrio entre trabalho e família e estado civil.\n\nA conformidade do papel de gênero também afeta a restrição das oportunidades de trabalho decente para as mulheres. O relatório mostra que 20% dos homens e 14% das mulheres pensam que não é aceitável para uma mulher trabalhar fora de casa.\n\nAlém dos benefícios econômicos, um maior engajamento feminino na força de trabalho teria um impacto positivo no seu bem-estar, já que a maioria das mulheres gostaria de trabalhar, 58%.\n\nO relatório recomenda medidas abrangentes para melhorar a igualdade das condições de trabalho e reformular os papéis de gênero, como promover a igualdade de remuneração; abordar as causas da segregação ocupacional e setorial; reconhecer, reduzir e redistribuir as tarefas de cuidado não remuneradas; e transformar as instituições para prevenir e eliminar a discriminação, a violência e o assédio no mundo do trabalho.\n\nPolíticas públicas são essenciais para amparar a entrada e a permanência das mulheres no mercado de trabalho, mas as empresas podem e devem ser agentes de mudança cultural. A *startup* ImpulsoBeta se propõe a criar estratégias e colocar em prática ações para promover a diversidade de gênero dentro das empresas.\n\nA sócia-fundadora da empresa, Renata Moraes, explica que, mesmo entre as grandes empresas, poucas têm de fato estratégias de recursos humanos para a valorização do capital humano. “Os princípios teóricos já estão estabelecidos, há diretrizes da ONU Mulheres. O desafio é convencer os CEOs de que isso (a inclusão e retenção de mulheres) é um valor para o negócio\", afirma.\n\nRenata explica que existem crenças profundamente arraigadas nas empresas, como a de que mulheres serão menos comprometidas que os homens em determinadas fases da vida, como quando têm filhos. \"A cultura do trabalho não é a cultura da diversidade. Ainda se vê valor na disponibilidade 24 por 7, mas homens mais jovens também não estão mais dispostos a isso\", lembra. \"As empresas se dizem meritocráticas, mas não observam de fato os resultados. A definição do que é talento e comprometimento replicam ideais que são contraditórios\", conclui.\n\nA OIT prevê que essas taxas permanecerão inalteradas em 2018. No Brasil, mulheres são 56% da força de trabalho, índice melhor que a média global, mas ainda assim 22,1 pontos percentuais menor que a masculina, estimada em 78,2%.\n\nDimalice Nunes in Revista Carta Capital, — publicado 26/06/2017 00h16, última modificação 23/06/2017 17h2, https://www.cartacapital.com.br/sociedade/maior-participacao-feminina-no-mercado-de-trabalho-injetaria-382-bilhoes-de-reais-na-economia (texto adaptado)",
+   "enunciado_md": "“A diminuição das ***diferenças de gênero no mercado de trabalho*** poderia aumentar o PIB brasileiro em 3,3%, ou 382 bilhões de reais, e acrescentar 131 bilhões de reais às receitas tributárias. Para isso, seria necessário o Brasil reduzir em 25% a desigualdade na taxa de presença das mulheres no mundo do trabalho até 2025, compromisso já assumido pelos países que compõem o G20. \"Os dados fazem parte do estudo ***Perspectivas Sociais e de Emprego no Mundo – Tendências para Mulheres 2017***, da Organização Internacional do Trabalho (OIT).\n\nEm números absolutos, se a participação feminina crescesse 5,5 pontos percentuais, o mercado de trabalho brasileiro ganharia uma mão de obra de 5,1 milhões de mulheres. Ainda segundo os dados da OIT, a taxa de participação na força de trabalho global para as mulheres em 2017 é de pouco mais de 49%, 27 pontos percentuais menor do que a taxa para os homens (76%).”\n\n**Quanto à coesão textual do trecho em destaque, está CORRETA a alternativa**:",
+   "alternativas": {
+    "A": "“Ainda segundo os dados da OIT” é expressão com intenção persuasiva, cujo efeito é o de crítica ao predomínio do homem no mercado de trabalho, 51% maior que a participação feminina.",
+    "B": "Em “Os dados fazem parte do estudo...”, o termo “os dados” retoma a expressão “... estudo *Perspectivas Sociais e de Emprego no Mundo – Tendências para Mulheres 2017*”.",
+    "C": "Em “se a participação feminina crescesse 5,5 pontos percentuais”, encontra-se a idéia de causa, de motivação para o aumento da mão de obra brasileira, que passaria a contar com 5,1milhões de mulheres.",
+    "D": "“Para isso” conecta a segunda frase à primeira, indiciando condições para que a diminuição das diferenças de gênero no mercado de trabalho contribua para aumento do PIB e acréscimo de valores às receitas tributárias."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2017.2/q50.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-coesao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  }
+ ]
+}

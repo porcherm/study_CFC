@@ -1,0 +1,1951 @@
+{
+ "edicao": {
+  "id": "2026.3",
+  "ano": 2026,
+  "numero": 3,
+  "reaplicacao": false,
+  "banca": "FGV",
+  "data_prova": "2026-12-13",
+  "status_data": "confirmada",
+  "fonte_url": "https://conhecimento.fgv.br/exames/cfc/2026.3"
+ },
+ "prova": {
+  "caderno_tipo": "1",
+  "pdf_url": "https://conhecimento.fgv.br/sites/default/files/concursos/contador-cns001-tipo-1_0.pdf",
+  "pdf_hash": "631b69ba54e8ddeb8bd2aa0dd16d4b2b83e66b1b41af1c98b84eee9c0e119c8b",
+  "gabarito_url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc-20263-gabaritos-para-publicacao.pdf",
+  "gabarito_origem": "oficial",
+  "gabarito_status": "preliminar"
+ },
+ "falhas": [],
+ "questoes": [
+  {
+   "id": "2026.3-01",
+   "numero": 1,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Leia o texto a seguir:\n\n**Pesquisa mostra avanço da inteligência artificial na rotina dos profissionais da contabilidade**\n\nA inteligência artificial já faz parte da rotina de trabalho de grande parte dos profissionais da contabilidade no Brasil. É o que aponta pesquisa realizada pela IOB, em parceria com o Conselho Federal de Contabilidade (CFC) e a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon). O levantamento ouviu 393 profissionais de todas as regiões do país, entre abril e maio de 2026.\n\nDe acordo com os resultados, 78% dos participantes utilizam ferramentas de IA no trabalho pelo menos uma vez por semana. Desses, 53% afirmam utilizar a tecnologia diariamente. A busca por produtividade e a redução de tarefas operacionais aparecem entre os fatores que mais impulsionam a adoção da ferramenta na atividade contábil.\n\nhttps://cfc.org.br/noticias/pesquisa-mostra-avanco-da-inteligencia-artificial-na-rotina-dos-profissionais-da-contabilidade/ Acesso em 4 out. 2026.\n\nNo trecho “A busca por produtividade e a redução de tarefas operacionais aparecem entre os fatores que mais impulsionam a adoção da ferramenta”, o verbo “aparecem” está no plural para concordar com os substantivos",
+   "alternativas": {
+    "A": "tarefas e operacionais.",
+    "B": "fatores e adoção.",
+    "C": "busca e redução.",
+    "D": "produtividade e tarefas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q01.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-concordancia",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-02",
+   "numero": 2,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Leia o texto a seguir.\n\nNo dia 28 de agosto de 1985, o Dia Nacional do Voluntariado foi instituído no Brasil. A data celebra e destaca a dedicação de pessoas que doam tempo, talento e recursos para causas sociais e para a construção de uma comunidade mais justa e solidária. As obras de caridade das Santas Casas de Misericórdia, no século XVI, marcam o início do movimento, que segue até hoje, com milhares de ações por todo o país.\n\nEntre as instituições que promovem o voluntariado no Brasil está o Conselho Federal de Contabilidade (CFC). Por meio do CFC Voluntário, profissionais da contabilidade, estudantes e parceiros têm contribuído para a educação financeira, apoio consultivo às organizações sociais do terceiro setor, doação de sangue, arrecadação de alimentos e mobilização social a serviço de quem necessita.\n\nhttps://crcmg.org.br/noticias/cfc-celebra-o-dia-nacional-do-voluntariado-e-incentiva-contadores-a-transformarem-vidas-fora-dos-escritorios/ Acesso em 4 de out. 2026\n\nO texto apresenta um panorama do voluntariado no Brasil e, em seguida, aborda a participação do Conselho Federal de Contabilidade nesse movimento. Considerando a articulação entre os parágrafos, assinale a afirmativa que interpreta corretamente a função das ações enumeradas no segundo parágrafo.",
+   "alternativas": {
+    "A": "Exemplificam a contribuição de “tempo, talento e recursos”, articulando conhecimentos profissionais e outras práticas à finalidade social apresentada inicialmente.",
+    "B": "Especificam a contribuição de “tempo, talento e recursos”, atribuindo aos conhecimentos profissionais a função de organizar as demais práticas de solidariedade.",
+    "C": "Atualizam a contribuição de “tempo, talento e recursos”, apresentando a atuação institucional como uma etapa que sucede às iniciativas individuais de solidariedade.",
+    "D": "Ampliam a contribuição de “tempo, talento e recursos”, acrescentando a formação dos participantes às finalidades sociais apresentadas inicialmente."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q02.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-03",
+   "numero": 3,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em uma auditoria de processos, um contador examina um sistema automatizado de emissão de cupons fiscais. Com base no histórico operacional, considera-se que cada cupom emitido pelo sistema tem 20% de probabilidade de apresentar erro de preenchimento.\n\nO auditor seleciona aleatoriamente 4 cupons fiscais. Considere que a ocorrência de erro em cada cupom é independente das ocorrências nos demais.\n\nNessas condições, a probabilidade de o auditor encontrar exatamente dois dos quatro cupons selecionados com erro de preenchimento é de",
+   "alternativas": {
+    "A": "256/625.",
+    "B": "96/625.",
+    "C": "24/625.",
+    "D": "16/625."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q03.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "est-probabilidade",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-04",
+   "numero": 4,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em uma auditoria de contratos operacionais, um contador analisa a cláusula de reajuste anual do valor do aluguel de um galpão logístico utilizado por uma empresa. No contrato, ficou estabelecido um reajuste nominal fixo de 20% ao final do primeiro ano.\n\nDurante o mesmo período, o índice oficial de inflação acumulado (IPCA) foi de 8%.\n\nConsiderando a necessidade de avaliar o impacto inflacionário sobre o contrato, o reajuste aplicado proporcionou ao proprietário do imóvel um ganho real de",
+   "alternativas": {
+    "A": "11,00%.",
+    "B": "11,11%.",
+    "C": "12,00%.",
+    "D": "12,12%."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q04.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "mat-inflacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-05",
+   "numero": 5,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "João, contador, tomou conhecimento de que o Estado Alfa, em observância às formalidades constitucionais e legais, instituiu determinado tributo, o qual atingirá a categoria dos contadores. Registre-se que o referido tributo será cobrado em razão do exercício do poder de polícia pelo Estado.\n\nNesse cenário, considerando as disposições da Constituição Federal, é correto afirmar que o Estado Alfa instituiu um(a)",
+   "alternativas": {
+    "A": "empréstimo compulsório.",
+    "B": "contribuição de melhoria.",
+    "C": "imposto.",
+    "D": "taxa."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q05.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Constituição Federal"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-06",
+   "numero": 6,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "João, contador, contratou Lucas no início de 2025. Após o transcurso do período de um ano, Lucas requereu a João a concessão de férias. Registre-se que o empregado, no curso do período aquisitivo, permaneceu em gozo de licença, com percepção de salário, por quarenta dias.\n\nNesse cenário, considerando as disposições da Consolidação das Leis do Trabalho, é correto afirmar que Lucas",
+   "alternativas": {
+    "A": "não terá direito a férias, salvo se demonstrar a imprescindibilidade da licença que usufruiu.",
+    "B": "terá direito a férias, limitada a quinze dias.",
+    "C": "terá direito a trinta dias de férias.",
+    "D": "não terá direito a férias."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q06.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-trabalho",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Decreto-Lei 5.452/1943"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-07",
+   "numero": 7,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No exercício de sua atividade contábil, João solicitou ao Estado Alfa acesso a determinada informação pública. Registre-se, contudo, que o seu requerimento foi recusado por decisão de Matheus, servidor público, embora não houvesse fundamento constitucional ou legal para o sigilo imposto.\n\nNesse cenário, considerando as disposições da Constituição Federal, é correto afirmar que a decisão de Matheus ofendeu o princípio constitucional da",
+   "alternativas": {
+    "A": "impessoalidade.",
+    "B": "contraditório.",
+    "C": "publicidade.",
+    "D": "eficiência."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q07.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-administrativo",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Constituição Federal"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-08",
+   "numero": 8,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A confiança pública na profissão contábil baseia-se na transparência dos relatórios financeiros para a tomada de decisões. Atuando como responsável técnico, um profissional é instruído pelo diretor da entidade objeto de contabilização a omitir um passivo ambiental.\n\nA justificativa do executivo é que a divulgação do dado prejudicaria a obtenção de um financiamento vultoso. Ele argumenta, ainda, que a lealdade do funcionário deve priorizar a continuidade da organização empregadora.\n\nConsiderando a NBC PG 100 (R1) - CUMPRIMENTO DO CÓDIGO, PRINCÍPIOS FUNDAMENTAIS E DA ESTRUTURA CONCEITUAL e o papel da contabilidade perante a sociedade em dilemas semelhantes, assinale a opção que descreve corretamente a responsabilidade e a conduta ética diante dessa situação.",
+   "alternativas": {
+    "A": "A responsabilidade do contador é agir no interesse público, não se limitando exclusivamente a satisfazer as necessidades particulares do seu empregador.",
+    "B": "A subordinação do contador exige o atendimento ao pedido do diretor, visto que o compromisso com o empregador prevalece sobre o interesse da sociedade.",
+    "C": "A omissão de dados é permitida para proteger a empresa, dado que o papel da contabilidade na sociedade é assegurar a continuidade financeira dos negócios.",
+    "D": "A alteração dos relatórios é uma prática justificável no mercado, pois a captação de recursos é vital para a continuidade das operações da organização."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q08.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PG 100"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-09",
+   "numero": 9,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresária identificou possíveis irregularidades na execução dos serviços de escrituração contábil contratados de um contador registrado. Para que a conduta profissional seja examinada e se apurem eventuais infrações às normas que disciplinam o exercício da profissão, pretende apresentar uma reclamação ao órgão competente. Os fatos ocorreram na mesma unidade da Federação em que o contador mantém seu registro profissional.\n\nConsiderando a RESOLUÇÃO CFC nº 1.612/2021 - REGULAMENTO GERAL DOS CONSELHOS DE CONTABILIDADE, o órgão competente para examinar a reclamação e decidir inicialmente sobre eventuais infrações profissionais é o",
+   "alternativas": {
+    "A": "Conselho Federal de Contabilidade, por exercer diretamente o julgamento inicial das reclamações relativas aos serviços prestados pelos profissionais da contabilidade.",
+    "B": "Conselho Regional de Contabilidade, por possuir competência para examinar reclamações e decidir acerca de infrações relacionadas ao exercício profissional contábil.",
+    "C": "Sindicato dos Profissionais da Contabilidade, por possuir competência para fiscalizar os serviços contábeis e aplicar penalidades por infrações ao exercício profissional.",
+    "D": "Órgão de registro das empresas, por possuir competência para examinar reclamações e aplicar penalidades aos contadores responsáveis pela escrituração contábil."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q09.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "conselhos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 1.612/2021"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-10",
+   "numero": 10,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em outubro de 2026, uma contadora inscrita no Cadastro Nacional de Peritos Contábeis (CNPC), sujeita à obrigação de cumprir o Programa de Educação Profissional Continuada durante todo o ano, verificou que havia acumulado 38 pontos válidos, dos quais 10 em atividades de aquisição de conhecimento.\n\nAs atividades realizadas respeitam os limites de pontuação aplicáveis, e não há hipótese de dispensa ou redução da exigência anual. Para completar a pontuação, ela pretende participar de uma única atividade adicional ainda em 2026.\n\nConsiderando a NBC PG 12 (R5) - EDUCAÇÃO PROFISSIONAL CONTINUADA, para atender simultaneamente às exigências mínimas de pontuação anual e de aquisição de conhecimento, a atividade adicional deverá proporcionar, no mínimo,",
+   "alternativas": {
+    "A": "dois pontos válidos em aquisição de conhecimento, completando as exigências de pontuação total e de pontuação específica previstas na norma.",
+    "B": "dois pontos válidos em produção intelectual, completando as exigências de pontuação total e de pontuação específica previstas na norma.",
+    "C": "um ponto válido em aquisição de conhecimento, completando as exigências de pontuação total e de pontuação específica previstas na norma.",
+    "D": "um ponto válido em produção intelectual, completando as exigências de pontuação total e de pontuação específica previstas na norma."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q10.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "normas-profissionais",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PG 12"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-11",
+   "numero": 11,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Durante a avaliação de independência para uma auditoria, um integrante da equipe de auditoria afirmou que sua capacidade de julgar os fatos com imparcialidade seria suficiente para atender às exigências profissionais. Por esse motivo, defendeu que a firma não precisaria considerar circunstâncias que pudessem levar terceiros informados e prudentes a concluir que sua objetividade estaria comprometida.\n\nConsiderando a NBC PA 400 - INDEPENDÊNCIA PARA TRABALHO DE AUDITORIA E REVISÃO, a avaliação adequada dessa afirmação é",
+   "alternativas": {
+    "A": "considerá-la correta, pois a independência de pensamento dispensa a análise da percepção de terceiros sobre circunstâncias relacionadas à atuação do auditor.",
+    "B": "considerá-la incorreta, pois a aparência de independência substitui a independência de pensamento quando os usuários conhecem as circunstâncias relacionadas ao auditor.",
+    "C": "considerá-la incorreta, pois a independência compreende tanto a independência de pensamento quanto a aparência de independência na realização do trabalho profissional.",
+    "D": "considerá-la correta, pois a aparência de independência somente é exigida quando existem evidências de que o auditor efetivamente perdeu sua objetividade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q11.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "normas-profissionais",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC PA 400"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-12",
+   "numero": 12,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em junho de 2026, uma loja de informática vendeu 25 computadores por R$ 200.000,00. A loja oferecia garantia de 90 dias, em caso de defeitos. Além disso, estimava que 20% dos computadores vendidos apresentariam defeitos e que os seus gastos por conta da garantia seriam de R$ 30.000,00, de modo que constituiu uma provisão.\n\nPara realizar os consertos, a loja de informática precisaria contratar uma empresa terceirizada, uma vez que não presta esses tipos de serviços. Além disso, a garantia não poderia ser comprada separadamente pelos clientes.\n\nNa Demonstração do Resultado mensal da loja, em 30/06/2026, a Receita Bruta foi de",
+   "alternativas": {
+    "A": "R$ 160.000,00.",
+    "B": "R$ 170.000,00.",
+    "C": "R$ 200.000,00.",
+    "D": "R$ 230.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q12.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "receitas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-13",
+   "numero": 13,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 31/12/2025, uma sociedade empresária apresentava as seguintes contas em seus ativos e passivos, no Balanço Patrimonial:\n\n{{tabela:1}}\n\nNa data, o Patrimônio Líquido da sociedade empresária era de",
+   "alternativas": {
+    "A": "R$ 120.000,00.",
+    "B": "R$ 190.000,00.",
+    "C": "R$ 240.000,00.",
+    "D": "R$ 310.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Disponibilidades:",
+       "R$ 20.000,00"
+      ],
+      [
+       "Salários a pagar:",
+       "R$ 30.000,00"
+      ],
+      [
+       "Despesas antecipadas:",
+       "R$ 40.000,00"
+      ],
+      [
+       "Fornecedores a pagar:",
+       "R$ 50.000,00"
+      ],
+      [
+       "Receitas recebidas antecipadamente:",
+       "R$ 60.000,00"
+      ],
+      [
+       "Provisão para contingências:",
+       "R$ 70.000,00"
+      ],
+      [
+       "Duplicatas a receber de clientes:",
+       "R$ 80.000,00"
+      ],
+      [
+       "Estoques:",
+       "R$ 90.000,00"
+      ],
+      [
+       "Terrenos:",
+       "R$ 100.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q13.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "patrimonio",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-14",
+   "numero": 14,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa industrial está preparando suas demonstrações contábeis anuais. Em reunião com o contador, o diretor da empresa industrial perguntou se esses documentos serviam exclusivamente para apurar tributos.\n\nO profissional esclareceu que investidores utilizam essas informações para avaliar investimentos, enquanto instituições financeiras as analisam para decidir sobre a concessão de crédito.\n\nConsiderando a NBC TG 26 (R5) - APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS, o objetivo das demonstrações contábeis é fornecer informações sobre a posição patrimonial e financeira, o desempenho e os fluxos de caixa",
+   "alternativas": {
+    "A": "úteis às avaliações e às decisões econômicas dos usuários.",
+    "B": "destinadas exclusivamente à determinação dos tributos devidos pela entidade.",
+    "C": "suficientes para garantir retornos aos investidores e pagamentos aos credores.",
+    "D": "destinadas exclusivamente ao planejamento operacional dos administradores da entidade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q14.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "apresentacao-demonstracoes",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 26"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "A NBC TG 51 substitui a NBC TG 26 a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-15",
+   "numero": 15,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Ao revisar os registros de uma empresa comercial, o contador identificou que uma dívida de R$ 12.000,00 com um fornecedor permanecia registrada no passivo, embora tivesse sido integralmente paga por transferência bancária. O pagamento foi confirmado pelo banco e pelo fornecedor, que concedeu quitação definitiva. Não existem juros, multas ou outras obrigações remanescentes relacionadas à dívida.\n\nConsiderando a NBC TG ESTRUTURA CONCEITUAL - ESTRUTURA CONCEITUAL PARA RELATÓRIO FINANCEIRO, o tratamento adequado relacionado a essa obrigação é",
+   "alternativas": {
+    "A": "manter o passivo reconhecido até o encerramento do exercício, pois a quitação somente produz efeitos contábeis na elaboração das demonstrações anuais.",
+    "B": "desreconhecer integralmente o passivo na data da liquidação, pois o pagamento extinguiu a obrigação presente da empresa perante o respectivo fornecedor.",
+    "C": "reclassificar integralmente o passivo para o patrimônio líquido, pois o pagamento transforma a obrigação perante o fornecedor em recurso próprio da empresa.",
+    "D": "reconhecer uma receita pelo valor integral do pagamento, pois a extinção da obrigação representa aumento do patrimônio líquido da empresa devedora."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q15.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-elementos",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-16",
+   "numero": 16,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O contador da empresa XYZ realiza anualmente o teste de valor recuperável de um ativo intangível de vida útil indefinida, cujo valor contábil é de R$ 200.000,00. Em 31/12/X1, ao verificar que o valor em uso do ativo está avaliado em R$ 230.000,00, o contador conclui que não há indício de que o ativo tenha sofrido desvalorização, e mantém o valor do ativo em R$ 200.000,00.\n\nÀ luz da NBC TG 01 (R4) – REDUÇÃO AO VALOR RECUPERÁVEL DE ATIVOS, em relação aos procedimentos adotados pelo contador, é correto afirmar que",
+   "alternativas": {
+    "A": "estão incorretos, pois o contador deveria avaliar o valor justo do ativo em questão, impreterivelmente.",
+    "B": "estão corretos, pois uma vez que o valor em uso do ativo supera o valor contábil, não há perdas ao valor recuperável a ser lançado, mesmo que o valor justo seja inferior ao valor contábil.",
+    "C": "são inconclusivos, pois não se pode afirmar sem saber o valor de despesas de vendas do ativo analisado.",
+    "D": "não há informações suficientes para julgar os procedimentos adotados pelo contador."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q16.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-recuperavel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-17",
+   "numero": 17,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Demonstração dos Fluxos de Caixa (DFC) proporciona que o usuário da informação contábil possa avaliar a capacidade da entidade em gerar caixa e equivalentes de caixa, bem como os fluxos de caixa classificados em atividades operacionais, de investimento e de financiamento.\n\nRelacione as transações a seguir com a classificação de atividade listada na DFC de uma empresa comercial:\n\nI. Atividades operacionais\n\nII. Atividades de Financiamento\n\nIII. Atividades de investimento\n\n( ) recebimento de caixa decorrente de venda de ativo imobilizado.\n\n( ) pagamento de caixa a fornecedores de mercadorias.\n\n( ) caixa recebido pela emissão de ações.\n\nA relação correta é",
+   "alternativas": {
+    "A": "III, I e II, respectivamente.",
+    "B": "I, II e III, respectivamente.",
+    "C": "III, II e I, respectivamente.",
+    "D": "II, I e III, respectivamente."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q17.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-18",
+   "numero": 18,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Para aplicação do método de equivalência patrimonial, quando se trata de investimentos em investidas com influência significativa, a NBC TG 18 (R4) - INVESTIMENTO EM COLIGADA E EM EMPREENDIMENTO CONTROLADO EM CONJUNTO traz algumas situações em que se poderia considerar que a investidora detém uma influência significativa.\n\nAnalise as seguintes afirmativas acerca de influência significativa:\n\nI. Presume-se que a investidora tenha influência significativa sobre a investidora se ele detém, direta ou indiretamente, 20% ou mais do poder de voto da investida, a menos que possa ser claramente demonstrado o contrário.\n\nII. Caso a investidora detenha menos de 20% do poder de voto da investida, não é admissível supor influência significativa, em nenhuma hipótese.\n\nIII. A representação no conselho de administração ou na diretoria da investida pela investidora pode ser uma evidência de influência significativa da entidade investidora.\n\nEstá correto o que se afirma em",
+   "alternativas": {
+    "A": "I, somente.",
+    "B": "II e III, somente.",
+    "C": "I, II e III.",
+    "D": "I e III, somente."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q18.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "equivalencia-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 18"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-19",
+   "numero": 19,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma companhia S.A., concessionária de serviços públicos, emitiu faturas a prazo no valor total de R$ 100.000,00, com vencimento em 12 meses. Em conformidade com a NBC TG 12 (R1) - AJUSTE A VALOR PRESENTE, a empresa calculou um ajuste a valor presente relevante e com efeito material de R$ 5.000,00, representando os juros embutidos no prazo das faturas.\n\nConsiderando-se as informações apresentadas e os preceitos da referida norma, o lançamento contábil no momento do reconhecimento da receita é",
+   "alternativas": {
+    "A": "Débito: Clientes R$ 100.000,00;\n\nCrédito: Receita de Serviços R$ 100.000,00.",
+    "B": "Débito: Clientes R$ 95.000,00;\n\nCrédito: Receita Financeira a Apropriar R$ 5.000,00;\n\nCrédito: Receita de Serviços R$ 100.000,00.",
+    "C": "Débito: Clientes R$ 95.000,00;\n\nDébito: Juros a Apropriar R$ 5.000,00;\n\nCrédito: Receita de Serviços R$ 100.000,00.",
+    "D": "Débito: Clientes R$ 100.000,00;\n\nCrédito: Receita de Serviços R$ 95.000,00;\n\nCrédito: Juros a Apropriar R$ 5.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q19.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-presente",
+   "tema_relacionado": "receitas",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 12"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-20",
+   "numero": 20,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa Casa do Tijolo realizou as seguintes movimentações de estoque no mês de abril de X1:\n\n{{tabela:1}}\n\nA empresa não possuía estoque inicial e adota o critério do PEPS para avaliação dos estoques.\n\nCom base nessas informações, o custo das mercadorias vendidas foi de",
+   "alternativas": {
+    "A": "R$ 6.750,00.",
+    "B": "R$ 16.400,00.",
+    "C": "R$ 7.000,00.",
+    "D": "R$ 6.754,55."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Data da operação",
+       "Natureza da Operação",
+       "Quantidade de unidades",
+       "Preço de compra por unidade (R$)",
+       "Preço de venda por unidade (R$)"
+      ],
+      [
+       "01/04",
+       "Compra",
+       "100",
+       "20,00",
+       "–"
+      ],
+      [
+       "10/04",
+       "Venda",
+       "80",
+       "–",
+       "50,00"
+      ],
+      [
+       "16/04",
+       "Compra",
+       "200",
+       "25,00",
+       "–"
+      ],
+      [
+       "29/04",
+       "Venda",
+       "210",
+       "–",
+       "60,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q20.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-21",
+   "numero": 21,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 31/12/X1, o Balanço Patrimonial da Cia. Andradas S.A. apresentava os seguintes saldos:\n\n{{tabela:1}}\n\nCom base nessas informações, é correto afirmar que",
+   "alternativas": {
+    "A": "o Ativo não circulante da empresa é de R$ 200.000,00.",
+    "B": "o Ativo circulante da empresa é de R$ 30.000,00.",
+    "C": "o Passivo circulante da empresa é de R$ 360.000,00",
+    "D": "o Ativo total da empresa é de R$ 365.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Caixa e equivalente de caixa:",
+       "R$ 20.000,00"
+      ],
+      [
+       "Fornecedores a pagar:",
+       "R$ 10.000,00"
+      ],
+      [
+       "Salários a pagar:",
+       "R$ 5.000,00"
+      ],
+      [
+       "Duplicatas a receber de clientes:",
+       "R$ 15.000,00"
+      ],
+      [
+       "Estoques:",
+       "R$ 30.000,00"
+      ],
+      [
+       "Edificações (mantidas para o uso nas atividades operacionais):",
+       "R$ 100.000,00"
+      ],
+      [
+       "Capital social:",
+       "R$ 350.000,00"
+      ],
+      [
+       "Máquinas e equipamentos (mantidos para o uso nas atividades operacionais):",
+       "R$ 200.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q21.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balanco-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-22",
+   "numero": 22,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa Bom Negócio S.A. realizou uma compra a prazo de mercadorias para estoque por R$ 25.000,00.\n\nConsiderando apenas essa informação, o registro contábil será:",
+   "alternativas": {
+    "A": "D – Estoques R$ 25.000,00;\n\nC – Fornecedores R$ 25.000,00;",
+    "B": "D – Estoques R$ 25.000,00;\n\nC – Caixa e equivalentes de caixa R$ 25.000,00.",
+    "C": "D – Fornecedores R$ 25.000,00;\n\nC – Estoques R$ 25.000,00.",
+    "D": "D – Caixa e equivalentes de caixa R$ 25.000,00;\n\nC – Estoques R$ 25.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q22.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "escrituracao",
+   "tema_relacionado": "estoques",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-23",
+   "numero": 23,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa, que tem como atividades preponderantes projetar, construir e comercializar aeronaves, iniciou a construção de um avião seguindo o projeto já aprovado pelas autoridades governamentais e pelo cliente. A fabricação dessa aeronave tem previsão de conclusão em dois anos. No primeiro ano, foram consumidos R$ 10 milhões na fabricação de peças e componentes, além de R$ 15 milhões em mão de obra e custos indiretos de fabricação.\n\nConsiderando-se as informações apresentadas e os preceitos da NBC TG 16 (R2) - ESTOQUES, é correto afirmar que",
+   "alternativas": {
+    "A": "os estoques devem ser mensurados pelo valor justo, ajustando anualmente conforme as condições de mercado.",
+    "B": "os valores devem ser classificados como ativo intangível, pois envolvem tecnologia e inovação no desenvolvimento da aeronave.",
+    "C": "os custos devem ser reconhecidos como despesas operacionais no período em que foram incorridos, impactando diretamente o resultado da empresa.",
+    "D": "os custos devem ser registrados como estoque de produção em andamento, sendo incorporados ao custo do produto conforme a construção avança."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q23.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 16"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-24",
+   "numero": 24,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Ao final do exercício, a empresa Dicks Ltda. possuía em estoque determinado produto com custo unitário de R$ 150,00. O preço estimado de venda do produto era de R$ 170,00, sendo estimados gastos necessários para conclusão e venda no valor de R$ 30,00 por unidade.\n\nConsiderando a NBC TG 16 (R2) - ESTOQUES, a adequada avaliação contábil desse item é:",
+   "alternativas": {
+    "A": "o estoque deve ser mensurado por R$ 140,00 por unidade, com reconhecimento de perda de R$ 10,00 por unidade no resultado do exercício.",
+    "B": "o estoque deve ser mantido por R$ 150,00 por unidade, pois o preço estimado de venda é superior ao custo.",
+    "C": "o estoque deve ser ajustado para R$ 170,00 por unidade, reconhecendo ganho potencial no resultado.",
+    "D": "o estoque deve ser mensurado pelo valor líquido realizável de R$ 120,00 por unidade, sem reconhecimento de perda até a efetiva venda."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q24.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "estoques",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 16"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-25",
+   "numero": 25,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa “Faz +1 Ltda.” possui uma máquina que, em função de indicativos externos à entidade, poderia estar desvalorizada. Como resultado da realização do teste de recuperabilidade foram apresentados os seguintes valores:\n\nValor contábil: R$ 120.000,00;\n\nValor em uso: R$ 100.000,00; e\n\nValor justo líquido de despesas de venda: R$ 90.000,00.\n\nSegundo a NBC TG 01 (R4) - REDUÇÃO AO VALOR RECUPERÁVEL DE ATIVOS, essa máquina deve ser mensurada por",
+   "alternativas": {
+    "A": "R$ 90.000,00.",
+    "B": "R$ 100.000,00.",
+    "C": "R$ 110.000,00.",
+    "D": "R$ 120.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q25.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-recuperavel",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-26",
+   "numero": 26,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Um ativo intangível com vida útil definida, de acordo com a NBC TG 04 (R4) - ATIVO INTANGÍVEL, e observada, também, a Lei nº 6.404/76, deve ser",
+   "alternativas": {
+    "A": "amortizado sistematicamente ao longo de sua vida útil.",
+    "B": "amortizado apenas quando houver perda de valor.",
+    "C": "reavaliado anualmente ao valor justo.",
+    "D": "mantido sem amortização."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q26.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "intangivel",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 04",
+    "Lei 6.404/1976"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-27",
+   "numero": 27,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa Multifacetada Ltda. possui um equipamento fundamental para a produção de seu principal produto. Ela precisa estimar a depreciação desse equipamento e decidir entre duas possíveis metodologias.\n\nAs informações sobre o equipamento são:\n\n{{tabela:1}}\n\nSegundo a NBC TG 27 (R4) – ATIVO IMOBILIZADO e considerando os Métodos de Depreciação Linear e Unidades Produzidas, as despesas com depreciação do equipamento no seu primeiro ano de uso serão, respectivamente, de",
+   "alternativas": {
+    "A": "R$20.000,00 e R$30.000,00.",
+    "B": "R$24.000,00 e R$30.000,00.",
+    "C": "R$20.000,00 e R$24.000,00.",
+    "D": "R$30.000,00 e R$24.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Valor Contábil pelo Custo Histórico (reconhecimento inicial):",
+       "R$ 120.000,00"
+      ],
+      [
+       "Valor Residual:",
+       "R$ 20.000,00"
+      ],
+      [
+       "Vida útil:",
+       "5 anos."
+      ],
+      [
+       "Produção estimada total:",
+       "100.000 unidades."
+      ],
+      [
+       "Produção no primeiro ano:",
+       "30.000 unidades."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q27.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "depreciacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 27"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-28",
+   "numero": 28,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa Sou+Tec S.A., entidade que atua na produção e distribuição de dispositivos eletrônicos, desenvolveu internamente um Algoritmo Proprietário (propriedade intelectual de informação confidencial ou de segredo comercial) capaz de otimizar sua logística, reduzindo significativamente os seus custos operacionais futuros. Embora o algoritmo gere benefícios econômicos futuros prováveis, a empresa não consegue, no momento, mensurar com confiabilidade os custos diretamente atribuíveis à sua criação.\n\nDe acordo com a NBC TG ESTRUTURA CONCEITUAL e com a NBC TG 04 (R4) - ATIVO INTANGÍVEL, a entidade deve",
+   "alternativas": {
+    "A": "reconhecer o ativo intangível gerado internamente pelo valor justo estimado.",
+    "B": "reconhecer o ativo intangível gerado internamente pelo valor presente dos benefícios econômicos futuros.",
+    "C": "não reconhecer o ativo intangível gerado internamente, pois não é possível mensurar seu custo com confiabilidade.",
+    "D": "reconhecer o ativo intangível gerado internamente apenas após início da geração de receitas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q28.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "intangivel",
+   "tema_relacionado": "ec-elementos",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual",
+    "NBC TG 04"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-29",
+   "numero": 29,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa ZXC S.A. apresentava, no início de janeiro, um Patrimônio Líquido (PL) composto exclusivamente pelo Capital Social no valor de R$ 100.000,00.\n\nDurante o mês de janeiro, ocorreram os seguintes eventos sucessivos:\n\n1\\. Subscrição do capital pelos sócios no valor de R$ 50.000,00, para futura integralização.\n\n2\\. Integralização de parte do capital subscrito no item (1), no valor de R$ 30.000,00.\n\n3 Apuração de lucro líquido no final do período no valor de R$ 15.000,00.\n\nConsiderando apenas esses eventos, o valor total do Patrimônio Líquido da empresa ao final de janeiro é de",
+   "alternativas": {
+    "A": "R$ 145.000,00.",
+    "B": "R$ 195.000,00.",
+    "C": "R$ 165.000,00.",
+    "D": "R$ 115.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q29.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-30",
+   "numero": 30,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa Ômega S.A, ao final do mês de março, elaborou o seu Balancete de Verificação para conferência dos lançamentos efetuados no período. Durante a conferência, o contador identificou que o somatório das colunas de saldos devedores era exatamente igual ao das colunas de saldos credores.\n\nPorém, uma análise mais detalhada detectou os seguintes eventos ocorridos no período:\n\n1\\. Um pagamento a fornecedor no valor de R$ 10.000,00 não foi contabilizado.\n\n2\\. Uma compra de equipamentos no valor de R$ 50.000,00, foi contabilizada como um débito em “Patentes”, no Ativo Não Circulante, e um crédito em “Caixa”, no Ativo Circulante.\n\n3\\. Um recebimento de clientes no valor de R$ 8.500,00 foi lançado em duplicidade.\n\nCom base nessas informações, assinale a afirmativa correta.",
+   "alternativas": {
+    "A": "Com os eventos ocorridos, o balancete não apresentaria igualdade entre as colunas, pois a omissão do pagamento ao fornecedor gera um desequilíbrio entre débitos e créditos.",
+    "B": "O erro na contabilização da compra de equipamentos impede o fechamento do balancete, deixando os saldos credores e devedores divergentes.",
+    "C": "O balancete apresentará igualdade matemática entre os totais de saldos devedores e credores, apesar da existência desses erros, pois estes não afetam o equilíbrio numérico previsto pelo método das partidas dobradas.",
+    "D": "O lançamento em duplicidade do recebimento de clientes é um erro que o balancete de verificação tem a função específica de detectar automaticamente através do confronto de saldos."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q30.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "balancete",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-31",
+   "numero": 31,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa Maravilhas S.A. apresentou os seguintes fatos contábeis no mês de fevereiro:\n\n1\\. Compra de R$ 50.000,00 em estoques, pagos à vista;\n\n2\\. Compra de R$ 25.000,00 em veículos, sendo o pagamento feito por meio da entrega de um terreno no mesmo valor;\n\n3\\. Venda de mercadorias a preço de custo por R$ 60.000,00, com o recebimento à vista;\n\n4\\. Integralização de capital social de R$ 100.000,00, por meio de imóveis;\n\n5\\. Venda de equipamentos por R$ 30.000,00, a serem recebidos no próximo mês;\n\n6\\. Integralização de capital social de R$ 50.000,00 em dinheiro, sendo o valor transferido à vista para a conta bancária da empresa.\n\nAvaliando as transações de 1 a 6, no mês de fevereiro, é correto afirmar que afetaram a Demonstração dos Fluxos de Caixa (DFC) as transações",
+   "alternativas": {
+    "A": "2, 3, 4 e 5.",
+    "B": "1, 2, 3 e 4.",
+    "C": "2, 5 e 6, apenas.",
+    "D": "1, 3 e 6, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q31.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-32",
+   "numero": 32,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG 51 - APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS, outros resultados abrangentes compreendem itens de receita e despesa (incluindo ajustes de reclassificação), que não são reconhecidos na demonstração do resultado como requerido ou permitido pelas normas, interpretações e comunicados emitidos pelo Conselho Federal de Contabilidade (CFC).\n\nOs componentes dos outros resultados abrangentes incluem:",
+   "alternativas": {
+    "A": "as variações na reserva de capital.",
+    "B": "os investimentos em bens de capital.",
+    "C": "os ganhos e as perdas decorrentes da alienação de instrumentos financeiros.",
+    "D": "os ganhos e as perdas atuariais em planos de pensão com benefício definido."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q32.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dra",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 51"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-33",
+   "numero": 33,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa que atua na comercialização de produtos de cama, mesa e banho apresentou os seguintes dados em 31/12/2025:\n\n{{tabela:1}}\n\nO lucro bruto apurado na de Demonstração do Resultado do Exercício de 2025 é de",
+   "alternativas": {
+    "A": "R$ 130.000,00",
+    "B": "R$ 280.000,00",
+    "C": "R$ 230.000,00",
+    "D": "R$ 180.000,00"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Receita bruta de vendas:",
+       "R$ 600.000,00"
+      ],
+      [
+       "Tributos sobre vendas:",
+       "R$ 90.000,00"
+      ],
+      [
+       "Devoluções de vendas:",
+       "R$ 10.000,00"
+      ],
+      [
+       "Custo das mercadorias vendidas:",
+       "R$ 320.000,00"
+      ],
+      [
+       "Despesas administrativas:",
+       "R$ 50.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q33.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-34",
+   "numero": 34,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa S.A. celebrou contrato para a alienação da totalidade de sua participação societária em uma investida. A conclusão da transação depende apenas do cumprimento de condições precedentes usuais, incluindo aprovação de órgão regulador, sendo altamente provável que a venda seja concluída dentro do prazo esperado.\n\nCom a assinatura do contrato, a administração decidiu classificar o investimento como ativo não circulante mantido para venda, em conformidade com o NBC TG 31 (R4) - ATIVO NÃO CIRCULANTE MANTIDO PARA VENDA E OPERAÇÃO DESCONTINUADA.\n\nNa data da classificação, os seguintes valores foram identificados:\n\n{{tabela:1}}\n\nConsiderando-se as informações apresentadas e os preceitos do NBC TG 31 (R4), o valor pelo qual o investimento deve ser apresentado no balanço patrimonial após a classificação como ativo mantido para venda é de",
+   "alternativas": {
+    "A": "R$ 2.700.000,00.",
+    "B": "R$ 2.800.000,00.",
+    "C": "R$ 3.050.000,00.",
+    "D": "R$ 3.200.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Valor contábil do investimento:",
+       "R$ 3.200.000,00"
+      ],
+      [
+       "Valor justo do investimento:",
+       "R$ 2.800.000,00"
+      ],
+      [
+       "Despesas estimadas de venda:",
+       "R$ 100.000,00"
+      ],
+      [
+       "Valor em uso estimado do investimento:",
+       "R$ 3.050.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q34.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mantido-para-venda",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 31"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-35",
+   "numero": 35,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa S.A. do setor de mineração realizou investimentos na construção de uma mina subterrânea destinada à extração de cobalto.\n\nApós a conclusão das obras, os ativos relacionados à mina foram classificados no ativo imobilizado e passaram a ser depreciados conforme sua capacidade de produção. Estudos técnicos indicam que a reserva total estimada da mina é de 120.000 toneladas de cobalto ao longo de sua vida útil. O custo total capitalizado dos ativos do imobilizado da mina é de R$ 4.800.000.000,00. No primeiro ano de operação, a produção efetiva da mina foi de 9.000 toneladas de cobalto. A entidade utiliza o método das unidades produzidas para calcular a depreciação de seus ativos minerários.\n\nConsiderando-se as informações apresentadas, o valor da despesa depreciação do imobilizado da mina a ser reconhecida na Demonstração do Resultado do período é de",
+   "alternativas": {
+    "A": "R$ 288.000.000,00.",
+    "B": "R$ 320.000.000,00.",
+    "C": "R$ 360.000.000,00.",
+    "D": "R$ 400.000.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q35.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "depreciacao",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-36",
+   "numero": 36,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Amanhecer S.A., indústria de placas solares, encontra-se em fase de elaboração de sua Demonstração do Resultado do Exercício (DRE).\n\nNo período, a empresa vendeu 4.500 placas monocristalinas e 2.700 placas policristalinas. O custo para produzir cada placa monocristalina é de R$ 700,00, e de cada placa policristalina, R$ 450,00. Os preços de venda unitário desses produtos são de R$ 1.200,00 e de R$ 700,00, respectivamente.\n\nO período também apresentou as seguintes despesas operacionais:\n\nDespesas administrativas: R$ 38.000,00; e\n\nDespesas com vendas e marketing: R$ 45.000,00.\n\nAlém disso, incide uma alíquota de impostos sobre vendas de 10%, calculada sobre a receita bruta de vendas.\n\nA partir dessas informações, é correto afirmar que a empresa Amanhecer S.A. obteve um lucro líquido de",
+   "alternativas": {
+    "A": "R$ 2.113.000,00.",
+    "B": "R$ 2.196.000,00.",
+    "C": "R$ 2.842.000,00.",
+    "D": "R$ 2.942.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q36.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-37",
+   "numero": 37,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Analise os gastos apresentados por três indústrias que adotam o método de custeio por absorção:\n\nI. A Industrial Belém, que produz sabão em barra, considera como principais custos da sua produção o consumo de matéria-prima, mão de obra direta, embalagens e aluguel da fábrica.\n\nII. A Fábrica Metalúrgica Santarém, especializada em peças automotivas, tem como principais despesas os salários administrativos, gastos com marketing, além do aluguel e seguro do prédio administrativo.\n\nIII. A Tecidos Marabá, que fabrica tecidos de algodão, recentemente teve como investimentos a compra de novos equipamentos e veículos para expandir a produção e as entregas.\n\nDe acordo com os conceitos de custos, despesas e investimentos, está correto o que se afirma em:",
+   "alternativas": {
+    "A": "I, II e III.",
+    "B": "I e II, apenas.",
+    "C": "I e III, apenas.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q37.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-conceitos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-38",
+   "numero": 38,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Indústria de Equipamentos de Precisão Curitiba Premium S.A., uma empresa líder no mercado de equipamentos de laboratório, fabrica dois produtos de alta precisão: balanças eletrônicas e calculadoras científicas. No último mês, a empresa produziu 240 balanças e 250 calculadoras.\n\nOs custos diretos unitários por produto são apresentados na tabela a seguir.\n\n{{tabela:1}}\n\nSabendo que os custos indiretos de produção totalizaram R$ 37.125,00, os custos unitários da balança eletrônica e da calculadora científica, respectivamente, utilizando a mão de obra direta como base de rateio dos custos indiretos, são:",
+   "alternativas": {
+    "A": "R$ 315,00 e R$ 200,10.",
+    "B": "R$ 316,44 e R$ 198,71.",
+    "C": "R$ 99,00 e R$ 56,46.",
+    "D": "R$ 216,00 e R$ 146,64."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Custos diretos",
+       "Balança eletrônica",
+       "Calculadora científica"
+      ],
+      [
+       "Materiais diretos",
+       "R$ 125,00",
+       "R$ 90,00"
+      ],
+      [
+       "Energia elétrica",
+       "R$ 25,00",
+       "R$ 21,00"
+      ],
+      [
+       "Mão de obra",
+       "R$ 66,00",
+       "R$ 35,64"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q38.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "rateio-cif",
+   "tema_relacionado": null,
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-39",
+   "numero": 39,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Tomando como exemplo a Indústria Macapá, produtora de sapatos de couro, e com base na classificação e nomenclatura dos custos, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n\n( ) Os custos fixos são aqueles que permanecem inalterados em um período específico, independentemente do volume de produção ou da atividade da empresa, desde que a capacidade instalada seja mantida. Já os custos variáveis são aqueles que se ajustam conforme o nível de atividade, aumentando ou diminuindo de acordo com a produção. Na Indústria Macapá, um exemplo de custo variável é o consumo do couro.\n\n( ) No Departamento de Corte, Costura e Montagem da Indústria Macapá, são considerados custos controláveis aqueles que podem ser gerenciados pelo supervisor dentro de sua área de responsabilidade e hierarquia. Esse profissional pode ser cobrado por desvios não previstos. Por outro lado, os custos não controláveis estão além da alçada de controle desse supervisor, como, por exemplo, o consumo do couro.\n\n( ) Os custos diretos são aqueles que podem ser identificados e atribuídos de forma objetiva a cada sapato, integrando diretamente seu cálculo. Na Indústria Macapá, um exemplo de custo direto é o consumo do couro. Por outro lado, os custos indiretos não podem ser mensurados de maneira tão clara, necessitando de critérios de rateios para serem distribuídos entre os sapatos produzidos.\n\nAs afirmativas são, respectivamente,",
+   "alternativas": {
+    "A": "F – V – F.",
+    "B": "F – V – V.",
+    "C": "V – F – V.",
+    "D": "V – V – F."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q39.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-classificacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-40",
+   "numero": 40,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa XWZ possui os seguintes custos de produção ao fim do período:\n\n{{tabela:1}}\n\nSabendo que a produção no período foi de 5.000 unidades, o custo total por unidade, considerando exclusivamente os custos diretos, foi de",
+   "alternativas": {
+    "A": "R$ 7,00.",
+    "B": "R$ 20,00.",
+    "C": "R$ 13,00.",
+    "D": "R$ 8,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Materiais",
+       ""
+      ],
+      [
+       "Diretos",
+       "R$ 15.000,00"
+      ],
+      [
+       "Indiretos",
+       "R$ 25.000,00"
+      ],
+      [
+       "Mão de obra",
+       ""
+      ],
+      [
+       "Direta",
+       "R$ 20.000,00"
+      ],
+      [
+       "Indireta",
+       "R$ 40.000,00"
+      ]
+     ],
+     "mesclas": [
+      [
+       3,
+       0,
+       1,
+       2
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q40.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-classificacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-41",
+   "numero": 41,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A Companhia Indústria S.A. produz três produtos que utilizam a mesma linha de produção.\n\nEm julho de 2024, a companhia apresentou as seguintes informações sobre cada um dos produtos:\n\n{{tabela:1}}\n\nCom base exclusivamente nas informações apresentadas, a classificação dos produtos em ordem decrescente do valor unitário da margem de contribuição (maior margem para a menor) é a seguinte:",
+   "alternativas": {
+    "A": "Alfa, Beta e Delta.",
+    "B": "Alfa, Delta e Beta.",
+    "C": "Delta, Beta e Alfa.",
+    "D": "Delta, Alfa e Beta."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Produto",
+       "Produção e Venda",
+       "MOD (unitário)",
+       "Matéria-prima (unitário)",
+       "Preço unitário de venda"
+      ],
+      [
+       "Alfa",
+       "20.000",
+       "R$ 90,00",
+       "R$ 60,00",
+       "R$ 200,00"
+      ],
+      [
+       "Beta",
+       "30.000",
+       "R$ 60,00",
+       "R$ 80,00",
+       "R$ 210,00"
+      ],
+      [
+       "Delta",
+       "40.000",
+       "R$ 75,00",
+       "R$ 65,00",
+       "R$ 220,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q41.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "margem-contribuicao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-42",
+   "numero": 42,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa, buscando captar recursos junto a uma instituição financeira, verificou que um dos índices que essa instituição mais utiliza para conceder empréstimos é o Índice de relação entre capitais de terceiros e próprios.\n\nCom base nisso, o contador, apurou as seguintes informações:\n\n{{tabela:1}}\n\nCom base exclusivamente nos dados apresentados, o Índice de relação entre capitais de terceiros e próprios dessa empresa é",
+   "alternativas": {
+    "A": "0,52.",
+    "B": "0,53.",
+    "C": "0,79.",
+    "D": "1,10."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "ATIVO",
+       "31/12/25",
+       "PASSIVO + PL",
+       "31/12/25"
+      ],
+      [
+       "Disponível",
+       "R$ 100.000,00",
+       "Fornecedores",
+       "R$ 950.000"
+      ],
+      [
+       "Contas a Receber CP",
+       "R$ 1.200.000,00",
+       "Empréstimos CP",
+       "R$ 90.000"
+      ],
+      [
+       "Estoques",
+       "R$ 1.000.000,00",
+       "Empréstimos LP",
+       "R$ 900.000"
+      ],
+      [
+       "Realizável a LP",
+       "R$ 1.400.000,00",
+       "PL",
+       "R$ 1.760.000"
+      ],
+      [
+       "TOTAL",
+       "R$ 3.700.000,00",
+       "TOTAL",
+       "R$ 3.700.000"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q42.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "indices",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-43",
+   "numero": 43,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma entidade do setor público apresentou as seguintes receitas em 2025:\n\n{{tabela:1}}\n\nNo ano, a receita corrente da entidade era de",
+   "alternativas": {
+    "A": "R$ 800.000,00.",
+    "B": "R$ 1.000.000,00.",
+    "C": "R$ 1.200.000,00.",
+    "D": "R$ 1.400.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Tributária:",
+       "R$ 800.000,00"
+      ],
+      [
+       "Patrimonial:",
+       "R$ 600.000,00"
+      ],
+      [
+       "Referente a alienação de bens:",
+       "R$ 400.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q43.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-receita-orcamentaria",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-44",
+   "numero": 44,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "O município XX é parte em um processo judicial movido por uma empresa de serviços terceirizados de limpeza urbana que solicita indenização por suposto descumprimento contratual.\n\nA Procuradoria do referido município avaliou que a probabilidade de perda seria possível, mas não provável, e que o valor estimado da indenização a pagar caso a prefeitura perca essa ação seria de R$ 2 milhões.\n\nDe acordo com as normas aplicáveis à Contabilidade Pública brasileira, o tratamento contábil adequado a ser adotado pela Contabilidade de XX será",
+   "alternativas": {
+    "A": "reconhecer um passivo no balanço patrimonial pelo valor estimado da perda.",
+    "B": "registrar uma despesa orçamentária pelo valor estimado da perda.",
+    "C": "divulgar a contingência em notas explicativas, sem reconhecimento de passivo no balanço patrimonial.",
+    "D": "registrar provisão no passivo e reduzir o patrimônio líquido."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q44.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-provisoes",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-45",
+   "numero": 45,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Durante o encerramento do exercício financeiro, a equipe contábil de um município preparava um relatório sobre a composição do patrimônio público para subsidiar a prestação de contas anual e a elaboração das demonstrações contábeis do exercício.\n\nApós a apresentação dos dados, alguns membros da equipe formularam as seguintes observações:\n\n**Observação 1**: a aquisição de veículos e a contratação de operação de crédito produzem necessariamente aumento ou diminuição do patrimônio líquido, pois toda alteração nos ativos e passivos da entidade implica, obrigatoriamente, uma variação patrimonial aumentativa ou diminutiva.\n\n**Observação 2**: o recebimento de créditos inscritos em dívida ativa representa, em regra, mera alteração qualitativa na composição do patrimônio, uma vez que se trata apenas da substituição de um direito a receber por disponibilidade financeira.\n\n**Observação 3**: o reconhecimento da depreciação dos bens móveis afeta o patrimônio líquido, <u>pois representa uma redução do potencial de serviços dos ativos da entidade</u>.\n\nSolicitado a se manifestar sobre as observações apresentadas, o contador concluiu que estava(m) correta(s)",
+   "alternativas": {
+    "A": "a Observação 1, apenas.",
+    "B": "as Observações 1 e 2, apenas.",
+    "C": "as Observações 2 e 3, apenas.",
+    "D": "as Observações 1, 2 e 3."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q45.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-patrimonial",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-46",
+   "numero": 46,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A configuração dos centros de responsabilidade pode variar conforme os objetivos estabelecidos pela gestão, em (1) centros de custos, (2) centros de rendimento, (3) centros de resultados e (4) centros de investimentos, cada um com funções específicas no âmbito do controlo e da avaliação de desempenho.\n\nRelacione cada item a sua respectiva característica:\n\n( ) reúnem a responsabilidade pelos resultados operacionais e pelos investimentos efetuados. O responsável dispõe de elevada autonomia decisória, podendo negociar tanto condições comerciais quanto a aquisição de ativos. Em razão da amplitude das decisões e do nível de responsabilização envolvido, esse tipo de centro assemelha-se à gestão de uma unidade empresarial autônoma.\n\n( ) concentram-se exclusivamente nos proveitos gerados. O gestor é avaliado pela sua aptidão para aumentar o faturamento, podendo recorrer, por exemplo, à concessão de descontos comerciais como estratégia para dinamizar as vendas. Este modelo revela-se especialmente adequado em contextos de natureza comercial, sendo o desempenho aferido por meio de indicadores relacionados ao volume de negócios.\n\n( ) reúnem a responsabilidade tanto pelas receitas quanto pelos gastos, atribuindo ao gestor maior autonomia nas decisões operacionais. Esse tipo de centro possibilita uma influência direta sobre o desempenho econômico da unidade sob sua gestão.\n\n( ) são encarregados unicamente pela gestão dos gastos incorridos, sem a necessidade de os associar diretamente a produtos ou serviços específicos. A avaliação do desempenho ocorre, em regra, por meio da comparação entre os montantes previstos no orçamento e os efetivamente despendidos, possibilitando a identificação de desvios e a adoção de ações corretivas.\n\nEssas características correspondem, respectivamente, aos itens",
+   "alternativas": {
+    "A": "1 – 2 – 3 – 4.",
+    "B": "4 – 3 – 2 – 1.",
+    "C": "4 – 2 – 3 – 1.",
+    "D": "1 – 3 – 2 – 4."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q46.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "controladoria",
+   "tema": "ctr-desempenho",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-47",
+   "numero": 47,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A auditoria é um processo sistemático de exame das demonstrações financeiras, registros contábeis, operações e controles internos de uma organização, com o objetivo de verificar a conformidade com as normas, regulamentos e políticas estabelecidas, bem como assegurar a precisão e integridade das informações.\n\nRelacione os termos de auditoria contábil a seguir a suas respectivas definições.\n\n**Termos**\n\n1\\. Auditoria interna\n\n2\\. Auditoria externa\n\n3\\. Controle interno\n\n4\\. Papéis de trabalho\n\n**Definições**\n\n( ) Conjunto de documentos e registros que evidenciam o planejamento, execução e conclusão de uma auditoria, servindo como base para as conclusões e opiniões emitidas pelo auditor.\n\n( ) Conjunto de políticas, procedimentos e práticas estabelecidos por uma organização para assegurar a eficiência operacional, a confiabilidade das informações financeiras e a conformidade com leis e regulamentos.\n\n( ) Exame independente conduzido por auditores externos para emitir uma opinião sobre a veracidade e conformidade das demonstrações financeiras de uma empresa.\n\n( ) Processo realizado por uma equipe interna da organização para avaliar e melhorar a eficácia dos processos, controles e gestão de riscos.\n\nEssas definições correspondem, respectivamente, aos termos",
+   "alternativas": {
+    "A": "3 – 1 – 2 – 4.",
+    "B": "4 – 2 – 1 – 3.",
+    "C": "4 – 3 – 2 – 1.",
+    "D": "4 – 1 – 3 – 2."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q47.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-conceitos",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-48",
+   "numero": 48,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma firma de auditoria utiliza o modelo quantitativo de risco de auditoria para planejar seus trabalhos. Considerando a relação entre risco de auditoria (AR), risco de distorção relevante (RMM) e risco de detecção (DR), sabe-se que, em quatro clientes hipotéticos, foram estimados os seguintes parâmetros:\n\n{{tabela:1}}\n\nCom base nessas informações, o risco de detecção (DR) para os clientes 1 a 4 é de",
+   "alternativas": {
+    "A": "1 – 25%;\n\n2 – 10%;\n\n3 – 66,7%;\n\n4 – 25%.",
+    "B": "1 – 20%;\n\n2 – 25%;\n\n3 – 50%;\n\n4 – 40%.",
+    "C": "1 – 10%;\n\n2 – 20%;\n\n3 – 25%;\n\n4 – 66,7%.",
+    "D": "1 – 66,7%;\n\n2 – 25%;\n\n3 – 10%;\n\n4 – 20%."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Cliente",
+       "Risco de Auditoria (AR)",
+       "Risco de Distorção Relevante (RMM)"
+      ],
+      [
+       "1",
+       "5%",
+       "20%"
+      ],
+      [
+       "2",
+       "5%",
+       "50%"
+      ],
+      [
+       "3",
+       "10%",
+       "15%"
+      ],
+      [
+       "4",
+       "10%",
+       "40%"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2026.3/q48.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-objetivos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-49",
+   "numero": 49,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TP 01 (R2) - PERÍCIA CONTÁBIL, o ato de qualificação e quantificação física de coisas, bens, direitos e obrigações é chamado de",
+   "alternativas": {
+    "A": "contagem.",
+    "B": "avaliação.",
+    "C": "medição.",
+    "D": "mensuração."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q49.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-planejamento",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TP 01"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2026.3-50",
+   "numero": 50,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Um contador foi nomeado perito contábil em uma perícia contábil judicial que trata de uma divergência de valores recebidos por um ex-sócio que foi retirado do quadro de sócios de uma determinada empresa em um processo de resolução por iniciativa de maioria dos demais sócios.\n\nSabe-se que, de acordo com a Interpretação Técnica de Perícia 01 - ITP 01, são considerados métodos aplicáveis à apuração de haveres: o Valor Patrimonial Contábil (VPC); o Balanço de Determinação (BD); o Fluxo de Caixa Descontado (FCD); e os Múltiplos de Mercado (MM). Sabe-se também que, de acordo com a referida norma, em cenários de perícia judicial, o perito contábil deverá adotar o método que for previamente estabelecido em decisão judicial.\n\nNão existe qualquer menção expressa na decisão judicial acerca do método a ser utilizado no presente caso de apuração de haveres.\n\nNesse ensejo, em respeito às diretrizes da ITP 01, o perito contábil deverá adotar o método",
+   "alternativas": {
+    "A": "do Valor Patrimonial Contábil (VPC).",
+    "B": "do Balanço de Determinação (BD).",
+    "C": "do Fluxo de Caixa Descontado (FCD).",
+    "D": "dos Múltiplos de Mercado (MM)."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2026.3/q50.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-lides",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  }
+ ]
+}

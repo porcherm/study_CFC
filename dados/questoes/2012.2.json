@@ -1,0 +1,2564 @@
+{
+ "edicao": {
+  "id": "2012.2",
+  "ano": 2012,
+  "numero": 2,
+  "reaplicacao": false,
+  "banca": "FBC",
+  "data_prova": "2012-09-23",
+  "status_data": "confirmada",
+  "fonte_url": "https://cfc.org.br/exame-de-suficiencia-anteriores/2o-exame-de-suficiencia-de-2012/"
+ },
+ "prova": {
+  "caderno_tipo": "único",
+  "pdf_url": "https://cfc.org.br/wp-content/uploads/2016/02/PROVA-BACHAREL_2_2012.pdf",
+  "pdf_hash": "be9ea45f70f7a151a04f25d6286f2e281725f11ae70ab94d955a5c8936838186",
+  "gabarito_url": "https://cfc.org.br/wp-content/uploads/2016/02/Gabaritos_definitivos.pdf",
+  "gabarito_origem": "oficial",
+  "gabarito_status": "definitivo"
+ },
+ "falhas": [],
+ "questoes": [
+  {
+   "id": "2012.2-01",
+   "numero": 1,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou os seguintes saldos:\n\n{{tabela:1}}\n\n**Considerando os dados, o total dos saldos credores é de**:",
+   "alternativas": {
+    "A": "R$1.611.900,00.",
+    "B": "R$1.648.900,00.",
+    "C": "R$1.668.900,00.",
+    "D": "R$1.703.900,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Saldo Atual"
+      ],
+      [
+       "Ajuste a Valor Presente - Contas a Receber",
+       "R$35.000,00"
+      ],
+      [
+       "Caixa",
+       "R$100.000,00"
+      ],
+      [
+       "Capital Social",
+       "R$120.000,00"
+      ],
+      [
+       "Contas a Receber",
+       "R$380.000,00"
+      ],
+      [
+       "Contas a Receber - Longo Prazo",
+       "R$120.000,00"
+      ],
+      [
+       "Custo das Mercadorias Vendidas",
+       "R$540.000,00"
+      ],
+      [
+       "Décimo Terceiro e Encargos a Pagar",
+       "R$160.500,00"
+      ],
+      [
+       "Depreciação Acumulada",
+       "R$20.000,00"
+      ],
+      [
+       "Despesas Administrativas",
+       "R$45.000,00"
+      ],
+      [
+       "Despesas Pagas Antecipadamente - Seguros a Apropriar",
+       "R$24.000,00"
+      ],
+      [
+       "Despesas com Vendas",
+       "R$19.050,00"
+      ],
+      [
+       "Estoque",
+       "R$90.000,00"
+      ],
+      [
+       "Férias e Encargos a Pagar",
+       "R$130.000,00"
+      ],
+      [
+       "Fornecedores",
+       "R$251.400,00"
+      ],
+      [
+       "ICMS a Recolher",
+       "R$57.000,00"
+      ],
+      [
+       "Imobilizado",
+       "R$200.000,00"
+      ],
+      [
+       "Impostos Incidentes sobre Venda",
+       "R$185.850,00"
+      ],
+      [
+       "Receita de Vendas",
+       "R$900.000,00"
+      ],
+      [
+       "Receita Financeira",
+       "R$30.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q01.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "contas",
+   "tema_relacionado": "balancete",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-02",
+   "numero": 2,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária adquiriu uma máquina em 3.1.2012, em dez parcelas de R$6.240,00, cujo valor presente total corresponde a R$60.000,00, considerando a taxa de juros da operação que coincide com a taxa de juros de mercado. A máquina ficou pronta para entrar em funcionamento em 1º.2.2012, e sua vida útil foi estimada em 5 anos, com valor residual igual a zero.\n\n**Considerando os dados fornecidos, o saldo da conta Depreciação Acumulada, pelo método linear, em 31.12.2012, será de**:",
+   "alternativas": {
+    "A": "R$11.000,00.",
+    "B": "R$11.440,00.",
+    "C": "R$12.000,00.",
+    "D": "R$12.480,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q02.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "depreciacao",
+   "tema_relacionado": "valor-presente",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-03",
+   "numero": 3,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária iniciou suas atividades em 2.5.2012. O Diretor de Recursos Humanos apresentou as políticas de Recursos Humanos da empresa e, entre essas políticas, está contido o procedimento de concessão de férias, no qual ficou estabelecido que a empresa irá conceder as férias do pessoal contratado, no mês de maio, somente em dezembro de 2013, por ocasião das primeiras férias coletivas.\n\nO Departamento de Pessoal apresentou o relatório para efeito de apropriação das férias e 13º Salário, de acordo com o regime de competência, do pessoal lotado na área administrativa de onde foram extraídas as seguintes informações:\n\n{{tabela:1}}\n\n**Considerando que a empresa não apresenta um ciclo operacional definido, o registro CORRETO da apropriação das férias e adicional e 13º Salário, no mês de maio de 2012, é**:",
+   "alternativas": {
+    "A": "{{tabela:2}}",
+    "B": "{{tabela:3}}",
+    "C": "{{tabela:4}}",
+    "D": "{{tabela:5}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Salário base",
+       "R$15.000,00"
+      ],
+      [
+       "Férias e Adicional",
+       "R$1.662,50"
+      ],
+      [
+       "13º Salário",
+       "R$1.250,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Despesas Administrativas - Férias",
+       "R$1.662,50"
+      ],
+      [
+       "CRÉDITO",
+       "Férias – Passivo não Circulante",
+       "R$1.662,50"
+      ],
+      [
+       "DÉBITO",
+       "Despesas Administrativas – 13º Salário",
+       "R$1.250,00"
+      ],
+      [
+       "CRÉDITO",
+       "13º Salário – Passivo não Circulante",
+       "R$1.250,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Despesas Administrativas - Férias",
+       "R$1.662,50"
+      ],
+      [
+       "CRÉDITO",
+       "Férias – Passivo Circulante",
+       "R$1.662,50"
+      ],
+      [
+       "DÉBITO",
+       "Despesas Administrativas – 13º Salário",
+       "R$1.250,00"
+      ],
+      [
+       "CRÉDITO",
+       "13º Salário – Passivo não Circulante",
+       "R$1.250,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Despesas Administrativas - Férias",
+       "R$1.662,50"
+      ],
+      [
+       "CRÉDITO",
+       "Férias – Passivo não Circulante",
+       "R$1.662,50"
+      ],
+      [
+       "DÉBITO",
+       "Despesas Administrativas – 13º Salário",
+       "R$1.250,00"
+      ],
+      [
+       "CRÉDITO",
+       "13º Salário – Passivo Circulante",
+       "R$1.250,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Despesas Administrativas – Férias",
+       "R$1.662,50"
+      ],
+      [
+       "CRÉDITO",
+       "Férias – Passivo Circulante",
+       "R$1.662,50"
+      ],
+      [
+       "DÉBITO",
+       "Despesas Administrativas – 13º Salário",
+       "R$1.250,00"
+      ],
+      [
+       "CRÉDITO",
+       "13º Salário – Passivo Circulante",
+       "R$1.250,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q03.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "folha-pagamento",
+   "tema_relacionado": "escrituracao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-04",
+   "numero": 4,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou os seguintes dados relativos a um bem registrado no Imobilizado da empresa:\n\n{{tabela:1}}\n\nNo dia 1º.7.2012, o bem é vendido por R$8.000,00, à vista.\n\n**O resultado contábil da venda do imobilizado, considerando que o bem foi depreciado pelo método linear até 30.6.2012, é**:",
+   "alternativas": {
+    "A": "R$812,50.",
+    "B": "R$1.437,50.",
+    "C": "R$1.750,00.",
+    "D": "R$2.375,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Descrição",
+       "Saldos em 31.12.2011"
+      ],
+      [
+       "Custo de Aquisição",
+       "R$15.000,00"
+      ],
+      [
+       "(-) Depreciação Acumulada",
+       "R$7.500,00"
+      ],
+      [
+       "Vida útil",
+       "4 anos"
+      ],
+      [
+       "Valor residual",
+       "R$5.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q04.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "imobilizado",
+   "tema_relacionado": "depreciacao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-05",
+   "numero": 5,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária adquiriu mercadorias para revenda com pagamento à vista. O valor total da Nota Fiscal do fornecedor foi de R$105.000,00. Neste valor, estão incluídos R$5.000,00 referentes a frete e R$12.000,00 referentes a impostos recuperáveis.\n\n**Assinale a opção que apresenta o lançamento da operação a ser realizado**.",
+   "alternativas": {
+    "A": "{{tabela:1}}",
+    "B": "{{tabela:2}}",
+    "C": "{{tabela:3}}",
+    "D": "{{tabela:4}}"
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Estoque de Mercadorias",
+       "R$93.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Impostos a Recuperar",
+       "R$12.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Caixa",
+       "R$105.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Estoque de Mercadorias",
+       "R$100.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Impostos a Recuperar",
+       "R$12.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Despesa com Frete",
+       "R$5.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Caixa",
+       "R$105.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Impostos a pagar",
+       "R$12.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Estoque de Mercadorias",
+       "R$105.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Caixa",
+       "R$93.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Impostos a pagar",
+       "R$12.000,00"
+      ]
+     ]
+    },
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "DÉBITO",
+       "Estoque de Mercadorias",
+       "R$88.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Impostos a Recuperar",
+       "R$12.000,00"
+      ],
+      [
+       "DÉBITO",
+       "Despesa com Frete",
+       "R$5.000,00"
+      ],
+      [
+       "CRÉDITO",
+       "Caixa",
+       "R$105.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q05.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mercadorias",
+   "tema_relacionado": "escrituracao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-06",
+   "numero": 6,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária adquiriu, em junho, 100 unidades de uma mercadoria ao preço unitário de R$10,00, com ICMS incluso no preço de 18%.\n\nEm outra aquisição, ainda no mesmo mês, porém de fornecedor de fora do Estado, a Nota Fiscal apresentou os seguintes valores:\n\n{{tabela:1}}\n\nAinda no mês de junho, foram vendidas as 300 unidades pelo preço unitário de R$15,00. A alíquota de ICMS da transação de venda é de 18%.\n\n**Assinale a opção que apresenta o valor do Lucro Bruto no mês de junho**.",
+   "alternativas": {
+    "A": "R$890,00.",
+    "B": "R$1.226,00.",
+    "C": "R$1.286,00.",
+    "D": "R$1.394,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Quantidade adquirida",
+       "200 unidades"
+      ],
+      [
+       "Custo unitário",
+       "R$9,00"
+      ],
+      [
+       "Valor total da Nota Fiscal",
+       "R$1.800,00"
+      ],
+      [
+       "Alíquota do ICMS",
+       "12%"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q06.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "mercadorias",
+   "tema_relacionado": "estoques",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-07",
+   "numero": 7,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa comercial efetuou uma aplicação financeira de R$150.000,00, em 3.8.2012, e resgatou esta mesma aplicação, em 28.8.2012, pelo valor líquido de R$152.000,00, assim discriminado pela instituição financeira:\n\n{{tabela:1}}\n\n**Sabendo-se que a tributação do IOF é definitiva e que o IRRF deverá ser compensado com o imposto de renda devido pela empresa no futuro, o lançamento relativo ao resgate da operação provocará um impacto líquido em contas de resultado de**:",
+   "alternativas": {
+    "A": "R$2.500,00.",
+    "B": "R$2.490,00.",
+    "C": "R$2.010,00.",
+    "D": "R$2.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Valor do Resgate = aplicação inicial + rendimentos",
+       "R$152.500,00"
+      ],
+      [
+       "(–) Imposto de Renda Retido na Fonte (IRRF)",
+       "R$490,00"
+      ],
+      [
+       "(–) Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos e Valores Mobiliários (IOF)",
+       "R$10,00"
+      ],
+      [
+       "(=) Valor líquido creditado em conta corrente",
+       "R$152.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q07.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "operacoes-financeiras",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-08",
+   "numero": 8,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou as informações abaixo do mês de agosto de 2012.\n\n{{tabela:1}}\n\n**Utilizando o Princípio da Competência, o valor do resultado do período é um lucro de**:",
+   "alternativas": {
+    "A": "R$155.000,00.",
+    "B": "R$195.000,00.",
+    "C": "R$315.000,00.",
+    "D": "R$325.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Receitas realizadas e não recebidas",
+       "R$150.000,00"
+      ],
+      [
+       "Despesas pagas antecipadamente e não incorridas",
+       "R$110.000,00"
+      ],
+      [
+       "Receitas realizadas e recebidas",
+       "R$220.000,00"
+      ],
+      [
+       "Despesas incorridas e não pagas",
+       "R$90.000,00"
+      ],
+      [
+       "Receitas recebidas antecipadamente e não realizadas",
+       "R$130.000,00"
+      ],
+      [
+       "Despesas incorridas e pagas",
+       "R$85.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q08.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "despesas-antecipadas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-09",
+   "numero": 9,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Um item do imobilizado foi registrado, ao custo de aquisição, por R$60.000,00 e tem depreciação acumulada de R$12.000,00. As informações coletadas pela empresa indicam:\n\n{{tabela:1}}\n\n**Com base nessas informações, é CORRETO afirmar que o valor recuperável do ativo é de**:",
+   "alternativas": {
+    "A": "R$47.000,00, não sendo, portanto, necessário proceder a um ajuste ao valor recuperável.",
+    "B": "R$47.000,00, sendo, portanto, necessário proceder a um ajuste ao valor recuperável negativo de R$1.000,00.",
+    "C": "R$50.000,00, não sendo, portanto, necessário proceder a um ajuste ao valor recuperável.",
+    "D": "R$50.000,00, sendo, portanto, necessário proceder a um ajuste ao valor recuperável positivo de R$3.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Valor em uso",
+       "R$47.000,00"
+      ],
+      [
+       "Valor justo líquido da despesa de venda",
+       "R$50.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q09.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "valor-recuperavel",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-10",
+   "numero": 10,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Na Demonstração dos Fluxos de Caixa (DFC), elaborada pelo Método Direto, serão evidenciados como Atividades Operacionais, Atividades de Investimento e Atividades de Financiamento, respectivamente:",
+   "alternativas": {
+    "A": "pagamento de empréstimos, aquisição de imobilizado e aumento de capital com reservas de lucros.",
+    "B": "pagamento de fornecedores, venda de imobilizado e aumento de capital em dinheiro.",
+    "C": "recebimentos de clientes, transferência do saldo em conta corrente para aplicações de liquidez imediata e integralização de capital com terrenos.",
+    "D": "recebimentos por vendas de mercadorias à vista, compra de veículo financiado a longo prazo e venda de imóveis de uso."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q10.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dfc",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-11",
+   "numero": 11,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária foi constituída, em 31.10.2011, com capital de R$100.000,00, totalmente integralizado em moeda corrente nesta data. Nos meses de novembro e dezembro, foram realizadas as seguintes transações:\n\n{{tabela:1}}\n\n**Considerando que não haverá distribuição de lucros e nem incidência de impostos, após o registro das transações ocorridas, o total do Ativo Circulante, em 31.12.2011, é igual a**:",
+   "alternativas": {
+    "A": "R$140.000,00.",
+    "B": "R$168.000,00.",
+    "C": "R$208.000,00.",
+    "D": "R$210.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Data",
+       "Transação",
+       "Valor"
+      ],
+      [
+       "10.11.2011",
+       "Aquisição de terreno à vista, para futura construção da sede própria.",
+       "R$40.000,00"
+      ],
+      [
+       "19.12.2011",
+       "Aquisição de mercadoria para revenda com prazo de pagamento para 20 dias.",
+       "R$70.000,00"
+      ],
+      [
+       "20.12.2011",
+       "Venda de 60% das mercadorias adquiridas com prazo de recebimento de 15 dias.",
+       "R$80.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q11.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "fatos-contabeis",
+   "tema_relacionado": "balanco-patrimonial",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-12",
+   "numero": 12,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com base nas informações a seguir, elabore a Demonstração da Mutação do Patrimônio Líquido (DMPL), e, em seguida, assinale a opção **CORRETA**.\n\n{{tabela:1}}\n\nInformações adicionais:\n\n- O lucro do Exercício foi de R$70.000,00.\n- A Reserva Legal é de 5% do Lucro do Exercício.\n- Houve reversão total das Reservas para Contingências por deixarem de existir as razões que justificaram a sua constituição.\n- Foram constituídas Reservas de lucros para Expansão de R$50.000,00.\n\n**O valor destinado para dividendos é de**:",
+   "alternativas": {
+    "A": "R$41.500,00.",
+    "B": "R$45.000,00.",
+    "C": "R$66.500,00.",
+    "D": "R$91.500,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Patrimônio Líquido",
+       "31.12.2011"
+      ],
+      [
+       "Capital Social",
+       "R$230.000,00"
+      ],
+      [
+       "Reservas de Lucro",
+       "R$65.000,00"
+      ],
+      [
+       "Reserva Legal",
+       "R$10.000,00"
+      ],
+      [
+       "Reservas de Lucros para Expansão",
+       "R$30.000,00"
+      ],
+      [
+       "Reservas para Contingências",
+       "R$25.000,00"
+      ],
+      [
+       "Total do Patrimônio Líquido",
+       "R$295.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q12.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": "destinacao-resultado",
+   "dificuldade": 3,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-13",
+   "numero": 13,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A contabilidade de uma empresa apresentou, no dia 31.12.2011, os seguintes saldos:\n\n{{tabela:1}}\n\n**Tendo em vista as informações acima, o valor do Resultado Líquido do exercício, não levando em consideração o Imposto de Renda Pessoa Jurídica e a Contribuição Social sobre o Lucro, é de**:",
+   "alternativas": {
+    "A": "R$20.748,00.",
+    "B": "R$25.948,00.",
+    "C": "R$37.948,00.",
+    "D": "R$43.948,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Contas",
+       "Saldos"
+      ],
+      [
+       "Banco Conta Movimento",
+       "R$ 40.000,00"
+      ],
+      [
+       "Capital a Integralizar",
+       "R$10.000,00"
+      ],
+      [
+       "Capital Subscrito",
+       "R$98.000,00"
+      ],
+      [
+       "COFINS Incidente sobre Vendas",
+       "R$6.240,00"
+      ],
+      [
+       "Custo das Mercadorias Vendidas",
+       "R$90.000,00"
+      ],
+      [
+       "Despesas com Salários",
+       "R$32.000,00"
+      ],
+      [
+       "Despesas de Comissões de Vendedores",
+       "R$18.000,00"
+      ],
+      [
+       "Despesas de Juros",
+       "R$1.700,00"
+      ],
+      [
+       "Despesas Pagas Antecipadamente de Seguros",
+       "R$4.500,00"
+      ],
+      [
+       "Devolução de Vendas",
+       "R$12.000,00"
+      ],
+      [
+       "Duplicatas a Pagar",
+       "R$65.000,00"
+      ],
+      [
+       "Duplicatas a Receber",
+       "R$16.576,00"
+      ],
+      [
+       "Estoque de Mercadorias",
+       "R$90.000,00"
+      ],
+      [
+       "ICMS a Recuperar",
+       "R$7.372,00"
+      ],
+      [
+       "ICMS Incidente sobre Vendas",
+       "R$35.360,00"
+      ],
+      [
+       "Imóveis de Uso da Empresa",
+       "R$50.500,00"
+      ],
+      [
+       "PIS Incidente sobre Vendas",
+       "R$1.352,00"
+      ],
+      [
+       "Receita Bruta Tributável de Vendas",
+       "R$220.000,00"
+      ],
+      [
+       "Receitas de Juros",
+       "R$2.600,00"
+      ],
+      [
+       "Reserva de Lucros",
+       "R$30.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q13.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dre",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "DRE: a NBC TG 51 muda a apresentação a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-14",
+   "numero": 14,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Assinale a opção que apresenta exemplo de valores que reduzem o valor adicionado bruto, por estarem incluídos nos insumos adquiridos de terceiros, na Demonstração do Valor Adicionado (DVA).",
+   "alternativas": {
+    "A": "Salários de empregados, computados no custo dos produtos vendidos.",
+    "B": "Estoque de matéria-prima.",
+    "C": "Despesas com serviço de representação comercial, prestada por terceiros.",
+    "D": "Aluguéis de máquinas utilizadas na produção."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q14.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dva",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-15",
+   "numero": 15,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A empresa X é controladora da empresa Y. O controle foi obtido quando a empresa X adquiriu 100% das ações da empresa Y, pelo valor de R$50.000,00.\n\nEm 31.12.2011, a empresa X emprestou R$5.000,00 para a empresa Y.\n\n**Sabendo que o ativo da empresa Y é de R$55.800,00 e o ativo da empresa X é de R$100.000,00 e, ainda, que não existe nenhuma outra transação entre as empresas, além da relatada, assinale a opção que apresenta o valor do ativo resultante da demonstração contábil consolidada em 31.12.2011**.",
+   "alternativas": {
+    "A": "R$100.800,00.",
+    "B": "R$105.800,00.",
+    "C": "R$150.800,00.",
+    "D": "R$155.800,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q15.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "consolidacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-16",
+   "numero": 16,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou os seguintes gastos efetuados no mês de agosto de 2012.\n\n{{tabela:1}}\n\n**Considerando que 50% da matéria-prima adquirida foi consumida na produção, e que a empresa apresentava no início do mês de agosto e no fim do mês de agosto estoque de produtos em elaboração zero e, ainda, que vendeu 60% da sua produção, o Custo dos Produtos Vendidos apurados pelo custeio por absorção é de**:",
+   "alternativas": {
+    "A": "R$5.718,00.",
+    "B": "R$5.838,00.",
+    "C": "R$6.090,00.",
+    "D": "R$6.210,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Aquisição de matéria-prima para industrialização sem incidência de tributos",
+       "R$15.000,00"
+      ],
+      [
+       "Fretes para transporte da matéria-prima adquirida",
+       "R$400,00"
+      ],
+      [
+       "Gastos com pessoal para transformação da matéria- prima em produto acabado",
+       "R$1.800,00"
+      ],
+      [
+       "Gastos com depreciação das máquinas da fábrica",
+       "R$230,00"
+      ],
+      [
+       "Gastos com pessoal da área administrativo-financeira e jurídico",
+       "R$1.200,00"
+      ],
+      [
+       "Gasto com frete da venda dos produtos acabados",
+       "R$300,00"
+      ],
+      [
+       "Gastos com comissão de vendedores",
+       "R$900,00"
+      ],
+      [
+       "Depreciação do veículo utilizado na entrega de produtos vendidos",
+       "R$320,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q16.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "absorcao-variavel",
+   "tema_relacionado": "custo-producao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-17",
+   "numero": 17,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa industrial, no mês de julho de 2012, utilizou em seu processo produtivo o valor de R$25.000,00 de matéria-prima; R$20.000,00 de mão de obra direta; e R$15.000,00 de gastos gerais de fabricação.\n\nO saldo dos Estoques de Produtos em Elaboração, em 30.6.2012, era no valor de R$7.500,00 e, em 31.7.2012, de R$10.000,00.\n\nO Custo dos Produtos Vendidos, no mês de julho, foi de R$40.000,00 e não havia Estoque de Produtos Acabados em 30.6.2012.\n\n**Com base nas informações, assinale a opção que apresenta o saldo final dos Estoques de Produtos Acabados em 31.7.2012**.",
+   "alternativas": {
+    "A": "R$17.500,00.",
+    "B": "R$20.000,00.",
+    "C": "R$57.500,00.",
+    "D": "R$60.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q17.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custo-producao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-18",
+   "numero": 18,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Relacione a segunda coluna de acordo com a primeira:\n\n(1) Bem ou serviço consumido com o objetivo de obter receita\n\n(2) Gasto ativado\n\n(3) Pagamento referente à aquisição de um bem ou serviço\n\n(4) Bens ou serviços empregados na produção\n\n( ) Custo\n\n( ) Desembolso\n\n( ) Despesa\n\n( ) Investimento\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "3, 4, 2, 1.",
+    "B": "4, 3, 1, 2.",
+    "C": "4, 1, 2, 3.",
+    "D": "2, 3, 1, 4."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q18.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "custos-classificacao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-19",
+   "numero": 19,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No primeiro trimestre de 2012, uma Indústria concluiu a produção de 600 unidades de um produto, tendo vendido 400 unidades ao preço unitário de R$120,00. No mesmo período, foram coletadas as informações abaixo:\n\n{{tabela:1}}\n\n**Com base nas informações acima, feitas as devidas apurações, o Custo dos Produtos Vendidos calculado, respectivamente, por meio do Custeio por Absorção e do Custeio Variável, alcançou os seguintes valores**:",
+   "alternativas": {
+    "A": "R$18.000,00 e R$8.000,00.",
+    "B": "R$18.000,00 e R$8.800,00.",
+    "C": "R$20.000,00 e R$8.000,00.",
+    "D": "R$20.000,00 e R$8.800,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Custo Variável Unitário",
+       "R$20,00"
+      ],
+      [
+       "Total de Custos Fixos",
+       "R$18.000,00"
+      ],
+      [
+       "Despesas Variáveis de Vendas",
+       "R$2,00 por unidade"
+      ],
+      [
+       "Estoque Inicial de Produtos Acabados",
+       "R$0,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q19.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "custos",
+   "tema": "absorcao-variavel",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-20",
+   "numero": 20,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação aos Balanços Orçamentário, Financeiro e Patrimonial no setor público, é **CORRETO** afirmar que:",
+   "alternativas": {
+    "A": "O Balanço Financeiro demonstra e evidencia a movimentação financeira das entidades do setor público no período a que se refere, e discrimina somente os recebimentos e os pagamentos extraorçamentários.",
+    "B": "O Balanço Financeiro demonstra e evidencia apenas a movimentação financeira das despesas orçamentárias das entidades do setor público no período a que se refere de natureza extraorçamentária.",
+    "C": "O Balanço Orçamentário demonstra e evidencia a movimentação financeira das entidades do setor público no período a que se refere, e discrimina somente as receitas por fonte ou espécie.",
+    "D": "O Balanço Orçamentário demonstra e evidencia apenas as receitas e despesas previstas em confronto com as realizadas, por categoria econômica."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q20.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-demonstracoes",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-21",
+   "numero": 21,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "A NBC T 16.8 – Controle Interno, aplicável ao Setor Público, esclarece que a estrutura de controle interno compreende ambiente de controle; mapeamento e avaliação de riscos; procedimentos de controle; informação e comunicação; e monitoramento.\n\nAssocie os termos relacionados à estrutura de controle interno na primeira coluna com a respectiva descrição na segunda coluna e, em seguida, assinale a opção **CORRETA**.\n\n(1) Monitoramento\n\n(2) Mapeamento de riscos\n\n(3) Procedimentos de controle\n\n( ) Identificação dos eventos ou das condições que podem afetar a qualidade da informação contábil.\n\n( ) Compreende o acompanhamento dos pressupostos do controle interno, visando assegurar a sua adequação aos objetivos, ao ambiente, aos recursos e aos riscos.\n\n( ) Medidas e ações estabelecidas para prevenir ou detectar os riscos inerentes ou potenciais à tempestividade, à fidedignidade e à precisão da informação contábil.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "2, 3, 1.",
+    "B": "1, 3, 2.",
+    "C": "2, 1, 3.",
+    "D": "1, 2, 3."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q21.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-legislacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC T 16.8"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-22",
+   "numero": 22,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma prefeitura estabeleceu que seus bens seriam depreciados pelo método da soma dos dígitos. No dia 2.1.2009, foi adquirida e colocada em funcionamento uma máquina nova para recuperação de estradas no valor de R$45.000,00, com vida útil de 10 anos.\n\n**Considerando como base apenas a depreciação, o valor da Depreciação Acumulada e do Valor Líquido Contábil, será de, respectivamente**:",
+   "alternativas": {
+    "A": "R$22.090,91 e R$22.909,09 no final do 8º ano.",
+    "B": "R$27.818,18 e R$17.181,82 no final do 3º ano.",
+    "C": "R$32.727,27 e R$12.272,73 no final do 5º ano.",
+    "D": "R$36.818,18 e R$8.181,82 no final do 7º ano."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q22.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "setor-publico",
+   "tema": "sp-imobilizado",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Setor público: o edital atual cobra a 11ª edição do MCASP, válida desde 2025.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-23",
+   "numero": 23,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária apresentou os seguintes dados:\n\n{{tabela:1}}\n\n**Com base nesses dados, a Margem de Contribuição Total é**:",
+   "alternativas": {
+    "A": "R$30.000,00.",
+    "B": "R$130.000,00.",
+    "C": "R$175.000,00.",
+    "D": "R$230.000,00."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Vendas",
+       "R$375.000,00"
+      ],
+      [
+       "Custo Variável",
+       "R$200.000,00"
+      ],
+      [
+       "Despesas Variáveis",
+       "R$45.000,00"
+      ],
+      [
+       "Custos Fixos Totais",
+       "R$100.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q23.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "margem-contribuicao",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-24",
+   "numero": 24,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa comercial apresentou os seguintes indicadores para os anos de 2010 e 2011:\n\n{{tabela:1}}\n\n**Com base nos indicadores fornecidos, é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "a redução no prazo médio de pagamento de compras foi responsável pela redução do ciclo operacional em 20 dias em 2011, em relação ao ano anterior.",
+    "B": "a redução no prazo médio de pagamento de compras foi responsável pelo aumento do ciclo financeiro em 20 dias em 2011, em relação ao ano anterior.",
+    "C": "apesar de o ciclo operacional ter aumentado em 20 dias de 2010 para 2011, o ciclo financeiro permaneceu o mesmo, em razão da redução do prazo médio de pagamento de compras.",
+    "D": "apesar de o ciclo operacional ter diminuído em 20 dias de 2010 para 2011, o ciclo financeiro permaneceu o mesmo, em razão da redução do prazo médio de pagamento de compras."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "Indicador",
+       "2010",
+       "2011"
+      ],
+      [
+       "Prazo Médio de Pagamento de Compras",
+       "45 dias",
+       "25 dias"
+      ],
+      [
+       "Prazo Médio de Renovação de Estoques",
+       "30 dias",
+       "20 dias"
+      ],
+      [
+       "Prazo Médio de Recebimento de Vendas",
+       "60 dias",
+       "50 dias"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q24.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "ciclos",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-25",
+   "numero": 25,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade estabeleceu os seguintes padrões para sua principal matéria-prima e para a mão de obra direta:\n\n{{tabela:1}}\n\n- A produção do período foi de 5.000 unidades.\n- Foram utilizados 12.000kg de matéria-prima e 15.500 horas de mão de obra direta.\n- O custo de mão obra direta foi de R$29.450,00.\n- No início do período não havia Estoque de matéria-prima.\n- Durante o período, foram comprados 50.000kg de matéria-prima ao custo total de R$205.000,00.\n\n**Considerando os dados e a apuração de custos, é CORRETO afirmar que, em relação à quantidade**:",
+   "alternativas": {
+    "A": "a variação da Matéria Prima é R$1.200,00 negativa e a variação da Mão de obra é R$1.550,00 positiva.",
+    "B": "a variação da Matéria Prima é R$8.000,00 negativa e a variação da Mão de obra é R$1.000,00 negativa.",
+    "C": "a variação da Matéria Prima é R$8.000,00 positiva e a variação da Mão de obra é R$1.000,00 positiva.",
+    "D": "a variação da Matéria Prima é R$9.200,00 negativa e a variação da Mão de obra é R$550,00 positiva."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "Consumo",
+       "Preço"
+      ],
+      [
+       "Matéria-prima",
+       "2kg por unidade",
+       "R$4,00/kg"
+      ],
+      [
+       "Mão de obra",
+       "3 horas por unidade",
+       "R$2,00/hora"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q25.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "variacoes-custo",
+   "tema_relacionado": "custo-padrao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-26",
+   "numero": 26,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Relacione os tipos de quociente de liquidez enumerados na primeira coluna com a descrição na segunda coluna e, em seguida, assinale a opção **CORRETA**.\n\n(1) Quociente de Liquidez Geral\n\n(2) Quociente de Liquidez Corrente\n\n(3) Quociente de Liquidez Seca\n\n(4) Quociente de Liquidez Imediata\n\n( ) Este quociente indica a porcentagem de dívidas a curto prazo em condições de serem liquidadas imediatamente.\n\n( ) Este quociente revela a capacidade de pagamento de curto prazo da Sociedade Empresária mediante uso basicamente de disponível e valores a receber.\n\n( ) Este quociente revela o quanto existe de ativo circulante e ativo não circulante para cada R$1,00 de dívida circulante e não circulante.\n\n( ) Este quociente revela quanto existe de Ativo Circulante para cada R$1,00 de dívida também circulante.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "1, 2, 3, 4.",
+    "B": "2, 1, 4, 3.",
+    "C": "3, 4, 1, 2.",
+    "D": "4, 3, 1, 2."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q26.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "gerencial",
+   "tema": "indices",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-27",
+   "numero": 27,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a Consolidação das Leis do Trabalho (CLT), julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida assinale a opção **CORRETA**.\n\n**I**. Considera-se empregador a empresa individual ou coletiva que, assumindo os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço.\n\n**II**. Considera-se empregado toda pessoa física que prestar serviços de natureza não eventual a empregador, sob a dependência deste e mediante salário.\n\n**III**. Considera-se como de serviço efetivo o período em que o empregado esteja à disposição do empregador, aguardando ou executando ordens, salvo disposição especial expressamente consignada.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, F.",
+    "B": "F, V, F.",
+    "C": "V, F, V.",
+    "D": "V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q27.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-trabalho",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Decreto-Lei 5.452/1943"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Direito do trabalho: anterior à reforma da Lei 13.467/2017.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-28",
+   "numero": 28,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Duas pessoas físicas se juntam para a formação de uma sociedade por ações e propõem o seguinte:\n\nValor da proposta de subscrição do Capital Social R$1.000.000,00 dividido igualmente entre os sócios.\n\nProposta de Integralização:\n\nSócio 1 – R$500.000,00 em moeda nacional.\n\nSócio 2 – R$500.000,00 em mercadorias para revenda.\n\n**Em relação à proposta, é CORRETO afirmar**:",
+   "alternativas": {
+    "A": "o capital social poderá ser formado com contribuições em dinheiro ou em qualquer espécie de bens suscetíveis de avaliação em dinheiro feita por três peritos ou por empresa especializada, nomeados em assembleia-geral dos subscritores.",
+    "B": "o capital social poderá ser formado com contribuições em dinheiro ou em qualquer espécie de bens suscetíveis de avaliação em dinheiro feita por dois auditores especializados, nomeados em assembleia-geral dos subscritores e aprovados pelo conselho de administração.",
+    "C": "o capital social poderá ser formado com contribuições em dinheiro ou somente em bens destinados ao imobilizado suscetíveis de avaliação em dinheiro feita por peritos, nomeados e aprovados pelo conselho de administração.",
+    "D": "o capital social poderá ser formado somente com contribuições em dinheiro ou somente em bens destinados para revenda, suscetíveis de avaliação em dinheiro feita por peritos, nomeados e aprovados pelo conselho de administração."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q28.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-sociedades",
+   "tema_relacionado": "lei-6404",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-29",
+   "numero": 29,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a legislação tributária, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. O Poder Executivo poderá alterar, nos limites estabelecidos em lei, as alíquotas do Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários (IOF).\n\n**II**. Somente a Lei Complementar pode definir o fato gerador, a base de cálculo e o contribuinte de um tributo.\n\n**III**. A vedação constitucional à cobrança de tributos antes de decorridos 90 dias da data em que haja sido publicada a lei que os instituiu não se aplica ao Imposto sobre Produtos Industrializados (IPI).\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, F.",
+    "B": "F, F, V.",
+    "C": "V, V, F.",
+    "D": "V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q29.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "direito",
+   "tema": "dir-ctn",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Tributos sobre o consumo: em transição pela reforma (Lei Complementar 214/2025).",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-30",
+   "numero": 30,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária obteve em 1º.7.2011 um empréstimo de R$100.000,00, com vencimento em 30.6.2013. No momento da liberação do empréstimo, o banco cobrou uma taxa de abertura de crédito de R$1.000,00, liberando para o cliente o valor líquido de R$99.000,00.\n\nOs juros serão pagos juntamente com o principal da dívida no vencimento do contrato. O valor total a ser pago para a quitação da dívida, em 30.6.2013, incluindo juros e principal, é de R$119.970,00.\n\n**A taxa efetiva de juros compostos da operação descrita é de**:",
+   "alternativas": {
+    "A": "9,449% a.a.",
+    "B": "9,985% a.a.",
+    "C": "10,5% a.a.",
+    "D": "10,0% a.a."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q30.webp",
+   "gabarito": null,
+   "anulada": true,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "taxas",
+   "tema_relacionado": "juros",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-31",
+   "numero": 31,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma empresa está analisando a melhor opção para aquisição de uma máquina. As seguintes opções estão sendo analisadas:\n\nOpção 1 Adquirir a máquina do Fornecedor A, à vista, por R$200.000,00. Para tanto, a empresa terá que obter um empréstimo de R$200.000,00 com juros compostos de 2%a.m. no Banco X, a ser pago em três parcelas de igual valor, vencendo a primeira parcela um mês após a data da liberação do empréstimo.\n\nOpção 2 Adquirir a máquina do Fornecedor B, em três parcelas mensais sucessivas de R$70.000,00, vencendo a primeira parcela um mês após a data da compra.\n\n**Com base nos dados informados, é CORRETO afirmar que**:",
+   "alternativas": {
+    "A": "É mais vantajosa a opção 1, uma vez que a parcela mensal a ser paga ao Banco X é igual a R$69.350,93.",
+    "B": "É mais vantajosa a opção 1, uma vez que a parcela mensal a ser paga ao Banco X é igual a R$68.000,00.",
+    "C": "É mais vantajosa a opção 2, uma vez que a parcela mensal a ser paga ao Banco X é igual a R$70.747,20.",
+    "D": "É mais vantajosa a opção 2, uma vez que a parcela mensal a ser paga ao Banco X é igual a R$70.666,67."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q31.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "mat-investimentos",
+   "tema_relacionado": "amortizacao",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-32",
+   "numero": 32,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Um investidor aplicou a quantia de R$150.000,00 em um título de renda fixa resgatável no final do prazo de 12 meses. A taxa de juros composta aplicada ao título é 4% ao mês.\n\n**O valor de resgate do título no final do 12º mês é**:",
+   "alternativas": {
+    "A": "R$ 222.000,00.",
+    "B": "R$ 240.154,83.",
+    "C": "R$ 294.230,77.",
+    "D": "R$ 306.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q32.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "matematica-estatistica",
+   "tema": "juros",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-33",
+   "numero": 33,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma companhia de aviação vendeu, em 14.3.2012, à vista, uma passagem aérea de ida e volta para utilização nos dias 15 e 21.1.2013, respectivamente. Caso o cliente desista de fazer a viagem, terá direito a ressarcimento do valor pago, e, caso deseje mudar a data do voo, deverá pagar a diferença para a tarifa em vigor na data da mudança.\n\n**O registro da operação de venda da passagem aérea será feito a crédito de**:",
+   "alternativas": {
+    "A": "Adiantamentos de Clientes no Passivo.",
+    "B": "Receita com Vendas de Passagens no Resultado.",
+    "C": "Resultados de Exercícios Futuros no Patrimônio Líquido.",
+    "D": "Serviços a Faturar no Ativo."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q33.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "clientes",
+   "tema_relacionado": "receitas",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-34",
+   "numero": 34,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em 22.12.201, uma sociedade efetuou uma exportação de mercadorias, no valor de U$470.000,00, com recebimento previsto para 15 dias. Na data da transação, o valor da venda correspondia a R$900.000,00. Considerando que o valor a receber da empresa varia de acordo com a cotação da moeda americana e, considerando, ainda, os Princípios de Contabilidade estabelecidos na Resolução 750/93 e alterações posteriores, é **CORRETO** afirmar que o valor a receber:",
+   "alternativas": {
+    "A": "na data da transação será registrado pelo seu valor histórico e a diferença na variação da moeda deverá ser reconhecida no resultado somente na data da liquidação da operação com o recebimento do valor alterado.",
+    "B": "na data da transação deverá ser registrado, considerando a previsão da taxa de câmbio na data da liquidação e, dessa forma, se houver uma previsão na redução da taxa de câmbio a receita da venda a ser reconhecida será reduzida por esta variação.",
+    "C": "deverá refletir os efeitos da alteração do poder aquisitivo da moeda nacional, devendo ser reconhecidos nos registros contábeis o ajuste em decorrência da alteração na taxa de câmbio de acordo com Princípio da Competência.",
+    "D": "deverá refletir os efeitos da alteração do poder aquisitivo da moeda estrangeira, devendo ser reconhecidos nos registros contábeis o ajuste em decorrência da alteração na taxa de câmbio de acordo com Regime de Caixa."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q34.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "variacao-cambial",
+   "tema_relacionado": "principios",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "Resolução CFC 750/1993"
+   ],
+   "vigencia": "desatualizada",
+   "vigencia_motivo": "Trata dos Princípios de Contabilidade da Resolução CFC 750/1993, revogada em 2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-35",
+   "numero": 35,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TG ESTRUTURA CONCEITUAL, para a informação contábil-financeira ser útil, ela precisa ter as seguintes características qualitativas fundamentais:",
+   "alternativas": {
+    "A": "comparabilidade e valor justo.",
+    "B": "relevância e representação fidedigna.",
+    "C": "tempestividade e materialidade.",
+    "D": "verificabilidade e objetividade."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q35.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "teoria",
+   "tema": "ec-caracteristicas",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG Estrutura Conceitual"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Estrutura Conceitual: a versão atual passou a valer em 2020.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-36",
+   "numero": 36,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Relacione os atenuantes ou agravantes a serem considerados na aplicação das sanções éticas, indicados na primeira coluna, com as situações apresentadas na segunda coluna e, em seguida, assinale a opção **CORRETA**.\n\n(1) Atenuantes das sanções éticas\n\n(2) Agravantes das sanções éticas\n\n( ) Ação cometida que resulte em ato que denigra publicamente a imagem do Profissional da Contabilidade.\n\n( ) Ação desenvolvida em defesa de prerrogativa profissional.\n\n( ) Ausência de punição ética anterior.\n\n( ) Prestação de relevantes serviços à Contabilidade.\n\n( ) Punição ética anterior transitada em julgado.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "1, 2, 1, 2, 1.",
+    "B": "1, 2, 2, 2, 1.",
+    "C": "2, 1, 1, 1, 2.",
+    "D": "2, 1, 2, 1, 2."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q36.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-37",
+   "numero": 37,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação à infração ética, assinale o item que apresenta apenas sanções previstas no Código de Ética Profissional do Contador.",
+   "alternativas": {
+    "A": "Advertência reservada, censura reservada e multa.",
+    "B": "Advertência reservada, censura reservada e censura pública.",
+    "C": "Advertência pública, censura reservada e censura pública.",
+    "D": "Advertência pública, censura pública e multa."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q37.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-38",
+   "numero": 38,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Descumpre o Código de Ética Profissional do Contador o profissional da Contabilidade que:",
+   "alternativas": {
+    "A": "transfere parcialmente a execução dos serviços a seu cargo a outro profissional da Contabilidade, mantendo como sua a responsabilidade técnica.",
+    "B": "renuncia às funções que exerce logo que se positive falta de confiança por parte do cliente ou empregador, evitando declarações públicas sobre os motivos da renúncia.",
+    "C": "recusa sua indicação como perito judicial quando reconheça não se achar capacitado em face da especialização requerida.",
+    "D": "exerce a profissão demonstrando comprovada incapacidade técnica, além de não cumprir os Programas Obrigatórios de Educação Continuada estabelecidos pelo CFC."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q38.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "etica",
+   "tema": "codigo-etica",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Ética: o código atual é a NBC PG 01, em vigor desde 01/06/2019.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-39",
+   "numero": 39,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade empresária instalou uma nova fábrica em um terreno doado pela prefeitura. A subvenção foi concedida pelo município mediante o compromisso assumido pela empresa de construir a fábrica e permanecer no município por, no mínimo, dez anos.\n\n**De acordo com a NBC TG 07 – Subvenção e Assistência Governamentais, o registro inicial do terreno recebido dar-se-á a débito de conta do Ativo Não Circulante – Imobilizado e a crédito da conta de**:",
+   "alternativas": {
+    "A": "Passivo ou, alternativamente, conta redutora do Imobilizado.",
+    "B": "Passivo ou, alternativamente, conta de Receita.",
+    "C": "Receita.",
+    "D": "Patrimônio Líquido."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q39.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "subvencoes",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 07"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-40",
+   "numero": 40,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Com relação ao que determina a NBC TG 26 – Apresentação das Demonstrações Contábeis, no tocante à informação a ser apresentada na Demonstração das Mutações do Patrimônio Líquido (DMPL) ou nas Notas Explicativas, julgue os itens abaixo e, em seguida, assinale a opção **CORRETA**.\n\nI. Para cada componente do patrimônio líquido, a entidade deve apresentar, ou na demonstração das mutações do patrimônio líquido ou nas notas explicativas, uma análise dos outros resultados abrangentes por item.\n\nII. O patrimônio líquido deve apresentar o capital social, as reservas de capital, os ajustes de avaliação patrimonial, as reservas de lucros, as ações ou quotas em tesouraria, os prejuízos acumulados, se legalmente admitidos os lucros acumulados e as demais contas exigidas pelas normas emitidas pelo Conselho Federal de Contabilidade.\n\nIII. A entidade deve apresentar na demonstração das mutações do patrimônio líquido, ou nas notas explicativas, o montante de dividendos reconhecidos como distribuição aos proprietários durante o período e o respectivo montante por ação.\n\n**Está(ão) CORRETO(S) o(s) item(ns)**:",
+   "alternativas": {
+    "A": "I e II, apenas.",
+    "B": "I, apenas.",
+    "C": "I, II e III.",
+    "D": "II e III, apenas."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q40.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "dmpl",
+   "tema_relacionado": "apresentacao-demonstracoes",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TG 26"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "A NBC TG 51 substitui a NBC TG 26 a partir de 2027.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-41",
+   "numero": 41,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Uma sociedade apresentou o seguinte Balanço Patrimonial e Demonstração do Resultado, entre outras demonstrações contábeis a serem complementadas por Notas Explicativas.\n\n{{tabela:1}}\n\nEm relação às necessidades de informações a serem apresentadas com o objetivo de auxiliar os usuários a compreender as Demonstrações Contábeis, julgue os itens abaixo de acordo com as Normas Brasileiras de Contabilidade em relação ao conteúdo das Notas Explicativas, a serem apresentadas pela empresa e, em seguida, assinale a opção **CORRETA**.\n\n**I**. A empresa deverá apresentar um resumo das políticas contábeis significativas aplicadas na elaboração das demonstrações contábeis.\n\n**II**. A empresa deverá identificar as origens e as aplicações de recursos do caixa e equivalente de caixa, identificando o montante gerado nas atividades operacionais, de investimento e financiamentos e, também, a análise das variações dos demais elementos das demonstrações contábeis.\n\n**III**. A empresa deverá apresentar para o Balanço Patrimonial, exclusivamente, a base de mensuração dos itens de estoque e imobilizado, informando o critério de avaliação de cada item, a realização de testes de recuperabilidade e o percentual de realização desses itens.\n\n**IV**. A empresa deverá apresentar os objetivos e as políticas de gestão do risco financeiro da entidade aplicável a seus instrumentos financeiros.\n\n**Estão CORRETOS apenas os itens**:",
+   "alternativas": {
+    "A": "I e III.",
+    "B": "I e IV.",
+    "C": "II e III.",
+    "D": "II e IV."
+   },
+   "tabelas": [
+    {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "",
+       "2011",
+       "2010"
+      ],
+      [
+       "Ativo",
+       "",
+       ""
+      ],
+      [
+       "Circulante",
+       "",
+       ""
+      ],
+      [
+       "Caixa e Equivalente de Caixa",
+       "R$10.000,00",
+       "R$8.000,00"
+      ],
+      [
+       "Contas a Receber",
+       "R$18.000,00",
+       "R$16.000,00"
+      ],
+      [
+       "Estoque",
+       "R$18.000,00",
+       "R$14.000,00"
+      ],
+      [
+       "Despesas Antecipadas",
+       "R$1.000,00",
+       "R$2.000,00"
+      ],
+      [
+       "Não Circulante",
+       "",
+       ""
+      ],
+      [
+       "Imobilizado",
+       "R$13.000,00",
+       "R$10.000,00"
+      ],
+      [
+       "Total do Ativo",
+       "R$60.000,00",
+       "R$50.000,00"
+      ],
+      [
+       "Passivo",
+       "",
+       ""
+      ],
+      [
+       "Circulante",
+       "",
+       ""
+      ],
+      [
+       "Fornecedores",
+       "R$22.000,00",
+       "R$11.000,00"
+      ],
+      [
+       "Não Circulante",
+       "",
+       ""
+      ],
+      [
+       "Empréstimo a Longo Prazo",
+       "R$5.000,00",
+       "R$12.000,00"
+      ],
+      [
+       "Patrimônio Líquido",
+       "",
+       ""
+      ],
+      [
+       "Capital",
+       "R$20.000,00",
+       "R$20.000,00"
+      ],
+      [
+       "Reservas",
+       "R$6.000,00",
+       "R$6.000,00"
+      ],
+      [
+       "Lucros Acumulados",
+       "R$7.000,00",
+       "R$1.000,00"
+      ],
+      [
+       "Total do Passivo e Patrimônio Líquido",
+       "R$60.000,00",
+       "R$50.000,00"
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q41.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "notas-explicativas",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Instrumentos financeiros: a NBC TG 48 passou a valer em 2018.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-42",
+   "numero": 42,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "No encerramento do Balanço de 2011 de uma sociedade empresária, foi constatada a ausência de registro de uma despesa financeira referente ao exercício de 2010, no montante de R$30.000,00. Na mesma data, verificou-se que uma provisão para questões judiciais registrada em 2010 por R$12.000,00 deveria ser revertida, uma vez que novos fatos ocorridos em 2011 levaram a equipe jurídica a avaliar como remota a possibilidade de a empresa vir a perder a questão.\n\n**O registro contábil das duas situações irá provocar um impacto no resultado de 2011 de**:",
+   "alternativas": {
+    "A": "R$12.000,00.",
+    "B": "R$18.000,00.",
+    "C": "R$30.000,00.",
+    "D": "R$42.000,00."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q42.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "contabilidade-geral",
+   "tema": "provisoes",
+   "tema_relacionado": "despesas-antecipadas",
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-43",
+   "numero": 43,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Em relação ao papel e à época do planejamento de Auditoria estabelecido na NBC TA 300 - Planejamento da Auditoria de Demonstrações Contábeis, a etapa de planejamento deve considerar diversos fatos, **EXCETO** que:",
+   "alternativas": {
+    "A": "a natureza e a extensão das atividades de planejamento variam conforme o porte e a complexidade da entidade.",
+    "B": "o auditor pode optar por discutir alguns elementos do planejamento da auditoria especificado na norma de auditoria com a administração da entidade, de forma a facilitar a condução e o gerenciamento do trabalho de auditoria.",
+    "C": "o planejamento como atividade principal é uma fase inicial e isolada da auditoria e que inicia e termina no início da auditoria.",
+    "D": "o planejamento inclui a consideração da época de certas atividades e procedimentos de auditoria que devem ser concluídos antes da realização de procedimentos adicionais de auditoria."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q43.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-planejamento",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 300"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-44",
+   "numero": 44,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TA 530 – Amostragem em Auditoria, em relação à definição da amostra, tamanho e seleção dos itens para teste em Auditoria Independente, é **INCORRETO** afirmar que:",
+   "alternativas": {
+    "A": "a amostragem de auditoria permite que o auditor obtenha e avalie a evidência de auditoria em relação a algumas características dos itens selecionados de modo a concluir, ou ajudar a concluir sobre a população da qual a amostra é retirada.",
+    "B": "ao definir uma amostra de auditoria, o auditor deve considerar a finalidade do procedimento de auditoria e as características da população da qual será retirada a amostra.",
+    "C": "o auditor deve selecionar itens para a amostragem, de forma que cada unidade de amostragem da população tenha a mesma chance de ser selecionada.",
+    "D": "o nível de risco de amostragem que o auditor está disposto a aceitar é afetado pelo tamanho da amostra exigido. Quanto maior o risco que o auditor está disposto a aceitar, maior deve ser o tamanho da amostra a ser efetuada."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q44.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-amostragem",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 530"
+   ],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-45",
+   "numero": 45,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "De acordo com a NBC TA 706 – Parágrafos de Ênfase e Parágrafos de Outros Assuntos, julgue os itens abaixo como Verdadeiros (V) ou Falsos (F) e, em seguida, assinale a opção **CORRETA**.\n\n**I**. O auditor deverá incluir o parágrafo de ênfase antes do parágrafo de opinião em seu relatório.\n\n**II**. Ao incluir parágrafo de ênfase, o auditor deverá usar o título “Ênfase” ou outro título apropriado.\n\n**III**. O auditor deverá incluir no parágrafo de ênfase uma referência clara ao assunto enfatizado e à nota explicativa que descreva de forma completa o assunto nas demonstrações contábeis.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "F, F, V.",
+    "B": "F, V, F.",
+    "C": "F, V, V.",
+    "D": "V, V, V."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q45.webp",
+   "gabarito": "C",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "auditoria",
+   "tema": "aud-enfase",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TA 706"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Auditoria: o relatório do auditor mudou para exercícios encerrados a partir de 31/12/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-46",
+   "numero": 46,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Relacione os procedimentos de perícia contábil apresentados na primeira coluna com a definição constante da segunda coluna e, em seguida, assinale a opção **CORRETA**.\n\n(1) Arbitramento\n\n(2) Mensuração\n\n(3) Avaliação\n\n(4) Certificação\n\n( ) É a determinação de valores ou a solução de controvérsia por critério técnico-científico.\n\n( ) É o ato de atestar informação trazida ao laudo pericial contábil pelo perito-contador, conferindo-lhe caráter de autenticidade pela fé pública atribuída a este profissional.\n\n( ) É o ato de estabelecer o valor de coisas, bens, direitos, obrigações, despesas e receitas.\n\n( ) É o ato de qualificação e quantificação física de coisas, bens, direitos e obrigações.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "4, 3, 2, 1.",
+    "B": "1, 4, 3, 2.",
+    "C": "3, 1, 4, 2.",
+    "D": "2, 3, 1, 4."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q46.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-planejamento",
+   "tema_relacionado": null,
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Perícia: anterior ao Código de Processo Civil atual, em vigor desde 18/03/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-47",
+   "numero": 47,
+   "origem": "oficial",
+   "apoio_md": null,
+   "enunciado_md": "Relacione os elementos de uma Perícia Contábil de acordo com a NBC TP 01 – Perícia Contábil com os respectivos procedimentos e, em seguida, assinale a opção **CORRETA**.\n\n(1) Planejamento\n\n(2) Termo de diligência\n\n(3) Laudo e parecer pericial contábil\n\n(4) Forma circunstanciada\n\n(5) Síntese do objeto da perícia\n\n( ) Relato sucinto de forma que resulte em uma leitura compreensiva dos fatos relatados ou na transcrição resumida dos fatos da lide sobre as questões básicas que resultaram na nomeação ou na contratação do perito.\n\n( ) Redação pormenorizada, minuciosa, efetuada com cautela e detalhamento em relação aos procedimentos e aos resultados do laudo pericial contábil e o parecer pericial contábil.\n\n( ) Etapa do trabalho pericial, que antecede as diligências, pesquisas, cálculos e respostas aos quesitos, na qual o perito estabelece os procedimentos gerais dos exames a serem executados no âmbito judicial, extrajudicial.\n\n( ) Documentos escritos, nos quais os peritos devem registrar, de forma abrangente, o conteúdo da perícia e particularizar os aspectos e as minudências que envolvam o seu objeto e as buscas de elementos de prova necessários para a conclusão do seu trabalho.\n\n( ) Instrumento por meio do qual o perito solicita documentos, coisas, dados, bem como quaisquer informações necessárias à elaboração do laudo pericial contábil ou do parecer pericial contábil.\n\n**A sequência CORRETA é**:",
+   "alternativas": {
+    "A": "5, 3, 4, 1, 2.",
+    "B": "5, 4, 1, 3, 2.",
+    "C": "3, 4, 1, 2, 5.",
+    "D": "3, 1, 2, 4, 5."
+   },
+   "tabelas": [],
+   "figuras": [],
+   "recorte_url": "2012.2/q47.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "pericia",
+   "tema": "per-planejamento",
+   "tema_relacionado": "per-laudo",
+   "dificuldade": 1,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [
+    "NBC TP 01"
+   ],
+   "vigencia": "revisar",
+   "vigencia_motivo": "Perícia: anterior ao Código de Processo Civil atual, em vigor desde 18/03/2016.",
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-48",
+   "numero": 48,
+   "origem": "oficial",
+   "apoio_md": "**Quais podem ser os reflexos da contabilização de juros sobre o capital próprio na riqueza do acionista**?\n\nRodrigo Fernandes Malaquias e outros\n\n{{tabela:1}}\n\nCONSELHO FEDERAL DE CONTABILIDADE. *Revista Brasileira de Contabilidade*, Brasília, n. 188, p. 59, mar.- abr. 2011. Disponível em: \\<<u>http://cfc.org.br/uparq/resumo\\_188.pdf</u>\\>. Acesso em: 29 nov. 2011. (adaptado)",
+   "enunciado_md": "De acordo com o texto, é **INCORRETO** afirmar que:",
+   "alternativas": {
+    "A": "A contabilização de Juros Sobre o Capital Próprio aos acionistas e sua dedução como despesa financeira para fins fiscais têm fundamento legal datado de 1995.",
+    "B": "A evolução financeira ocorreu a partir dos anos cinquenta do século passado.",
+    "C": "No título, o emprego do pronome interrogativo “Quais”, no início do enunciado, e do ponto de interrogação no final dele indicam a pergunta motivadora da pesquisa descrita no texto.",
+    "D": "O texto inicia com a definição de “maximização da riqueza do acionista” (linhas 1-2)."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "A função fundamental do administrador financeiro de uma empresa é a"
+      ],
+      [
+       "2",
+       "maximização da riqueza do acionista. Com a evolução da função financeira, desde a"
+      ],
+      [
+       "3",
+       "década de 1950, foram desenvolvidos vários trabalhos e modelos, visando ao"
+      ],
+      [
+       "4",
+       "atendimento deste objetivo. No Brasil, a partir da aprovação da Lei n.º 9.249/95,"
+      ],
+      [
+       "5",
+       "tornou-se possível a contabilização de Juros Sobre o Capital Próprio (JSCP) aos"
+      ],
+      [
+       "6",
+       "acionistas e sua dedução como despesa financeira para fins fiscais. Como a forma"
+      ],
+      [
+       "7",
+       "de tributação incidente sobre esta opção de remuneração difere de pessoas físicas"
+      ],
+      [
+       "8",
+       "para pessoas jurídicas, este trabalho tem por objetivo identificar quais podem ser os"
+      ],
+      [
+       "9",
+       "reflexos da contabilização de JSCP na riqueza do acionista, demonstrando como se"
+      ],
+      [
+       "10",
+       "pode utilizar o JSCP para aumento da riqueza dos acionistas. Para tanto, realizou-se"
+      ],
+      [
+       "11",
+       "um estudo descritivo, analisando-se documentos indiretos da empresa selecionada."
+      ],
+      [
+       "12",
+       "Tal empresa faz parte do setor de Telecomunicações, setor que contabilizou o maior"
+      ],
+      [
+       "13",
+       "montante de JSCP no ano de 2006. Como considerações finais, tem-se que o JSCP"
+      ],
+      [
+       "14",
+       "pode ser utilizado para a maximização da riqueza do acionista em virtude da"
+      ],
+      [
+       "15",
+       "economia de impostos. No entanto, com algumas particularidades, esta vantagem"
+      ],
+      [
+       "16",
+       "pode deixar de existir em razão do tipo de acionista recebedor, se pessoa física ou"
+      ],
+      [
+       "17",
+       "jurídica."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q48.webp",
+   "gabarito": "D",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-49",
+   "numero": 49,
+   "origem": "oficial",
+   "apoio_md": "**Quais podem ser os reflexos da contabilização de juros sobre o capital próprio na riqueza do acionista**?\n\nRodrigo Fernandes Malaquias e outros\n\n{{tabela:1}}\n\nCONSELHO FEDERAL DE CONTABILIDADE. *Revista Brasileira de Contabilidade*, Brasília, n. 188, p. 59, mar.- abr. 2011. Disponível em: \\<<u>http://cfc.org.br/uparq/resumo\\_188.pdf</u>\\>. Acesso em: 29 nov. 2011. (adaptado)",
+   "enunciado_md": "A leitura do texto permite inferir que:",
+   "alternativas": {
+    "A": "O tipo de acionista recebedor – pessoa física ou pessoa jurídica – afeta, com algumas peculiaridades, a existência de vantagem econômica.",
+    "B": "O objetivo da pesquisa é correlacionar os efeitos da riqueza do acionista na contabilização de Juros Sobre o Capital Próprio.",
+    "C": "O estudo descreve documentos da empresa e analisa o setor de Telecomunicações no ano de 2006.",
+    "D": "A riqueza dos acionistas interfere na economia de impostos por parte da empresa."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "A função fundamental do administrador financeiro de uma empresa é a"
+      ],
+      [
+       "2",
+       "maximização da riqueza do acionista. Com a evolução da função financeira, desde a"
+      ],
+      [
+       "3",
+       "década de 1950, foram desenvolvidos vários trabalhos e modelos, visando ao"
+      ],
+      [
+       "4",
+       "atendimento deste objetivo. No Brasil, a partir da aprovação da Lei n.º 9.249/95,"
+      ],
+      [
+       "5",
+       "tornou-se possível a contabilização de Juros Sobre o Capital Próprio (JSCP) aos"
+      ],
+      [
+       "6",
+       "acionistas e sua dedução como despesa financeira para fins fiscais. Como a forma"
+      ],
+      [
+       "7",
+       "de tributação incidente sobre esta opção de remuneração difere de pessoas físicas"
+      ],
+      [
+       "8",
+       "para pessoas jurídicas, este trabalho tem por objetivo identificar quais podem ser os"
+      ],
+      [
+       "9",
+       "reflexos da contabilização de JSCP na riqueza do acionista, demonstrando como se"
+      ],
+      [
+       "10",
+       "pode utilizar o JSCP para aumento da riqueza dos acionistas. Para tanto, realizou-se"
+      ],
+      [
+       "11",
+       "um estudo descritivo, analisando-se documentos indiretos da empresa selecionada."
+      ],
+      [
+       "12",
+       "Tal empresa faz parte do setor de Telecomunicações, setor que contabilizou o maior"
+      ],
+      [
+       "13",
+       "montante de JSCP no ano de 2006. Como considerações finais, tem-se que o JSCP"
+      ],
+      [
+       "14",
+       "pode ser utilizado para a maximização da riqueza do acionista em virtude da"
+      ],
+      [
+       "15",
+       "economia de impostos. No entanto, com algumas particularidades, esta vantagem"
+      ],
+      [
+       "16",
+       "pode deixar de existir em razão do tipo de acionista recebedor, se pessoa física ou"
+      ],
+      [
+       "17",
+       "jurídica."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q49.webp",
+   "gabarito": "A",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-interpretacao",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  },
+  {
+   "id": "2012.2-50",
+   "numero": 50,
+   "origem": "oficial",
+   "apoio_md": "**Quais podem ser os reflexos da contabilização de juros sobre o capital próprio na riqueza do acionista**?\n\nRodrigo Fernandes Malaquias e outros\n\n{{tabela:1}}\n\nCONSELHO FEDERAL DE CONTABILIDADE. *Revista Brasileira de Contabilidade*, Brasília, n. 188, p. 59, mar.- abr. 2011. Disponível em: \\<<u>http://cfc.org.br/uparq/resumo\\_188.pdf</u>\\>. Acesso em: 29 nov. 2011. (adaptado)",
+   "enunciado_md": "Julgue os itens e identifique a descrição gramatical **CORRETA**.",
+   "alternativas": {
+    "A": "“No entanto” (linha 15) é advérbio de oposição que se deslocou para o início do enunciado, daí haver obrigatoriedade do uso da vírgula.",
+    "B": "Na linha 7, substitui-se “tributação incidente” por *tributação que incide*, porque “incidente” é um adjetivo e *que incide* é uma oração de igual valor sintático.",
+    "C": "No texto, as formas verbais “visando” (linha 3), “demonstrando” (linha 9) e “analisando-se” (linha 11) integram orações reduzidas de particípio que não têm sujeito.",
+    "D": "O antecedente do pronome relativo “que” (linha 12) é “Telecomunicações”."
+   },
+   "tabelas": [
+    {
+     "tipo": "texto_numerado",
+     "linhas": [
+      [
+       "1",
+       "A função fundamental do administrador financeiro de uma empresa é a"
+      ],
+      [
+       "2",
+       "maximização da riqueza do acionista. Com a evolução da função financeira, desde a"
+      ],
+      [
+       "3",
+       "década de 1950, foram desenvolvidos vários trabalhos e modelos, visando ao"
+      ],
+      [
+       "4",
+       "atendimento deste objetivo. No Brasil, a partir da aprovação da Lei n.º 9.249/95,"
+      ],
+      [
+       "5",
+       "tornou-se possível a contabilização de Juros Sobre o Capital Próprio (JSCP) aos"
+      ],
+      [
+       "6",
+       "acionistas e sua dedução como despesa financeira para fins fiscais. Como a forma"
+      ],
+      [
+       "7",
+       "de tributação incidente sobre esta opção de remuneração difere de pessoas físicas"
+      ],
+      [
+       "8",
+       "para pessoas jurídicas, este trabalho tem por objetivo identificar quais podem ser os"
+      ],
+      [
+       "9",
+       "reflexos da contabilização de JSCP na riqueza do acionista, demonstrando como se"
+      ],
+      [
+       "10",
+       "pode utilizar o JSCP para aumento da riqueza dos acionistas. Para tanto, realizou-se"
+      ],
+      [
+       "11",
+       "um estudo descritivo, analisando-se documentos indiretos da empresa selecionada."
+      ],
+      [
+       "12",
+       "Tal empresa faz parte do setor de Telecomunicações, setor que contabilizou o maior"
+      ],
+      [
+       "13",
+       "montante de JSCP no ano de 2006. Como considerações finais, tem-se que o JSCP"
+      ],
+      [
+       "14",
+       "pode ser utilizado para a maximização da riqueza do acionista em virtude da"
+      ],
+      [
+       "15",
+       "economia de impostos. No entanto, com algumas particularidades, esta vantagem"
+      ],
+      [
+       "16",
+       "pode deixar de existir em razão do tipo de acionista recebedor, se pessoa física ou"
+      ],
+      [
+       "17",
+       "jurídica."
+      ]
+     ]
+    }
+   ],
+   "figuras": [],
+   "recorte_url": "2012.2/q50.webp",
+   "gabarito": "B",
+   "anulada": false,
+   "ordem_sorteada": false,
+   "disciplina": "portugues",
+   "tema": "port-morfossintaxe",
+   "tema_relacionado": null,
+   "dificuldade": 2,
+   "confianca_classificacao": 0.95,
+   "origem_classificacao": "leitura",
+   "normas": [],
+   "vigencia": "vigente",
+   "vigencia_motivo": null,
+   "status": "valida",
+   "motivos": []
+  }
+ ]
+}
