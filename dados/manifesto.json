@@ -1,0 +1,690 @@
+{
+  "2026.3": {
+    "prova": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/contador-cns001-tipo-1_0.pdf",
+      "origem": "oficial",
+      "sha256": "631b69ba54e8ddeb8bd2aa0dd16d4b2b83e66b1b41af1c98b84eee9c0e119c8b",
+      "bytes": 383423,
+      "paginas": 20,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc-20263-gabaritos-para-publicacao.pdf",
+      "origem": "oficial",
+      "sha256": "01bbe4106519bb64918865b1c372aa637b047638c85b78333d43ea556122dbe9",
+      "bytes": 242449,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "preliminar"
+    },
+    "falhas": []
+  },
+  "2026.2": {
+    "prova": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/contador-cns001-tipo-1.pdf",
+      "origem": "oficial",
+      "sha256": "7bd84458190247cea05f4dee7f4ad87899bb1eafe9e2804efcd4ffcf70545ec2",
+      "bytes": 420606,
+      "paginas": 20,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/conselho-federal-de-contabilidade-cfc-exame-de-suficiencia-022026.pdf",
+      "origem": "oficial",
+      "sha256": "d50e076f3681437a91d7836ca5727075b0ef154bd55764abd48fb5ef9c65d4d3",
+      "bytes": 303354,
+      "paginas": 2,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2026.1": {
+    "prova": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc20261t1.pdf",
+      "origem": "oficial",
+      "sha256": "faf6236f9ad711c06c31379fb0aa5c6036237910fc1eaf82ed556e529cc3f9a1",
+      "bytes": 388810,
+      "paginas": 20,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo_1.pdf",
+      "origem": "oficial",
+      "sha256": "7cecb21b4a4806dcbf8b804d2f16908e68329ddd830d8511ea08f2ffe324b25e",
+      "bytes": 222798,
+      "paginas": 2,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2025.2": {
+    "prova": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc20252t01.pdf",
+      "origem": "oficial",
+      "sha256": "1bfb05182457508f5a0c03cb1612ef7ebe61cb901c95726c680928658f7428c8",
+      "bytes": 461362,
+      "paginas": 16,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-cfc-2025.2.pdf",
+      "origem": "oficial",
+      "sha256": "2cb03f2f9fcefd9dce14ce9c52a14364f51994763a2f1a1999e7539632ecd683",
+      "bytes": 164757,
+      "paginas": 2,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2025.1": {
+    "prova": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc20251t01.pdf",
+      "origem": "oficial",
+      "sha256": "dcb0712525152246c3b33c9f2399d70e192c7c0dcae27fa61ea96de448685e3a",
+      "bytes": 375884,
+      "paginas": 16,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/gabaritodefinitivocfc2025_1_v2_0.pdf",
+      "origem": "oficial",
+      "sha256": "0749b277dd7a1c72f95cdcfb2bd023db4a8ef00e1fc777bc4d928f7513099316",
+      "bytes": 147615,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2024.2": {
+    "prova": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc20242t01_0.pdf",
+      "origem": "oficial",
+      "sha256": "820d1c32a422b37b8502bbed3063bacdbda5471c05e3e9dc9513d8d566596c09",
+      "bytes": 439200,
+      "paginas": 20,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc-2024_02-exame-de-suficiencia-gabarito-definitivo.pdf",
+      "origem": "oficial",
+      "sha256": "23cb79d6e2f3b26851e2bcccda2949cc02d9a10a63c3ca451dbeaea9293fd89a",
+      "bytes": 139482,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2024.1-RS": {
+    "prova": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/contadorcns001-tipo-1_0.pdf",
+      "origem": "oficial",
+      "sha256": "4f58ce52aec10e575fa8f4309232f49a7bce3d2f5eaede1c67e100872a8a194a",
+      "bytes": 393117,
+      "paginas": 16,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc-2401-rs-gabarito-definitivo.pdf",
+      "origem": "oficial",
+      "sha256": "ab65db261aa35ad3f3b54deef3fb93ec65e9698137c3d18f69250c2545b1b1e8",
+      "bytes": 162306,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2024.1": {
+    "prova": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/contadorcns001-tipo-1.pdf",
+      "origem": "oficial",
+      "sha256": "ddbde682c7519359dcbb5b1987284a8d9ac0e0ba8bbe5ebdba38a11fde324d3c",
+      "bytes": 420438,
+      "paginas": 20,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc-gabarito-definitivo.pdf",
+      "origem": "oficial",
+      "sha256": "e381bcb34037e09d4a4a2f05afbd8bbe35ac5e4ace5964ed16928dba1add7143",
+      "bytes": 167917,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2023.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2023/11/EXAME-DE-SUFICIENCIA-TIPO-01-BRANCA.pdf",
+      "origem": "oficial",
+      "sha256": "76092bf70d8d276b34f0c97e43a5faaaea476a7dd0c8f63a48fbcc5a49b507e9",
+      "bytes": 911716,
+      "paginas": 24,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/1757%20/%2019_174562.pdf",
+      "origem": "oficial",
+      "sha256": "5f4a849f0bc0d7517caf466ca740d1a2534aaea23b2796e673da2ae8aa1b5fbe",
+      "bytes": 174562,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2023.1": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2023/06/EXAME-DE-SUFICIENCIA-TIPO-01-BRANCA_LIMPA.pdf",
+      "origem": "oficial",
+      "sha256": "0a4c5f1bf85ad436be58699120cd27c053809e7f7a0d92f6a5b000846e04007a",
+      "bytes": 732037,
+      "paginas": 24,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/1754%20/%2025_174495.pdf",
+      "origem": "oficial",
+      "sha256": "e55d161edca882ee28cee8a52f9df83fa2a5eb42bfc72c5e0c53176fc945b2ad",
+      "bytes": 174495,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2022.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2023/03/EXAME-DE-SUFICIENCIA-TIPO-01-BRANCA.pdf",
+      "origem": "oficial",
+      "sha256": "4a3caa9b72c739c051721f902bb9a5f42de34cbac59b07a036d485a03a075e4e",
+      "bytes": 1734105,
+      "paginas": 28,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/1524/22_169834.pdf",
+      "origem": "oficial",
+      "sha256": "755cfa1910fd2c643150db005fa9a17dcde769fa00d9b61834c5f3371e5b1135",
+      "bytes": 169834,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2022.1": {
+    "prova": {
+      "url": "https://drive.google.com/uc?export=download&id=1h41wiWg-vT-MnMPzC4eeX-zJm5sRAe1G",
+      "origem": "oficial",
+      "sha256": "b4915fb57e854bef240028d44eb736c8b9a330ecdc28e432f48feec589dd5fdd",
+      "bytes": 1812024,
+      "paginas": 28,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/1521/22_511877.pdf",
+      "origem": "oficial",
+      "sha256": "ec476384d13815b469421587dafc6c7b14038b7c0e5acd7fb08128f7cd717ba8",
+      "bytes": 511877,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2021.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2023/03/EXAME-DE-SUFICIENCIA-TIPO-01-BRANCA-1.pdf",
+      "origem": "oficial",
+      "sha256": "6a170333423e95a2c530716d55b9f680457fc93181942712ae5ce1591309ba45",
+      "bytes": 1403032,
+      "paginas": 32,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/1515/29_446375.pdf",
+      "origem": "oficial",
+      "sha256": "a796aaab615156c916ec0f90b0976ca1a356f725cb8727bde49d8d67746f30a1",
+      "bytes": 446375,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2021.1": {
+    "prova": {
+      "url": "https://cdnsite.consulplan.net/concursos/1513/a28062021120436_0.pdf",
+      "origem": "oficial",
+      "sha256": "dc4fecd6a6d0e8a0839c7677841cf51b5b73a44868a4538b7b551dce7309d0f2",
+      "bytes": 1461959,
+      "paginas": 32,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/1513/28_444055.pdf",
+      "origem": "oficial",
+      "sha256": "777304c22dc2f34e0f0bd038ef01e63b0d9f1e8d7d2ecc1ed3d9a0e4b2394f86",
+      "bytes": 444055,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2020.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2021/05/EXAME-DE-SUFICI%C3%8ANCIA-TIPO-01-BRANCA.pdf",
+      "origem": "oficial",
+      "sha256": "903c708d6324a9e2f22e69f75fde927723c9ad116831c7c2185549d8a2e73987",
+      "bytes": 1277659,
+      "paginas": 28,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/1511/43_511571.pdf",
+      "origem": "oficial",
+      "sha256": "9b93ee030930051924822cd3865ebe5d80fa035b05bd4d781ab07e6dee945b37",
+      "bytes": 511571,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2020.1": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2020/10/Exame-Sufici%C3%AAncia-1-2020-Prova-e-Gabarito-Definitivo.pdf",
+      "origem": "oficial",
+      "sha256": "8a10a088f872d657c35d226e8b5a5aa0540da57c1128115b25062193276c89f5",
+      "bytes": 872781,
+      "paginas": 19,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/1509/31_872781.pdf",
+      "origem": "oficial",
+      "sha256": "8a10a088f872d657c35d226e8b5a5aa0540da57c1128115b25062193276c89f5",
+      "bytes": 872781,
+      "paginas": 19,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2019.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2020/08/PROVA-BRANCA.pdf",
+      "origem": "oficial",
+      "sha256": "5e967a4e0f7db80eebfe695f3226b270369146a969b33a27c1c0c10895e05ccd",
+      "bytes": 2013646,
+      "paginas": 24,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/1508/31_304575.pdf",
+      "origem": "oficial",
+      "sha256": "4f5eb4fb0032e41a31164f58e4c3ab2349ef55db56e4c4240baafb92196081d9",
+      "bytes": 304575,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2019.1": {
+    "prova": {
+      "url": "https://cdnsite.consulplan.net/concursos/1506/a08072019094055_0.pdf",
+      "origem": "oficial",
+      "sha256": "619036668d312b0329450d869c7558b0130254283eae488f33e27ad408121852",
+      "bytes": 1907448,
+      "paginas": 24,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/1506/21_282239.pdf",
+      "origem": "oficial",
+      "sha256": "f949e2d7a9e2c6294d7868707da8b2f324872f558972af486a2d47271c7f92e3",
+      "bytes": 282239,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2018.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2018/07/EXAME-DE-SUFICI%C3%8ANCIA-%E2%80%93-TIPO-01-%E2%80%93-BRANCA_.pdf",
+      "origem": "oficial",
+      "sha256": "082d6bce1024704841aedd1448a36438b99a92b4d89e006ffc63afef76ce1d44",
+      "bytes": 1322012,
+      "paginas": 24,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/497/23_366173.pdf",
+      "origem": "oficial",
+      "sha256": "9f1025c46f2498ed543a8f20ac606b99eec8471533e41d39f3841e0874e3e395",
+      "bytes": 366173,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2018.1": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2018/06/01_exame_branca.pdf",
+      "origem": "oficial",
+      "sha256": "e875f11d57270ce51cce4cfebf1915859c9d78e7943b02db8e25f1e9de2d6f8c",
+      "bytes": 1972692,
+      "paginas": 24,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cdnsite.consulplan.net/concursos/494/24_366145.pdf",
+      "origem": "oficial",
+      "sha256": "a6b7a551034fd1f484984ae22d626bcfa3681878100a4cb17ab5de375a09a7bc",
+      "bytes": 366145,
+      "paginas": 4,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2017.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2017_2_bac_prova.pdf",
+      "origem": "oficial",
+      "sha256": "a0e0ac96d271cc73025068c9f368ee500f49cf1d34e345aa63f9571dbb68c0a3",
+      "bytes": 378286,
+      "paginas": 44,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2017_2_bac_gabarito.pdf",
+      "origem": "oficial",
+      "sha256": "2090788a10276e681b8d135f2429e618f8753ae7cf3050402326d32cf7ec30c0",
+      "bytes": 102393,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2017.1": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2017_1_bac_prova.pdf",
+      "origem": "oficial",
+      "sha256": "8e8b71ce210a904ceaefc62ab28d21b5b933842dc5ac8b5cfa56da568e18452c",
+      "bytes": 583736,
+      "paginas": 44,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2017_1_bac_gabarito.pdf",
+      "origem": "oficial",
+      "sha256": "f9028cca3ea99eaf8a5d3632d0fc6a602c9cb8ca0a648d0b18328400ffc98a43",
+      "bytes": 102468,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "preliminar"
+    },
+    "falhas": [
+      "gabarito https://cfc.org.br/wp-content/uploads/2016/12/GABARITO_EXAME_1_2017_OFICIAL_05_05_17.pdf: não existe mais no site oficial"
+    ]
+  },
+  "2016.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2016_2_bac_prova.pdf",
+      "origem": "oficial",
+      "sha256": "4148ee866b0f8da318031523082aa0954e125857691a8eae3b9cc2c0d33c7155",
+      "bytes": 872807,
+      "paginas": 56,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2016_2_bac_gabarito.pdf",
+      "origem": "oficial",
+      "sha256": "ed3cf1037ad9d5e8e501611f1ff51019e2f65cf9af6b1b44379324abb9a2952d",
+      "bytes": 102372,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "indefinido"
+    },
+    "falhas": []
+  },
+  "2016.1": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2016_1_bac_prova.pdf",
+      "origem": "oficial",
+      "sha256": "f3c7f8b76f353f06ccabb286fca495619d8ec1fa4acca98c3277aaf757233a7f",
+      "bytes": 574749,
+      "paginas": 44,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2016/05/Gabaritos_ExSuf_1_2016_BACHAREL_RETIFICADO.pdf",
+      "origem": "oficial",
+      "sha256": "d3d3a8d84e5a39969686b11254f6bed720eeab4be55e7fe9b4ca7c7344e92eb7",
+      "bytes": 102150,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2015.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2015_2_bac_prova.pdf",
+      "origem": "oficial",
+      "sha256": "ebddd41557bdaa205f0036f75ef7b756cf58ca346009d3c6e6c8ed9ae299b34f",
+      "bytes": 846607,
+      "paginas": 40,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2015_2_bac_gabarito.pdf",
+      "origem": "oficial",
+      "sha256": "5c6264fa229dad86182b286e8a034d31fd7257dedc210030a9cacab58ebc70d4",
+      "bytes": 179126,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2015.1": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2015_1_bac_prova.pdf",
+      "origem": "oficial",
+      "sha256": "14495d830318438c85dd6338b6663c6b8efb56658ea1e80961b6a26b759d613e",
+      "bytes": 355816,
+      "paginas": 36,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2015_1_bac_gabarito.pdf",
+      "origem": "oficial",
+      "sha256": "8624dca0ab8fc8d50393743e5af7691e77ea670df8be823167937f0125d27ea4",
+      "bytes": 51226,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "indefinido"
+    },
+    "falhas": []
+  },
+  "2014.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2014_2_bac_prova.pdf",
+      "origem": "oficial",
+      "sha256": "e15318fbd54bb4725ca24a4fc96c4dd48891f97bb0103414b6b6a4de0fa4d4c3",
+      "bytes": 3246252,
+      "paginas": 31,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://web.archive.org/web/20191023190454id_/https://cfc.org.br/wp-content/uploads/2014/07/Gabaritos_ExSuf_2_2014_BACHAREL-2.pdf",
+      "url_oficial": "https://cfc.org.br/wp-content/uploads/2014/07/Gabaritos_ExSuf_2_2014_BACHAREL-2.pdf",
+      "origem": "arquivo",
+      "sha256": "971b17de8f3f8575224cbe5d60922eca0b89cb5f3939705ceda38516f5d92ee0",
+      "bytes": 59005,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "indefinido"
+    },
+    "falhas": [
+      "gabarito https://cfc.org.br/wp-content/uploads/2014/07/Gabaritos_ExSuf_2_2014_BACHAREL-2.pdf: não existe mais no site oficial"
+    ]
+  },
+  "2014.1": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/04/2014_1_bac_prova.pdf",
+      "origem": "oficial",
+      "sha256": "828cbe4036e17449a508c100f1f6d1a4f8feda0a8201a9cbe4687a93bcf4771d",
+      "bytes": 935338,
+      "paginas": 31,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/04/2014_1_bac_gabarito.pdf",
+      "origem": "oficial",
+      "sha256": "f0fb6b5973c8db7c4d3d61fe9a5175ce4b0f15e1352b67a5433e6190d63123ce",
+      "bytes": 100472,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "indefinido"
+    },
+    "falhas": []
+  },
+  "2013.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/04/2013_2_bac_prova.pdf",
+      "origem": "oficial",
+      "sha256": "f0413ac55b7da1977ff7b5fcb369b47e0d67c56307bd9fd9d6662c7f0ebcbc6a",
+      "bytes": 309703,
+      "paginas": 32,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://web.archive.org/web/20191023180850id_/https://cfc.org.br/wp-content/uploads/2013/07/Gabaritos_ExSuf_2_2013_BACHAREL_DEFINITIVO.pdf",
+      "url_oficial": "https://cfc.org.br/wp-content/uploads/2013/07/Gabaritos_ExSuf_2_2013_BACHAREL_DEFINITIVO.pdf",
+      "origem": "arquivo",
+      "sha256": "166e881809b52f9c276613e543a50fdf27b64da83a81acbe2babff0075900f39",
+      "bytes": 42002,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": [
+      "gabarito https://cfc.org.br/wp-content/uploads/2013/07/Gabaritos_ExSuf_2_2013_BACHAREL_DEFINITIVO.pdf: não existe mais no site oficial"
+    ]
+  },
+  "2013.1": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/04/2013_1_bac_prova.pdf",
+      "origem": "oficial",
+      "sha256": "e3460a4aaa51b6698cbbac73d3bf344fa2dda110cef9dd9282047d3e763a02d8",
+      "bytes": 765390,
+      "paginas": 35,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2025/04/2013_1_bac_gabarito.pdf",
+      "origem": "oficial",
+      "sha256": "f077d74e6d78634044538d31cd08a1cf1e95389c647e8cddef6b4dd5367d38a0",
+      "bytes": 99509,
+      "paginas": 1,
+      "baixado_em": "2026-12-24",
+      "status": "indefinido"
+    },
+    "falhas": []
+  },
+  "2012.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2016/02/PROVA-BACHAREL_2_2012.pdf",
+      "origem": "oficial",
+      "sha256": "be9ea45f70f7a151a04f25d6286f2e281725f11ae70ab94d955a5c8936838186",
+      "bytes": 532923,
+      "paginas": 35,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2016/02/Gabaritos_definitivos.pdf",
+      "origem": "oficial",
+      "sha256": "06c08b85822dab204dc21a06ec0c767d7e26e8cabefcd8f210b359027e1c8ef2",
+      "bytes": 108986,
+      "paginas": 2,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2012.1": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2016/02/Prova_Bacharel_1_2012.pdf",
+      "origem": "oficial",
+      "sha256": "4eec69f373fd62280de0cf9c01d1e461bdf1c7ae7fbf0de0210501a17ce3e3f7",
+      "bytes": 173565,
+      "paginas": 31,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2016/02/Gabaritos_ExSuf_1_2012_ANULACAO.pdf",
+      "origem": "oficial",
+      "sha256": "73f2c79c06b54b3e46eb8663bc61437df7b4ed2fd093c7056421a3cb5d971deb",
+      "bytes": 113772,
+      "paginas": 2,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  },
+  "2011.2": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2016/02/Prova_Bacharel_Exame_2_2011_.pdf",
+      "origem": "oficial",
+      "sha256": "956a5907b97184c3ca6f09945275347112e6141aef34011e49f5757846d8ba8f",
+      "bytes": 645563,
+      "paginas": 29,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2016/02/Gab_Suf_2_2011_Bacharel_e_Tecnico.pdf",
+      "origem": "oficial",
+      "sha256": "bdec2b764f6703f97f025d37f1764ad80163d9e43ba3e6b7ec63652f9f9b4516",
+      "bytes": 72903,
+      "paginas": 2,
+      "baixado_em": "2026-12-24",
+      "status": "indefinido"
+    },
+    "falhas": []
+  },
+  "2011.1": {
+    "prova": {
+      "url": "https://cfc.org.br/wp-content/uploads/2016/02/BACHAREL_I_2011.pdf",
+      "origem": "oficial",
+      "sha256": "3c9ef3f74444c76df4932fb0c41d3521ba1c9e568b1e7ab702e77d25cd54309b",
+      "bytes": 481422,
+      "paginas": 31,
+      "baixado_em": "2026-12-24"
+    },
+    "gabarito": {
+      "url": "https://cfc.org.br/wp-content/uploads/2016/02/Gab_Suf_1_2011_ANULACOES.pdf",
+      "origem": "oficial",
+      "sha256": "c56d5554fba84156a289403bd77858dfde1265348066e58b6fe9b42210dd0c9e",
+      "bytes": 71780,
+      "paginas": 2,
+      "baixado_em": "2026-12-24",
+      "status": "definitivo"
+    },
+    "falhas": []
+  }
+}
