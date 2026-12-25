@@ -1,15 +1,22 @@
-"""Reconstrói tabelas em linhas e colunas, a partir dos traços desenhados ou do alinhamento do texto."""
+"""Reconstrói em linhas e colunas as tabelas desenhadas com traços."""
 
 from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
 
-from .extrair import Linha, Pagina, Palavra, em_linhas, juntar
+from . import hifens
+from .extrair import Linha, Pagina, Palavra, em_linhas
 
 _NUMERO = re.compile(r"^\(?-?(?:R\$|US\$)?\s*-?\(?\d[\d.,]*\)?\s*%?\)?[;.]?$|^[-–—]$")
+DATA = re.compile(r"^(?:\d{1,2}[ºo°]?[./]\d{1,2}[./][\dX]{2,4}|[12]\d{3}|20X\d|\d{1,2}[./]\d{4}|[A-ZÀ-Ú]?[a-zç]+[/ ]\d{2,4})$")
 _ROTULO = re.compile(r"^[A-ZÀ-Ú][^:]{2,40}: ")
-_PONTILHADO = re.compile(r"^(?P<rotulo>.*?\S)\s*(?:\.\s?){4,}\s*(?P<valor>\S.*)$")
+# Palavra que nunca encerra frase nem rótulo: a linha seguinte é continuação.
+LIGACAO = re.compile(r"(?:^|\s)(?:d[eoa]s?|e|[ao]s?|em|n[oa]s?|com|para|por|pel[oa]s?|que|ou|sobre|entre|até|aos?|às?|uma?|sem|sob)$")
+LANCAMENTO = re.compile(r"^(?:D|C|D[ÉE]BITO|CR[ÉE]DITO|D[ée]bito|Cr[ée]dito)\b\s?[:–-]?(?=\s)")
+_ITEM = re.compile(r"(?:[a-z]|[IVX]{1,4}|\d{1,2})[.)]\s")
+_MINUSCULA = re.compile(r"[a-zà-ú]|\((?![-–−+=])")
+_MOEDA = re.compile(r"\(?(?:R|US|ES)?\$|")
 
 
 @dataclass
@@ -25,16 +32,18 @@ class Tabela:
     origem: str = "tracos"
     palavras: list[Palavra] = field(default_factory=list)
     faixas: list[tuple[float, float]] = field(default_factory=list)  # altura de cada linha na página
+    xs: list[float] = field(default_factory=list)                    # limites das colunas
 
     def recorte(self, ini: int, fim: int) -> Tabela:
         """As linhas de ini até fim, como uma tabela separada."""
         y0, y1 = self.faixas[ini][0], self.faixas[fim - 1][1]
         return Tabela(self.pagina, self.x0, y0, self.x1, y1, self.linhas[ini:fim], 0,
                       [[m[0] - ini, *m[1:]] for m in self.mesclas if ini <= m[0] and m[0] + m[2] <= fim], self.origem,
-                      [p for p in self.palavras if y0 - 1 <= p.ym <= y1 + 1], self.faixas[ini:fim])
+                      [p for p in self.palavras if y0 - 1 <= p.ym <= y1 + 1], self.faixas[ini:fim], self.xs)
 
     def como_dict(self) -> dict:
-        d = {"cabecalho": self.cabecalho, "linhas": self.linhas}
+        # Marcador de lista é enfeite dentro da tabela: as linhas já separam os itens.
+        d = {"cabecalho": self.cabecalho, "linhas": [[re.sub(r"^[•·]\s*", "", c) if c.count("•") < 2 else c for c in li] for li in self.linhas]}
         if self.mesclas:
             d["mesclas"] = self.mesclas
         return d
@@ -54,9 +63,89 @@ def _agrupar(valores: list[float], folga: float) -> list[float]:
     return [sum(g) / len(g) for g in grupos]
 
 
+# --- rótulos -----------------------------------------------------------------------------------
+
+def emendar(a: str, b: str) -> str:
+    """Junta duas linhas da mesma célula, resolvendo o hífen de fim de linha."""
+    ultima, primeira = a.split(" ")[-1], b.split(" ")[0]
+    if re.search(r"[^\W\d_]-$", ultima) and re.match(r"\w", primeira):
+        return a[:len(a) - len(ultima)] + hifens.unir(ultima, primeira) + b[len(primeira):]
+    return f"{a} {b}".strip()
+
+
+def rotulo_cheio(li: Linha, limite: float) -> bool:
+    """O rótulo vai até perto dos valores ou termina no meio da frase: continua na linha de baixo."""
+    return li.x1 > limite - 45 or bool(LIGACAO.search(li.texto))
+
+
+def rotulo_continua(a: Linha, b: Linha, limite: float) -> bool:
+    """A linha b continua o rótulo começado em a, que ficou sem valor? O limite é onde começam os valores."""
+    if LANCAMENTO.match(b.texto) or b.texto.startswith("•") or a.x0 > b.x0 + 20:
+        return False  # outro lançamento, outro item ou título centralizado
+    if all(p.sublinhado for p in a.palavras) and not all(p.sublinhado for p in b.palavras):
+        return False
+    cheio = rotulo_cheio(a, limite)
+    if re.match(r"a [A-ZÀ-Ú]", b.texto) and not cheio:
+        return False  # "a Bancos": conta creditada, na forma antiga do lançamento
+    return cheio or bool(_MINUSCULA.match(b.texto))
+
+
+def unir_valor_centralizado(linhas: list[Linha]) -> list[Linha]:
+    """Rótulo em duas linhas com o valor no meio da altura: o valor sobe para a primeira."""
+    saida: list[Linha] = []
+    for i, li in enumerate(linhas):
+        a, b = saida[-1] if saida else None, linhas[i + 1] if i + 1 < len(linhas) else None
+        if (a and b and a.pagina == li.pagina == b.pagina and li.base - a.base < 0.85 * li.tam and b.base - li.base < 0.85 * li.tam
+                and _cabem_no_vao(li, a, b)):
+            a.palavras = sorted([*a.palavras, *li.palavras], key=lambda p: p.x0)
+        else:
+            saida.append(Linha(li.pagina, list(li.palavras)))
+    return saida
+
+
+def _cabem_no_vao(li: Linha, a: Linha, b: Linha) -> bool:
+    """As linhas a e b ficam entre duas palavras de li, ou antes da primeira."""
+    x0, x1 = min(a.x0, b.x0), max(a.x1, b.x1)
+    antes, depois = [p for p in li.palavras if p.x1 < x0 - 4], [p for p in li.palavras if p.x0 > x1 + 4]
+    return bool(depois) and len(antes) + len(depois) == len(li.palavras) and any(re.search(r"\d", p.texto) for p in depois)
+
+
 # --- tabelas com traços ------------------------------------------------------------------------
 
-def _componentes(hs: list[tuple], vs: list[tuple]) -> list[tuple[list[tuple], list[tuple]]]:
+def _mesma_tabela(a: tuple, b: tuple, linhas: list[Linha], com_moldura: bool) -> bool:
+    """Dois traços horizontais soltos são da mesma tabela? Texto corrido no meio ou colunas diferentes dizem que não.
+
+    Com um deles já preso a traços verticais, as colunas precisam coincidir, ou haver só um título entre os dois.
+    """
+    if abs(a[2] - b[2]) >= 5:
+        return False
+    curto, longo = sorted((a, b), key=lambda t: t[2] - t[1])
+    alto, baixo, esquerda, direita = min(a[0], b[0]), max(a[0], b[0]), longo[1], max(a[2], b[2])
+    dentro = [_agrupar([q for q in t[3] if esquerda + 6 < q < direita - 6], 4) for t in (a, b)]
+    # O traço de cima pode pular a primeira coluna, que não tem título.
+    if curto[1] - esquerda >= 5 and not (curto[0] == alto and baixo - alto < 40 and any(
+            abs(curto[1] - q) < 5 for q in _agrupar(list(longo[3]), 4))):
+        return False
+    entre = [li for li in linhas if alto < li.base < baixo]
+    if any(li.x0 < esquerda - 8 or li.x1 > direita + 8 for li in entre):
+        return False
+    comuns = sum(any(abs(q - r) <= 5 for r in dentro[1]) for q in dentro[0])
+    iguais = all(dentro) and comuns >= 0.6 * min(map(len, dentro))
+    if baixo - alto >= 75:
+        return iguais and not any(_corrida(li) for li in entre)
+    if not all(dentro):
+        # Uma linha curta entre o risco e a moldura é o título da tabela.
+        titulo = len(entre) == 1 and entre[0].x1 - entre[0].x0 < 0.75 * (direita - esquerda)
+        return not com_moldura or titulo and baixo - alto < 24
+    return iguais
+
+
+def _corrida(li: Linha) -> bool:
+    """Linha de texto comum: várias palavras sem nenhum espaço de coluna."""
+    return len(li.palavras) >= 9 and all(b.x0 - a.x1 < 1.2 * b.tam for a, b in zip(li.palavras, li.palavras[1:]))
+
+
+def _componentes(hs: list[tuple], vs: list[tuple], linhas: list[Linha]) -> list[tuple[list[tuple], list[tuple]]]:
     """Junta os traços que se tocam. Sem traço vertical, junta os horizontais de mesma largura e próximos."""
     nos = [("h", h) for h in hs] + [("v", v) for v in vs]
     pai = list(range(len(nos)))
@@ -74,10 +163,9 @@ def _componentes(hs: list[tuple], vs: list[tuple]) -> list[tuple[list[tuple], li
                 pai[raiz(i)] = raiz(j)
                 com_vertical.add(i)
     soltos = [i for i in range(len(hs)) if i not in com_vertical]
-    for k, i in enumerate(soltos):
-        for j in soltos[k + 1:]:
-            a, b = hs[i], hs[j]
-            if abs(a[1] - b[1]) < 5 and abs(a[2] - b[2]) < 5 and abs(a[0] - b[0]) < 75:
+    for i in soltos:
+        for j in range(len(hs)):
+            if i != j and _mesma_tabela(hs[i], hs[j], linhas, j in com_vertical):
                 pai[raiz(i)] = raiz(j)
     grupos: dict[int, tuple[list, list]] = {}
     for i, (t, n) in enumerate(nos):
@@ -92,11 +180,15 @@ def _texto_celula(palavras: list[Palavra], x1: float) -> str:
     for antes, li in zip(linhas, linhas[1:]):
         primeira = li.palavras[0]
         cabia = antes.x1 + (primeira.x1 - primeira.x0) + 8 < x1
-        quebra = cabia and re.match(r"[A-ZÀ-Ú0-9(•-]", li.texto) and not re.search(r"[-–(/]$|\b(?:de|da|do|e|a|o)$", antes.texto)
+        item = _ITEM.match(li.texto) and (cabia or re.search(r"[.;:]$", antes.texto))
+        quebra = item or cabia and re.match(r"[A-ZÀ-Ú0-9(•-]", li.texto) and not re.search(r"[-–(/]$|\b(?:de|da|do|e|a|o)$", antes.texto)
         numeros = eh_numero(antes.texto) and eh_numero(li.texto)
         rotulos = _ROTULO.match(antes.texto) and _ROTULO.match(li.texto)
-        partes.append(("\n" if quebra or numeros or rotulos else " ") + li.texto)
-    return "".join(partes)
+        if quebra or numeros or rotulos:
+            partes.append(li.texto)
+        else:
+            partes[-1] = emendar(partes[-1], li.texto)
+    return "\n".join(partes)
 
 
 def _todas_alinhadas(celulas: list[list[Palavra]]) -> bool:
@@ -106,22 +198,87 @@ def _todas_alinhadas(celulas: list[list[Palavra]]) -> bool:
         len(c) == len(porcol[0]) and all(abs(a - b) <= 3 for a, b in zip(c, porcol[0])) for c in porcol)
 
 
-def _separar_linhas_sem_traco(celulas: list[list[Palavra]]) -> list[list[list[Palavra]]] | None:
-    """Faixa alta, sem traço entre as linhas do corpo: cada valor numérico abre uma linha."""
+def _separar_linhas_sem_traco(celulas: list[list[Palavra]], limite: float, aberta: bool) -> list[list[list[Palavra]]] | None:
+    """Faixa alta, sem traço entre as linhas do corpo: cada valor numérico abre uma linha.
+
+    Tabela aberta não tem traço vertical: foi digitada linha a linha, e o nome sem valor é título de grupo.
+    """
     porcol = [em_linhas(c, 0) for c in celulas]
     numericas = [ls for ls in porcol if len(ls) >= 2 and sum(eh_numero(li.texto) for li in ls) >= 0.7 * len(ls)]
-    if not numericas or sum(len(ls) >= 2 for ls in porcol) < 2:
+    if aberta and not numericas:
+        com_titulo = [ls for ls in porcol if len(ls) >= 2 and not eh_numero(ls[0].texto) and all(eh_numero(li.texto) for li in ls[1:])]
+        um_valor = [ls for ls in porcol[1:] if len(ls) == 1 and eh_numero(ls[0].texto)]
+        numericas = com_titulo if len(com_titulo) >= 2 else um_valor
+        if numericas is um_valor and (len(porcol[0]) < 2 or any(rotulo_continua(a, b, limite) for a, b in zip(porcol[0], porcol[0][1:]))):
+            return None
+    elif sum(len(ls) >= 2 for ls in porcol) < 2:
+        return None
+    if not numericas:
         return None
     bases = _agrupar([li.base for ls in numericas for li in ls], 4)
-    if len(bases) < 2:
+    if len(bases) < 2 and not aberta:
         return None
+    # Rótulo sem valor na mesma altura: continua na linha de baixo, continua a de cima ou é um título.
+    rotulos = porcol[0] if porcol[0] not in numericas else []
+    altura = [next((b for b in bases if abs(b - li.base) <= 4), None) for li in rotulos]
+    com_valor = [b is not None for b in altura]
+    for k in reversed(range(len(rotulos))):
+        if altura[k] is None:
+            if k and com_valor[k - 1] and _MINUSCULA.match(rotulos[k].texto) and rotulos[k].base - rotulos[k - 1].base < 1.5 * rotulos[k].tam:
+                altura[k] = altura[k - 1]
+            elif k + 1 < len(rotulos) and rotulo_continua(rotulos[k], rotulos[k + 1], limite) or k + 1 == len(rotulos) and rotulos[k].base < bases[-1]:
+                altura[k] = altura[k + 1] if k + 1 < len(rotulos) else next(b for b in bases if b >= rotulos[k].base)
+            else:
+                altura[k] = rotulos[k].base
+    bases = sorted({*bases, *altura})
     saida = [[[] for _ in celulas] for _ in bases]
+    for li, b in zip(rotulos, altura):
+        saida[bases.index(b)][0] += li.palavras
     for c, ls in enumerate(porcol):
-        for li in ls:
-            # Rótulo quebrado em duas linhas pertence ao valor da mesma altura ou ao seguinte.
+        for li in ls if c or not rotulos else []:
             alvo = next((i for i, b in enumerate(bases) if li.base <= b + 4), len(bases) - 1)
             saida[alvo][c] += li.palavras
     return saida
+
+
+def _colunas_de_numeros(dentro: list[Palavra], xs: list[float]) -> list[float]:
+    """Os traços marcam só parte das colunas: divide a que tem dois valores lado a lado em quase toda linha."""
+    novos = list(xs)
+    for esquerda, direita in zip(xs, xs[1:]):
+        linhas = em_linhas([p for p in dentro if esquerda < p.xm <= direita], 0)
+        limites = _colunas_pelo_texto(linhas, esquerda, direita, 3)[1:-1]
+        for x in limites:
+            lados = [([p for p in li.palavras if p.xm < x], [p for p in li.palavras if p.xm > x]) for li in linhas]
+            duplas = sum(bool(a and b) and eh_numero(a[-1].texto) and eh_numero(b[0].texto) for a, b in lados)
+            if duplas >= 2 and duplas >= 0.5 * len(linhas):
+                novos.append(x)
+    return sorted(novos)
+
+
+def _separar_titulos(faixas: list[tuple[float, float]], dentro: list[Palavra], hs, xs: list[float]):
+    """Título centralizado sobre várias colunas vira uma faixa própria. Devolve também as colunas que ele ocupa."""
+    novas, titulos = [], {}
+    for topo, fundo in faixas:
+        linhas = em_linhas([p for p in dentro if topo - 1 <= p.ym <= fundo + 1], 0)
+        riscos = [(h[1], h[2]) for h in hs if abs(h[0] - topo) < 4 or abs(h[0] - fundo) < 4] + [(xs[0], xs[-1])]
+        for k, li in enumerate(linhas):
+            inteira = all(b.x0 - a.x1 < 0.9 * b.tam for a, b in zip(li.palavras, li.palavras[1:]))
+            risco = next((r for r in riscos if abs(li.x0 + li.x1 - r[0] - r[1]) < 12), None)
+            if not inteira or not risco or sum(eh_numero(p.texto) for p in li.palavras) >= 2:
+                break
+            c0 = min(range(len(xs) - 1), key=lambda c: abs(xs[c] - risco[0]))
+            c1 = min(range(1, len(xs)), key=lambda c: abs(xs[c] - risco[1]))
+            if c1 - c0 < 2 or any(xs[c] - 2 <= li.x0 and li.x1 <= xs[c + 1] + 2 and k + 1 < len(linhas) and any(
+                    xs[c] - 2 <= p.x0 and p.x1 <= xs[c + 1] + 2 and abs(p.xm - li.x0 / 2 - li.x1 / 2) < 25 for p in linhas[k + 1].palavras)
+                    for c in range(len(xs) - 1)):
+                break  # é só o título de uma coluna que fica no meio da tabela
+            corte = (li.base + linhas[k + 1].base - 0.75 * linhas[k + 1].tam) / 2 if k + 1 < len(linhas) else fundo
+            titulos[len(novas)] = (c0, c1)
+            novas.append((topo, corte))
+            topo = corte
+        if topo < fundo:
+            novas.append((topo, fundo))
+    return novas, titulos
 
 
 def _montar(pagina: Pagina, hs, vs, palavras: list[Palavra]) -> Tabela | None:
@@ -132,6 +289,8 @@ def _montar(pagina: Pagina, hs, vs, palavras: list[Palavra]) -> Tabela | None:
     if len(ys) < 2:
         return None
     internas = [v for v in vs if esquerda + 6 < v[0] < direita - 6]
+    if internas and max(sum(v[2] - v[1] for v in internas if abs(v[0] - w[0]) <= 4) for w in internas) < 0.4 * (ys[-1] - ys[0]):
+        internas, vs = [], [v for v in vs if v not in internas]  # borda de um fundo colorido, não divisão de coluna
     if internas:
         xs = _agrupar([v[0] for v in vs] + [esquerda, direita], 4)
     else:
@@ -141,16 +300,23 @@ def _montar(pagina: Pagina, hs, vs, palavras: list[Palavra]) -> Tabela | None:
         xs = _colunas_pelo_texto(em_linhas(dentro, 0), xs[0], xs[-1])
     if len(xs) < 3 or not dentro:
         return None
+    if not internas:
+        xs = _colunas_de_numeros(dentro, xs)
 
     ncol = len(xs) - 1
     faixas = [(ys[i], ys[i + 1]) for i in range(len(ys) - 1)]
+    faixas, titulos = _separar_titulos(faixas, dentro, hs, xs) if not internas else (faixas, {})
     grade: list[list[list[Palavra]]] = [[[] for _ in range(ncol)] for _ in faixas]
     atravessa = [set() for _ in faixas]
     for p in dentro:
         li = next((i for i, (a, b) in enumerate(faixas) if a - 1 <= p.ym <= b + 1), None)
-        co = next((i for i in range(ncol) if p.xm <= xs[i + 1]), ncol - 1)
         if li is None:
             continue
+        if li in titulos:
+            grade[li][titulos[li][0]].append(p)
+            atravessa[li].update(range(titulos[li][0] + 1, titulos[li][1]))
+            continue
+        co = next((i for i in range(ncol) if p.xm <= xs[i + 1]), ncol - 1)
         grade[li][co].append(p)
         for k in range(1, ncol):
             if p.x0 < xs[k] - 3 and p.x1 > xs[k] + 3:
@@ -161,7 +327,7 @@ def _montar(pagina: Pagina, hs, vs, palavras: list[Palavra]) -> Tabela | None:
     novas, novas_faixas, novas_atr, posicoes = [], [], [], []
     for i, linha in enumerate(grade):
         separavel = alturas[i] >= 2 and (len(faixas) <= 4 or _todas_alinhadas(linha))
-        partes = _separar_linhas_sem_traco(linha) if separavel else None
+        partes = _separar_linhas_sem_traco(linha, xs[1], not internas) if separavel else None
         for parte in partes or [linha]:
             novas.append(parte)
             novas_faixas.append(faixas[i] if not partes else None)
@@ -205,10 +371,11 @@ def _montar(pagina: Pagina, hs, vs, palavras: list[Palavra]) -> Tabela | None:
     vazias = [i for i, linha in enumerate(textos) if not any(linha)]
     textos, negritos, mesclas = _sem_linhas(textos, negritos, mesclas, vazias)
     posicoes = [p for i, p in enumerate(posicoes) if i not in vazias]
-    if len(textos) < 2 or sum(any(li[c] for li in textos) for c in range(ncol)) < 2:
+    textos, mesclas, xs = _juntar_moeda(*_sem_colunas_vazias(textos, mesclas, xs))
+    if len(textos) < 2 or len(textos[0]) < 2:
         return None
     return Tabela(pagina.numero, xs[0], ys[0], xs[-1], ys[-1], textos, _cabecalho(textos, negritos, mesclas), sorted(mesclas),
-                  palavras=dentro, faixas=posicoes)
+                  palavras=dentro, faixas=posicoes, xs=xs)
 
 
 def _coberto(tracos: list[tuple], pos: float, meio: float) -> bool:
@@ -224,21 +391,67 @@ def _sem_linhas(textos, negritos, mesclas, fora):
             [m for m in mesclas if m[2] > 1 or m[3] > 1])
 
 
+def _sem_colunas_vazias(textos, mesclas, xs):
+    """Tira a coluna sem texto nenhum, que é só o espaço entre duas bordas."""
+    for c in reversed(range(len(xs) - 1)):
+        if len(xs) > 3 and not any(li[c] for li in textos):
+            textos = [li[:c] + li[c + 1:] for li in textos]
+            mesclas = [[m[0], m[1] - (m[1] > c), m[2], m[3] - (m[1] <= c < m[1] + m[3])] for m in mesclas]
+            mesclas = [m for m in mesclas if m[3] and (m[2] > 1 or m[3] > 1)]
+            xs = xs[:c + 1] + xs[c + 2:] if c else xs[:1] + xs[2:]
+    return textos, mesclas, xs
+
+
+def _juntar_moeda(textos, mesclas, xs):
+    """Coluna que só tem "R$" faz parte do valor ao lado."""
+    for c in reversed(range(len(xs) - 2)):
+        coluna = [li[c] for li in textos if not any(m[1] <= c < m[1] + m[3] and textos[m[0]] is li for m in mesclas)]
+        if len(xs) > 3 and any(coluna) and all(_MOEDA.fullmatch(x) for x in coluna):
+            textos = [[*li[:c], f"{li[c]} {li[c + 1]}".strip(), *li[c + 2:]] for li in textos]
+            mesclas = [[m[0], m[1] - (m[1] > c), m[2], m[3] - (m[1] <= c and m[1] + m[3] > c + 1)] for m in mesclas]
+            mesclas = [m for m in mesclas if m[2] > 1 or m[3] > 1]
+            xs = xs[:c + 1] + xs[c + 2:]
+    return textos, mesclas, xs
+
+
+def tem_valores(celulas: list[str]) -> bool:
+    """A linha tem números que não são ano nem data: é linha de dados, não cabeçalho."""
+    return any(eh_numero(c) and re.search(r"\d", c) and not DATA.match(c) for c in celulas[1:])
+
+
 def _cabecalho(textos: list[list[str]], negritos: list[bool], mesclas=()) -> int:
-    titulo = any(m[0] == 0 and m[3] == len(textos[0]) for m in mesclas)
-    if sum(map(bool, textos[0])) < 2 and not titulo:
-        return 0  # só a primeira célula preenchida: é um rótulo de grupo
-    n = 0
-    while n < len(textos) - 1 and negritos[n]:
+    """Quantas linhas do topo são cabeçalho: títulos na largura toda e nomes de coluna."""
+    inteiras = {m[0] for m in mesclas if m[3] == len(textos[0])}
+    n, fim = 0, len(textos) - 1
+    while n < fim and n in inteiras and not textos[n][0].endswith(":"):
         n += 1
-    if n and n < len(textos):
-        return n if not all(negritos) else 1
-    primeira = [c for c in textos[0] if c]
-    segunda = [c for c in textos[1] if c]
-    return int(len(primeira) > 1 and not any(eh_numero(c) for c in primeira) and any(eh_numero(c) for c in segunda))
+    if n == fim or _so_o_rotulo(textos[n]):
+        return n
+    inicio = n
+    # Célula que ocupa duas linhas no topo: os nomes de coluna têm dois andares.
+    andares = max((m[2] for m in mesclas if m[0] == n), default=1)
+    if 1 < andares <= fim - n and not tem_valores(textos[n]):
+        return n + andares
+    while n < fim and negritos[n] and not tem_valores(textos[n]) and n not in inteiras:
+        menos = sum(map(bool, textos[n])) < sum(map(bool, textos[n - 1]))
+        if n > inicio and textos[n][0] and menos:
+            break  # nome de grupo, como "Ativo Circulante"
+        n += 1
+    if n > inicio:
+        return n if not all(negritos) else inicio + 1
+    linha, seguinte = textos[n], textos[n + 1]
+    colunas = not tem_valores(linha) and (sum(map(bool, linha)) > 1 or not linha[0])
+    return n + (colunas and (any(eh_numero(c) for c in seguinte) or _maiusculas(linha) and not _maiusculas(seguinte)))
 
 
-# --- tabelas sem traços ------------------------------------------------------------------------
+def _maiusculas(celulas: list[str]) -> bool:
+    return all(c == c.upper() for c in celulas) and any(re.search(r"[A-ZÀ-Ú]{4}", c) for c in celulas)
+
+
+def _so_o_rotulo(celulas: list[str]) -> bool:
+    """Só a primeira célula preenchida: é o nome de um grupo de linhas."""
+    return bool(celulas[0]) and not any(celulas[1:])
+
 
 def _colunas_pelo_texto(linhas: list[Linha], esquerda: float, direita: float, vao: float = 9) -> list[float]:
     """Limites de coluna: faixas verticais em que nenhuma linha tem texto."""
@@ -253,64 +466,30 @@ def _colunas_pelo_texto(linhas: list[Linha], esquerda: float, direita: float, va
     return limites + [direita]
 
 
-def _pedacos(linha: Linha, vao: float = 14) -> list[list[Palavra]]:
-    partes = [[linha.palavras[0]]]
-    for p in linha.palavras[1:]:
-        if p.x0 - partes[-1][-1].x1 >= vao:
-            partes.append([p])
-        else:
-            partes[-1].append(p)
-    return partes
-
-
-def lista_pontilhada(linhas: list[Linha]) -> Tabela | None:
-    """"Caixa ........ R$ 20.000,00" em linhas seguidas vira uma tabela de duas colunas."""
-    dados, pendente = [], ""
-    for li in linhas:
-        m = _PONTILHADO.match(li.texto)
-        if not m:
-            pendente = f"{pendente} {li.texto}".strip()
-            continue
-        rotulo = f"{pendente} {m['rotulo']}".strip()
-        dados.append([re.sub(r"\s*[:.]$", "", rotulo), re.sub(r"[;.]$", "", m["valor"].strip())])
-        pendente = ""
-    if len(dados) < 2 or pendente:
-        return None
-    return Tabela(linhas[0].pagina, min(li.x0 for li in linhas), linhas[0].y0, max(li.x1 for li in linhas), linhas[-1].y1,
-                  dados, 0, origem="pontilhado", palavras=[p for li in linhas for p in li.palavras])
-
-
-def tem_pontilhado(linha: Linha) -> bool:
-    return bool(_PONTILHADO.match(linha.texto))
-
-
-def lista_alinhada(linhas: list[Linha]) -> Tabela | None:
-    """Linhas seguidas com colunas alinhadas por espaço, sem nenhum traço."""
-    esquerda, direita = min(li.x0 for li in linhas), max(li.x1 for li in linhas)
-    xs = _colunas_pelo_texto(linhas, esquerda, direita)
-    if len(xs) < 3:
-        return None
-    textos = [["" for _ in xs[1:]] for _ in linhas]
-    for i, li in enumerate(linhas):
-        for c in range(len(xs) - 1):
-            textos[i][c] = juntar([p for p in li.palavras if xs[c] <= p.xm < xs[c + 1] or (c == len(xs) - 2 and p.xm >= xs[c])])
-    negritos = [li.negrito for li in linhas]
-    return Tabela(linhas[0].pagina, esquerda, linhas[0].y0, direita, linhas[-1].y1, textos, _cabecalho(textos, negritos),
-                  origem="alinhamento", palavras=[p for li in linhas for p in li.palavras])
-
-
-def tem_colunas(linha: Linha) -> bool:
-    partes = _pedacos(linha)
-    return len(partes) >= 2 and any(eh_numero(juntar(p)) for p in partes[1:])
-
-
 # --- página ------------------------------------------------------------------------------------
+
+def _regua_do_numero(h: tuple, linhas: list[Linha]) -> bool:
+    """Risco de margem a margem logo abaixo do número da questão, nas provas da FGV."""
+    return h[2] - h[1] > 400 and any(re.fullmatch(r"\d{1,2}", li.texto) and 0 < h[0] - li.base < 14 and li.x0 - h[1] < 12 for li in linhas)
+
+
+def _tirar_sublinhado_falso(pagina: Pagina) -> None:
+    """Risco bem mais largo que o texto é borda de tabela, não sublinhado."""
+    for li in pagina.linhas:
+        if any(p.sublinhado for p in li.palavras) and any(
+                0 < h[0] - li.base < 0.4 * li.tam and h[1] <= li.x0 + 2 and h[2] >= li.x1 - 2 and h[2] - h[1] > li.x1 - li.x0 + 30
+                for h in pagina.horizontais):
+            for p in li.palavras:
+                p.sublinhado = False
+
 
 def achar(pagina: Pagina) -> list[Tabela]:
     """Tabelas com traços da página. As palavras usadas saem das linhas de texto."""
+    _tirar_sublinhado_falso(pagina)
     palavras = [p for li in pagina.linhas for p in li.palavras]
+    horizontais = [h for h in pagina.horizontais if not _regua_do_numero(h, pagina.linhas)]
     tabelas = []
-    for hs, vs in _componentes(pagina.horizontais, pagina.verticais):
+    for hs, vs in _componentes(horizontais, pagina.verticais, pagina.linhas):
         if len(hs) >= 2 or (hs and vs):
             t = _montar(pagina, hs or [], vs, palavras) if hs else None
             if t:

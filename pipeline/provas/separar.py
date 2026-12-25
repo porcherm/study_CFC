@@ -20,6 +20,7 @@ class Figura:
     x1: float
     y1: float
     texto: str = ""  # letras que ficam dentro da figura
+    alt: str = ""    # descrição escrita à mão, em dados/correcoes.json
 
 
 Item = Linha | Tabela | Figura
@@ -174,22 +175,78 @@ def _vao(a: Item, b: Item) -> float:
     return (b.base if isinstance(b, Linha) else b.y0) - (a.base if isinstance(a, Linha) else a.y1)
 
 
-def _antes_da_letra(itens: list[Item], marca: int, limite: int) -> int:
-    """Letra centralizada ao lado de um bloco: devolve onde o bloco começa, que é acima da letra."""
-    m = itens[marca]
-    maior, i = 0.0, marca
-    while i - 1 > limite:
-        a, b = itens[i - 1], itens[i]
-        if not isinstance(a, Linha) or a.pagina != m.pagina or a.x0 < m.x0 + 8:
-            return marca
-        maior = max(maior, _vao(a, b))
-        acima = itens[i - 2]
-        if maior > 1.7 * m.tam:
-            return marca
-        if acima.pagina != a.pagina or _vao(acima, a) >= 1.35 * maior:
-            return i - 1 if acima.pagina == a.pagina else marca
-        i -= 1
-    return marca
+def _topo(i: Item) -> float:
+    return i.base - 0.72 * i.tam if isinstance(i, Linha) else i.y0
+
+
+def _pe(i: Item) -> float:
+    return i.base + 0.2 * i.tam if isinstance(i, Linha) else i.y1
+
+
+def _centralizadas(itens: list[Item], letras: dict[str, int], layout: Layout) -> list[tuple[int, int]] | None:
+    """Trechos das alternativas quando a letra fica no meio da altura do bloco, e não na primeira linha.
+
+    Os blocos são separados pelo maior espaço entre uma letra e a seguinte. A hipótese só vale se as
+    quatro letras ficarem mesmo no meio dos seus blocos.
+    """
+    marcas = [letras[c] for c in "ABCD"]
+    com_texto = {m for m in marcas if sem_marcador(itens[m], layout.alternativa).palavras}
+    conteudo = [i for i in range(len(itens)) if i not in marcas or i in com_texto]
+    meio = [itens[m].base - 0.26 * itens[m].tam for m in marcas]
+    direita = max(itens[m].x0 for m in marcas) + 8
+
+    def do_bloco(i: int, marca: int) -> bool:
+        return itens[i].pagina == itens[marca].pagina and (itens[i].x0 >= direita or i in com_texto)
+
+    def vao(a: int, b: int) -> float:
+        return 999.0 if itens[a].pagina != itens[b].pagina else _topo(itens[b]) - _pe(itens[a])
+
+    def desvio(trecho: list[int], k: int) -> float:
+        return meio[k] - (_topo(itens[trecho[0]]) + _pe(itens[trecho[-1]])) / 2
+
+    cortes = []
+    for a, b in zip(marcas, marcas[1:]):
+        entre = [i for i in conteudo if a <= i <= b]
+        if len(entre) < 2:
+            return None
+        maior, corte = max((vao(x, y), y) for x, y in zip(entre, entre[1:]))
+        cortes.append((maior, corte))
+    blocos: list[list[int]] = [[], [], [], []]
+    for k in (1, 2):
+        blocos[k] = [i for i in conteudo if cortes[k - 1][1] <= i < cortes[k][1]]
+    if not blocos[1] or not blocos[2]:
+        return None
+    # O começo da A e o fim da D não têm letra vizinha: vale o ponto que deixa a letra na altura relativa
+    # que ela tem em B e C, sem largar de fora uma linha colada ao bloco.
+    altura = max(itens[m].tam for m in marcas) * 1.25
+    usual = (desvio(blocos[1], 1) + desvio(blocos[2], 2)) / 2
+    folga = 1.1 * max([vao(a, b) for t in blocos[1:3] for a, b in zip(t, t[1:])], default=0) + 0.5
+
+    def opcoes(k: int, trecho: list[int], vizinhos: list[int], passo: int) -> list[tuple[float, list[int]]]:
+        saida = []
+        while True:
+            seguinte = vizinhos[0] if vizinhos and do_bloco(vizinhos[0], marcas[k]) else None
+            if trecho:
+                ponta = trecho[-1] if passo > 0 else trecho[0]
+                colada = seguinte is not None and vao(*sorted((ponta, seguinte))) <= folga
+                saida.append((abs(desvio(trecho, k) - usual) + altura * colada, trecho))
+            if seguinte is None:
+                return saida
+            trecho = trecho + [seguinte] if passo > 0 else [seguinte] + trecho
+            vizinhos = vizinhos[1:]
+
+    da_a = opcoes(0, [i for i in conteudo if marcas[0] <= i < cortes[0][1]], [i for i in reversed(conteudo) if i < marcas[0]], -1)
+    da_d = opcoes(3, [i for i in conteudo if cortes[2][1] <= i <= marcas[3]], [i for i in conteudo if i > marcas[3]], 1)
+    if not da_a or not da_d:
+        return None
+    blocos[0], blocos[3] = min(da_a)[1], min(da_d)[1]
+
+    internos = [vao(a, b) for t in blocos for a, b in zip(t, t[1:])]
+    if (not any(t[0] < m for t, m in zip(blocos, marcas))
+            or internos and min(c[0] for c in cortes) < max(max(internos) * 1.1, max(internos) + 1)
+            or any(abs(desvio(t, k)) > 0.8 * altura for k, t in enumerate(blocos))):
+        return None
+    return [(min(t[0], m), max(t[-1], m) + 1) for t, m in zip(blocos, marcas)]
 
 
 def _fim_da_ultima(itens: list[Item], letras: dict[str, int], direita: float) -> int:
@@ -287,14 +344,13 @@ def separar(paginas: list[Pagina], layout: Layout, total: int = 50) -> tuple[lis
             q.enunciado, q.regiao = corpo, [numero] + corpo
             q.avisos.append("alternativas A a D não encontradas em sequência")
             continue
-        ultima = _fim_da_ultima(corpo, letras, direita)
-        inicios, limite = {}, -1
-        for letra, marca in letras.items():
-            inicios[letra] = _antes_da_letra(corpo, marca, limite)
-            limite = marca
-        cortes = [inicios[c] for c in "ABCD"] + [ultima]
-        q.enunciado = corpo[:cortes[0]]
-        for letra, a, b in zip("ABCD", cortes, cortes[1:]):
+        trechos = _centralizadas(corpo, letras, layout)
+        if not trechos:
+            cortes = [letras[c] for c in "ABCD"] + [_fim_da_ultima(corpo, letras, direita)]
+            trechos = list(zip(cortes, cortes[1:]))
+        ultima = trechos[-1][1]
+        q.enunciado = corpo[:trechos[0][0]]
+        for letra, (a, b) in zip("ABCD", trechos):
             marca = letras[letra]
             primeira = sem_marcador(corpo[marca], layout.alternativa)
             q.alternativas[letra] = corpo[a:marca] + ([primeira] if primeira.palavras else []) + corpo[marca + 1:b]

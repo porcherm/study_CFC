@@ -1,0 +1,568 @@
+{
+ "2011.1": {
+  "32": {
+   "motivo": "Descrição da figura.",
+   "figuras": {
+    "1": {
+     "alt": "Curva da distribuição normal padrão, com o eixo horizontal em desvios-padrão. Probabilidades por faixa: abaixo de -3, 0,13%; de -3 a -2, 2,14%; de -2 a -1, 13,60%; de -1 a 0, 34,13%; de 0 a 1, 34,13%; de 1 a 2, 13,60%; de 2 a 3, 2,14%; acima de 3, 0,13%."
+    }
+   }
+  }
+ },
+ "2012.1": {
+  "23": {
+   "motivo": "Balanço sem traços, com rótulos em duas linhas: a leitura automática partiu a tabela em duas.",
+   "trocas": [
+    {
+     "campo": "enunciado",
+     "de": "{{tabela:1}}\n\n**Circulante R$25.000,00 R$24.000,00 Líquido**\n\n{{tabela:2}}",
+     "para": "{{tabela:1}}"
+    }
+   ],
+   "tabelas": {
+    "1": {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "ATIVO",
+       "31.12.2011",
+       "31.12.2010",
+       "PASSIVO",
+       "31.12.2011",
+       "31.12.2010"
+      ],
+      [
+       "Ativo Circulante",
+       "R$12.500,00",
+       "R$12.300,00",
+       "Passivo Circulante",
+       "R$7.500,00",
+       "R$9.000,00"
+      ],
+      [
+       "Caixa",
+       "R$2.500,00",
+       "R$1.200,00",
+       "Fornecedores",
+       "R$1.500,00",
+       "R$4.000,00"
+      ],
+      [
+       "Duplicatas a Receber",
+       "R$4.800,00",
+       "R$9.300,00",
+       "Empréstimos",
+       "R$6.000,00",
+       "R$5.000,00"
+      ],
+      [
+       "Estoques",
+       "R$5.200,00",
+       "R$1.800,00",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Ativo Não Circulante",
+       "R$25.000,00",
+       "R$24.000,00",
+       "Patrimônio Líquido",
+       "R$30.000,00",
+       "R$27.300,00"
+      ],
+      [
+       "Investimentos",
+       "R$5.000,00",
+       "R$7.000,00",
+       "Capital",
+       "R$25.000,00",
+       "R$25.000,00"
+      ],
+      [
+       "Imobilizado",
+       "R$20.000,00",
+       "R$17.000,00",
+       "Reservas de Lucros",
+       "R$5.000,00",
+       "R$2.300,00"
+      ],
+      [
+       "Total",
+       "R$37.500,00",
+       "R$36.300,00",
+       "Total",
+       "R$37.500,00",
+       "R$36.300,00"
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "2013.2": {
+  "27": {
+   "motivo": "Fórmula: o PDF guarda os símbolos soltos, sem a estrutura.",
+   "trocas": [
+    {
+     "campo": "A",
+     "de": null,
+     "para": "\\(\\dfrac{\\text{Ativo Circulante + Ativo Realizável a Longo Prazo}}{\\text{Passivo Circulante + Passivo Não Circulante}}\\)"
+    },
+    {
+     "campo": "B",
+     "de": null,
+     "para": "\\(\\dfrac{\\text{Ativo Circulante}}{\\text{Passivo Circulante}}\\)"
+    },
+    {
+     "campo": "C",
+     "de": null,
+     "para": "\\(\\dfrac{\\text{Ativo Circulante – Estoques}}{\\text{Passivo Circulante}}\\)"
+    },
+    {
+     "campo": "D",
+     "de": null,
+     "para": "\\(\\dfrac{\\text{Disponibilidades}}{\\text{Passivo Circulante}}\\)"
+    }
+   ]
+  },
+  "36": {
+   "motivo": "A fórmula é uma imagem no PDF.",
+   "trocas": [
+    {
+     "campo": "enunciado",
+     "de": "{{figura:1}}",
+     "para": "\\(n = \\dfrac{Z^2 \\cdot \\sigma^2 \\cdot N}{d^2 \\cdot (N - 1) + Z^2 \\cdot \\sigma^2}\\)"
+    },
+    {
+     "campo": "enunciado",
+     "de": "N = tamanho da população d = erro amostral admitido",
+     "para": "N = tamanho da população\n\nd = erro amostral admitido"
+    }
+   ]
+  }
+ },
+ "2016.2": {
+  "29": {
+   "motivo": "Fórmula: o PDF guarda os símbolos soltos, sem a estrutura.",
+   "trocas": [
+    {
+     "campo": "enunciado",
+     "de": "Ativo Circulante + Ativo Realizável a Longo Prazo\n\nLiquidez Geral =\n\nPassivo Circulante + Passivo Não Circulante",
+     "para": "\\(\\text{Liquidez Geral} = \\dfrac{\\text{Ativo Circulante + Ativo Realizável a Longo Prazo}}{\\text{Passivo Circulante + Passivo Não Circulante}}\\)"
+    }
+   ]
+  },
+  "31": {
+   "motivo": "Fórmula: o PDF guarda os símbolos soltos, sem a estrutura. A figura foi recortada inteira.",
+   "trocas": [
+    {
+     "campo": "enunciado",
+     "de": "**Interpretação do Indicador de Retrabalho – IR**\n\n{{figura:1}}\n\n0% 100%\n\nAlta Qualidade dos Baixa Qualidade dos Serviços\n\nServiços",
+     "para": "{{figura:1}}"
+    },
+    {
+     "campo": "A",
+     "de": null,
+     "para": "\\(\\text{IR} = \\dfrac{\\text{número de serviços refeitos no período}}{\\text{número total de serviços realizados no período}} \\times 100\\)"
+    },
+    {
+     "campo": "B",
+     "de": null,
+     "para": "\\(\\text{IR} = \\dfrac{\\text{número total de serviços realizados no período}}{\\text{número de serviços refeitos no período}} \\times 100\\)"
+    },
+    {
+     "campo": "C",
+     "de": null,
+     "para": "\\(\\text{IR} = \\left(\\dfrac{\\text{número total de serviços realizados no período atual}}{\\text{número total de serviços realizados no período anterior}} \\times 100\\right) - 100\\)"
+    },
+    {
+     "campo": "D",
+     "de": null,
+     "para": "\\(\\text{IR} = \\left(\\dfrac{\\text{número total de serviços refeitos no período atual}}{\\text{número total de serviços refeitos no período anterior}} \\times 100\\right) - 100\\)"
+    }
+   ],
+   "figuras": {
+    "1": {
+     "caixa": [
+      33,
+      36,
+      265,
+      398,
+      327
+     ],
+     "alt": "Interpretação do Indicador de Retrabalho – IR: seta de duas pontas. Em 0%, alta qualidade dos serviços; em 100%, baixa qualidade dos serviços."
+    }
+   }
+  }
+ },
+ "2017.1": {
+  "29": {
+   "motivo": "Fórmula: o PDF guarda os símbolos soltos, sem a estrutura.",
+   "trocas": [
+    {
+     "campo": "enunciado",
+     "de": "Saldo da conta em análise\n\n\u0001\u0002á\u0004\u0005\u0006\u0007 \u0007 \u0005 \u0004 % = ! 100\n\nSaldo total do grupo ao qual a conta pertence",
+     "para": "\\(\\text{Análise Vertical \\%} = \\dfrac{\\text{Saldo da conta em análise}}{\\text{Saldo total do grupo ao qual a conta pertence}} \\times 100\\)"
+    }
+   ]
+  },
+  "30": {
+   "motivo": "A fonte das fórmulas não diz que letra é cada desenho: o texto do PDF sai ilegível.",
+   "trocas": [
+    {
+     "campo": "A",
+     "de": null,
+     "para": "\\(\\text{VVP} = \\dfrac{\\text{quantidade vendida do produto no período corrente}}{\\text{quantidade vendida de todos os produtos no período corrente}} \\times 100\\)"
+    },
+    {
+     "campo": "B",
+     "de": null,
+     "para": "\\(\\text{VVP} = \\dfrac{\\text{quantidade vendida do produto no período corrente}}{\\text{quantidade vendida do produto no período anterior}} \\times 100 - 100\\)"
+    },
+    {
+     "campo": "C",
+     "de": null,
+     "para": "\\(\\text{VVP} = \\dfrac{\\text{quantidade vendida do produto no período corrente}}{\\text{quantidade vendida de todos os produtos no período anterior}} \\times 100 - 100\\)"
+    },
+    {
+     "campo": "D",
+     "de": null,
+     "para": "\\(\\text{VVP} = \\dfrac{\\text{quantidade vendida de todos os produtos no período corrente}}{\\text{quantidade vendida do produto no período corrente}} \\times 100\\)"
+    }
+   ]
+  }
+ },
+ "2017.2": {
+  "34": {
+   "motivo": "Fórmula: o PDF guarda os símbolos soltos, sem a estrutura.",
+   "trocas": [
+    {
+     "campo": "enunciado",
+     "de": "<u>(1 + )\u000f x</u>\n\n<u>\u0001\u0002\u0003 = \u0005\u0006 x</u>\n\n(1 + )\u000f −1\u0011\n\nOnde: PMT = Valor da prestação\n\nPV = Valor presente n = Número de períodos i = Taxa de juros",
+     "para": "\\(PMT = PV \\times \\left[\\dfrac{(1 + i)^n \\times i}{(1 + i)^n - 1}\\right]\\)\n\nOnde:\n\nPMT = Valor da prestação\n\nPV = Valor presente\n\nn = Número de períodos\n\ni = Taxa de juros"
+    }
+   ]
+  }
+ },
+ "2018.1": {
+  "2": {
+   "motivo": "Descrição da figura.",
+   "figuras": {
+    "1": {
+     "alt": "Balanços das empresas Alfa e Beta em dois momentos, cada um com um retângulo de Ativo (A) à esquerda e outro dividido em Passivo (P) e Patrimônio Líquido (PL) à direita. O Ativo tem o mesmo tamanho nos dois momentos. Alfa: no momento 1, P e PL são quase iguais; no momento 2, P ocupa a maior parte e PL é pequeno. Beta: no momento 1, P ocupa a maior parte e PL é pequeno; no momento 2, P é pequeno e PL ocupa a maior parte."
+    }
+   }
+  },
+  "29": {
+   "motivo": "Descrição da figura.",
+   "figuras": {
+    "1": {
+     "alt": "Gráfico com Preço (R$) no eixo vertical e Quantidade no horizontal. O retângulo CP, junto à origem, é o custo-padrão. Acima dele fica w, variação de preço. À direita dele fica z, variação de quantidade. No canto superior direito fica y, variação mista."
+    }
+   }
+  },
+  "34": {
+   "motivo": "Fórmula: o PDF guarda os símbolos soltos, sem a estrutura.",
+   "trocas": [
+    {
+     "campo": "enunciado",
+     "de": "𝒀= 𝜷̂<sub>𝟏</sub>+ 𝜷̂<sub>𝟐</sub>𝒙+ 𝒖̂\n\n**Onde**:\n\n𝒀= total dos custos indiretos de manutenção.\n\n𝜷̂<sub>𝟏</sub>= intercepto.\n\n𝜷̂<sub>𝟐</sub>= coeficiente angular.\n\n𝒙= volume de produção em unidades do produto.\n\n𝒖̂ = termo de erro aleatório.",
+     "para": "\\(Y = \\hat{\\beta}_1 + \\hat{\\beta}_2 x + \\hat{u}\\)\n\n**Onde**:\n\n\\(Y\\) = total dos custos indiretos de manutenção.\n\n\\(\\hat{\\beta}_1\\) = intercepto.\n\n\\(\\hat{\\beta}_2\\) = coeficiente angular.\n\n\\(x\\) = volume de produção em unidades do produto.\n\n\\(\\hat{u}\\) = termo de erro aleatório."
+    },
+    {
+     "campo": "enunciado",
+     "de": "encontrou** 𝜷̂<sub>𝟏</sub>= 𝟏. 𝟎𝟎𝟎. 𝟎𝟎𝟎 **e** 𝜷̂<sub>𝟐</sub>= 𝟑𝟓𝟎, **sendo",
+     "para": "encontrou** \\(\\hat{\\beta}_1 = 1.000.000\\) **e** \\(\\hat{\\beta}_2 = 350\\), **sendo"
+    }
+   ]
+  }
+ },
+ "2018.2": {
+  "49": {
+   "motivo": "Descrição da figura.",
+   "figuras": {
+    "1": {
+     "alt": "Tira de Laerte. Uma fila de formigas espera junto a uma placa que diz “Vagas operárias”. Diante da mesa de seleção está uma formiga de cabeça enorme, e um dos selecionadores diz: “...Está com pinta de intelectual... dispensa!”. Legenda: Tira de Laerte, em Classificados, Livro 3. São Paulo: Devir, 2004. p. 29. Seria essa formiga uma “intelectual orgânica” gramsciana?"
+    }
+   }
+  }
+ },
+ "2021.1": {
+  "45": {
+   "motivo": "A tabela é uma imagem no PDF; transcrita e com as somas conferidas.",
+   "trocas": [
+    {
+     "campo": "enunciado",
+     "de": "{{figura:1}}",
+     "para": "{{tabela:1}}"
+    }
+   ],
+   "tabelas": {
+    "1": {
+     "cabecalho": 2,
+     "linhas": [
+      [
+       "DEMONSTRAÇÃO DO RESULTADO – 31/12/XXX0 (Em R$)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "ARVORÉ",
+       "BLORY",
+       "CONFY"
+      ],
+      [
+       "LUCRO BRUTO",
+       "30.450,00",
+       "5.500,00",
+       "1.650,00"
+      ],
+      [
+       "Despesas/Receitas Operacionais",
+       "(4.000,00)",
+       "(500,00)",
+       "(150,00)"
+      ],
+      [
+       "Despesas Gerais e Administrativas",
+       "(11.010,00)",
+       "(510,00)",
+       "(160,00)"
+      ],
+      [
+       "Resultado de Equivalência Patrimonial",
+       "6.500,00",
+       "0,00",
+       "0,00"
+      ],
+      [
+       "Resultado Financeiro",
+       "510,00",
+       "10,00",
+       "10,00"
+      ],
+      [
+       "LUCRO LÍQUIDO DO EXERCÍCIO",
+       "26.450,00",
+       "5.000,00",
+       "1.500,00"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       1,
+       4
+      ]
+     ]
+    }
+   }
+  },
+  "47": {
+   "motivo": "A tabela é uma imagem no PDF; transcrita e com as somas conferidas.",
+   "trocas": [
+    {
+     "campo": "enunciado",
+     "de": "{{figura:1}}",
+     "para": "{{tabela:1}}"
+    }
+   ],
+   "tabelas": {
+    "1": {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "ATIVO",
+       "R$",
+       "PASSIVO",
+       "R$"
+      ],
+      [
+       "Ativo Circulante",
+       "",
+       "Passivo Circulante",
+       ""
+      ],
+      [
+       "Disponibilidades",
+       "R$ 16.000,00",
+       "Fornecedores",
+       "R$ 6.000,00"
+      ],
+      [
+       "Clientes",
+       "R$ 20.000,00",
+       "Obrigações Tributárias",
+       "R$ 2.000,00"
+      ],
+      [
+       "Estoques",
+       "R$ 25.000,00",
+       "Obrigações Trabalhistas",
+       "R$ 2.000,00"
+      ],
+      [
+       "Ativo não Circulante",
+       "",
+       "Patrimônio Líquido",
+       ""
+      ],
+      [
+       "Imobilizado",
+       "R$ 60.000,00",
+       "Capital Social",
+       "R$ 100.000,00"
+      ],
+      [
+       "Depreciações Acumuladas",
+       "(R$ 6.000,00)",
+       "Lucros Acumulados",
+       "R$ 5.000,00"
+      ],
+      [
+       "Total do Ativo",
+       "R$ 115.000,00",
+       "Total do Passivo",
+       "R$ 115.000,00"
+      ]
+     ]
+    }
+   }
+  },
+  "50": {
+   "motivo": "Descrição da figura.",
+   "figuras": {
+    "1": {
+     "alt": "Charge com o título “Sinceridade no trabalho”. Um chefe de terno, em pé e pensativo, diz à funcionária: “Sabe, Adelaide... eu andei pensando...”. Sentada diante do computador, ela responde com o dedo levantado: “Calma, chefe... uma coisa de cada vez!”."
+    }
+   }
+  }
+ },
+ "2021.2": {
+  "31": {
+   "motivo": "Descrição da figura.",
+   "figuras": {
+    "1": {
+     "alt": "Diagrama de caixa (box-plot) horizontal do número de salários mínimos, com eixo de 3 a 10. Mínimo em 3,5; primeiro quartil em 4; mediana em 5; terceiro quartil em 7; máximo em 9,5."
+    }
+   }
+  },
+  "46": {
+   "motivo": "Descrição das figuras.",
+   "figuras": {
+    "1": {
+     "alt": "Gráfico de barras das áreas mais suscetíveis às fraudes: Outros, 16%; Financeiro, 39%; Compras, 29%; Almoxarifado, 21%; Tesouraria, 14%; Recursos Humanos, 13%; Distribuição, 13%; Crédito e Cobrança, 10%; Contabilidade, 10%; Ativos Financeiros, 3%."
+    },
+    "2": {
+     "alt": "Gráfico de barras do índice de recuperação de perdas. No eixo vertical, a parte recuperada; nas barras, o percentual de empresas: 100% recuperado, 8%; 75%, 7%; 50%, 12%; 25%, 24%; zero, 14%."
+    },
+    "3": {
+     "alt": "Gráfico de pizza da origem dos atos fraudulentos: Funcionários, 58%; Prestadores de Serviços, 18%; Fornecedores, 14%; Clientes, 8%; Outros, 2%."
+    }
+   }
+  }
+ },
+ "2023.2": {
+  "16": {
+   "motivo": "Os balanços têm várias contas em cada célula, com pontilhado; foram separadas em linhas.",
+   "tabelas": {
+    "1": {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "BALANÇO PATRIMONIAL EM 31/12/2021",
+       "",
+       "",
+       ""
+      ],
+      [
+       "ATIVO CIRCULANTE:",
+       "",
+       "PATRIMÔNIO LÍQUIDO:",
+       ""
+      ],
+      [
+       "Disponibilidades",
+       "R$ 100.000,00",
+       "Capital Social",
+       "R$ 100.000,00"
+      ],
+      [
+       "TOTAL DO ATIVO:",
+       "R$ 100.000,00",
+       "TOTAL DO PATRIMÔNIO LÍQUIDO:",
+       "R$ 100.000,00"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       1,
+       4
+      ]
+     ]
+    },
+    "2": {
+     "cabecalho": 1,
+     "linhas": [
+      [
+       "BALANÇO PATRIMONIAL EM 31/12/2022",
+       "",
+       "",
+       ""
+      ],
+      [
+       "ATIVO CIRCULANTE:",
+       "",
+       "PASSIVO CIRCULANTE:",
+       ""
+      ],
+      [
+       "Disponibilidades",
+       "R$ 150.000,00",
+       "Despesas a Pagar",
+       "R$ 35.000,00"
+      ],
+      [
+       "Clientes",
+       "R$ 76.000,00",
+       "PATRIMÔNIO LÍQUIDO:",
+       ""
+      ],
+      [
+       "",
+       "",
+       "Capital Social",
+       "R$ 200.000,00"
+      ],
+      [
+       "",
+       "",
+       "Prejuízo Acumulado",
+       "(R$ 9.000,00)"
+      ],
+      [
+       "TOTAL DO ATIVO:",
+       "R$ 226.000,00",
+       "PASSIVO + PATRIMÔNIO LÍQUIDO:",
+       "R$ 226.000,00"
+      ]
+     ],
+     "mesclas": [
+      [
+       0,
+       0,
+       1,
+       4
+      ]
+     ]
+    }
+   }
+  }
+ }
+}
