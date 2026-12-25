@@ -511,15 +511,18 @@
       "baixado_em": "2026-12-24"
     },
     "gabarito": {
-      "url": "https://cfc.org.br/wp-content/uploads/2025/03/2015_1_bac_gabarito.pdf",
-      "origem": "oficial",
-      "sha256": "8624dca0ab8fc8d50393743e5af7691e77ea670df8be823167937f0125d27ea4",
-      "bytes": 51226,
+      "url": "https://web.archive.org/web/20191023185418id_/https://cfc.org.br/wp-content/uploads/2015/02/Gabarito_ExSuf_1_2015_BACHAREL_OFICIAL.pdf",
+      "url_oficial": "https://cfc.org.br/wp-content/uploads/2015/02/Gabarito_ExSuf_1_2015_BACHAREL_OFICIAL.pdf",
+      "origem": "arquivo",
+      "sha256": "342d576ba0d488c9093ca7816425d103606ec15dce9f880ef7f67f9dafccaab3",
+      "bytes": 101392,
       "paginas": 1,
       "baixado_em": "2026-12-24",
-      "status": "indefinido"
+      "status": "definitivo"
     },
-    "falhas": []
+    "falhas": [
+      "gabarito https://cfc.org.br/wp-content/uploads/2015/02/Gabarito_ExSuf_1_2015_BACHAREL_OFICIAL.pdf: não existe mais no site oficial"
+    ]
   },
   "2014.2": {
     "prova": {

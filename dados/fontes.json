@@ -29,7 +29,7 @@
     {"id": "2016.2", "pagina": "{base_cfc}2o-exame-de-suficiencia-de-2016/"},
     {"id": "2016.1", "banca": "FBC", "pagina": "{base_cfc}1o-exame-de-suficiencia-de-2016/", "prova": "https://cfc.org.br/wp-content/uploads/2025/03/2016_1_bac_prova.pdf", "gabarito": "https://cfc.org.br/wp-content/uploads/2016/05/Gabaritos_ExSuf_1_2016_BACHAREL_RETIFICADO.pdf", "gabarito_status": "definitivo"},
     {"id": "2015.2", "pagina": "{base_cfc}2o-exame-de-suficiencia-de-2015/"},
-    {"id": "2015.1", "pagina": "{base_cfc}1o-exame-de-suficiencia-de-2015/"},
+    {"id": "2015.1", "pagina": "{base_cfc}1o-exame-de-suficiencia-de-2015/", "gabarito": "https://cfc.org.br/wp-content/uploads/2015/02/Gabarito_ExSuf_1_2015_BACHAREL_OFICIAL.pdf", "gabarito_status": "definitivo", "obs": "a página atual do CFC aponta para o gabarito preliminar; este é o pós-recurso, que anulou as questões 29 e 46"},
     {"id": "2014.2", "pagina": "{base_cfc}2o-exame-de-suficiencia-de-2014/"},
     {"id": "2014.1", "pagina": "{base_cfc}1o-exame-de-suficiencia-de-2014/"},
     {"id": "2013.2", "pagina": "{base_cfc}2o-exame-de-suficiencia-de-2013/"},
