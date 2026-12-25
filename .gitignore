@@ -1,0 +1,45 @@
+# Segredos: nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node e web
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Supabase local
+supabase/.branches/
+supabase/.temp/
+
+# Baixados ou gerados pelo pipeline (recriados por comando)
+dados/cache/
+dados/recortes/
+dados/tmp/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
