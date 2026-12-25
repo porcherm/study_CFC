@@ -14,6 +14,7 @@ _CAMPOS_URL = ("pagina", "pagina_banca", "prova", "gabarito", "espelho_prova", "
 @dataclass
 class Edicao:
     id: str
+    data_prova: str | None = None    # AAAA-MM-DD, do gabarito ou da página oficial da edição
     banca: str | None = None
     pagina: str | None = None
     pagina_banca: str | None = None

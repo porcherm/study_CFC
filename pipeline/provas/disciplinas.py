@@ -1,26 +1,23 @@
-"""As 13 disciplinas do Anexo II do edital, com o peso inicial de cada uma na prova de 50 questões."""
+"""Árvore de disciplinas, temas e subtemas do Anexo II do edital, lida de `dados/arvore.json`."""
 
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
+from dataclasses import dataclass
 
-# slug: (nome, questões por prova)
-DISCIPLINAS: dict[str, tuple[str, int]] = {
-    "contabilidade-geral": ("Contabilidade Geral", 18),
-    "custos": ("Contabilidade de Custos", 5),
-    "teoria": ("Teoria da Contabilidade", 4),
-    "principios-nbc": ("Princípios de Contabilidade e Normas Brasileiras de Contabilidade", 4),
-    "setor-publico": ("Contabilidade Aplicada ao Setor Público", 3),
-    "direito": ("Noções de Direito e Legislação Aplicada", 3),
-    "etica": ("Legislação e Ética Profissional", 2),
-    "auditoria": ("Auditoria Contábil", 2),
-    "pericia": ("Perícia Contábil", 2),
-    "matematica-estatistica": ("Matemática Financeira e Estatística", 2),
-    "portugues": ("Língua Portuguesa Aplicada", 2),
-    "gerencial": ("Contabilidade Gerencial", 2),
-    "controladoria": ("Controladoria", 1),
-}
+from .caminhos import ARVORE
+
+
+@dataclass(frozen=True)
+class Folha:
+    """Tema mais específico da árvore: o que se atribui a uma questão."""
+    slug: str
+    nome: str
+    disciplina: str
+    tema: str                        # tema do edital que contém a folha (ela mesma, se não houver subtemas)
+    referencia_edital: str | None    # nulo: assunto que caiu em provas antigas e saiu do edital
 
 
 def normalizar(texto: str) -> str:
@@ -28,6 +25,14 @@ def normalizar(texto: str) -> str:
     sem_acento = "".join(c for c in unicodedata.normalize("NFD", texto) if unicodedata.category(c) != "Mn")
     return re.sub(r"\s+", " ", sem_acento).strip().lower()
 
+
+ARVORE_EDITAL = json.loads(ARVORE.read_text(encoding="utf-8"))
+# slug: (nome, questões por prova no simulado)
+DISCIPLINAS: dict[str, tuple[str, int]] = {
+    d["slug"]: (d["nome"], d["peso_simulado"]) for d in ARVORE_EDITAL["disciplinas"]}
+FOLHAS: dict[str, Folha] = {
+    f["slug"]: Folha(f["slug"], f["nome"], d["slug"], t["slug"], t["referencia_edital"])
+    for d in ARVORE_EDITAL["disciplinas"] for t in d["temas"] for f in (t.get("subtemas") or [t])}
 
 _POR_NOME = {normalizar(nome): slug for slug, (nome, _) in DISCIPLINAS.items()}
 
