@@ -19,3 +19,28 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **Gabarito da 2015.1 trocado pelo pós-recurso.** O link do CFC leva ao preliminar; o definitivo, com as anuladas 29 e 46, está em outro arquivo oficial.
 - **A 2013.1 só tem gabarito preliminar publicado**, e a 2026.3 ainda espera o definitivo. A situação de cada gabarito é lida do próprio documento e aparece no relatório.
 - **Na 2020.1, a ordem das alternativas é nossa.** A prova foi feita no computador e o PDF oficial não tem letras: traz a correta marcada e quase sempre por último. As letras são sorteadas de forma fixa, sempre iguais para a mesma questão. As questões levam uma marca para a tela avisar o aluno.
+
+## Conteúdo das questões
+
+- **Markdown com poucos recursos.** Tabelas e figuras entram por marcador (`{{tabela:1}}`, `{{figura:1}}`). Fórmulas usam `\( \)`, nunca `$`, que aqui é sempre dinheiro.
+- **Texto de apoio separado** (`apoio_md`) quando serve a mais de uma questão. Ele se repete em cada uma, para a questão funcionar sozinha.
+- **Leitura errada se corrige em `dados/correcoes.json`**, com o motivo, e nunca no arquivo gerado.
+- **Recorte da 2020.1 sem as opções.** O original mostra a resposta certa, então a imagem para no fim do enunciado.
+
+## Classificação
+
+- **Cada questão foi lida e classificada por IA (Claude), sem revisão de contador.** Tema, dificuldade e tema relacionado ficam em `dados/classificacao.json`. Um classificador estatístico, treinado sem ver a prova avaliada, acertou 91% das disciplinas; as discordâncias mais fortes foram revistas.
+- **A confiança não é uma medida estatística.** É 0,95 para questão lida e 0,7 quando havia mais de um tema possível. Em prova nova, a sugestão é automática e a confiança é a taxa de acerto medida em casos parecidos.
+- **Confiança abaixo de 0,8 vai para a fila de revisão e sai do sorteio, mas a questão continua na prova completa.** O texto e o gabarito estão certos; só o tema é incerto. O `status` `revisar` fica para falha de conteúdo e esconde a questão.
+- **O conteúdo decide o tema.** Questão sobre uma NBC TG específica fica no tema dessa norma. Em 2020.1 e 2025.1, que imprimem a disciplina, vale a impressa, com duas exceções em 2020.1 (questões 36 e 40), que não cabem em nenhum tema dela.
+- **"Evolução e escolas do pensamento contábil" foi acrescentado à árvore.** Caiu em provas antigas e não está no edital atual, por isso não tem `referencia_edital`.
+- **Dois pesos por disciplina.** O inicial é o da especificação. O recalculado usa as 8 provas da FGV e está em `dados/estatisticas.json`. Falta escolher qual vale por padrão.
+
+## Vigência
+
+- **`revisar` é aviso de regra automática.** Ninguém conferiu ainda se a resposta mudou. `desatualizada` fica para questão sobre norma ou instituto que deixou de existir: Princípios da Resolução CFC 750/1993, NBC T 16.1 a 16.5 e EIRELI.
+- **Além do mínimo pedido**, entram em `revisar`: trabalho antes da Lei 13.467/2017, perícia antes do CPC de 2015, relatório do auditor antes de 2017, Simples antes de 2018, regulamento dos conselhos antes de 2021 e questões baseadas na NBC TG 26.
+- **Setor público: vale a 11ª edição do MCASP.** É a citada no edital 2026.3. A 12ª foi publicada em 15/12/2026, a menos de 90 dias da prova de 14/03/2027, e o edital 2026.3 só cobra norma vigente até 90 dias antes. Conferir quando sair o edital 2027.1.
+- **Tributos sobre consumo:** a marca vale quando o tributo é o assunto ou entra na conta (compras, vendas, estoques, preço). Em balanços e DVA, onde é só mais uma linha, não.
+- **Não confirmado, por isso sem regra:** efeito da NBC TG 51 na classificação de juros e dividendos na DFC.
+- **Fontes:** [NBC TG 51](https://www.legisweb.com.br/legislacao/?id=488310), [revogação da Resolução 750/1993](https://cfc.org.br/noticias/revogacao-da-resolucao-no-7501993-contexto-e-consideracoes/), [NBC PG 01](https://cfc.org.br/noticias/codigo-de-etica-profissional-do-contador-e-atualizado-saiba-o-que-mudou/), [Estrutura Conceitual](https://netcpa.com.br/noticias/contabilidade-cfc-da-nova-redacao-a-nbc-tg-estrutura-conceitual-e-altera-diversas-normas/3766), [12ª edição do MCASP](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-publica-a-12a-edicao-do-manual-de-contabilidade-aplicada-ao-setor-publico), [fim da EIRELI](https://www.gov.br/mdic/pt-br/assuntos/drei/legislacao/arquivos/oficios-circulares-drei/2021/orientacoes-sobre-a-realizacao-de-arquivamentos-diante-da-revogacao-tacita-da-empresa-individual-de-responsabilidade-limitada-constante-do-inciso-vi-do-art-44-e-do-art-980-a-e-paragrafos-do-codigo-civil.pdf). As datas da NBC TG 47, 48 e 06 vêm da especificação. As da Lei 13.467, do CPC, da LC 155 e do relatório do auditor são de conhecimento geral e não foram conferidas em fonte nesta etapa.
