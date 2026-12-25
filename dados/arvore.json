@@ -6,7 +6,8 @@
    "slug": "contabilidade-geral",
    "nome": "Contabilidade Geral",
    "ordem": 1,
-   "peso_simulado": 18,
+   "peso_simulado": 20,
+   "peso_inicial": 18,
    "temas": [
     {
      "slug": "geral-fundamentos",
@@ -234,7 +235,8 @@
    "slug": "custos",
    "nome": "Contabilidade de Custos",
    "ordem": 2,
-   "peso_simulado": 5,
+   "peso_simulado": 3,
+   "peso_inicial": 5,
    "temas": [
     {
      "slug": "custos-conceitos",
@@ -315,6 +317,7 @@
    "nome": "Contabilidade Aplicada ao Setor Público",
    "ordem": 3,
    "peso_simulado": 3,
+   "peso_inicial": 3,
    "temas": [
     {
      "slug": "sp-estrutura-conceitual",
@@ -456,7 +459,8 @@
    "slug": "gerencial",
    "nome": "Contabilidade Gerencial",
    "ordem": 4,
-   "peso_simulado": 2,
+   "peso_simulado": 4,
+   "peso_inicial": 2,
    "temas": [
     {
      "slug": "ger-decisao",
@@ -515,6 +519,7 @@
    "nome": "Controladoria",
    "ordem": 5,
    "peso_simulado": 1,
+   "peso_inicial": 1,
    "temas": [
     {
      "slug": "ctr-funcao",
@@ -553,6 +558,7 @@
    "nome": "Noções de Direito e Legislação Aplicada",
    "ordem": 6,
    "peso_simulado": 3,
+   "peso_inicial": 3,
    "temas": [
     {
      "slug": "dir-publico-privado",
@@ -641,6 +647,7 @@
    "nome": "Matemática Financeira e Estatística",
    "ordem": 7,
    "peso_simulado": 2,
+   "peso_inicial": 2,
    "temas": [
     {
      "slug": "mat-fundamentos",
@@ -715,6 +722,7 @@
    "nome": "Teoria da Contabilidade",
    "ordem": 8,
    "peso_simulado": 4,
+   "peso_inicial": 4,
    "temas": [
     {
      "slug": "teo-estrutura-conceitual",
@@ -758,7 +766,8 @@
    "slug": "etica",
    "nome": "Legislação e Ética Profissional",
    "ordem": 9,
-   "peso_simulado": 2,
+   "peso_simulado": 3,
+   "peso_inicial": 2,
    "temas": [
     {
      "slug": "etica-geral",
@@ -794,7 +803,8 @@
    "slug": "principios-nbc",
    "nome": "Princípios de Contabilidade e Normas Brasileiras de Contabilidade",
    "ordem": 10,
-   "peso_simulado": 4,
+   "peso_simulado": 1,
+   "peso_inicial": 4,
    "temas": [
     {
      "slug": "estrutura-normas",
@@ -839,6 +849,7 @@
    "nome": "Auditoria Contábil",
    "ordem": 11,
    "peso_simulado": 2,
+   "peso_inicial": 2,
    "temas": [
     {
      "slug": "aud-conceitos",
@@ -947,6 +958,7 @@
    "nome": "Perícia Contábil",
    "ordem": 12,
    "peso_simulado": 2,
+   "peso_inicial": 2,
    "temas": [
     {
      "slug": "per-conceitos",
@@ -999,6 +1011,7 @@
    "nome": "Língua Portuguesa Aplicada",
    "ordem": 13,
    "peso_simulado": 2,
+   "peso_inicial": 2,
    "temas": [
     {
      "slug": "port-conhecimentos",

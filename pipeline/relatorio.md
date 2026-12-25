@@ -52,21 +52,21 @@ Arquivo gerado por `python pipeline/importar.py montar`. Não edite à mão.
 
 ## Por disciplina
 
-| Disciplina | Questões | No sorteio | Peso inicial | Peso recalculado (provas da FGV) |
-| --- | --- | --- | --- | --- |
-| Contabilidade Geral | 706 | 563 | 18 | 20 |
-| Contabilidade de Custos | 120 | 118 | 5 | 3 |
-| Contabilidade Aplicada ao Setor Público | 104 | 19 | 3 | 3 |
-| Contabilidade Gerencial | 106 | 97 | 2 | 4 |
-| Controladoria | 26 | 24 | 1 | 1 |
-| Noções de Direito e Legislação Aplicada | 100 | 70 | 3 | 3 |
-| Matemática Financeira e Estatística | 77 | 73 | 2 | 2 |
-| Teoria da Contabilidade | 87 | 46 | 4 | 4 |
-| Legislação e Ética Profissional | 110 | 59 | 2 | 3 |
-| Princípios de Contabilidade e Normas Brasileiras de Contabilidade | 40 | 21 | 4 | 1 |
-| Auditoria Contábil | 78 | 67 | 2 | 2 |
-| Perícia Contábil | 69 | 45 | 2 | 2 |
-| Língua Portuguesa Aplicada | 77 | 74 | 2 | 2 |
+| Disciplina | Questões | No sorteio | Peso em uso | Peso inicial | Recalculado (provas da FGV) |
+| --- | --- | --- | --- | --- | --- |
+| Contabilidade Geral | 706 | 563 | 20 | 18 | 20 |
+| Contabilidade de Custos | 120 | 118 | 3 | 5 | 3 |
+| Contabilidade Aplicada ao Setor Público | 104 | 19 | 3 | 3 | 3 |
+| Contabilidade Gerencial | 106 | 97 | 4 | 2 | 4 |
+| Controladoria | 26 | 24 | 1 | 1 | 1 |
+| Noções de Direito e Legislação Aplicada | 100 | 70 | 3 | 3 | 3 |
+| Matemática Financeira e Estatística | 77 | 73 | 2 | 2 | 2 |
+| Teoria da Contabilidade | 87 | 46 | 4 | 4 | 4 |
+| Legislação e Ética Profissional | 110 | 59 | 3 | 2 | 3 |
+| Princípios de Contabilidade e Normas Brasileiras de Contabilidade | 40 | 21 | 1 | 4 | 1 |
+| Auditoria Contábil | 78 | 67 | 2 | 2 | 2 |
+| Perícia Contábil | 69 | 45 | 2 | 2 | 2 |
+| Língua Portuguesa Aplicada | 77 | 74 | 2 | 2 | 2 |
 
 ## Vigência a conferir
 

@@ -37,7 +37,7 @@ O `PYTHONUTF8=1` é necessário quando a pasta do projeto tem acento no caminho.
 | --- | --- |
 | `dados/questoes/` | uma edição por arquivo, com enunciado, alternativas, gabarito, tema e vigência |
 | `dados/fontes.json` | endereço oficial e data de cada prova |
-| `dados/arvore.json` | disciplinas e temas do edital 2026.3, com o peso inicial de cada disciplina |
+| `dados/arvore.json` | disciplinas e temas do edital 2026.3, com o peso de cada disciplina no simulado |
 | `dados/classificacao.json` | tema e dificuldade de cada questão |
 | `dados/correcoes.json` | trechos corrigidos à mão, conferidos no PDF original |
 | `dados/estatisticas.json` | questões por disciplina e tema, e pesos recalculados |

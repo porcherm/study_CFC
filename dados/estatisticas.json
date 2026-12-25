@@ -11,54 +11,67 @@
  ],
  "pesos": {
   "contabilidade-geral": {
+   "em_uso": 20,
    "inicial": 18,
    "calculado": 20
   },
   "custos": {
+   "em_uso": 3,
    "inicial": 5,
    "calculado": 3
   },
   "setor-publico": {
+   "em_uso": 3,
    "inicial": 3,
    "calculado": 3
   },
   "gerencial": {
+   "em_uso": 4,
    "inicial": 2,
    "calculado": 4
   },
   "controladoria": {
+   "em_uso": 1,
    "inicial": 1,
    "calculado": 1
   },
   "direito": {
+   "em_uso": 3,
    "inicial": 3,
    "calculado": 3
   },
   "matematica-estatistica": {
+   "em_uso": 2,
    "inicial": 2,
    "calculado": 2
   },
   "teoria": {
+   "em_uso": 4,
    "inicial": 4,
    "calculado": 4
   },
   "etica": {
+   "em_uso": 3,
    "inicial": 2,
    "calculado": 3
   },
   "principios-nbc": {
+   "em_uso": 1,
    "inicial": 4,
    "calculado": 1
   },
   "auditoria": {
+   "em_uso": 2,
    "inicial": 2,
    "calculado": 2
   },
   "pericia": {
+   "em_uso": 2,
    "inicial": 2,
    "calculado": 2
   },
   "portugues": {
+   "em_uso": 2,
    "inicial": 2,
    "calculado": 2
   }

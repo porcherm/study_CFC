@@ -58,8 +58,8 @@ def gravar() -> str:
     pesos = banco.estatisticas()["pesos"]
     cont = collections.Counter(q["disciplina"] for q in todas)
     livres = collections.Counter(q["disciplina"] for q in todas if no_sorteio(q))
-    md += _tabela(["Disciplina", "Questões", "No sorteio", "Peso inicial", "Peso recalculado (provas da FGV)"],
-                  [[nome, cont[s], livres[s], pesos[s]["inicial"], pesos[s]["calculado"]]
+    md += _tabela(["Disciplina", "Questões", "No sorteio", "Peso em uso", "Peso inicial", "Recalculado (provas da FGV)"],
+                  [[nome, cont[s], livres[s], pesos[s]["em_uso"], pesos[s]["inicial"], pesos[s]["calculado"]]
                    for s, (nome, _) in DISCIPLINAS.items()])
 
     md += ["## Vigência a conferir", ""]

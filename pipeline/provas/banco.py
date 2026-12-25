@@ -15,7 +15,7 @@ from . import bancas, classificar, correcoes, digital, disciplinas, extrair, fon
 from . import normas, recortes, separar, vigencia
 from .baixar import ler_manifesto
 from .caminhos import CACHE_PDF, ESTATISTICAS, QUESTOES, RECORTES
-from .disciplinas import DISCIPLINAS, FOLHAS
+from .disciplinas import ARVORE_EDITAL, DISCIPLINAS, FOLHAS
 
 VALIDA, REVISAR = "valida", "revisar"
 TOTAL = 50
@@ -222,6 +222,7 @@ def estatisticas() -> dict:
     calculados = pesos(sum((por_disc[d["edicao"]["id"]] for d in fgv), collections.Counter())) if fgv else {}
     return {
         "base_dos_pesos": [d["edicao"]["id"] for d in fgv],
-        "pesos": {s: {"inicial": p, "calculado": calculados.get(s)} for s, (_, p) in DISCIPLINAS.items()},
+        "pesos": {d["slug"]: {"em_uso": d["peso_simulado"], "inicial": d["peso_inicial"], "calculado": calculados.get(d["slug"])}
+                  for d in ARVORE_EDITAL["disciplinas"]},
         "questoes_por_disciplina": {ed: {s: c[s] for s in DISCIPLINAS} for ed, c in por_disc.items()},
         "questoes_por_tema": {t: {"todas": por_tema[t], "fgv": recentes[t]} for t in FOLHAS}}
