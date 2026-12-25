@@ -52,3 +52,5 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **Tabela em 13 px e de borda a borda no celular.** Assim cinco colunas com centavos cabem em 360 px. Se passar disso, a tabela rola de lado.
 - **No modo treino, o botão da direita é "Conferir"** e vira "Próxima" depois da correção.
 - **A prévia (`web/design/`) é HTML simples**, sem dependências. Vira componente React depois da aprovação.
+- **Tokens e as três telas-chave aprovados em 25/12/2026.** Próximo passo da Fase 1: criar o app em `web/` (React, TypeScript, Vite e Tailwind) e fazer as demais telas a partir da prévia.
+- **O projeto sai do OneDrive antes de instalar as dependências do site**, para não sincronizar `node_modules`.
