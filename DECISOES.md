@@ -52,9 +52,11 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **Fontes hospedadas no próprio site**, sem chamar o Google Fonts. Archivo e Public Sans têm algarismos tabulares (conferido no arquivo) e licença livre.
 - **Tabela em 13 px e de borda a borda no celular.** Assim cinco colunas com centavos cabem em 360 px. Se passar disso, a tabela rola de lado.
 - **No modo treino, o botão da direita é "Conferir"** e vira "Próxima" depois da correção.
-- **A prévia (`web/design/`) é HTML simples**, sem dependências. Vira componente React depois da aprovação.
-- **Tokens e as três telas-chave aprovados em 25/12/2026.** Próximo passo da Fase 1: criar o app em `web/` (React, TypeScript, Vite e Tailwind) e fazer as demais telas a partir da prévia.
-- **O projeto sai do OneDrive antes de instalar as dependências do site**, para não sincronizar `node_modules`.
+- **A prévia (`web/design/`) é HTML simples**, sem dependências. Fica como referência do visual aprovado.
+- **Tokens e as três telas-chave aprovados em 25/12/2026.** As demais telas saíram da prévia.
+- **O projeto continua no OneDrive**, por decisão de 25/12/2026, com as dependências do site instaladas em `web/`.
+- **O menu só mostra o que existe:** Início, Provas e Simulados. Estudar, Cartões e Desempenho entram na Fase 2.
+- **Número de tabela nunca quebra de linha.** Tabela ou fórmula larga rola dentro do próprio bloco.
 
 ## Provas e simulados
 
@@ -64,3 +66,7 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **A resposta é salva pela letra original**, mesmo com as alternativas embaralhadas. Corrigir não depende da ordem mostrada.
 - **Aprovação em simulado de outro tamanho:** metade das questões, arredondada para cima.
 - **O cronômetro guarda instantes, não uma contagem.** Recarregar a página ou bloquear o celular não muda o tempo.
+- **"Como na prova" não mostra a disciplina**, não pausa e corrige só no fim. Quando o tempo acaba, corrige sozinho. No treino, o fim do tempo só avisa.
+- **No treino, o tempo para quando a página fecha** e volta quando ela abre.
+- **O progresso fica no `localStorage`**, gravado a cada resposta. Ainda não há login nem cópia na nuvem: limpar os dados do navegador apaga tudo. O IndexedDB fica para quando houver uso offline.
+- **As questões são arquivos estáticos**, um por prova. O gabarito vai junto, porque a correção é feita no aparelho.
