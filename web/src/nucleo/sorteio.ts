@@ -98,3 +98,31 @@ export function sortear(questoes: readonly ResumoQuestao[], disciplinas: readonl
   if (repetidas) avisos.push({ tipo: "repetida", quantidade: repetidas });
   return { ids: escolhidas.map((q) => q.id), avisos };
 }
+
+/**
+ * Simulado adaptativo: cada questão sai de um tema sorteado na proporção da prioridade (peso na prova × o que falta
+ * dominar). O tema perde força a cada questão que cede, para o simulado não ficar de um assunto só.
+ */
+export function sortearAdaptativo(questoes: readonly ResumoQuestao[], prioridade: Readonly<Record<string, number>>, pedido: Pedido): Sorteio {
+  const sorteio = comSemente(pedido.semente), evitar = new Set(pedido.evitar);
+  const candidatas = embaralhar(disponiveis(questoes, pedido).sort((a, b) => (a.id < b.id ? -1 : 1)), sorteio);
+  const filas = new Map<string, ResumoQuestao[]>();
+  for (const q of [...candidatas.filter((q) => !evitar.has(q.id)), ...candidatas.filter((q) => evitar.has(q.id))])
+    filas.set(q.tema, [...(filas.get(q.tema) ?? []), q]);
+  const temas = [...filas.keys()].sort(), cedidas = new Map<string, number>(), ids: string[] = [];
+  while (ids.length < pedido.quantidade) {
+    // Questão vista há pouco só sai quando nenhum tema tem outra.
+    let vivos = temas.filter((t) => filas.get(t)!.length && !evitar.has(filas.get(t)![0].id));
+    if (!vivos.length) vivos = temas.filter((t) => filas.get(t)!.length);
+    if (!vivos.length) break;
+    const pesos = vivos.map((t) => Math.max(prioridade[t] ?? 0, 1e-6) / (1 + (cedidas.get(t) ?? 0)) ** 2);
+    let x = sorteio() * pesos.reduce((a, b) => a + b, 0), i = 0;
+    while (i < vivos.length - 1 && (x -= pesos[i]) >= 0) i++;
+    ids.push(filas.get(vivos[i])!.shift()!.id);
+    cedidas.set(vivos[i], (cedidas.get(vivos[i]) ?? 0) + 1);
+  }
+  const avisos: Aviso[] = ids.length < pedido.quantidade ? [{ tipo: "insuficiente", pedidas: pedido.quantidade, disponiveis: ids.length }] : [];
+  const repetidas = ids.filter((id) => evitar.has(id)).length;
+  if (repetidas) avisos.push({ tipo: "repetida", quantidade: repetidas });
+  return { ids, avisos };
+}
