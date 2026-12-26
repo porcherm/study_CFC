@@ -1,11 +1,18 @@
 import { queryOptions, useQueries, useSuspenseQuery } from "@tanstack/react-query";
+import type { Cartao } from "../nucleo/cartoes.ts";
 import type { Disciplina, Letra, ResumoQuestao } from "../nucleo/tipos.ts";
 
 export interface Edicao {
   id: string; ano: number; numero: number; banca: string; data_prova: string; reaplicacao: boolean; fonte_url: string;
   pdf_url: string; gabarito_status: string; total: number; anuladas: number; a_conferir: number; ordem_sorteada: boolean;
 }
-export interface Tema { slug: string; nome: string; disciplina: string }
+export interface Tema { slug: string; nome: string; disciplina: string; /** Vezes nas provas da FGV. */ caiu: number; aula: boolean }
+export interface Aula { disciplina: string; texto_md: string; exemplo_md: string; fontes: string[] }
+export interface Norma { nome: string; assunto: string; versao: string | null; url: string }
+export interface Estudo {
+  aulas: Record<string, Aula>; edital: Record<string, { referencia: string; texto: string }>;
+  glossario: { termo: string; texto: string }[]; normas: { consultado_em: string; normas: Norma[] };
+}
 export interface DataPrevista { edicao: string; data_prova: string; status_data: "prevista" | "confirmada"; fonte_url: string }
 export interface Indice {
   edicoes: Edicao[]; questoes: ResumoQuestao[]; disciplinas: Disciplina[]; temas: Tema[]; calendario: DataPrevista[];
@@ -30,6 +37,10 @@ const sempre = { staleTime: Infinity, gcTime: Infinity };
 export const consultaIndice = queryOptions({ queryKey: ["indice"], queryFn: () => json<Indice>("indice.json"), ...sempre });
 export const consultaProva = (id: string) =>
   queryOptions({ queryKey: ["prova", id], queryFn: () => json<Questao[]>(`provas/${id}.json`), ...sempre });
+
+export const consultaEstudo = queryOptions({ queryKey: ["estudo"], queryFn: () => json<Estudo>("estudo.json"), ...sempre });
+export const consultaCartoes = queryOptions({ queryKey: ["cartoes"], queryFn: () => json<Cartao[]>("cartoes.json"), ...sempre });
+export const useConteudoDeEstudo = () => useSuspenseQuery(consultaEstudo).data;
 
 export const useIndice = () => useSuspenseQuery(consultaIndice).data;
 

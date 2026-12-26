@@ -3,6 +3,8 @@ import { useEffect, type ReactNode } from "react";
 
 const TRACOS = {
   inicio: "M4 11l8-7 8 7v9h-5v-6H9v6H4z", provas: "M6 3h9l4 4v14H6zM9 11h7M9 15h7", simulados: "M4 4h6v6H4zM4 14h6v6H4zM14 6h6M14 9h4M14 16h6M14 19h4",
+  estudar: "M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z", cartoes: "M7 3h13v13H7zM4 8v12h12", desempenho: "M4 20h16M6 16l4-5 4 3 5-8",
+  favorito: "M12 4l2.500 5 5.500.8-4 3.900 1 5.500-5-2.600-5 2.600 1-5.500-4-3.900 5.500-.8z",
   voltar: "M15 5l-7 7 7 7", seta: "M9 5l7 7-7 7", mapa: "M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z", marcar: "M6 3h12v18l-6-5-6 5z",
   certo: "M4 12.5l5 5L20 6.5", erro: "M6 6l12 12M18 6L6 18", riscar: "M4 12h16M8 7.5c0-2 2-3 4-3s3.5.7 4 2M8 17c.7 1.500 2 2.500 4 2.500 2.500 0 4-1.500 4-3.500",
   pausa: "M9 5v14M15 5v14", ferramentas: "M5 3h14v18H5zM8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01",
@@ -49,6 +51,17 @@ export function Razonete({ esquerda, direita, linhas }: { esquerda: string; dire
       </tbody>
       <tfoot><tr><td className="verde"><span className="so-leitor">Total </span>{soma("a")}</td><td className="vermelho">{soma("b")}</td></tr></tfoot>
     </table>
+  );
+}
+
+export function Opcoes<T extends string | number>({ titulo, nome, valor, aoMudar, opcoes }: {
+  titulo: string; nome: string; valor: T; aoMudar: (v: T) => void; opcoes: readonly (readonly [T, string])[];
+}) {
+  return (
+    <fieldset className="segmentos">
+      <legend>{titulo}</legend>
+      <div>{opcoes.map(([v, t]) => <label key={v}><input type="radio" name={nome} checked={valor === v} onChange={() => aoMudar(v)} />{t}</label>)}</div>
+    </fieldset>
   );
 }
 

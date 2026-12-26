@@ -1,8 +1,12 @@
 import { Link } from "react-router";
 import { Icone, useTitulo } from "../componentes/basicos.tsx";
 import { dataBR, diasAte, useIndice } from "../dados/conteudo.ts";
-import { respondidasHoje, useSessoes } from "../dados/sessoes.ts";
+import { meta, useAtividade, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
+import { useSessoes } from "../dados/sessoes.ts";
 import { formatar, restante } from "../nucleo/cronometro.ts";
+import { useRefazer } from "./Erros.tsx";
+import { quantos } from "./Estudar.tsx";
+import { Hoje } from "./Plano.tsx";
 
 export function Inicio() {
   useTitulo("Início");
@@ -11,7 +15,9 @@ export function Inicio() {
   const proxima = calendario.find((c) => diasAte(c.data_prova) >= 0);
   const aberta = sessoes.find((s) => !s.finalizadaEm);
   const feitas = sessoes.filter((s) => s.resultado).sort((a, b) => b.finalizadaEm! - a.finalizadaEm!);
-  const ultima = feitas[0], hoje = respondidasHoje(sessoes);
+  const ultima = feitas[0], r = useResumo(), cartoes = useVencidos(), refazer = useRefazer(), erros = r.errosDeHoje.length;
+  const { questoes: alvo } = meta.usar(), { questoesHoje, seguidos } = useAtividade(), { atual: plano, dias: agenda } = usePlano(r);
+  const comPlano = !!plano && agenda.length > 0, prontos = plano?.hoje?.prontos ?? [], falta = comPlano && agenda[0].blocos.some((_, i) => !prontos.includes(i));
   const dias = proxima ? diasAte(proxima.data_prova) : 0;
   return (
     <>
@@ -31,6 +37,23 @@ export function Inicio() {
             <p className="apoio">Você parou na questão {aberta.atual + 1} de {aberta.ids.length}. Restam {formatar(restante(aberta.cronometro, Date.now()))}.</p>
             <Link className="botao principal largo" to={`/simulado/${aberta.id}`}>{aberta.modo === "oficial" ? "Continuar prova" : "Continuar simulado"}</Link>
           </>
+        ) : cartoes > 0 ? (
+          <>
+            <h2>{quantos(cartoes, "cartão", "cartões")} para revisar</h2>
+            <p className="apoio">Revisar no dia certo é o que faz lembrar na prova.</p>
+            <Link className="botao principal largo" to="/cartoes/revisar">Revisar {quantos(cartoes, "cartão", "cartões")}</Link>
+          </>
+        ) : erros > 0 ? (
+          <>
+            <h2>{quantos(erros, "erro volta", "erros voltam")} hoje</h2>
+            <p className="apoio">Refaça para ver se já sabe.</p>
+            <button className="botao principal largo" onClick={() => refazer(r.errosDeHoje)}>Revisar {quantos(Math.min(50, erros), "erro", "erros")}</button>
+          </>
+        ) : falta ? (
+          <>
+            <h2>Hoje no seu plano</h2>
+            <Hoje blocos={agenda[0].blocos} prontos={prontos} />
+          </>
         ) : (
           <>
             <h2>{ultima ? "Pronto para mais um?" : "Comece com um simulado"}</h2>
@@ -39,6 +62,12 @@ export function Inicio() {
           </>
         )}
       </section>
+      <div className="meta">
+        <p><b>Meta de hoje</b> <span>{questoesHoje} de {alvo} questões</span></p>
+        <div className="progresso" aria-hidden="true"><i style={{ width: `${Math.min(100, (100 * questoesHoje) / alvo)}%` }} /></div>
+        {seguidos > 1 && <p className="apoio">{seguidos} dias seguidos de estudo.</p>}
+      </div>
+      {falta && (aberta || cartoes > 0 || erros > 0) && <><h2>Hoje no seu plano</h2><Hoje blocos={agenda[0].blocos} prontos={prontos} /></>}
       <ul className="pautado">
         {ultima?.resultado && (
           <li><Link className="registro" to={`/simulado/${ultima.id}/resultado`}>
@@ -49,7 +78,8 @@ export function Inicio() {
         <li><Link className="registro" to="/provas">
           <span><b>Provas anteriores</b><span className="apoio">Completas, na ordem original</span></span><Icone nome="seta" />
         </Link></li>
-        {hoje > 0 && <li className="registro"><span><b>Respondidas hoje</b></span><span className="valor titulo">{hoje}</span></li>}
+        <li><Link className="registro" to="/simulados/novo"><span><b>Simulados</b><span className="apoio">Completo, rápido ou do seu jeito</span></span><Icone nome="seta" /></Link></li>
+        {!comPlano && <li><Link className="registro" to="/plano"><span><b>Plano de estudos</b><span className="apoio">O que estudar em cada dia até a prova</span></span><Icone nome="seta" /></Link></li>}
       </ul>
       {feitas.length > 1 && (
         <>

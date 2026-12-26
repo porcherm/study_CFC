@@ -110,6 +110,12 @@ describe("plano de estudos", () => {
     const blocos = reta.flatMap((d) => d.blocos);
     expect(blocos.some((b) => b.tipo === "simulado")).toBe(true); expect(blocos.some((b) => b.tipo === "revisao")).toBe(true);
   });
+  test("refazer o plano no meio do caminho não encolhe a reta final nem muda os dias de simulado", () => {
+    const antes = montarPlano({ ...pedido, reta: 14 }), depois = montarPlano({ ...pedido, reta: 14, hoje: "2027-03-05" });
+    const papel = (p: typeof antes) => p.filter((d) => d.dia >= "2027-03-05").map((d) => [d.dia, d.retaFinal, d.blocos[0]?.tipo]);
+    expect(papel(depois)).toEqual(papel(antes)); expect(depois.every((d) => d.retaFinal)).toBe(true);
+    expect(new Set(depois.map((d) => d.blocos[0]?.tipo))).toEqual(new Set(["simulado", "revisao", undefined]));
+  });
   test("dia perdido é redistribuído, sem dia acima do limite", () => {
     const depois = montarPlano({ ...pedido, hoje: "2027-01-11", feitos: { a: 60 } });
     for (const d of depois) expect(d.blocos.reduce((s, b) => s + b.minutos, 0)).toBeLessThanOrEqual(minutos[comoData(d.dia).getDay()]);

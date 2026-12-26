@@ -18,7 +18,7 @@ export function Provas() {
   return (
     <>
       <h1>Provas</h1>
-      <p className="apoio">{edicoes.length} provas, com {edicoes.reduce((s, e) => s + e.total, 0).toLocaleString("pt-BR")} questões.</p>
+      <p className="apoio">{edicoes.length} provas, com {edicoes.reduce((s, e) => s + e.total, 0).toLocaleString("pt-BR")} questões. <Link to="/simulados/novo">Montar um simulado</Link></p>
       {anos.map((ano) => (
         <section key={ano}>
           <h2>{ano}</h2>

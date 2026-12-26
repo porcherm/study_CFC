@@ -2,10 +2,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router";
 import { Alternativas } from "../componentes/Alternativas.tsx";
 import { Carregando, Falha, Icone, Janela, useTitulo } from "../componentes/basicos.tsx";
+import { Grifavel, SobreQuestao } from "../componentes/estudo.tsx";
 import { Ferramentas } from "../componentes/Ferramentas.tsx";
 import { FalhaAoSalvar } from "../componentes/Moldura.tsx";
 import { Marcado } from "../componentes/QuestaoTexto.tsx";
-import { edicaoDaQuestao, nomeEdicao, urlRecorte, useIndice, useQuestoes, type Questao } from "../dados/conteudo.ts";
+import { useIndice, useQuestoes, type Questao } from "../dados/conteudo.ts";
 import { finalizar, mudarSessao, ordemDe, useSessao, type Sessao } from "../dados/sessoes.ts";
 import { avisosEntre, formatar, pausar, restante, retomar } from "../nucleo/cronometro.ts";
 import type { Aviso } from "../nucleo/sorteio.ts";
@@ -27,8 +28,8 @@ export function Resolver() {
 function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
   const ir = useNavigate();
   const [busca] = useSearchParams();
-  const { disciplinas, temas, edicoes } = useIndice();
-  const [janela, setJanela] = useState<null | "mapa" | "ferramentas" | "fim" | "original">(null);
+  const { disciplinas, temas } = useIndice();
+  const [janela, setJanela] = useState<null | "mapa" | "ferramentas" | "fim">(null);
   const [aviso, setAviso] = useState("");
   const topo = useRef<HTMLHeadingElement>(null);
   const entrou = useRef(Date.now());
@@ -89,7 +90,10 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
       riscadas: { ...x.riscadas, [q.id]: (x.riscadas[q.id] ?? []).filter((r) => r !== l) },
     }));
   const alternarMarca = () => mudarSessao(s.id, (x) => ({ marcadas: x.marcadas.includes(q.id) ? x.marcadas.filter((m) => m !== q.id) : [...x.marcadas, q.id] }));
-  const conferir = () => { marcarTempo(); mudarSessao(s.id, (x) => ({ conferidas: [...x.conferidas, q.id] })); };
+  const conferir = () => { marcarTempo(); mudarSessao(s.id, (x) => ({
+    conferidas: [...x.conferidas, q.id],
+    acertos: q.anulada ? x.acertos : { ...x.acertos, [q.id]: x.respostas[q.id].letra === q.gabarito },
+  })); };
   const alternarPausa = () => {
     marcarTempo();
     mudarSessao(s.id, (x) => ({ cronometro: x.cronometro.pausadoEm === null ? pausar(x.cronometro, Date.now()) : retomar(x.cronometro, Date.now()) }));
@@ -113,7 +117,7 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
     else if (e.key === "ArrowLeft") irPara(anterior);
     else if (e.key === "ArrowRight") irPara(proxima);
     else if (k === "r" && !revisando) alternarMarca();
-    else if (e.key === "Enter" && !alvo.closest("button, a, summary")) principal.acao();
+    else if (e.key === "Enter" && !alvo.closest("button, a, summary, .correcao")) principal.acao();
     else return;
     e.preventDefault();
   };
@@ -126,7 +130,6 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
   const respondidas = s.ids.filter((i) => s.respostas[i]?.letra).length;
   const brancas = s.ids.length - respondidas;
   const mostraAssunto = !s.real || revisando;
-  const edicao = edicoes.find((e) => e.id === edicaoDaQuestao(q.id))!;
   const mapa = <Mapa s={s} aoIr={irPara} aoFinalizar={revisando ? undefined : () => setJanela("fim")} />;
 
   return (
@@ -157,8 +160,8 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
           <div role="status">{aviso && <p className="faixa">{aviso}</p>}</div>
           {s.atual === 0 && !revisando && s.avisos.map((a, i) => <p key={i} className="faixa">{textoAviso(a, disciplinas)}</p>)}
           {mostraAssunto && <p className="apoio">{disciplinas.find((d) => d.slug === q.disciplina)?.nome}, {temas.find((t) => t.slug === q.tema)?.nome}</p>}
-          {q.apoio_md && <div className="enunciado apoio-texto"><Marcado md={q.apoio_md} q={q} /></div>}
-          <div className="enunciado"><Marcado md={q.enunciado_md} q={q} /></div>
+          {q.apoio_md && <Grifavel questao={q.id} campo="apoio" className="enunciado apoio-texto"><Marcado md={q.apoio_md} q={q} /></Grifavel>}
+          <Grifavel questao={q.id} campo="enunciado" className="enunciado"><Marcado md={q.enunciado_md} q={q} /></Grifavel>
           <Alternativas q={q} ordem={ordem} escolhida={resposta?.letra ?? null} corrigida={corrigida} riscadas={s.riscadas[q.id]} aoEscolher={escolher}
             aoRiscar={(l) => mudarSessao(s.id, (x) => {
               const r = x.riscadas[q.id] ?? [];
@@ -174,15 +177,10 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
             </fieldset>
           )}
           {corrigida && (
-            <section className="correcao" aria-label="Sobre a questão">
-              {q.anulada ? <p className="faixa">Questão anulada pela banca. Vale ponto para todos.</p>
-                : revisando && !resposta?.letra && <p className="faixa">Você deixou esta questão em branco.</p>}
-              {q.vigencia !== "vigente" && <p className="faixa"><Icone nome="aviso" /><span><b>{q.vigencia === "desatualizada" ? "Questão desatualizada." : "Pode estar desatualizada."}</b> {q.vigencia_motivo}</span></p>}
+            <SobreQuestao q={q} errou={!q.anulada && !!resposta?.letra && resposta.letra !== q.gabarito}>
+              {revisando && !q.anulada && !resposta?.letra && <p className="faixa">Você deixou esta questão em branco.</p>}
               {q.ordem_sorteada && s.modo === "oficial" && <p className="apoio">A ordem das alternativas é nossa: o arquivo oficial não tem letras.</p>}
-              {q.normas.length > 0 && <p className="apoio">Normas citadas: {q.normas.join(", ")}.</p>}
-              <p className="apoio">Questão {q.numero} da {nomeEdicao(edicao)}, {edicao.banca}.</p>
-              <button className="botao contorno" onClick={() => setJanela("original")}>Ver original</button>
-            </section>
+            </SobreQuestao>
           )}
         </main>
       )}
@@ -206,21 +204,7 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
           <button className="botao contorno" onClick={() => setJanela(null)}>Continuar respondendo</button>
         </div>
       </Janela>
-      <Janela titulo="Questão original" aberta={janela === "original"} aoFechar={() => setJanela(null)}>
-        <Original key={q.id} q={q} />
-      </Janela>
     </div>
-  );
-}
-
-function Original({ q }: { q: Questao }) {
-  const [falhou, setFalhou] = useState(false);
-  if (falhou) return <p>A imagem não está disponível agora.</p>;
-  return (
-    <>
-      {q.ordem_sorteada && <p className="apoio">A imagem para no enunciado, porque o arquivo oficial mostra a resposta.</p>}
-      <img className="original" src={urlRecorte(q.recorte_url)} alt={`Imagem da questão ${q.numero} na prova oficial`} onError={() => setFalhou(true)} />
-    </>
   );
 }
 

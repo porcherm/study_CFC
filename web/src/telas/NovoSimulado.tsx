@@ -1,28 +1,39 @@
 import { useMemo, useState } from "react";
-import { useNavigate } from "react-router";
-import { useTitulo } from "../componentes/basicos.tsx";
+import { Link, useNavigate, useSearchParams } from "react-router";
+import { Opcoes, useTitulo } from "../componentes/basicos.tsx";
 import { useIndice } from "../dados/conteudo.ts";
+import { favoritos, prioridadeDe, useResumo } from "../dados/estudo.ts";
+import { lerLink } from "../dados/link.ts";
 import { criarSessao, historico, minutosPara, novaSemente, ultimosSimulados, useSessoes, type Modo } from "../dados/sessoes.ts";
-import { disponiveis, sortear, type Pedido } from "../nucleo/sorteio.ts";
+import { disponiveis, sortear, sortearAdaptativo, type Pedido } from "../nucleo/sorteio.ts";
 
-const hoje = () => new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" });
-type Origem = "todas" | "novas" | "erradas" | "chutadas";
+export const hoje = () => new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit" });
+type Origem = "todas" | "favoritas" | "novas" | "erradas" | "chutadas";
 
-function Opcoes<T extends string | number>({ titulo, nome, valor, aoMudar, opcoes }: {
-  titulo: string; nome: string; valor: T; aoMudar: (v: T) => void; opcoes: readonly (readonly [T, string])[];
-}) {
+export function NovoSimulado() {
+  const [url] = useSearchParams();
+  return url.has("q") ? <Compartilhado busca={url} /> : <Montar />;
+}
+
+function Compartilhado({ busca }: { busca: URLSearchParams }) {
+  useTitulo("Simulado compartilhado");
+  const { questoes } = useIndice(), ir = useNavigate(), x = lerLink(busca, questoes);
+  if (!x) return <><h1>Este link não funciona</h1><p>Ele pode ter sido cortado ao copiar. Peça o link de novo ou <Link to="/simulados/novo">monte o seu simulado</Link>.</p></>;
+  const n = x.ids.length;
   return (
-    <fieldset className="segmentos">
-      <legend>{titulo}</legend>
-      <div>{opcoes.map(([v, t]) => <label key={v}><input type="radio" name={nome} checked={valor === v} onChange={() => aoMudar(v)} />{t}</label>)}</div>
-    </fieldset>
+    <>
+      <h1>Simulado compartilhado</h1>
+      <p>{n} {n === 1 ? "questão" : "questões"} em {x.minutos} minutos, com correção {x.real ? "só no fim" : "na hora"}. As questões e a ordem das alternativas são as mesmas de quem enviou.</p>
+      {x.faltam > 0 && <p className="faixa">{x.faltam === 1 ? "1 questão do link não existe" : `${x.faltam} questões do link não existem`} mais e ficou de fora.</p>}
+      <div className="acoes-linha"><button className="botao principal" onClick={() => ir(`/simulado/${criarSessao({ modo: "personalizado", titulo: `Compartilhado de ${hoje()}`, real: x.real, minutos: x.minutos, ids: x.ids, pedido: { semente: x.semente, quantidade: n, somente: x.ids } })}`)}>Começar</button></div>
+    </>
   );
 }
 
-export function NovoSimulado() {
+function Montar() {
   useTitulo("Montar simulado");
   const { questoes, disciplinas, temas } = useIndice();
-  const sessoes = useSessoes();
+  const sessoes = useSessoes(), favoritas = favoritos.usar(), resumo = useResumo();
   const ir = useNavigate();
   const [quantidade, setQuantidade] = useState(10);
   const [marcadas, setMarcadas] = useState<string[]>([]);
@@ -36,19 +47,19 @@ export function NovoSimulado() {
 
   const anos = useMemo(() => [...new Set(questoes.map((q) => q.ano))].sort((a, b) => b - a), [questoes]);
   const filtros = useMemo((): Omit<Pedido, "semente" | "quantidade"> => {
-    const h = origem === "todas" ? null : historico(sessoes);
+    const h = origem === "todas" || origem === "favoritas" ? null : historico(sessoes);
     return {
       disciplinas: marcadas, temas: tema ? [tema] : [], bancas: banca ? [banca] : [],
       anos: desde ? anos.filter((a) => a >= desde) : [], dificuldades: dificuldade ? [dificuldade] : [],
-      somente: !h ? undefined : origem === "novas" ? questoes.filter((q) => !h.vistas.has(q.id)).map((q) => q.id) : [...(origem === "erradas" ? h.erradas : h.chutadas)],
+      somente: origem === "favoritas" ? Object.keys(favoritas) : !h ? undefined : origem === "novas" ? questoes.filter((q) => !h.vistas.has(q.id)).map((q) => q.id) : [...(origem === "erradas" ? h.erradas : h.chutadas)],
     };
-  }, [marcadas, tema, banca, desde, dificuldade, origem, sessoes, questoes, anos]);
+  }, [marcadas, tema, banca, desde, dificuldade, origem, sessoes, questoes, anos, favoritas]);
   const livres = useMemo(() => disponiveis(questoes, filtros).length, [questoes, filtros]);
   const n = Math.min(quantidade, livres);
 
   const comecar = (modo: Modo, titulo: string, qtd: number, prova: boolean, f: typeof filtros, tempo = minutosPara(qtd)) => {
     const pedido: Pedido = { ...f, semente: novaSemente(), quantidade: qtd, evitar: ultimosSimulados(sessoes) };
-    const { ids, avisos } = sortear(questoes, disciplinas, pedido);
+    const { ids, avisos } = modo === "adaptativo" ? sortearAdaptativo(questoes, prioridadeDe(resumo), pedido) : sortear(questoes, disciplinas, pedido);
     ir(`/simulado/${criarSessao({ modo, titulo, real: prova, minutos: tempo, ids, avisos, pedido })}`);
   };
   const temasVisiveis = temas.filter((t) => !marcadas.length || marcadas.includes(t.disciplina));
@@ -69,6 +80,11 @@ export function NovoSimulado() {
       <p className="apoio">De todas as disciplinas, com correção na hora.</p>
       <div className="trio">
         {[5, 10, 20].map((k) => <button key={k} className="botao contorno" onClick={() => comecar("rapido", `Rápido de ${hoje()}`, k, false, {})}>{k} questões</button>)}
+      </div>
+      <h2>Adaptativo</h2>
+      <p className="apoio">Mais questões do que pesa na prova e você ainda erra. Quanto mais você responde, melhor ele escolhe.</p>
+      <div className="trio">
+        {[10, 20, 50].map((k) => <button key={k} className="botao contorno" aria-label={`${k} questões adaptativas`} onClick={() => comecar("adaptativo", `Adaptativo de ${hoje()}`, k, false, {})}>{k} questões</button>)}
       </div>
       <h2>Do seu jeito</h2>
       <form onSubmit={(e) => { e.preventDefault(); if (n) comecar("personalizado", `Personalizado de ${hoje()}`, n, real === "prova", filtros, Number(minutos) || minutosPara(n)); }}>
@@ -100,7 +116,7 @@ export function NovoSimulado() {
           </label>
           <label className="campo">Quais questões
             <select value={origem} onChange={(e) => setOrigem(e.target.value as Origem)}>
-              <option value="todas">Todas</option><option value="novas">Que ainda não respondi</option><option value="erradas">Que errei</option><option value="chutadas">Que chutei</option>
+              <option value="todas">Todas</option><option value="favoritas">Favoritas</option><option value="novas">Que ainda não respondi</option><option value="erradas">Que errei</option><option value="chutadas">Que chutei</option>
             </select>
           </label>
           <label className="campo">Tempo em minutos

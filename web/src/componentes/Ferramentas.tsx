@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { calcular, ler, mostrar, type Campo, type Valores } from "../nucleo/financeira.ts";
 
 const formatar = (n: number) => (Number.isFinite(n) ? n.toLocaleString("pt-BR", { maximumFractionDigits: 8 }) : "Erro");
 type Op = "+" | "−" | "×" | "÷";
@@ -42,10 +43,44 @@ function Calculadora() {
   );
 }
 
+const CAMPOS: [Campo, string][] = [["n", "Períodos (n)"], ["i", "Taxa por período, em % (i)"], ["pv", "Valor presente (PV)"], ["pmt", "Parcela no fim do período (PMT)"], ["fv", "Valor futuro (FV)"]];
+
+function Financeira() {
+  const [v, setV] = useState<Record<Campo, string>>({ n: "", i: "", pv: "", pmt: "", fv: "" });
+  const [recado, setRecado] = useState("");
+  const achar = (alvo: Campo) => {
+    const lidos = CAMPOS.map(([c]) => [c, c === alvo || !v[c].trim() ? 0n : ler(v[c])] as const);
+    if (lidos.some(([, x]) => x === null)) return setRecado("Há um campo com valor inválido. Use só números, como 1.234,56.");
+    const { n, ...resto } = Object.fromEntries(lidos) as Record<Campo, bigint>;
+    const r = calcular(alvo, { ...resto, n: Number(n / 10n ** 30n) } as Valores);
+    if (r === null) return setRecado("Não há resultado com esses valores. Confira os sinais: o que entra é positivo e o que sai é negativo.");
+    setV({ ...v, [alvo]: typeof r === "number" ? String(r) : mostrar(r, alvo === "i" ? 4 : 2) });
+    setRecado("");
+  };
+  return (
+    <div className="financeira">
+      <p className="apoio">Preencha o que souber e toque em Calcular no que falta. Entrada é positiva; saída, negativa.</p>
+      {CAMPOS.map(([c, nome]) => (
+        <div key={c}>
+          <label className="campo">{nome}<input inputMode="decimal" value={v[c]} onChange={(e) => setV({ ...v, [c]: e.target.value })} /></label>
+          <button type="button" className="botao contorno" aria-label={`Calcular ${nome}`} onClick={() => achar(c)}>Calcular</button>
+        </div>
+      ))}
+      <p role="status">{recado}</p>
+      <button type="button" className="botao" onClick={() => { setV({ n: "", i: "", pv: "", pmt: "", fv: "" }); setRecado(""); }}>Limpar tudo</button>
+    </div>
+  );
+}
+
 export function Ferramentas({ rascunho, aoEscrever }: { rascunho: string; aoEscrever: (t: string) => void }) {
+  const [qual, setQual] = useState("simples");
   return (
     <>
-      <Calculadora />
+      <fieldset className="segmentos">
+        <legend className="so-leitor">Calculadora</legend>
+        <div>{[["simples", "Simples"], ["financeira", "Financeira"]].map(([k, t]) => <label key={k}><input type="radio" name="calculadora" checked={qual === k} onChange={() => setQual(k)} />{t}</label>)}</div>
+      </fieldset>
+      {qual === "simples" ? <Calculadora /> : <Financeira />}
       <label className="campo">Rascunho
         <textarea rows={5} value={rascunho} onChange={(e) => aoEscrever(e.target.value)} />
       </label>

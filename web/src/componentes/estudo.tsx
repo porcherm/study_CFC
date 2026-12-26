@@ -1,0 +1,176 @@
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { Link, useNavigate } from "react-router";
+import { edicaoDaQuestao, nomeEdicao, urlRecorte, useConteudoDeEstudo, useIndice, type Questao } from "../dados/conteudo.ts";
+import { alternar, anotar, criarCartoesDeQuestoes, favoritos, grifos, idDoCartao, motivos, notas, proprios, topicos, type Grifo } from "../dados/estudo.ts";
+import { criarSessao, historico, minutosPara, novaSemente, useSessoes } from "../dados/sessoes.ts";
+import { disponiveis, sortear } from "../nucleo/sorteio.ts";
+import { ESTADOS, type Dominio, type EstadoTopico } from "../nucleo/dominio.ts";
+import { MOTIVOS } from "../nucleo/erros.ts";
+import { Icone, Janela } from "./basicos.tsx";
+import { Marcado } from "./QuestaoTexto.tsx";
+
+const VAZIA = { tabelas: [], figuras: [] };
+export const Texto = ({ md }: { md: string }) => <Marcado md={md} q={VAZIA} />;
+export const SeloIA = () => <p className="selo">Texto gerado por IA, não oficial. Ainda não revisado por uma pessoa.</p>;
+
+export const porcento = (d: Dominio | undefined) => (d?.respondidas ? Math.round((100 * d.certas) / d.respondidas) : null);
+/** Sem respostas não há barra: uma lista de barras vazias não informa nada. */
+export function BarraDominio({ d, vazio }: { d: Dominio | undefined; vazio?: string }) {
+  const p = porcento(d);
+  if (p === null) return vazio ? <span className="apoio">{vazio}</span> : null;
+  return (
+    <span className="dominio">
+      <span className="trilho" aria-hidden="true"><i style={{ width: `${p}%` }} /></span>
+      <span className="apoio">{p}% de {d!.respondidas}</span>
+    </span>
+  );
+}
+
+export function Anotacao({ alvo }: { alvo: string }) {
+  const texto = notas.usar()[alvo] ?? "";
+  return <label className="campo">Anotações<textarea rows={3} value={texto} onChange={(e) => anotar(alvo, e.target.value)} /></label>;
+}
+
+export function Favoritar({ id }: { id: string }) {
+  const sim = id in favoritos.usar();
+  return <button className="botao contorno" aria-pressed={sim} onClick={() => alternar(id)}><Icone nome="favorito" />{sim ? "Favorita" : "Favoritar"}</button>;
+}
+
+export function Normas({ nomes }: { nomes: readonly string[] }) {
+  const { normas } = useConteudoDeEstudo().normas;
+  return nomes.map((n, i) => {
+    // "NBC TG 16 (R2)" e "NBC TG 16" são a mesma norma.
+    const x = normas.find((k) => k.nome === n.replace(/\s*\(R\d+\)$/, ""));
+    return <span key={n}>{i > 0 && ", "}{x ? <a href={x.url}>{n}</a> : n}</span>;
+  });
+}
+
+/** Tudo o que aparece depois de corrigir a questão. */
+export function SobreQuestao({ q, errou, children }: { q: Questao; errou: boolean; children?: ReactNode }) {
+  const { edicoes, temas } = useIndice();
+  const [original, setOriginal] = useState(false);
+  const motivo = motivos.usar()[q.id], temCartao = proprios.usar().lista.some((c) => c.id === idDoCartao(q.id));
+  const edicao = edicoes.find((e) => e.id === edicaoDaQuestao(q.id))!, tema = temas.find((t) => t.slug === q.tema);
+  return (
+    <section className="correcao" aria-label="Sobre a questão">
+      {children}
+      {q.anulada && <p className="faixa">Questão anulada pela banca. Vale ponto para todos.</p>}
+      {q.vigencia !== "vigente" && <p className="faixa"><Icone nome="aviso" /><span><b>{q.vigencia === "desatualizada" ? "Questão desatualizada." : "Pode estar desatualizada."}</b> {q.vigencia_motivo}</span></p>}
+      {errou && (
+        <fieldset className="segmentos quatro">
+          <legend>Por que você errou?</legend>
+          <div>{MOTIVOS.map(([v, t]) => <label key={v}><input type="radio" name={`motivo-${q.id}`} checked={motivo === v} onChange={() => motivos.mudar((m) => ({ ...m, [q.id]: v }))} />{t}</label>)}</div>
+        </fieldset>
+      )}
+      <div className="acoes-linha">
+        <button className="botao contorno" disabled={temCartao || q.anulada} onClick={() => criarCartoesDeQuestoes([q.id], () => q.tema)}><Icone nome="cartoes" />{temCartao ? "Cartão criado" : "Criar cartão"}</button>
+        <Favoritar id={q.id} />
+        <button className="botao contorno" onClick={() => setOriginal(true)}>Ver original</button>
+      </div>
+      <Anotacao alvo={`q:${q.id}`} />
+      {tema && <p>Tema: <Link to={`/estudar/${q.disciplina}/${q.tema}`}>{tema.nome}</Link></p>}
+      {q.normas.length > 0 && <p className="apoio">Normas citadas: <Normas nomes={q.normas} />.</p>}
+      <p className="apoio">Questão {q.numero} da {nomeEdicao(edicao)}, {edicao.banca}. <a href={edicao.pdf_url}>Prova oficial</a></p>
+      <Janela titulo="Questão original" aberta={original} aoFechar={() => setOriginal(false)}><Original q={q} /></Janela>
+    </section>
+  );
+}
+
+function Original({ q }: { q: Questao }) {
+  const [falhou, setFalhou] = useState(false);
+  if (falhou) return <p>A imagem não está disponível agora.</p>;
+  return (
+    <>
+      {q.ordem_sorteada && <p className="apoio">A imagem para no enunciado, porque o arquivo oficial mostra a resposta.</p>}
+      <img className="original" src={urlRecorte(q.recorte_url)} alt={`Imagem da questão ${q.numero} na prova oficial`} onError={() => setFalhou(true)} />
+    </>
+  );
+}
+
+/* Marca-texto. Usa a API de destaque do navegador: não mexe no texto da questão. */
+const pintados = new Map<string, Range[]>();
+const temDestaque = typeof CSS !== "undefined" && "highlights" in CSS;
+function pintar(chave: string, ranges: Range[]) {
+  if (ranges.length) pintados.set(chave, ranges); else pintados.delete(chave);
+  if (temDestaque) CSS.highlights.set("grifo", new Highlight(...[...pintados.values()].flat()));
+}
+function trecho(raiz: Node, ini: number, fim: number): Range | null {
+  const r = document.createRange(), nos = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT);
+  let pos = 0, comecou = false;
+  for (let n = nos.nextNode(); n; n = nos.nextNode()) {
+    const t = n.textContent!.length;
+    if (!comecou && ini < pos + t) { r.setStart(n, ini - pos); comecou = true; }
+    if (comecou && fim <= pos + t) { r.setEnd(n, fim - pos); return r; }
+    pos += t;
+  }
+  return null;
+}
+const NENHUM: Grifo[] = [];
+
+export function Grifavel({ questao, campo, className, children }: { questao: string; campo: string; className: string; children: ReactNode }) {
+  const raiz = useRef<HTMLDivElement>(null);
+  const [selecao, setSelecao] = useState<{ ini: number; texto: string } | null>(null);
+  const lista = grifos.usar()[questao] ?? NENHUM, meus = lista.filter((g) => g.campo === campo);
+  const chave = `${questao}/${campo}`;
+
+  useLayoutEffect(() => {
+    const el = raiz.current!;
+    const aplicar = () => pintar(chave, meus.flatMap((g) => {
+      const r = trecho(el, g.ini, g.ini + g.texto.length);
+      return r && r.toString() === g.texto ? [r] : [];
+    }));
+    aplicar();
+    // A fórmula chega depois e muda a contagem de letras.
+    const vigia = new MutationObserver(aplicar);
+    vigia.observe(el, { childList: true, subtree: true });
+    return () => { vigia.disconnect(); pintar(chave, []); };
+  });
+
+  useEffect(() => {
+    if (!temDestaque) return;
+    const ver = () => {
+      const s = getSelection(), r = s?.rangeCount && !s.isCollapsed ? s.getRangeAt(0) : null;
+      if (!r || !raiz.current!.contains(r.commonAncestorContainer) || !r.toString().trim()) return setSelecao(null);
+      const antes = document.createRange();
+      antes.selectNodeContents(raiz.current!); antes.setEnd(r.startContainer, r.startOffset);
+      setSelecao({ ini: antes.toString().length, texto: r.toString() });
+    };
+    document.addEventListener("selectionchange", ver);
+    return () => document.removeEventListener("selectionchange", ver);
+  }, []);
+
+  const toca = (g: Grifo) => !!selecao && g.campo === campo && g.ini < selecao.ini + selecao.texto.length && selecao.ini < g.ini + g.texto.length;
+  const grifado = lista.some(toca);
+  const aplicar = () => {
+    grifos.mudar((t) => ({ ...t, [questao]: grifado ? lista.filter((g) => !toca(g)) : [...lista, { campo, ...selecao! }] }));
+    getSelection()?.removeAllRanges();
+  };
+  return (
+    <>
+      <div ref={raiz} className={className}>{children}</div>
+      {selecao && <button className="botao principal grifar" onPointerDown={(e) => e.preventDefault()} onClick={aplicar}>{grifado ? "Tirar grifo" : "Grifar"}</button>}
+    </>
+  );
+}
+
+/** Treino curto de um tema, começando pelas questões que a pessoa ainda não viu. */
+export function usePraticar() {
+  const { questoes, disciplinas } = useIndice(), sessoes = useSessoes(), ir = useNavigate();
+  return {
+    quantas: (tema: string) => Math.min(5, disponiveis(questoes, { temas: [tema] }).length),
+    praticar(tema: string, titulo: string) {
+      const pedido = { semente: novaSemente(), quantidade: 5, temas: [tema], evitar: [...historico(sessoes).vistas] };
+      const { ids } = sortear(questoes, disciplinas, pedido);
+      ir(`/simulado/${criarSessao({ modo: "trilha", titulo, real: false, minutos: minutosPara(ids.length), ids, pedido })}`);
+    },
+  };
+}
+
+export function SeletorEstado({ tema, nome, estado }: { tema: string; nome: string; estado: EstadoTopico }) {
+  return (
+    <select className={`estado-tema ${estado}`} aria-label={`Estado de ${nome}`} value={estado}
+      onChange={(e) => topicos.mudar((t) => ({ ...t, estado: { ...t.estado, [tema]: e.target.value as EstadoTopico } }))}>
+      {ESTADOS.map(([v, t]) => <option key={v} value={v}>{t}</option>)}
+    </select>
+  );
+}

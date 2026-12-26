@@ -8,9 +8,11 @@ import { corrigir, type Resposta, type Resultado } from "../nucleo/correcao.ts";
 import { iniciar, retomar, type Cronometro } from "../nucleo/cronometro.ts";
 import type { Aviso, Pedido } from "../nucleo/sorteio.ts";
 import type { Letra } from "../nucleo/tipos.ts";
+import type { Evento } from "../nucleo/erros.ts";
 import type { Questao } from "./conteudo.ts";
+import { gravar } from "./guardado.ts";
 
-export type Modo = "oficial" | "cfc" | "rapido" | "personalizado" | "erros";
+export type Modo = "oficial" | "cfc" | "rapido" | "personalizado" | "erros" | "trilha" | "adaptativo";
 export interface RespostaSalva extends Resposta { em?: number }
 export interface Sessao {
   id: string; modo: Modo; titulo: string; edicao?: string;
@@ -20,6 +22,8 @@ export interface Sessao {
   respostas: Record<string, RespostaSalva>;
   riscadas: Record<string, Letra[]>;
   marcadas: string[]; conferidas: string[];
+  /** Acerto de cada questão já conferida no treino, para contar antes do fim. */
+  acertos?: Record<string, boolean>;
   atual: number; rascunho: string;
   cronometro: Cronometro; finalizadaEm: number | null; resultado: Resultado | null;
 }
@@ -28,7 +32,6 @@ const PREFIXO = "sessao:";
 const cache = new Map<string, Sessao | null>();
 const ouvintes = new Set<() => void>();
 let lista: Sessao[] | null = null;
-let falhou = false;
 
 const avisar = () => { lista = null; ouvintes.forEach((f) => f()); };
 const assinar = (f: () => void) => { ouvintes.add(f); return () => void ouvintes.delete(f); };
@@ -44,7 +47,7 @@ export function lerSessao(id: string): Sessao | null {
 
 function salvar(s: Sessao) {
   cache.set(s.id, s);
-  try { localStorage.setItem(PREFIXO + s.id, JSON.stringify(s)); falhou = false; } catch { falhou = true; }
+  gravar(PREFIXO + s.id, s);
   avisar();
 }
 
@@ -67,7 +70,6 @@ export function listarSessoes(): Sessao[] {
 
 export const useSessao = (id: string) => useSyncExternalStore(assinar, () => lerSessao(id));
 export const useSessoes = () => useSyncExternalStore(assinar, listarSessoes);
-export const useFalhaAoSalvar = () => useSyncExternalStore(assinar, () => falhou);
 
 export function criarSessao(n: Pick<Sessao, "modo" | "titulo" | "real" | "ids"> & Partial<Pick<Sessao, "edicao" | "pedido" | "avisos">> & { minutos: number }): string {
   const { minutos, ...resto } = n;
@@ -112,9 +114,14 @@ export function historico(sessoes: readonly Sessao[]) {
 }
 
 export const ultimosSimulados = (sessoes: readonly Sessao[]) =>
-  [...new Set(sessoes.filter((s) => s.modo !== "oficial" && s.modo !== "erros").slice(0, 3).flatMap((s) => s.ids))];
+  [...new Set(sessoes.filter((s) => !["oficial", "erros", "trilha"].includes(s.modo)).slice(0, 3).flatMap((s) => s.ids))];
 
-export function respondidasHoje(sessoes: readonly Sessao[], agora = new Date()): number {
-  const hoje = agora.toDateString();
-  return sessoes.reduce((n, s) => n + Object.values(s.respostas).filter((r) => r.letra && r.em && new Date(r.em).toDateString() === hoje).length, 0);
+/** Tudo o que já foi corrigido. Em branco e anulada não contam: não dizem o que a pessoa sabe. */
+export function eventosDe(sessoes: readonly Sessao[]): Evento[] {
+  return sessoes.flatMap((s) => s.ids.flatMap((id): Evento[] => {
+    const r = s.respostas[id], sit = s.resultado?.situacao[id];
+    const certa = sit ? sit === "certa" : s.acertos?.[id];
+    if (!r?.letra || sit === "anulada" || certa === undefined) return [];
+    return [{ id, em: r.em ?? s.finalizadaEm ?? s.cronometro.iniciadoEm, certa, chute: r.confianca === "chute", segundos: r.segundos }];
+  }));
 }

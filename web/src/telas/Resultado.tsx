@@ -1,16 +1,20 @@
+import { useState } from "react";
 import { Link, Navigate, useNavigate, useParams } from "react-router";
 import { Icone, Razonete, useTitulo } from "../componentes/basicos.tsx";
 import { nomeCurto, useIndice } from "../dados/conteudo.ts";
+import { criarCartoesDeQuestoes } from "../dados/estudo.ts";
+import { fazerLink } from "../dados/link.ts";
+import { duracao } from "./Desempenho.tsx";
+import { quantos } from "./Estudar.tsx";
 import { criarSessao, minutosPara, mudarSessao, useSessao, useSessoes } from "../dados/sessoes.ts";
 
 const pontos = (n: number) => `${n} ${n === 1 ? "ponto" : "pontos"}`;
-const duracao = (seg: number) => { const m = Math.floor(seg / 60), s = Math.round(seg % 60); return m ? `${m} min ${s} s` : `${s} s`; };
 
 export function Resultado() {
   const { id = "" } = useParams();
   const s = useSessao(id);
   const sessoes = useSessoes();
-  const { disciplinas } = useIndice();
+  const { disciplinas, questoes } = useIndice(), [recado, setRecado] = useState(""), [link, setLink] = useState("");
   const ir = useNavigate();
   useTitulo("Resultado");
   if (!s) return <><h1>Resultado não encontrado</h1><p><Link to="/inicio">Ir para o início</Link></p></>;
@@ -41,7 +45,20 @@ export function Resultado() {
         {erros.length > 0 && <button className="botao principal" onClick={() => rever(true)}>Revisar erros</button>}
         <button className={`botao ${erros.length ? "contorno" : "principal"}`} onClick={() => rever(false)}>Rever tudo</button>
         {erros.length > 0 && <button className="botao contorno" onClick={() => ir(`/simulado/${criarSessao({ modo: "erros", titulo: `Erros: ${s.titulo}`, real: false, minutos: minutosPara(erros.length), ids: erros })}`)}>Refazer erros</button>}
+        {erros.length > 0 && <button className="botao contorno" onClick={() => {
+          const tema = new Map(questoes.map((q) => [q.id, q.tema])), n = criarCartoesDeQuestoes(erros, (x) => tema.get(x));
+          setRecado(n ? `${quantos(n, "cartão criado", "cartões criados")}. Já dá para revisar em Cartões.` : "Esses erros já têm cartão.");
+        }}>Criar cartões dos erros</button>}
+        {s.modo !== "oficial" && <button className="botao contorno" onClick={async () => {
+          const l = fazerLink(s, location.origin);
+          setLink(l);
+          try { await navigator.clipboard.writeText(l); setRecado("Link copiado. Quem abrir faz o mesmo simulado."); } catch { setRecado("Copie o link abaixo."); }
+        }}>Compartilhar simulado</button>}
       </div>
+      <p role="status">{recado}</p>
+      {link && <label className="campo">Link do simulado<input readOnly value={link} onFocus={(e) => e.target.select()} /></label>}
+      {erros.some((i) => r.situacao[i] === "errada") && <p className="apoio">O que você errou foi para o <Link to="/erros">caderno de erros</Link>. Marque o motivo de cada um ao revisar.</p>}
+      {s.modo === "trilha" && s.pedido?.temas?.[0] && <p><Link to={`/estudar/${questoes.find((q) => q.id === s.ids[0])?.disciplina}/${s.pedido.temas[0]}`}>Voltar ao tema</Link></p>}
       <h2>Detalhes</h2>
       <dl className="detalhes">
         <div><dt>Tempo médio por questão</dt><dd>{duracao(r.segundos / r.total)}</dd></div>
