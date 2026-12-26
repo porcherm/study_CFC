@@ -2,6 +2,7 @@
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { lerAulas, lerGlossario } from "./aulas.mjs";
 
 const raiz = new URL("../../", import.meta.url);
 const dados = new URL("dados/", raiz);
@@ -39,9 +40,19 @@ for (const p of provas) {
   }
 }
 const arvore = ler("arvore.json");
+const { aulas, cartoes } = lerAulas(new URL("estudo/aulas/", dados));
+// Quanto cada tema caiu nas provas da banca atual: decide a ordem do plano e do simulado adaptativo.
+const caiu = {};
+for (const q of questoes) if (q.banca === "FGV") caiu[q.tema] = (caiu[q.tema] ?? 0) + 1;
+const edital = {};
 gravar("indice.json", {
   edicoes, questoes, calendario: ler("calendario.json"),
   disciplinas: arvore.disciplinas.map(({ slug, nome, peso_simulado }) => ({ slug, nome, peso_simulado })),
-  temas: arvore.disciplinas.flatMap((d) => d.temas.flatMap((t) => (t.subtemas ?? [t]).map((f) => ({ slug: f.slug, nome: f.nome, disciplina: d.slug })))),
+  temas: arvore.disciplinas.flatMap((d) => d.temas.flatMap((t) => (t.subtemas ?? [t]).map((f) => {
+    edital[f.slug] = { referencia: t.referencia_edital, texto: t.edital };
+    return { slug: f.slug, nome: f.nome, disciplina: d.slug, caiu: caiu[f.slug] ?? 0, aula: f.slug in aulas };
+  }))),
 });
-console.log(`conteúdo: ${edicoes.length} provas, ${questoes.length} questões` + (semFigura ? `; ${semFigura} figuras faltando, rode "importar.py montar"` : ""));
+gravar("cartoes.json", cartoes);
+gravar("estudo.json", { aulas, edital, glossario: lerGlossario(new URL("estudo/glossario.md", dados)), normas: ler("estudo/normas.json") });
+console.log(`conteúdo: ${edicoes.length} provas, ${questoes.length} questões, ${Object.keys(aulas).length} aulas, ${cartoes.length} cartões` + (semFigura ? `; ${semFigura} figuras faltando, rode "importar.py montar"` : ""));

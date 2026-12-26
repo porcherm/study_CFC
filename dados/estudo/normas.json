@@ -1,0 +1,534 @@
+{
+ "consultado_em": "2026-12-26",
+ "fonte": "Páginas de normas do CFC, Planalto e Tesouro Nacional",
+ "normas": [
+  {
+   "nome": "NBC TG Estrutura Conceitual",
+   "assunto": "Estrutura conceitual para relatório financeiro",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2019/NBCTGEC&arquivo=NBCTGEC.doc"
+  },
+  {
+   "nome": "NBC TG 01",
+   "assunto": "Redução ao valor recuperável",
+   "versao": "R4",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG01(R4)&arquivo=NBCTG01(R4).doc"
+  },
+  {
+   "nome": "NBC TG 02",
+   "assunto": "Efeitos das mudanças nas taxas de câmbio",
+   "versao": "R3",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG02(R3)&arquivo=NBCTG02(R3).doc"
+  },
+  {
+   "nome": "NBC TG 03",
+   "assunto": "Demonstração dos fluxos de caixa",
+   "versao": "R3",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTG03(R3)&arquivo=NBCTG03(R3).doc"
+  },
+  {
+   "nome": "NBC TG 04",
+   "assunto": "Ativo intangível",
+   "versao": "R4",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG04(R4)&arquivo=NBCTG04(R4).doc"
+  },
+  {
+   "nome": "NBC TG 06",
+   "assunto": "Arrendamentos",
+   "versao": "R3",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG06(R3)&arquivo=NBCTG06(R3).doc"
+  },
+  {
+   "nome": "NBC TG 07",
+   "assunto": "Subvenção e assistência governamentais",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG07(R2)&arquivo=NBCTG07(R2).doc"
+  },
+  {
+   "nome": "NBC TG 09",
+   "assunto": "Demonstração do valor adicionado",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2024/NBTG09(R1)&arquivo=NBCTG09(R1).doc"
+  },
+  {
+   "nome": "NBC TG 12",
+   "assunto": "Ajuste a valor presente",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?codigo=2023/NBCTG12(R1)"
+  },
+  {
+   "nome": "NBC TG 15",
+   "assunto": "Combinação de negócios",
+   "versao": "R4",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG15(R4)&arquivo=NBCTG15(R4).doc"
+  },
+  {
+   "nome": "NBC TG 16",
+   "assunto": "Estoques",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG16(R2)&arquivo=NBCTG16(R2).doc"
+  },
+  {
+   "nome": "NBC TG 18",
+   "assunto": "Investimento em coligada, controlada e controlado em conjunto",
+   "versao": "R4",
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2024/NBCTG18(R4)&arquivo=NBCTG18(R4).doc"
+  },
+  {
+   "nome": "NBC TG 20",
+   "assunto": "Custos de empréstimos",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG20(R2)&arquivo=NBCTG20(R2).doc"
+  },
+  {
+   "nome": "NBC TG 22",
+   "assunto": "Informações por segmento",
+   "versao": "R2",
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2015/NBCTG22(R2)"
+  },
+  {
+   "nome": "NBC TG 23",
+   "assunto": "Políticas contábeis, mudança de estimativa e retificação de erro",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG23(R2)&arquivo=NBCTG23(R2).doc"
+  },
+  {
+   "nome": "NBC TG 24",
+   "assunto": "Evento subsequente",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG24(R2)&arquivo=NBCTG24(R2).doc"
+  },
+  {
+   "nome": "NBC TG 25",
+   "assunto": "Provisões, passivos e ativos contingentes",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG25(R2)&arquivo=NBCTG25(R2).doc"
+  },
+  {
+   "nome": "NBC TG 26",
+   "assunto": "Apresentação das demonstrações contábeis (até os exercícios iniciados em 2026)",
+   "versao": "R5",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG26(R5)&arquivo=NBCTG26(R5)%20_rev19.doc"
+  },
+  {
+   "nome": "NBC TG 27",
+   "assunto": "Ativo imobilizado",
+   "versao": "R4",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG27(R4)&arquivo=NBCTG27(R4)_rev18.doc"
+  },
+  {
+   "nome": "NBC TG 28",
+   "assunto": "Propriedade para investimento",
+   "versao": "R4",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG28(R4)&arquivo=NBCTG28(R4).doc"
+  },
+  {
+   "nome": "NBC TG 29",
+   "assunto": "Ativo biológico e produto agrícola",
+   "versao": "R2",
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2015/NBCTG29(R2)"
+  },
+  {
+   "nome": "NBC TG 31",
+   "assunto": "Ativo mantido para venda e operação descontinuada",
+   "versao": "R4",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG31(R4)&arquivo=NBCTG31(R4).doc"
+  },
+  {
+   "nome": "NBC TG 32",
+   "assunto": "Tributos sobre o lucro",
+   "versao": "R4",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG32(R4)&arquivo=NBCTG32(R4).doc"
+  },
+  {
+   "nome": "NBC TG 33",
+   "assunto": "Benefícios a empregados",
+   "versao": "R2",
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2015/NBCTG33(R2)"
+  },
+  {
+   "nome": "NBC TG 36",
+   "assunto": "Demonstrações consolidadas",
+   "versao": "R3",
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2015/NBCTG36(R3)"
+  },
+  {
+   "nome": "NBC TG 41",
+   "assunto": "Resultado por ação",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?codigo=2017/NBCTG41(R2)"
+  },
+  {
+   "nome": "NBC TG 46",
+   "assunto": "Mensuração do valor justo",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/NBCTG46(R2)&arquivo=NBCTG46(R2).doc"
+  },
+  {
+   "nome": "NBC TG 47",
+   "assunto": "Receita de contrato com cliente",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTG47&arquivo=NBCTG47.doc"
+  },
+  {
+   "nome": "NBC TG 48",
+   "assunto": "Instrumentos financeiros",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTG48&arquivo=NBCTG48.doc"
+  },
+  {
+   "nome": "NBC TG 51",
+   "assunto": "Apresentação e divulgação das demonstrações contábeis (exercícios iniciados a partir de 2027)",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTG51&arquivo=NBCTG51.docx"
+  },
+  {
+   "nome": "NBC TG 1000",
+   "assunto": "Contabilidade para pequenas e médias empresas",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTG1000(R1)&arquivo=NBCTG1000(R1).doc"
+  },
+  {
+   "nome": "NBC TG 1001",
+   "assunto": "Contabilidade para pequenas empresas",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2021/NBCTG1001&arquivo=NBCTG1001.doc"
+  },
+  {
+   "nome": "NBC TG 1002",
+   "assunto": "Contabilidade para microentidades",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2021/NBCTG1002&arquivo=NBCTG1002.doc"
+  },
+  {
+   "nome": "ITG 2000",
+   "assunto": "Escrituração contábil",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2014/ITG2000(R1)&arquivo=ITG2000(R1).doc"
+  },
+  {
+   "nome": "ITG 2002",
+   "assunto": "Entidade sem finalidade de lucros",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2015/ITG2002(R1)&arquivo=ITG2002(R1).doc"
+  },
+  {
+   "nome": "Resolução CFC 1.328/2011",
+   "assunto": "Estrutura das Normas Brasileiras de Contabilidade",
+   "versao": null,
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2011/001328"
+  },
+  {
+   "nome": "NBC TSP Estrutura Conceitual",
+   "assunto": "Estrutura conceitual do setor público",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSPEC(R1)&arquivo=NBCTSP_Estrutura(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 01",
+   "assunto": "Receita de transação sem contraprestação",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTSP01&arquivo=NBCTSP01.doc"
+  },
+  {
+   "nome": "NBC TSP 02",
+   "assunto": "Receita de transação com contraprestação",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTSP02&arquivo=NBCTSP02.doc"
+  },
+  {
+   "nome": "NBC TSP 03",
+   "assunto": "Provisões, passivos e ativos contingentes no setor público",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP03(R1)&arquivo=NBCTSP03(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 04",
+   "assunto": "Estoques no setor público",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP04(R1)&arquivo=NBCTSP04(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 07",
+   "assunto": "Ativo imobilizado no setor público",
+   "versao": null,
+   "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/"
+  },
+  {
+   "nome": "NBC TSP 08",
+   "assunto": "Ativo intangível no setor público",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP08(R1)&arquivo=NBCTSP08(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 09",
+   "assunto": "Redução ao valor recuperável de ativo não gerador de caixa",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP09(R1)&arquivo=NBCTSP09(R1).docx"
+  },
+  {
+   "nome": "NBC PG 01",
+   "assunto": "Código de Ética Profissional do Contador",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2019/NBCPG01&arquivo=NBCPG01.doc"
+  },
+  {
+   "nome": "NBC PG 12",
+   "assunto": "Educação profissional continuada",
+   "versao": "R5",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCPG12(R5)&arquivo=NBCPG12(R5).docx"
+  },
+  {
+   "nome": "NBC PG 100",
+   "assunto": "Cumprimento do código, princípios fundamentais e estrutura conceitual",
+   "versao": "R1",
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2019/NBCPG100(R1)&arquivo=NBCPG100(R1).doc"
+  },
+  {
+   "nome": "NBC PG 200",
+   "assunto": "Contadores empregados",
+   "versao": "R1",
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2019/NBCPG200(R1)&arquivo=NBCPG200(R1).doc"
+  },
+  {
+   "nome": "NBC PG 300",
+   "assunto": "Contadores que prestam serviços",
+   "versao": "R1",
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2019/NBCPG300(R1)&arquivo=NBCPG300(R1).doc"
+  },
+  {
+   "nome": "NBC PA 400",
+   "assunto": "Independência em auditoria e revisão",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2019/NBCPA400&arquivo=NBCPA400_Rev28.doc"
+  },
+  {
+   "nome": "NBC TA 200",
+   "assunto": "Objetivos gerais do auditor independente",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA200(R1)"
+  },
+  {
+   "nome": "NBC TA 210",
+   "assunto": "Termos do trabalho de auditoria",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA210(R1)"
+  },
+  {
+   "nome": "NBC TA 230",
+   "assunto": "Documentação de auditoria",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA230(R1)"
+  },
+  {
+   "nome": "NBC TA 240",
+   "assunto": "Responsabilidade do auditor em relação a fraude",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2026/NBCTA240(R2)&arquivo=NBCTA240(R2).docx"
+  },
+  {
+   "nome": "NBC TA 300",
+   "assunto": "Planejamento da auditoria",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA300(R1)"
+  },
+  {
+   "nome": "NBC TA 315",
+   "assunto": "Identificação e avaliação dos riscos de distorção relevante",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2021/NBCTA315(R2)&arquivo=NBCTA315(R2).doc"
+  },
+  {
+   "nome": "NBC TA 320",
+   "assunto": "Materialidade no planejamento e na execução",
+   "versao": "R1",
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?codigo=2016/NBCTA320(R1)"
+  },
+  {
+   "nome": "NBC TA 330",
+   "assunto": "Resposta do auditor aos riscos avaliados",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA330(R1)"
+  },
+  {
+   "nome": "NBC TA 500",
+   "assunto": "Evidência de auditoria",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA500(R1)"
+  },
+  {
+   "nome": "NBC TA 505",
+   "assunto": "Confirmações externas",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2009/001219"
+  },
+  {
+   "nome": "NBC TA 520",
+   "assunto": "Procedimentos analíticos",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2009/001221"
+  },
+  {
+   "nome": "NBC TA 530",
+   "assunto": "Amostragem em auditoria",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2009/001222"
+  },
+  {
+   "nome": "NBC TA 580",
+   "assunto": "Representações formais",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA580(R1)"
+  },
+  {
+   "nome": "NBC TA 620",
+   "assunto": "Uso do trabalho de especialistas",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2009/001230"
+  },
+  {
+   "nome": "NBC TA 700",
+   "assunto": "Formação da opinião e emissão do relatório",
+   "versao": null,
+   "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+  },
+  {
+   "nome": "NBC TA 705",
+   "assunto": "Modificações na opinião",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA705"
+  },
+  {
+   "nome": "NBC TA 706",
+   "assunto": "Parágrafos de ênfase e de outros assuntos",
+   "versao": null,
+   "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+  },
+  {
+   "nome": "NBC TI 01",
+   "assunto": "Auditoria interna",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2003/000986&arquivo=Res_986.DOC"
+  },
+  {
+   "nome": "NBC PP 01",
+   "assunto": "Perito contábil",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCPP01(R2)&arquivo=NBCPP01(R2).doc"
+  },
+  {
+   "nome": "NBC TP 01",
+   "assunto": "Perícia contábil",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTP01(R2)&arquivo=NBCTP01(R2).doc"
+  },
+  {
+   "nome": "ITP 01",
+   "assunto": "Apuração de haveres",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/ITP01&arquivo=ITP_01_Apuracao%20de%20Haveres.docx"
+  },
+  {
+   "nome": "NBC TDS 01",
+   "assunto": "Divulgações de sustentabilidade: requisitos gerais",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2024/NBCTDS01&arquivo=NBCTDS_01.doc"
+  },
+  {
+   "nome": "NBC TDS 02",
+   "assunto": "Divulgações relacionadas ao clima",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2024/NBCTDS02&arquivo=NBCTDS_02.doc"
+  },
+  {
+   "nome": "NBC TAS 5000",
+   "assunto": "Asseguração de sustentabilidade",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTAS5000&arquivo=NBCTAS5000.docx"
+  },
+  {
+   "nome": "Constituição Federal",
+   "assunto": "Constituição da República, 1988",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  },
+  {
+   "nome": "Lei 6.404/1976",
+   "assunto": "Sociedades por ações",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"
+  },
+  {
+   "nome": "Lei 4.320/1964",
+   "assunto": "Normas gerais de direito financeiro",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+  },
+  {
+   "nome": "Lei Complementar 101/2000",
+   "assunto": "Lei de Responsabilidade Fiscal",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+  },
+  {
+   "nome": "Lei 5.172/1966",
+   "assunto": "Código Tributário Nacional",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+  },
+  {
+   "nome": "Decreto-Lei 5.452/1943",
+   "assunto": "Consolidação das Leis do Trabalho (CLT)",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+  },
+  {
+   "nome": "Lei 10.406/2002",
+   "assunto": "Código Civil",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  },
+  {
+   "nome": "Código de Processo Civil",
+   "assunto": "Lei 13.105/2015",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
+  },
+  {
+   "nome": "Lei 14.133/2021",
+   "assunto": "Licitações e contratos administrativos",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+  },
+  {
+   "nome": "Lei Complementar 123/2006",
+   "assunto": "Estatuto da Micro e Pequena Empresa e Simples Nacional",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm"
+  },
+  {
+   "nome": "Lei Complementar 214/2025",
+   "assunto": "IBS, CBS e Imposto Seletivo",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
+  },
+  {
+   "nome": "Decreto-Lei 9.295/1946",
+   "assunto": "Conselhos de contabilidade e profissão contábil",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del9295.htm"
+  },
+  {
+   "nome": "MCASP",
+   "assunto": "Manual de Contabilidade Aplicada ao Setor Público",
+   "versao": null,
+   "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+  },
+  {
+   "nome": "Edital 2026.3",
+   "assunto": "Conteúdo programático do exame",
+   "versao": null,
+   "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc-edital-2026.3-05.10.2026.pdf"
+  }
+ ]
+}
