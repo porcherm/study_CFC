@@ -117,3 +117,46 @@ test("custo-volume-lucro e amortização respondem na hora", async ({ page }) =>
   await page.goto("/treino/nada");
   await expect(page.getByRole("heading", { name: "Treino não encontrado" })).toBeVisible();
 });
+
+const comentario = (p: Page) => p.locator(".comentario");
+test("comentário: aparece só depois de corrigir, com selo, contas e norma; o que diverge fica retido", async ({ page }) => {
+  await page.goto("/questao/2024.1-23");
+  await page.getByRole("radio").first().check({ force: true });
+  await expect(comentario(page)).toHaveCount(0);
+  await page.getByRole("button", { name: "Conferir" }).click();
+  await expect(comentario(page)).toContainText("Comentário gerado por IA, não oficial");
+  await expect(comentario(page)).toContainText("Por que a B está certa.");
+  await expect(comentario(page).locator("li b")).toHaveText(["A", "C", "D"]);
+  await expect(comentario(page).getByRole("link", { name: "NBC TG 01" })).toHaveAttribute("href", /cfc\.org\.br/);
+  await foto(page, "comentario");
+  for (const [id, aviso] of [["2024.2-38", true], ["2024.2-37", false]] as const) {
+    await page.goto(`/questao/${id}`);
+    await page.getByRole("radio").first().check({ force: true });
+    await page.getByRole("button", { name: "Conferir" }).click();
+    await expect(page.locator(".correcao")).toBeVisible();
+    await expect(comentario(page)).toHaveCount(0);
+    await expect(page.getByText("está em revisão")).toHaveCount(aviso ? 1 : 0);
+  }
+});
+
+test("comentário: no treino, as letras acompanham a ordem da tela", async ({ page }) => {
+  await page.goto("/simulados/novo");
+  await page.getByText("Mais filtros").click();
+  await page.getByLabel("Provas a partir de").selectOption("2024");
+  await page.getByRole("button", { name: "Começar com 10 questões" }).click();
+  let vistos = 0;
+  for (let n = 1; n <= 8; n++) {
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(`${n} de 10`);
+    await page.keyboard.press("a");
+    await page.getByRole("button", { name: "Conferir" }).click();
+    await expect(page.locator(".correcao")).toBeVisible();
+    if (await comentario(page).count()) {
+      const certa = await page.locator(".alt.certa .letra").innerText();
+      await expect(comentario(page)).toContainText(`Por que a ${certa} está certa.`);
+      await expect(comentario(page).locator("li b")).toHaveText([..."ABCD"].filter((l) => l !== certa));
+      vistos++;
+    }
+    await page.getByRole("button", { name: "Próxima" }).click();
+  }
+  expect(vistos).toBeGreaterThan(3);
+});

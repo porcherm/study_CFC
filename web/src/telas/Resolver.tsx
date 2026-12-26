@@ -177,7 +177,7 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
             </fieldset>
           )}
           {corrigida && (
-            <SobreQuestao q={q} errou={!q.anulada && !!resposta?.letra && resposta.letra !== q.gabarito}>
+            <SobreQuestao q={q} ordem={ordem} errou={!q.anulada && !!resposta?.letra && resposta.letra !== q.gabarito}>
               {revisando && !q.anulada && !resposta?.letra && <p className="faixa">Você deixou esta questão em branco.</p>}
               {q.ordem_sorteada && s.modo === "oficial" && <p className="apoio">A ordem das alternativas é nossa: o arquivo oficial não tem letras.</p>}
             </SobreQuestao>

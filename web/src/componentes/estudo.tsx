@@ -1,12 +1,13 @@
-import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { Suspense, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router";
-import { edicaoDaQuestao, nomeEdicao, urlRecorte, useConteudoDeEstudo, useIndice, type Questao } from "../dados/conteudo.ts";
+import { edicaoDaQuestao, nomeEdicao, urlRecorte, useConteudoDeEstudo, useIndice, type Comentario, type Questao } from "../dados/conteudo.ts";
 import { alternar, anotar, avulsas, criarCartoesDeQuestoes, favoritos, grifos, idDoCartao, motivos, notas, proprios, topicos, type Grifo } from "../dados/estudo.ts";
 import { criarSessao, historico, minutosPara, novaSemente, useSessoes } from "../dados/sessoes.ts";
 import { disponiveis, sortear } from "../nucleo/sorteio.ts";
 import { ESTADOS, type Dominio, type EstadoTopico } from "../nucleo/dominio.ts";
 import type { Lado } from "../nucleo/cartoes.ts";
 import { MOTIVOS } from "../nucleo/erros.ts";
+import { LETRAS, type Letra } from "../nucleo/tipos.ts";
 import { Icone, Janela } from "./basicos.tsx";
 import { Marcado } from "./QuestaoTexto.tsx";
 
@@ -46,8 +47,26 @@ export function Normas({ nomes }: { nomes: readonly string[] }) {
   });
 }
 
+/** A letra mostrada é a da tela: no simulado, as alternativas mudam de ordem. */
+function Comentada({ c, gabarito, ordem }: { c: Comentario; gabarito: Letra; ordem: readonly Letra[] }) {
+  return (
+    <div className="comentario">
+      <h2>Comentário</h2>
+      <p className="selo">Comentário gerado por IA, não oficial. Ainda não revisado por uma pessoa.</p>
+      <p><b>Por que a {LETRAS[ordem.indexOf(gabarito)]} está certa.</b> {c.certa}</p>
+      {c.conta && <p><b>Conta.</b> {c.conta}</p>}
+      <h3>Por que as outras estão erradas</h3>
+      <ul>{ordem.map((l, i) => c.erradas[l] && <li key={l}><b>{LETRAS[i]}</b><span>{c.erradas[l]}</span></li>)}</ul>
+      {c.norma && <p><b>Norma.</b> <Suspense fallback={c.norma}>{c.norma.split("; ").map((n, i) => {
+        const nome = n.split(",", 1)[0];
+        return <span key={n}>{i > 0 && "; "}<Normas nomes={[nome]} />{n.slice(nome.length)}</span>;
+      })}</Suspense></p>}
+    </div>
+  );
+}
+
 /** Tudo o que aparece depois de corrigir a questão. */
-export function SobreQuestao({ q, errou, children }: { q: Questao; errou: boolean; children?: ReactNode }) {
+export function SobreQuestao({ q, errou, ordem = LETRAS, children }: { q: Questao; errou: boolean; ordem?: readonly Letra[]; children?: ReactNode }) {
   const { edicoes, temas } = useIndice();
   const [original, setOriginal] = useState(false);
   const motivo = motivos.usar()[q.id], temCartao = proprios.usar().lista.some((c) => c.id === idDoCartao(q.id));
@@ -57,6 +76,8 @@ export function SobreQuestao({ q, errou, children }: { q: Questao; errou: boolea
       {children}
       {q.anulada && <p className="faixa">Questão anulada pela banca. Vale ponto para todos.</p>}
       {q.vigencia !== "vigente" && <p className="faixa"><Icone nome="aviso" /><span><b>{q.vigencia === "desatualizada" ? "Questão desatualizada." : "Pode estar desatualizada."}</b> {q.vigencia_motivo}</span></p>}
+      {q.comentario && <Comentada c={q.comentario} gabarito={q.gabarito!} ordem={ordem} />}
+      {q.revisar_comentario && <p className="apoio">O comentário desta questão está em revisão.</p>}
       {errou && (
         <fieldset className="segmentos quatro">
           <legend>Por que você errou?</legend>

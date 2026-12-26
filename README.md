@@ -1,7 +1,7 @@
 # Estudo para o Exame de Suficiência do CFC
 
 Plataforma de estudo com as provas oficiais do Exame de Suficiência (Bacharel em Ciências Contábeis).
-Pronto até aqui: o banco de questões (Fase 0), o site para resolver provas e simulados (Fase 1) e a parte de estudo (Fase 2): trilhas com aulas, cartões com repetição espaçada, caderno de erros, edital, plano, biblioteca e desempenho. O resultado da importação está em [pipeline/relatorio.md](pipeline/relatorio.md) e as escolhas, em [DECISOES.md](DECISOES.md).
+Pronto até aqui: o banco de questões (Fase 0), o site para resolver provas e simulados (Fase 1), a parte de estudo (Fase 2): trilhas com aulas, cartões com repetição espaçada, caderno de erros, edital, plano, biblioteca e desempenho, e o treino prático com os comentários das provas da FGV (Fase 3). O resultado da importação está em [pipeline/relatorio.md](pipeline/relatorio.md) e as escolhas, em [DECISOES.md](DECISOES.md).
 
 ## Preparar
 
@@ -58,7 +58,7 @@ Para abrir no celular, na mesma rede Wi-Fi: `npm run dev -- --host` e use o ende
 | `dados/correcoes.json` | trechos corrigidos à mão, conferidos no PDF original |
 | `dados/estatisticas.json` | questões por disciplina e tema, e pesos recalculados |
 | `dados/calendario.json` | datas previstas das próximas provas, com a fonte |
-| `dados/estudo/` | aulas, cartões, glossário e normas; o formato está em [LEIAME.md](dados/estudo/LEIAME.md) |
+| `dados/estudo/` | aulas, cartões, glossário, normas e comentários das questões; o formato está em [LEIAME.md](dados/estudo/LEIAME.md) |
 | `web/src/nucleo/` | regras de sorteio, nota, tempo, revisão, domínio e plano, sem depender de tela |
 | `web/src/dados/` | o que é lido do banco e o que fica guardado no aparelho |
 | `web/src/telas/` | uma tela por arquivo |

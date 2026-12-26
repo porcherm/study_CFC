@@ -11,3 +11,9 @@ Cada arquivo de `aulas/` é uma disciplina. Cada `# tema` usa o mesmo nome de `d
 - `C`, `F`, `N`, `L` e `D`: cartões de conceito, fórmula, norma, lacuna e lançamento, no formato `frente | verso`. No lançamento, `fato | débitos | créditos`.
 
 Mudar a frente de um cartão cria um cartão novo: quem já o estudava recomeça a contagem dele.
+
+## Comentários das questões
+
+Cada arquivo de `comentarios/` é uma prova. Cada `## id` tem uma linha por campo: `Resposta`, `Certa`, uma para cada letra errada (`A`, `B`, `C` ou `D`, na ordem da prova oficial) e, se houver, `Conta` e `Norma`.
+
+A resposta foi dada sem ver o gabarito. Na preparação do site, `npm run conteudo` compara as duas: se forem iguais, o comentário é publicado; se não, a questão recebe `revisar_comentario` e o texto fica de fora. Questão anulada não tem comentário. Não escreva letras de alternativas no meio do texto, porque a ordem muda nos simulados.

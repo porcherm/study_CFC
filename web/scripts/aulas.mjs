@@ -36,3 +36,31 @@ export function lerAulas(pasta) {
 
 export const lerGlossario = (arquivo) => readFileSync(arquivo, "utf8").trim().split(/\r?\n/)
   .map((l) => { const i = l.indexOf(": "); return { termo: l.slice(0, i), texto: l.slice(i + 2) }; });
+
+const LETRAS = ["A", "B", "C", "D"];
+export function lerComentarios(pasta) {
+  const lidos = {};
+  for (const arquivo of readdirSync(pasta).filter((f) => f.endsWith(".md")).sort()) {
+    for (const parte of readFileSync(new URL(arquivo, pasta), "utf8").replace(/\r/g, "").split(/^## /m).slice(1)) {
+      const [id, ...linhas] = parte.trim().split("\n"), campos = {};
+      for (const l of linhas.filter(Boolean)) {
+        const m = /^(Resposta|Certa|[A-D]|Conta|Norma): (\S.*)$/.exec(l);
+        if (!m || m[1] in campos) throw new Error(`comentário ${id}, linha inválida ou repetida: ${l}`);
+        campos[m[1]] = m[2].replaceAll("R$ ", "R$\u00a0");
+      }
+      const { Resposta: resposta, Certa: certa, Conta: conta, Norma: norma, ...erradas } = campos;
+      if (id in lidos || !certa || Object.keys(erradas).sort().join() !== LETRAS.filter((l) => l !== resposta).join())
+        throw new Error(`comentário ${id}: repetido ou incompleto`);
+      lidos[id] = { resposta, certa, erradas, conta, norma };
+    }
+  }
+  return lidos;
+}
+
+/** Só publica o comentário que chegou à mesma resposta do gabarito oficial. */
+export function comentar(q, comentarios) {
+  const c = comentarios[q.id];
+  if (!c || q.anulada) return {};
+  const { resposta, ...comentario } = c;
+  return resposta === q.gabarito ? { comentario } : { revisar_comentario: true };
+}

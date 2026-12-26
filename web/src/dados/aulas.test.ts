@@ -1,8 +1,8 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import katex from "katex";
 import { expect, test } from "vitest";
 // @ts-expect-error script sem tipos
-import { lerAulas, lerGlossario } from "../../scripts/aulas.mjs";
+import { comentar, lerAulas, lerComentarios, lerGlossario } from "../../scripts/aulas.mjs";
 import { blocos, textoPuro, trechos, type Trecho } from "../componentes/marcacao.ts";
 import { esconder, revelar, temLacuna, type Cartao } from "../nucleo/cartoes.ts";
 
@@ -62,4 +62,20 @@ test("todo o texto é lido sem sobra de marcação e as fórmulas são válidas"
 test("glossário em ordem alfabética, sem repetição", () => {
   const g = lerGlossario(new URL("estudo/glossario.md", dados)).map((x: any) => x.termo);
   expect(g).toEqual([...new Set(g)].sort((a: any, b: any) => a.localeCompare(b, "pt-BR")));
+});
+
+test("comentários: só publica o que bate com o gabarito, e nunca o de questão anulada", () => {
+  const c = { "x-1": { resposta: "B", certa: "certa", erradas: {} } };
+  expect(comentar({ id: "x-1", gabarito: "B" }, c)).toEqual({ comentario: { certa: "certa", erradas: {} } });
+  expect(comentar({ id: "x-1", gabarito: "D" }, c)).toEqual({ revisar_comentario: true });
+  expect(comentar({ id: "x-1", gabarito: null, anulada: true }, c)).toEqual({});
+  expect(comentar({ id: "x-2", gabarito: "B" }, c)).toEqual({});
+});
+
+test("toda questão válida da FGV tem comentário, sem citar letra de alternativa", () => {
+  const comentarios = lerComentarios(new URL("estudo/comentarios/", dados)) as Record<string, { certa: string; erradas: object; conta?: string }>;
+  const fgv = readdirSync(new URL("questoes/", dados)).map((f) => json(`questoes/${f}`)).filter((p) => p.edicao.banca === "FGV").flatMap((p) => p.questoes);
+  expect(Object.keys(comentarios).sort()).toEqual(fgv.filter((q) => q.status === "valida" && !q.anulada).map((q) => q.id).sort());
+  for (const [id, c] of Object.entries(comentarios))
+    for (const t of [c.certa, c.conta ?? "", ...Object.values(c.erradas)]) expect(t, id).not.toMatch(/\b(?:alternativas?|letras?|op[çc](?:ão|ões)) [A-D]\b|\b(?:na|da|a) [BCD] (?:é|está|diz)\b/i);
 });

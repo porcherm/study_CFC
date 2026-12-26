@@ -86,3 +86,14 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **O marca-texto usa a API de destaque do navegador**, sem mexer no texto da questão. Em navegador antigo o botão não aparece.
 - **CSV do Anki com frente, verso e baralho.** Lacuna e lançamento viram texto. Cartão feito de questão não sai no arquivo, porque depende de tabelas e figuras.
 - **Tudo continua só no aparelho.** A cópia em "Seus dados" leva o histórico para outro aparelho enquanto não há login.
+
+## Treino prático e comentários
+
+- **As contas do treino são feitas em centavos inteiros.** Somar com vírgula flutuante erraria centavos. Na amortização, o cálculo é exato e só o valor mostrado é arredondado.
+- **Os exercícios são sorteados por semente**, com valores nossos. Não são questões de prova e não entram no desempenho.
+- **No balancete, tocar vale tanto quanto arrastar.** No celular e no teclado, arrastar não é boa opção.
+- **Cada questão da FGV foi resolvida por IA sem ver o gabarito, e só depois comparada.** São 393 questões válidas de oito provas: 391 bateram e têm comentário. As outras duas (2025.1-49 e 2024.2-38) recebem `revisar_comentario` e não são publicadas. As sete anuladas ficam sem comentário.
+- **A comparação é refeita toda vez que o site é preparado.** Se o gabarito definitivo de 2026.3 mudar uma resposta, o comentário dela sai do ar sozinho.
+- **Resposta igual ao gabarito não prova que a explicação está certa.** Por isso o selo "gerado por IA, não oficial" fica em todos até uma pessoa revisar. O item da norma só é citado quando havia segurança; os itens não foram conferidos um a um no texto oficial.
+- **As letras do comentário seguem a ordem da tela**, porque o simulado embaralha as alternativas. O texto nunca cita letra.
+- **Sem tutor de IA.** Ele tem custo por uso e depende de aprovação.

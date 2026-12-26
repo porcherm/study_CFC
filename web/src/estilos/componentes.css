@@ -120,6 +120,9 @@ b, strong { font-weight: 600; }
 .contabil thead th { vertical-align: bottom; }
 .numerado { font-size: var(--texto-base); } .numerado p { display: grid; grid-template-columns: 2rem 1fr; } .numerado p > :first-child { color: var(--chumbo); font-size: var(--texto-nota); text-align: right; padding-right: var(--espaco-2); }
 .correcao { margin-top: var(--espaco-6); display: grid; gap: var(--espaco-2); justify-items: start; } .correcao .faixa { width: 100%; margin: 0; }
+.comentario { width: 100%; display: grid; gap: var(--espaco-3); margin-bottom: var(--espaco-4); } .comentario > * { margin: 0; justify-self: start; overflow-wrap: anywhere; }
+.pagina .comentario :is(h2, .selo) { margin: 0; } .comentario h3 { font-size: var(--texto-base); }
+.comentario ul { list-style: none; padding: 0; display: grid; gap: var(--espaco-2); } .comentario li { display: flex; gap: var(--espaco-3); }
 
 /* Mapa: folha de respostas */
 .mapa { list-style: none; padding: 0; margin: var(--espaco-3) 0 var(--espaco-4); display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--toque), 1fr)); gap: var(--espaco-2); }
@@ -270,7 +273,7 @@ details { margin-top: var(--espaco-4); } summary { min-height: var(--toque); dis
   .moldura > .pagina { margin: 0; padding: var(--espaco-8) var(--espaco-12); max-width: 52rem; }
   .notas { bottom: 0; } .contas-t { grid-template-columns: repeat(3, 1fr); } .grupos { grid-template-columns: 1fr 1fr; }
   .mesa:has(> section) { display: grid; grid-template-columns: 1fr 1fr; gap: var(--espaco-6); align-items: start; } .mesa > section + .grupos { grid-template-columns: 1fr; gap: var(--espaco-3); position: sticky; top: var(--espaco-4); }
-  .filtros { grid-template-columns: repeat(4, 1fr); } .segmentos.quatro div { grid-template-columns: repeat(4, 1fr); } .segmentos.quatro label:nth-child(n+3) { border-top: 0; } .segmentos.quatro label + label { border-left: var(--traco) solid var(--contorno); }
+  .filtros { grid-template-columns: repeat(4, 1fr); } .segmentos.quatro div { grid-template-columns: repeat(4, 1fr); } .segmentos.quatro label:nth-child(n+3) { border-top: 0; } .segmentos.quatro label:nth-child(n+2) { border-left: var(--traco) solid var(--contorno); }
   .grifar { bottom: 96px; } .aula.exemplo { margin-inline: 0; } .tema-topo { grid-template-columns: auto 1fr; align-items: center; }
   .publica { padding-top: var(--espaco-12); }
   .so-celular { display: none !important; }

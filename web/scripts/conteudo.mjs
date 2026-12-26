@@ -2,7 +2,7 @@
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { lerAulas, lerGlossario } from "./aulas.mjs";
+import { comentar, lerAulas, lerComentarios, lerGlossario } from "./aulas.mjs";
 
 const raiz = new URL("../../", import.meta.url);
 const dados = new URL("dados/", raiz);
@@ -15,7 +15,8 @@ mkdirSync(new URL("provas/", saida), { recursive: true });
 
 const provas = readdirSync(new URL("questoes/", dados)).filter((f) => f.endsWith(".json")).map((f) => ler(`questoes/${f}`))
   .sort((a, b) => b.edicao.data_prova.localeCompare(a.edicao.data_prova));
-const edicoes = [], questoes = [];
+const edicoes = [], questoes = [], comentarios = lerComentarios(new URL("estudo/comentarios/", dados)), emRevisao = [];
+let comentadas = 0;
 let semFigura = 0;
 for (const p of provas) {
   const { id, ano, numero, banca, data_prova, reaplicacao, fonte_url } = p.edicao;
@@ -25,7 +26,11 @@ for (const p of provas) {
     total: visiveis.length, anuladas: visiveis.filter((q) => q.anulada).length,
     a_conferir: visiveis.filter((q) => q.vigencia !== "vigente").length, ordem_sorteada: visiveis.some((q) => q.ordem_sorteada),
   });
-  gravar(`provas/${id}.json`, visiveis.map(({ status, motivos, origem_classificacao, ...q }) => q));
+  gravar(`provas/${id}.json`, visiveis.map(({ status, motivos, origem_classificacao, ...q }) => {
+    const extra = comentar(q, comentarios);
+    if (extra.comentario) comentadas++; else if (extra.revisar_comentario) emRevisao.push(q.id);
+    return { ...q, ...extra };
+  }));
   for (const q of visiveis) {
     questoes.push({
       id: q.id, disciplina: q.disciplina, tema: q.tema, banca, ano, dificuldade: q.dificuldade, anulada: q.anulada,
@@ -55,4 +60,5 @@ gravar("indice.json", {
 });
 gravar("cartoes.json", cartoes);
 gravar("estudo.json", { aulas, edital, glossario: lerGlossario(new URL("estudo/glossario.md", dados)), normas: ler("estudo/normas.json") });
-console.log(`conteúdo: ${edicoes.length} provas, ${questoes.length} questões, ${Object.keys(aulas).length} aulas, ${cartoes.length} cartões` + (semFigura ? `; ${semFigura} figuras faltando, rode "importar.py montar"` : ""));
+console.log(`conteúdo: ${edicoes.length} provas, ${questoes.length} questões, ${Object.keys(aulas).length} aulas, ${cartoes.length} cartões, ${comentadas} comentários` + (semFigura ? `; ${semFigura} figuras faltando, rode "importar.py montar"` : ""));
+if (emRevisao.length) console.log(`revisar_comentario (resposta diferente do gabarito, não publicados): ${emRevisao.join(", ")}`);

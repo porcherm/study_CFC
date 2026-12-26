@@ -224,6 +224,7 @@ test("busca, favoritas e grifo", async ({ page }) => {
   await expect(page.getByRole("status")).toHaveText(/^\d+ questões\.$/);
   expect(Number((await page.getByRole("status").innerText()).split(" ")[0])).toBeLessThan(200);
   await page.getByRole("listitem").first().getByRole("link").click();
+  await expect(page.getByRole("button", { name: "Conferir" })).toBeVisible();
   await page.goBack();
   await expect(page.getByRole("searchbox")).toHaveValue("ponto de equilibrio");
 
