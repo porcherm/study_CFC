@@ -26,6 +26,7 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **Texto de apoio separado** (`apoio_md`) quando serve a mais de uma questão. Ele se repete em cada uma, para a questão funcionar sozinha.
 - **Leitura errada se corrige em `dados/correcoes.json`**, com o motivo, e nunca no arquivo gerado.
 - **Recorte da 2020.1 sem as opções.** O original mostra a resposta certa, então a imagem para no fim do enunciado.
+- **2023.1-20 ganhou os dados da questão 19 como texto de apoio.** Ela pede "a resolução da questão anterior" e, sorteada sozinha, não teria solução. Foi a única assim nas 34 provas.
 
 ## Classificação
 
@@ -54,3 +55,12 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **A prévia (`web/design/`) é HTML simples**, sem dependências. Vira componente React depois da aprovação.
 - **Tokens e as três telas-chave aprovados em 25/12/2026.** Próximo passo da Fase 1: criar o app em `web/` (React, TypeScript, Vite e Tailwind) e fazer as demais telas a partir da prévia.
 - **O projeto sai do OneDrive antes de instalar as dependências do site**, para não sincronizar `node_modules`.
+
+## Provas e simulados
+
+- **As regras ficam em `web/src/nucleo/`**, sem depender de tela, rede ou banco. Os testes usam as 1.700 questões reais.
+- **Simulado de 50 segue os pesos exatos.** Nos rápidos (5, 10 e 20), a parte inteira do peso é fixa e o resto é sorteado, para nenhuma disciplina ficar sempre de fora.
+- **As questões a evitar fazem parte do pedido salvo.** Sem isso, a mesma semente daria provas diferentes para pessoas com históricos diferentes, e o link compartilhado não funcionaria.
+- **A resposta é salva pela letra original**, mesmo com as alternativas embaralhadas. Corrigir não depende da ordem mostrada.
+- **Aprovação em simulado de outro tamanho:** metade das questões, arredondada para cima.
+- **O cronômetro guarda instantes, não uma contagem.** Recarregar a página ou bloquear o celular não muda o tempo.

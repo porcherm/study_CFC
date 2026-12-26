@@ -31,6 +31,12 @@ PYTHONUTF8=1 .venv/Scripts/python.exe -m pytest -n 4 pipeline/tests
 
 O `PYTHONUTF8=1` é necessário quando a pasta do projeto tem acento no caminho. Os testes que releem as provas só rodam depois de `baixar`.
 
+As regras de sorteio, nota e tempo ficam em `web/src/nucleo/` e rodam com o Node, sem instalar nada:
+
+```bash
+node --test "web/src/nucleo/*.test.ts"
+```
+
 ## Onde fica cada coisa
 
 | Caminho | Conteúdo |
