@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import { Icone, useTitulo } from "../componentes/basicos.tsx";
 import { TEM_NUVEM, useConta } from "../dados/conta.ts";
+import { Anel, Contar, Semana } from "../componentes/vida.tsx";
 import { dataBR, diasAte, useIndice } from "../dados/conteudo.ts";
 import { lembretes, meta, useAtividade, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
 import { useSessoes } from "../dados/sessoes.ts";
@@ -19,7 +20,7 @@ export function Inicio() {
   const aberta = sessoes.find((s) => !s.finalizadaEm);
   const feitas = sessoes.filter((s) => s.resultado).sort((a, b) => b.finalizadaEm! - a.finalizadaEm!);
   const ultima = feitas[0], r = useResumo(), cartoes = useVencidos(), refazer = useRefazer(), erros = r.errosDeHoje.length;
-  const { questoes: alvo } = meta.usar(), { questoesHoje, seguidos } = useAtividade(), { atual: plano, dias: agenda } = usePlano(r);
+  const { questoes: alvo } = meta.usar(), { questoesHoje, seguidos, total } = useAtividade(), { atual: plano, dias: agenda } = usePlano(r);
   const comPlano = !!plano && agenda.length > 0, prontos = plano?.hoje?.prontos ?? [], falta = comPlano && agenda[0].blocos.some((_, i) => !prontos.includes(i));
   const { avisar } = lembretes.usar(), inscricao = proxima && avisar ? avisoDeInscricao(proxima, chaveDia(Date.now())) : null;
   const dias = proxima ? diasAte(proxima.data_prova) : 0;
@@ -27,14 +28,21 @@ export function Inicio() {
     <>
       <div className="linha-topo"><h1>Início</h1><Link className="botao ir-conta" to={TEM_NUVEM && conta.estado === "fora" ? "/entrar" : "/conta"}><Icone nome="conta" />{TEM_NUVEM && conta.estado === "fora" ? "Entrar" : "Conta"}</Link></div>
       <div className="com-painel"><div>
-      {proxima && (
-        <p className="contagem">
-          <b className="titulo">{dias}</b>
-          <span>{dias === 1 ? "dia" : "dias"} até a prova<br />
-            <a className="apoio" href={proxima.fonte_url}>{proxima.status_data === "prevista" ? "Prevista para" : "Marcada para"} {dataBR(proxima.data_prova)}</a>
-          </span>
-        </p>
-      )}
+      <section className="capa" aria-label="Seu ritmo">
+        <div className="capa-topo">
+          {proxima ? (
+            <p className="contagem">
+              <b className="titulo"><Contar n={dias} /></b>
+              <span>{dias === 1 ? "dia" : "dias"} até a prova<br />
+                <a className="apoio" href={proxima.fonte_url}>{proxima.status_data === "prevista" ? "Prevista para" : "Marcada para"} {dataBR(proxima.data_prova)}</a>
+              </span>
+            </p>
+          ) : <p>A próxima prova ainda não tem data.</p>}
+          <div className="meta-anel"><div><Anel parte={questoesHoje / alvo} /><b className="titulo"><Contar n={questoesHoje} /></b></div><b>Meta de hoje</b><span className="apoio">{questoesHoje} de {alvo} questões</span></div>
+        </div>
+        <Semana total={total} />
+        {seguidos > 1 && <p className="seguidos">{seguidos} dias seguidos de estudo</p>}
+      </section>
       {proxima && inscricao && (
         <p className="faixa"><Icone nome="aviso" /><span>
           {inscricao === "aberta" ? `Época de inscrição: até ${dataBR(proxima.inscricao_fim!)}.` : `Inscrições de ${dataBR(proxima.inscricao_inicio!)} a ${dataBR(proxima.inscricao_fim!)}.`}
@@ -75,11 +83,6 @@ export function Inicio() {
       </section>
       {falta && (aberta || cartoes > 0 || erros > 0) && <><h2>Hoje no seu plano</h2><Hoje blocos={agenda[0].blocos} prontos={prontos} /></>}
       </div><div>
-      <div className="meta">
-        <p><b>Meta de hoje</b> <span>{questoesHoje} de {alvo} questões</span></p>
-        <div className="progresso" aria-hidden="true"><i style={{ width: `${Math.min(100, (100 * questoesHoje) / alvo)}%` }} /></div>
-        {seguidos > 1 && <p className="apoio">{seguidos} dias seguidos de estudo.</p>}
-      </div>
       <ul className="pautado">
         {ultima?.resultado && (
           <li><Link className="registro" to={`/simulado/${ultima.id}/resultado`}>

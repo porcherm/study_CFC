@@ -6,6 +6,7 @@ import { Carregando, Falha } from "./componentes/basicos.tsx";
 import { Moldura } from "./componentes/Moldura.tsx";
 import "./estilos/tailwind.css";
 import "./estilos/componentes.css";
+import "./estilos/vida.css";
 import { retomarConta } from "./dados/conta.ts";
 import { Publica } from "./telas/Publica.tsx";
 

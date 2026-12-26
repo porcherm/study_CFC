@@ -1,3 +1,4 @@
+import { useRef } from "react";
 import type { Questao } from "../dados/conteudo.ts";
 import { LETRAS, type Letra } from "../nucleo/tipos.ts";
 import { Icone } from "./basicos.tsx";
@@ -10,9 +11,11 @@ interface Props {
 
 /** A tela mostra A a D pela posição; por dentro vale a letra original da banca. */
 export function Alternativas({ q, ordem, escolhida, corrigida, riscadas = [], aoEscolher, aoRiscar }: Props) {
+  // Só festeja ou acusa na hora da correção, não a cada vez que a questão é revista.
+  const jaCorrigida = useRef(corrigida);
   if (corrigida)
     return (
-      <ul className="alternativas" aria-label="Alternativas corrigidas">
+      <ul className={`alternativas ${jaCorrigida.current ? "" : "viva"}`} aria-label="Alternativas corrigidas">
         {ordem.map((l, i) => {
           const certa = l === q.gabarito, minha = l === escolhida;
           const errada = minha && !certa && !q.anulada;

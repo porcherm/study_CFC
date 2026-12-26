@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router";
 import { Alternativas } from "../componentes/Alternativas.tsx";
 import { Carregando, Falha, Icone, Janela, useTitulo } from "../componentes/basicos.tsx";
@@ -32,7 +32,7 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
   const [janela, setJanela] = useState<null | "mapa" | "ferramentas" | "fim">(null);
   const [aviso, setAviso] = useState("");
   const topo = useRef<HTMLHeadingElement>(null);
-  const entrou = useRef(Date.now());
+  const entrou = useRef(Date.now()), sentido = useRef("32px");
 
   const revisando = s.finalizadaEm !== null;
   const q = questoes.get(s.ids[s.atual])!;
@@ -60,6 +60,7 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
 
   const irPara = (i: number | undefined) => {
     if (i === undefined) return;
+    sentido.current = i < s.atual ? "-32px" : "32px";
     marcarTempo();
     mudarSessao(s.id, () => ({ atual: i }));
     setJanela(null);
@@ -100,6 +101,9 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
     entrou.current = Date.now();
   };
 
+  // Conta só na questão que acabou de ser conferida.
+  const quebra = [...s.conferidas].reverse().findIndex((i) => !s.acertos?.[i]);
+  const seguidas = revisando || s.conferidas.at(-1) !== q.id ? 0 : quebra < 0 ? s.conferidas.length : quebra;
   const falta = !s.real && !corrigida;
   const principal = falta && resposta?.letra ? { texto: "Conferir", acao: conferir }
     : proxima !== undefined ? { texto: "Próxima", acao: () => irPara(proxima) }
@@ -155,7 +159,7 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
           <button className="botao principal" autoFocus onClick={alternarPausa}>Continuar</button>
         </main>
       ) : (
-        <main className="pagina questao" key={q.id}>
+        <main className="pagina questao" key={q.id} style={{ "--de": sentido.current } as CSSProperties}>
           <FalhaAoSalvar />
           <SemInternet />
           <div role="status">{aviso && <p className="faixa">{aviso}</p>}</div>
@@ -177,6 +181,7 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
               ))}</div>
             </fieldset>
           )}
+          {seguidas > 1 && <p className="seguidas" role="status">{seguidas} certas seguidas</p>}
           {corrigida && (
             <SobreQuestao q={q} ordem={ordem} errou={!q.anulada && !!resposta?.letra && resposta.letra !== q.gabarito}>
               {revisando && !q.anulada && !resposta?.letra && <p className="faixa">Você deixou esta questão em branco.</p>}

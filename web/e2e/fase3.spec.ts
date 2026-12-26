@@ -4,7 +4,7 @@ const pasta = process.env.CAPTURAS;
 const foto = async (p: Page, nome: string) => {
   expect(await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), nome).toBe(0);
   if (!pasta) return;
-  await p.evaluate(() => document.fonts.ready);
+  await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(1300);
   await p.waitForTimeout(250);
   await p.screenshot({ path: `${pasta}/${test.info().project.name}-${nome}.png`, fullPage: true });
 };
@@ -24,6 +24,7 @@ test("razonetes: lança os fatos, erra, corrige e os saldos conferem", async ({ 
   await page.getByRole("link", { name: /^Treino prático/ }).click();
   await foto(page, "treinos");
   await page.getByRole("link", { name: /^Razonetes/ }).click();
+  await page.locator(".fatos li").first().waitFor();
   const fatos = await page.locator(".fatos li").allTextContents(), v = fatos.map((f) => valores(f)[0]);
   await lancar(page, "Caixa", "Débito", v[0]);
   await page.getByRole("button", { name: "Conferir saldos" }).click();

@@ -15,7 +15,7 @@ const foto = async (p: Page, nome: string) => {
   await expect(p.locator("h1")).toBeAttached();
   await semRolagemLateral(p);
   if (!pasta) return;
-  await p.evaluate(() => document.fonts.ready);
+  await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(1300);
   await p.screenshot({ path: `${pasta}/${test.info().project.name}-${nome}.png` });
 };
 const finalizar = async (p: Page) => {
@@ -120,7 +120,7 @@ test("rápido: confere na hora, pausa e termina", async ({ page }) => {
   await expect(page.getByText("Chutes certos")).toBeVisible();
   await page.goto("/inicio");
   await expect(page.getByText("Última nota")).toBeVisible();
-  await expect(page.locator(".meta")).toContainText("5 de 10 questões");
+  await expect(page.locator(".capa")).toContainText("5 de 10 questões");
   await foto(page, "inicio");
 });
 
@@ -180,6 +180,7 @@ for (const parte of [0, 1, 2])
         const figuras = [...document.querySelectorAll<HTMLImageElement>(".figura")];
         await Promise.all(figuras.map((f) => f.decode().catch(() => ruins.push(`${id} figura`))));
         while (document.querySelector(".formula[aria-busy]")) await new Promise((r) => setTimeout(r, 20));
+        document.getAnimations().forEach((a) => a.finish()); // mede a tela parada, não no meio do deslize
         const raiz = document.documentElement, q = document.querySelector(".questao")!;
         if (raiz.scrollWidth > raiz.clientWidth || q.scrollWidth > q.clientWidth) ruins.push(id);
         // Número de tabela tem de ficar em uma linha só.

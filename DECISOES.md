@@ -124,4 +124,8 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 
 - **O conceito de livro contábil ficou.** A auditoria quase não achou vícios de página gerada; o trabalho foi de organização.
 - **Outros aplicativos de prova serviram de comparação**, pelas imagens públicas das lojas: Qconcursos, Gran Questões, TEC Concursos, OAB de Bolso, Simulado OAB, Becker e UWorld. Aproveitamos padrões, sem copiar texto nem visual: resumo por período, progresso visível nas listas, ferramentas em grade e conta no topo.
-- **Ficaram de fora:** ranking, medidor em arco, ilustração de pessoas e comentários de alunos.
+- **Ficaram de fora:** ranking, ilustração de pessoas e comentários de alunos.
+- **Segunda passada, com movimento, a pedido (26/12/2026).** Nos cantos, nas cores de apoio e nas animações, este pedido vale mais que o `prompt-design.md`. Paleta principal, fontes e razonete continuam.
+- **Referências:** Duolingo (botão com relevo, meta do dia, caminho de lições), Khan Academy (progresso por tema), Quizlet (cartão que vira) e Brilliant (resposta imediata). Só o padrão de uso foi aproveitado; não há mascote, vidas nem confete.
+- **O movimento responde a algo que a pessoa fez** ou mostra para onde ela foi. É todo em CSS, em `web/src/estilos/vida.css`, sem biblioteca nova; só os números que contam usam script (`web/src/componentes/vida.tsx`).
+- **Quem pede menos movimento no sistema vê tudo parado**, e a impressão também sai sem animação.

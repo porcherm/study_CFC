@@ -3,6 +3,7 @@ import { Link, useParams, useSearchParams } from "react-router";
 import { Alternativas } from "../componentes/Alternativas.tsx";
 import { Carregando, Falha, Icone, Janela, useTitulo } from "../componentes/basicos.tsx";
 import { Lancamento, SeloIA, Texto } from "../componentes/estudo.tsx";
+import { Ficha } from "../componentes/vida.tsx";
 import { Marcado } from "../componentes/QuestaoTexto.tsx";
 import { baixar, importar, lerLado, nomeDoBaralho, novoId, paraLinhas } from "../dados/baralhos.ts";
 import { useIndice, useQuestoes, type Questao } from "../dados/conteudo.ts";
@@ -31,7 +32,7 @@ export function Cartoes() {
         const v = vencidos(r, cs.map((c) => c.id), agora).length, novos = cs.filter((c) => !r[c.id]).length;
         return (
           <li key={b}><Link className="registro" to={`/cartoes/baralho/${encodeURIComponent(b)}`}>
-            <span><b>{nomeDoBaralho(b, disciplinas)}</b><span className="apoio">{quantos(cs.length, "cartão", "cartões")}{novos > 0 && `, ${quantos(novos, "novo", "novos")}`}</span></span>
+            <Ficha disciplina={b} /><span><b>{nomeDoBaralho(b, disciplinas)}</b><span className="apoio">{quantos(cs.length, "cartão", "cartões")}{novos > 0 && `, ${quantos(novos, "novo", "novos")}`}</span></span>
             {v > 0 && <span className="valor titulo">{v}<span className="so-leitor"> para revisar</span></span>}<Icone nome="seta" />
           </Link></li>
         );

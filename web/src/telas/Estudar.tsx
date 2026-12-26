@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router";
 import { Icone, useTitulo } from "../componentes/basicos.tsx";
+import { Contar, Ficha } from "../componentes/vida.tsx";
 import { Anotacao, BarraDominio, Normas, SeletorEstado, SeloIA, Texto, usePraticar } from "../componentes/estudo.tsx";
 import { useConteudoDeEstudo, useIndice } from "../dados/conteudo.ts";
 import { procurar } from "../dados/busca.ts";
@@ -40,7 +41,7 @@ export function Estudar() {
           const meus = temas.filter((t) => t.disciplina === d.slug), vistos = meus.filter((t) => estado(t.slug) !== "nao_visto").length;
           return (
             <li key={d.slug}><Link className="registro" to={`/estudar/${d.slug}`}>
-              <span><b>{d.nome}</b><span className="apoio">{quantos(d.peso_simulado, "questão", "questões")} na prova. {vistos} de {meus.length} temas vistos</span><BarraDominio d={r.porDisciplina.get(d.slug)} /></span>
+              <Ficha disciplina={d.slug} /><span><b>{d.nome}</b><span className="apoio">{d.peso_simulado} na prova, {vistos} de {meus.length} temas vistos</span><BarraDominio d={r.porDisciplina.get(d.slug)} /></span>
               <Icone nome="seta" />
             </Link></li>
           );
@@ -55,15 +56,17 @@ export function Trilha() {
   const d = disciplinas.find((x) => x.slug === disciplina);
   useTitulo(d?.nome ?? "Disciplina não encontrada");
   if (!d) return <><h1>Disciplina não encontrada</h1><p><Link to="/estudar">Ver todas</Link></p></>;
+  const meus = temas.filter((t) => t.disciplina === d.slug), aqui = meus.find((t) => estado(t.slug) === "nao_visto");
   return (
     <>
       <p><Link to="/estudar">Estudar</Link></p>
       <h1>{d.nome}</h1>
       <p className="apoio">{quantos(d.peso_simulado, "questão", "questões")} em cada prova. Os temas seguem a ordem do edital.</p>
-      <ol className="pautado">
-        {temas.filter((t) => t.disciplina === d.slug).map((t) => (
-          <li key={t.slug}><Link className="registro" to={`/estudar/${d.slug}/${t.slug}`}>
-            <span><b>{t.nome}</b><span className="apoio">{ESTADOS.find(([e]) => e === estado(t.slug))![1]}. {t.aula ? "Com aula" : "Só questões"}</span><BarraDominio d={r.porTema.get(t.slug)} /></span>
+      <ol className="caminho">
+        {meus.map((t, i) => (
+          <li key={t.slug} className={`${estado(t.slug)} ${t === aqui ? "aqui" : ""}`}><Link className="registro" to={`/estudar/${d.slug}/${t.slug}`}>
+            <span className="no" aria-hidden="true">{["dominado", "revisado"].includes(estado(t.slug)) ? <Icone nome="certo" /> : i + 1}</span>
+            <span>{t === aqui && <span className="aqui-texto">{i ? "Continue aqui" : "Comece aqui"}</span>}<b>{t.nome}</b><span className="apoio">{ESTADOS.find(([e]) => e === estado(t.slug))![1]}. {t.aula ? "Com aula" : "Só questões"}</span><BarraDominio d={r.porTema.get(t.slug)} /></span>
             <Icone nome="seta" />
           </Link></li>
         ))}
@@ -123,7 +126,7 @@ export function Edital() {
     <>
       <p><Link to="/estudar">Estudar</Link></p>
       <h1>Edital</h1>
-      <p className="contagem"><b className="titulo">{Math.round((100 * vistos) / temas.length)}%</b><span>do edital visto<br /><span className="apoio">{vistos} de {temas.length} temas</span></span></p>
+      <p className="contagem"><b className="titulo"><Contar n={Math.round((100 * vistos) / temas.length)} />%</b><span>do edital visto<br /><span className="apoio">{vistos} de {temas.length} temas</span></span></p>
       <dl className="detalhes">{ESTADOS.map(([e, nome]) => <div key={e}><dt>{nome}</dt><dd>{conta(e)}</dd></div>)}</dl>
       <p className="apoio">O estado muda sozinho conforme você lê e responde. Se você escolher um, vale a sua escolha.</p>
       {disciplinas.map((d) => {

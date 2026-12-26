@@ -26,10 +26,16 @@
   --sobre-carbono: #ffffff;
   --verde-livro: #1b6b47;
   --estorno: #b3261e;
-  --marca-texto: #ffe066;
+  --marca-texto: #ffe066; /* grifo de quem estuda, sequência de estudo e "você está aqui" */
   --sobre-marca-texto: #14233b;
   --linha: #c3d3ca;      /* divisão entre blocos */
   --contorno: #6b7a8c;   /* borda de controle: 3:1 sobre Folha e Pauta */
+
+  --carbono-fundo: #17307a;  /* lateral da tecla */
+  --petroleo: #0f6673;
+  --capa: #14233b;
+  --sobre-capa: #ffffff;
+  --capa-apoio: #b9c7da;
 
   /* Tipo */
   --fonte-titulo: "Archivo", "Arial Narrow", Arial, sans-serif;
@@ -59,13 +65,16 @@
   --toque: 2.75rem;             /* 44: área mínima de toque */
 
   /* Forma */
-  --raio-controle: 4px;
+  --raio-controle: 10px;
+  --raio-cartao: 18px;
   --raio-papel: 0;              /* tabela e razonete */
   --traco: 1px;
   --traco-t: 2px;               /* as duas linhas do razonete */
   --sombra-janela: 0 8px 32px rgb(20 35 59 / 0.24); /* só em janela sobreposta */
 
-  /* Movimento: só em resposta a uma ação */
+  /* Movimento */
+  --suave: cubic-bezier(.2, .8, .2, 1);
+  --mola: cubic-bezier(.34, 1.56, .64, 1);
   --tempo-curto: 120ms;
   --tempo-longo: 200ms;
 }
@@ -86,6 +95,9 @@
   --estorno: #ff9c92;
   --linha: #33465f;
   --contorno: #7f90a6;
+  --carbono-fundo: #5a7fd6;
+  --petroleo: #6cc4d1;
+  --capa: #22385a;
 }
 
 @media (prefers-reduced-motion: reduce) {

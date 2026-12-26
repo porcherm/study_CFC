@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
 import { Link } from "react-router";
 import { Icone, Opcoes, Razonete, useTitulo } from "../componentes/basicos.tsx";
+import { Contar, Ficha } from "../componentes/vida.tsx";
 import { BarraDominio } from "../componentes/estudo.tsx";
 import { nomeCurto, useIndice } from "../dados/conteudo.ts";
 import { useAtividade, useEstados, useResumo } from "../dados/estudo.ts";
@@ -25,7 +26,7 @@ function Evolucao({ notas }: { notas: Sessao[] }) {
         <div className="area">
           <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points={ps.map((s, i) => `${x(i)},${y(s.resultado!.nota)}`).join(" ")} /></svg>
           {ps.map((s, i) => (
-            <Link key={s.id} to={`/simulado/${s.id}/resultado`} className={`ponto ${i === ps.length - 1 ? "ultimo" : ""} ${x(i) > 60 ? "a-esquerda" : ""}`} style={{ left: `${x(i)}%`, top: `${y(s.resultado!.nota)}%` }}
+            <Link key={s.id} to={`/simulado/${s.id}/resultado`} className={`ponto ${i === ps.length - 1 ? "ultimo" : ""} ${x(i) > 60 ? "a-esquerda" : ""}`} style={{ left: `${x(i)}%`, top: `${y(s.resultado!.nota)}%`, "--i": i } as CSSProperties}
               aria-label={`${s.titulo}, ${data(s.finalizadaEm!)}: ${s.resultado!.nota} de 50`}>
               <span className="dica" aria-hidden="true"><b>{s.resultado!.nota} de 50</b>{s.titulo}<br />{data(s.finalizadaEm!)}</span>
               {i === ps.length - 1 && <b className="valor" aria-hidden="true">{s.resultado!.nota}</b>}
@@ -52,7 +53,7 @@ function Atividade({ total }: { total: (dia: string) => number }) {
     <figure className="atividade">
       <figcaption>Você estudou em {quantos(ativos, "dia", "dias")} dos últimos {dias.length}.</figcaption>
       <div className="dias" aria-hidden="true">
-        {dias.map((d) => <i key={d} className={`n${nivel(total(d))}`} title={`${comoData(d).toLocaleDateString("pt-BR")}: ${total(d)}`} />)}
+        {dias.map((d, i) => <i key={d} style={{ "--i": i } as CSSProperties} className={`n${nivel(total(d))}`} title={`${comoData(d).toLocaleDateString("pt-BR")}: ${total(d)}`} />)}
       </div>
       <p className="apoio legenda" aria-hidden="true">Questões e cartões por dia: <i className="n0" /> nenhum <i className="n1" /> até 9 <i className="n2" /> até 24 <i className="n3" /> 25 ou mais</p>
     </figure>
@@ -67,9 +68,9 @@ function Resumo({ eventos }: { eventos: readonly Evento[] }) {
     <>
       <Opcoes titulo="Período" nome="periodo" valor={dias} aoMudar={setDias} opcoes={PERIODOS} />
       <dl className="numeros" aria-live="polite">
-        <div><dt>Respondidas</dt><dd>{e.length.toLocaleString("pt-BR")}</dd></div>
-        <div><dt>Certas</dt><dd>{certas.toLocaleString("pt-BR")}</dd></div>
-        <div><dt>Acerto</dt><dd>{e.length ? `${Math.round((100 * certas) / e.length)}%` : "–"}</dd></div>
+        <div><dt>Respondidas</dt><dd><Contar n={e.length} /></dd></div>
+        <div><dt>Certas</dt><dd><Contar n={certas} /></dd></div>
+        <div><dt>Acerto</dt><dd>{e.length ? <><Contar n={Math.round((100 * certas) / e.length)} />%</> : "–"}</dd></div>
       </dl>
     </>
   );
@@ -119,12 +120,12 @@ export function Desempenho() {
       {fracos.length > 0 && (
         <>
           <h2>Onde estudar rende mais</h2>
-          <ul className="pautado duas">{fracos.map((t) => <li key={t.slug}><Link className="registro" to={`/estudar/${t.disciplina}/${t.slug}`}><span><b>{t.nome}</b><BarraDominio d={r.porTema.get(t.slug)} /></span><Icone nome="seta" /></Link></li>)}</ul>
+          <ul className="pautado duas">{fracos.map((t) => <li key={t.slug}><Link className="registro" to={`/estudar/${t.disciplina}/${t.slug}`}><Ficha disciplina={t.disciplina} /><span><b>{t.nome}</b><BarraDominio d={r.porTema.get(t.slug)} /></span><Icone nome="seta" /></Link></li>)}</ul>
         </>
       )}
       <h2>Acerto por disciplina</h2>
       <p className="apoio">Conta a última resposta de cada questão.</p>
-      <ul className="pautado duas">{disciplinas.map((d) => <li key={d.slug}><Link className="registro" to={`/estudar/${d.slug}`}><span><b>{d.nome}</b><BarraDominio d={r.porDisciplina.get(d.slug)} vazio="Sem respostas" /></span><Icone nome="seta" /></Link></li>)}</ul>
+      <ul className="pautado duas">{disciplinas.map((d) => <li key={d.slug}><Link className="registro" to={`/estudar/${d.slug}`}><Ficha disciplina={d.slug} /><span><b>{d.nome}</b><BarraDominio d={r.porDisciplina.get(d.slug)} vazio="Sem respostas" /></span><Icone nome="seta" /></Link></li>)}</ul>
       <h2>Temas do edital</h2>
       <Razonete esquerda="Domina" direita="Falta" linhas={lados} />
       <p className="apoio">Domina: temas revisados ou dominados. <Link to="/edital">Ver o edital</Link></p>

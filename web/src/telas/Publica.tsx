@@ -4,6 +4,7 @@ import { Link } from "react-router";
 import { Alternativas } from "../componentes/Alternativas.tsx";
 import { useTitulo } from "../componentes/basicos.tsx";
 import { Rodape } from "../componentes/Moldura.tsx";
+import { Contar } from "../componentes/vida.tsx";
 import { Marcado } from "../componentes/QuestaoTexto.tsx";
 import { TEM_NUVEM } from "../dados/conta.ts";
 import { consultaProva, edicaoDaQuestao, nomeEdicao, useIndice } from "../dados/conteudo.ts";
@@ -22,7 +23,18 @@ export function Publica() {
   return (
     <main className="pagina publica">
       <header className="linha-topo marca-topo"><b className="titulo">Estudo para o Exame de Suficiência</b>{TEM_NUVEM && <Link to="/entrar">Entrar</Link>}</header>
-      <h1>Responda uma questão do Exame de Suficiência</h1>
+      <section className="capa">
+        <div>
+          <h1>Responda uma questão do Exame de Suficiência</h1>
+          <p className="apoio">Provas oficiais, correção na hora e um plano até o dia da prova.</p>
+          <dl className="cifras">
+            <div><dt>provas</dt><dd><Contar n={indice.edicoes.length} /></dd></div>
+            <div><dt>questões</dt><dd><Contar n={indice.questoes.length} /></dd></div>
+            <div><dt>disciplinas</dt><dd><Contar n={indice.disciplinas.length} /></dd></div>
+          </dl>
+        </div>
+        <div className="mini-t" aria-hidden="true"><b>Caixa</b><div><span>1.000,00</span><span>350,00</span><span>800,00</span><span>250,00</span><span className="total">1.200,00</span><span className="total" /></div></div>
+      </section>
       <p className="apoio">Questão {q.numero} da {nomeEdicao(edicao)}, banca {edicao.banca}</p>
       <div className="enunciado"><Marcado md={q.enunciado_md} q={q} /></div>
       <Alternativas q={q} ordem={[...LETRAS]} escolhida={escolhida} corrigida={corrigida} aoEscolher={setEscolhida} />

@@ -1,5 +1,6 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import { useEffect, type ReactNode } from "react";
+import { Contar } from "./vida.tsx";
 
 const TRACOS = {
   inicio: "M4 11l8-7 8 7v9h-5v-6H9v6H4z", provas: "M6 3h9l4 4v14H6zM9 11h7M9 15h7", simulados: "M4 4h6v6H4zM4 14h6v6H4zM14 6h6M14 9h4M14 16h6M14 19h4",
@@ -53,7 +54,7 @@ export function Razonete({ esquerda, direita, linhas }: { esquerda: string; dire
           </tr>
         ))}
       </tbody>
-      <tfoot><tr><td className="verde"><span className="so-leitor">Total </span>{soma("a")}</td><td className="vermelho">{soma("b")}</td></tr></tfoot>
+      <tfoot><tr><td className="verde"><span className="so-leitor">Total </span><Contar n={soma("a")} /></td><td className="vermelho"><Contar n={soma("b")} /></td></tr></tfoot>
     </table>
   );
 }

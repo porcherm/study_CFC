@@ -1,0 +1,98 @@
+/* Volume, cor e movimento. Vem depois de componentes.css. Com "menos movimento" no sistema, tudo fica parado. */
+@layer components {
+/* Teclas: o botão tem altura e afunda ao toque. */
+.botao { transition: translate var(--tempo-curto), box-shadow var(--tempo-curto), background var(--tempo-curto); }
+.botao.principal { min-height: 3rem; box-shadow: 0 4px 0 var(--carbono-fundo); margin-bottom: 4px; }
+.botao.contorno { border-width: 2px; background: var(--folha); box-shadow: 0 2px 0 var(--contorno); }
+.botao.principal:active:not(:disabled) { translate: 0 4px; box-shadow: 0 0 0 var(--carbono-fundo); }
+.botao.contorno:active:not(:disabled) { translate: 0 2px; box-shadow: 0 0 0 var(--contorno); }
+.barra .botao.principal { min-height: var(--toque); }
+@media (hover: hover) { .botao.principal:hover:not(:disabled) { background: color-mix(in oklab, var(--carbono) 90%, var(--folha)); } .botao.contorno:hover:not(:disabled), .alt:not(.certa, .errada):has(label):hover { background: var(--pauta); } .registro:hover > svg:last-child { translate: 4px; } }
+.registro > svg:last-child { transition: translate var(--tempo-longo) var(--suave); }
+
+/* Menu */
+.barra.nav .item svg { width: 56px; height: 32px; padding: 4px 16px; border-radius: 16px; transition: background var(--tempo-longo); }
+.barra.nav .item[aria-current]::before { display: none; } .barra.nav .item[aria-current] svg { background: var(--pauta); animation: pulo 400ms var(--mola); }
+
+/* Capa: o topo do Início e da página pública */
+.capa { margin-top: var(--espaco-3); padding: var(--espaco-6) var(--espaco-4) var(--espaco-4); border-radius: var(--raio-cartao); color: var(--sobre-capa); background: repeating-linear-gradient(transparent 0 31px, rgb(255 255 255 / .07) 31px 32px), var(--capa); }
+.capa .apoio { color: var(--capa-apoio); } .capa .contagem { margin: 0; flex-direction: column; gap: 0; } .capa .contagem b { font-size: 5rem; line-height: .95; }
+.capa-topo { display: flex; justify-content: space-between; align-items: center; gap: var(--espaco-3); }
+.meta-anel { display: grid; justify-items: center; text-align: center; font-size: var(--texto-apoio); } .meta-anel > div { position: relative; display: grid; place-items: center; } .meta-anel > div > b { position: absolute; font-size: var(--texto-titulo-2); } .meta-anel > b { margin-top: var(--espaco-1); }
+.anel { width: 92px; height: 92px; rotate: -90deg; stroke-width: 7; } .anel circle { stroke: rgb(255 255 255 / .16); } .anel .cheio { stroke: var(--marca-texto); stroke-dasharray: 1; transition: stroke-dashoffset 700ms var(--suave); animation: enche 900ms var(--suave) 200ms backwards; }
+.semana-dias { list-style: none; padding: var(--espaco-3) 0 0; margin-top: var(--espaco-4); border-top: var(--traco) solid rgb(255 255 255 / .2); display: grid; grid-template-columns: repeat(7, 1fr); justify-items: center; font-size: var(--texto-nota); }
+.semana-dias li { display: grid; justify-items: center; gap: var(--espaco-1); color: var(--capa-apoio); } .semana-dias i { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: rgb(255 255 255 / .12); } .semana-dias svg { width: 18px; height: 18px; stroke-width: 3; }
+.semana-dias .hoje { color: var(--sobre-capa); font-weight: 600; } .semana-dias .hoje i { box-shadow: 0 0 0 2px var(--marca-texto); } .semana-dias .fez i { background: var(--marca-texto); color: var(--sobre-marca-texto); animation: carimba 350ms var(--mola) backwards; } .semana-dias li:nth-child(2) i { animation-delay: 60ms; } .semana-dias li:nth-child(3) i { animation-delay: 120ms; } .semana-dias li:nth-child(4) i { animation-delay: 180ms; } .semana-dias li:nth-child(5) i { animation-delay: 240ms; } .semana-dias li:nth-child(6) i { animation-delay: 300ms; } .semana-dias li:nth-child(7) i { animation-delay: 360ms; }
+.capa .seguidos { margin-top: var(--espaco-3); text-align: center; font-weight: 600; color: var(--marca-texto); }
+.pagina .capa h1 { font-size: 2rem; } .cifras { display: flex; gap: var(--espaco-6); margin-top: var(--espaco-6); } .cifras dt { font-size: var(--texto-nota); color: var(--capa-apoio); } .cifras > div { display: flex; flex-direction: column-reverse; } .cifras dd { margin: 0; font: 600 var(--texto-titulo-1)/1.1 var(--fonte-titulo); font-stretch: var(--largura-titulo); }
+.mini-t { display: none; }
+
+/* Blocos */
+.acao { margin-inline: 0; border-radius: var(--raio-cartao); padding: var(--espaco-4); } .atalhos a { border-width: 2px; border-color: var(--linha); border-radius: var(--raio-cartao); box-shadow: 0 2px 0 var(--linha); transition: translate var(--tempo-curto), box-shadow var(--tempo-curto), background var(--tempo-curto); } .atalhos a:active { translate: 0 2px; box-shadow: none; }
+.faixa { border-radius: var(--raio-controle); } .aula.exemplo { border-radius: var(--raio-cartao); margin-inline: 0; }
+.ficha { flex: none !important; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; transition: rotate var(--tempo-longo) var(--mola), scale var(--tempo-longo) var(--mola); } .ficha.azul { background: var(--carbono); color: var(--sobre-carbono); } .ficha.amarelo { background: var(--marca-texto); color: var(--sobre-marca-texto); } .ficha.petroleo { background: var(--petroleo); color: var(--folha); } .ficha.tinta { background: var(--tinta); color: var(--folha); }
+.ficha.vazia { border: 2px solid var(--linha); color: var(--chumbo); } .ficha.titulo { font-size: var(--texto-titulo-3); }
+.registro:is(:hover, :active) .ficha { rotate: -6deg; scale: 1.06; }
+.progresso, .dominio .trilho { height: 10px; border-radius: 5px; overflow: hidden; } .progresso i, .dominio .trilho i { border-radius: 5px; } .progresso i { transition: width 500ms var(--mola); } .dominio .trilho i { transform-origin: left; animation: cresce 700ms var(--suave) backwards 150ms; }
+.numeros { border-width: 2px; border-style: solid; border-color: var(--linha); border-radius: var(--raio-cartao); } .numeros dd { font-size: 2rem; }
+
+/* Trilha: um caminho, com os temas ligados por uma linha */
+.caminho { list-style: none; padding: 0; margin-top: var(--espaco-6); } .caminho > li { position: relative; } .caminho > li:not(:last-child)::before { content: ""; position: absolute; left: 21px; top: 44px; bottom: -12px; width: 3px; background: var(--linha); } .caminho > li:is(.dominado, .revisado, .estudando):not(:last-child)::before { background: var(--carbono); }
+.caminho .registro { display: flex; gap: var(--espaco-3); align-items: center; min-height: 76px; color: inherit; text-decoration: none; padding: var(--espaco-2) 0; } .caminho .registro .apoio { display: block; }
+.no { flex: none !important; align-self: flex-start; margin-top: 6px; width: 44px; height: 44px; border-radius: 50%; border: 3px solid var(--linha); background: var(--folha); display: grid; place-items: center; font-weight: 600; position: relative; z-index: 1; }
+.estudando .no { border-color: var(--carbono); color: var(--carbono); } :is(.dominado, .revisado) .no { border-color: var(--carbono); background: var(--carbono); color: var(--sobre-carbono); } .caminho .aqui .no { border-color: var(--marca-texto); background: var(--marca-texto); color: var(--sobre-marca-texto); } .aqui .no::after { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 3px solid var(--marca-texto); opacity: 0; animation: onda 1.2s ease-out 500ms 3; }
+.aqui-texto { display: inline-block; padding: 0 var(--espaco-2); border-radius: 6px; background: var(--marca-texto); color: var(--sobre-marca-texto); font-size: var(--texto-nota); font-weight: 600; }
+
+/* Alternativas: fichas que se escolhem */
+.alternativas { border-top: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--espaco-2); } .alt { border: 2px solid var(--linha); border-radius: 12px; box-shadow: 0 2px 0 var(--linha); transition: background var(--tempo-longo), border-color var(--tempo-longo), translate var(--tempo-curto); } .alt .riscar { width: 40px; } .alt:has(label:active) { translate: 0 2px; }
+.alt:has(input:checked) { border-color: var(--carbono); box-shadow: 0 2px 0 var(--carbono); } .alt:has(input:checked) .letra { animation: carimba 300ms var(--mola); } .alt:has(input:focus-visible) { outline-offset: 2px; }
+.alt.certa { border-color: var(--verde-livro); box-shadow: 0 2px 0 var(--verde-livro); } .alt.errada { background: color-mix(in oklab, var(--estorno) 7%, var(--folha)); border-color: var(--estorno); box-shadow: 0 2px 0 var(--estorno); }
+.capa + .apoio { margin-top: var(--espaco-6); }
+@media (max-width: 40rem) { .alt .corpo:has(.veredito) { flex-wrap: wrap; } .alt .corpo:has(.veredito) .texto { flex: 1 0 calc(100% - 3.5rem); } .alt .veredito { flex: 1 0 100%; max-width: none; margin: 0; padding-left: 44px; justify-content: flex-start; text-align: left; } }
+.viva .certa { animation: pulo 450ms var(--mola); } .viva .errada { animation: treme 400ms ease-in-out; } .viva .veredito path { stroke-dasharray: 40; animation: traca 450ms var(--suave) 120ms backwards; }
+.seguidas { display: inline-flex; margin-top: var(--espaco-4); padding: var(--espaco-1) var(--espaco-3); border-radius: 999px; background: var(--marca-texto); color: var(--sobre-marca-texto); font-weight: 600; animation: carimba 450ms var(--mola) 250ms backwards; }
+.segmentos label { transition: background var(--tempo-longo), box-shadow var(--tempo-longo); } .mapa button { transition: background var(--tempo-longo), scale var(--tempo-curto); } .mapa button:active { scale: .92; }
+
+/* Cartões: a pilha e a virada */
+.revisar { perspective: 1000px; } .cartao { border-width: 2px; border-radius: var(--raio-cartao); background: var(--folha); margin-bottom: var(--espaco-8); box-shadow: 0 7px 0 -3px var(--folha), 0 7px 0 -1px var(--contorno), 0 14px 0 -6px var(--folha), 0 14px 0 -4px var(--contorno); animation: chega 350ms var(--suave); } .cartao.virado { animation: vira 420ms var(--suave); }
+
+/* Resultado */
+.razonete tbody tr { animation: entra 350ms var(--suave) backwards; } .razonete tbody tr:nth-child(2) { animation-delay: 50ms; } .razonete tbody tr:nth-child(3) { animation-delay: 100ms; } .razonete tbody tr:nth-child(4) { animation-delay: 150ms; } .razonete tbody tr:nth-child(5) { animation-delay: 200ms; } .razonete tbody tr:nth-child(6) { animation-delay: 250ms; } .razonete tbody tr:nth-child(n+7) { animation-delay: 300ms; }
+.carimbo { flex: none; margin-left: auto; padding: var(--espaco-1) var(--espaco-3); border: 3px double currentColor; border-radius: 6px; font: 700 var(--texto-titulo-2)/1.2 var(--fonte-titulo); font-stretch: var(--largura-titulo); color: var(--verde-livro); rotate: -7deg; animation: bate 420ms cubic-bezier(.5, 0, .9, .5) 700ms backwards; } .saldo { flex-wrap: wrap; } .saldo > span:not(.carimbo) { flex: 1; }
+
+/* Desempenho */
+.quadro svg { animation: revela 900ms var(--suave) backwards; } .quadro polyline { stroke-width: 3; } .ponto::before { width: 12px; height: 12px; animation: carimba 350ms var(--mola) calc(var(--i, 0) * 70ms + 200ms) backwards; } .atividade .dias i { border-radius: 3px; animation: aparece 400ms backwards; animation-delay: calc(var(--i, 0) * 4ms); }
+
+/* Entrada das telas. Só há transformação enquanto dura, para não atrapalhar o que é fixo. */
+.moldura, .resolver { overflow-x: clip; }
+.pagina > :not(.rodape, [role="status"]) { animation: entra 420ms var(--suave) backwards; } .pagina > :nth-child(3) { animation-delay: 50ms; } .pagina > :nth-child(4) { animation-delay: 100ms; } .pagina > :nth-child(5) { animation-delay: 150ms; } .pagina > :nth-child(n+6) { animation-delay: 200ms; }
+.pagina.questao > :not([role="status"]) { animation: desliza 280ms var(--suave) backwards; animation-delay: 0ms; }
+.veu { animation: aparece var(--tempo-longo); } .janela { border-radius: var(--raio-cartao) var(--raio-cartao) 0 0; animation: sobe 300ms var(--suave); } .dica { animation: aparece var(--tempo-curto); }
+details[open] > :not(summary) { animation: entra 250ms var(--suave); }
+
+@keyframes entra { from { opacity: 0; translate: 0 16px; } }
+@keyframes desliza { from { opacity: 0; translate: var(--de, 32px) 0; } }
+@keyframes chega { from { opacity: 0; translate: 48px 0; rotate: 3deg; } }
+@keyframes vira { from { transform: rotateY(-88deg); } }
+@keyframes sobe { from { opacity: 0; translate: 0 48px; } }
+@keyframes aparece { from { opacity: 0; } }
+@keyframes pulo { 40% { scale: 1.05; } }
+@keyframes carimba { from { scale: .4; opacity: 0; } }
+@keyframes bate { from { scale: 2.6; opacity: 0; rotate: -16deg; } }
+@keyframes treme { 20% { translate: -7px; } 40% { translate: 6px; } 60% { translate: -4px; } 80% { translate: 3px; } }
+@keyframes traca { from { stroke-dashoffset: 40; } }
+@keyframes cresce { from { transform: scaleX(0); } }
+@keyframes enche { from { stroke-dashoffset: 1; } }
+@keyframes revela { from { clip-path: inset(-12px 100% -12px 0); } to { clip-path: inset(-12px -12px -12px 0); } }
+@keyframes onda { from { opacity: .9; } to { opacity: 0; scale: 1.7; } }
+
+@media (min-width: 64rem) {
+  .capa { padding: var(--espaco-8); } .capa .contagem b { font-size: 6.5rem; } .anel { width: 120px; height: 120px; } .semana-dias i { width: 36px; height: 36px; }
+  .janela { border-radius: var(--raio-cartao); } .acao { padding: var(--espaco-6); }
+  .pagina.publica { max-width: 60rem; } .publica .capa { display: grid; grid-template-columns: 1fr 17rem; gap: var(--espaco-8); align-items: center; } .pagina .capa h1 { font-size: 2.5rem; }
+  .mini-t { display: block; font-size: var(--texto-apoio); } .mini-t b { display: block; text-align: center; padding-bottom: var(--espaco-1); border-bottom: 2px solid; } .mini-t div { display: grid; grid-template-columns: 1fr 1fr; } .mini-t span { padding: var(--espaco-1) var(--espaco-3); text-align: right; animation: entra 400ms var(--mola) backwards; } .mini-t span:nth-child(even) { border-left: 2px solid; text-align: left; } .mini-t span:nth-child(1) { animation-delay: 500ms; } .mini-t span:nth-child(2) { animation-delay: 900ms; } .mini-t span:nth-child(3) { animation-delay: 1300ms; } .mini-t span:nth-child(4) { animation-delay: 1700ms; } .mini-t .total { border-top: 2px solid; color: var(--marca-texto); font-weight: 600; } .mini-t .total:nth-child(5) { animation-delay: 2200ms; } .mini-t .total:nth-child(6) { animation-delay: 2200ms; }
+}
+}
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
+@media print { .impresso, .impresso * { animation: none !important; } }
+.pagina > .espaco { margin-top: var(--espaco-4); }

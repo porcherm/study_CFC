@@ -5,7 +5,7 @@ const pasta = process.env.CAPTURAS;
 const foto = async (p: Page, nome: string) => {
   expect(await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), nome).toBe(0);
   if (!pasta) return;
-  await p.evaluate(() => document.fonts.ready);
+  await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(1300);
   await p.screenshot({ path: `${pasta}/${test.info().project.name}-${nome}.png`, fullPage: true });
 };
 test.beforeEach(({ page }) => { page.on("pageerror", (e) => { throw e; }); });

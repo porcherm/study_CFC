@@ -32,6 +32,7 @@ export function Provas() {
               const { aberta, melhor } = situacao(sessoes, e);
               return (
                 <li key={e.id}><Link className="registro" to={`/provas/${e.id}`}>
+                  <span className={`ficha titulo ${aberta ? "amarelo" : melhor !== null ? "azul" : "vazia"}`} aria-hidden="true">{e.numero}ª</span>
                   <span><b>{nomeEdicao(e)}</b><span className="apoio">{e.banca}, {dataBR(e.data_prova)}. {aberta ? "Em andamento" : melhor !== null ? "Feita" : "Não feita"}</span></span>
                   {melhor !== null && <span className="valor titulo"><span className="so-leitor">Melhor nota </span>{melhor}</span>}<Icone nome="seta" />
                 </Link></li>
