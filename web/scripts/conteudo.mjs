@@ -3,6 +3,7 @@ import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync,
 import { dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { comentar, lerAulas, lerComentarios, lerGlossario } from "./aulas.mjs";
+import { aplicarRevisoes, disciplinasDosTemas } from "./revisoes.mjs";
 
 const raiz = new URL("../../", import.meta.url);
 const dados = new URL("dados/", raiz);
@@ -13,7 +14,9 @@ const gravar = (c, v) => writeFileSync(new URL(c, saida), JSON.stringify(v));
 rmSync(saida, { recursive: true, force: true });
 mkdirSync(new URL("provas/", saida), { recursive: true });
 
+const arvore = ler("arvore.json"), revisoes = ler("revisoes.json"), dono = disciplinasDosTemas(arvore), ignoradas = [];
 const provas = readdirSync(new URL("questoes/", dados)).filter((f) => f.endsWith(".json")).map((f) => ler(`questoes/${f}`))
+  .map((p) => ({ ...p, questoes: p.questoes.map((q) => aplicarRevisoes(q, revisoes, dono, ignoradas)) }))
   .sort((a, b) => b.edicao.data_prova.localeCompare(a.edicao.data_prova));
 const edicoes = [], questoes = [], comentarios = lerComentarios(new URL("estudo/comentarios/", dados)), emRevisao = [];
 let comentadas = 0;
@@ -44,7 +47,6 @@ for (const p of provas) {
     }
   }
 }
-const arvore = ler("arvore.json");
 const { aulas, cartoes } = lerAulas(new URL("estudo/aulas/", dados));
 // Quanto cada tema caiu nas provas da banca atual: decide a ordem do plano e do simulado adaptativo.
 const caiu = {};
@@ -63,3 +65,4 @@ gravar("carteirinha.json", ler("estudo/carteirinha.json"));
 gravar("estudo.json", { aulas, edital, glossario: lerGlossario(new URL("estudo/glossario.md", dados)), normas: ler("estudo/normas.json") });
 console.log(`conteúdo: ${edicoes.length} provas, ${questoes.length} questões, ${Object.keys(aulas).length} aulas, ${cartoes.length} cartões, ${comentadas} comentários` + (semFigura ? `; ${semFigura} figuras faltando, rode "importar.py montar"` : ""));
 if (emRevisao.length) console.log(`revisar_comentario (resposta diferente do gabarito, não publicados): ${emRevisao.join(", ")}`);
+for (const r of ignoradas) console.log(`revisão sem efeito, porque a importação mudou o valor de partida: ${r.questao}, ${r.campo}`);

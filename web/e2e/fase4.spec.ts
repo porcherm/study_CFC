@@ -104,3 +104,64 @@ test("carteirinha: marca passos, escolhe o estado e lembra depois de recarregar"
   await expect(page.getByText("1 de 11 passos feitos")).toBeVisible();
   await foto(page, "carteirinha");
 });
+
+test.describe("administração", () => {
+  test.use({ baseURL: "http://localhost:5199" });
+  test("revisa a questão ao lado do original, com histórico, e responde a um relato", async ({ page }) => {
+    // Os dois tamanhos rodam ao mesmo tempo sobre a mesma cópia: cada um mexe na sua questão.
+    const celular = test.info().project.name === "celular", id = celular ? "2025.1-49" : "2024.2-38";
+    await page.goto(`/questao/${id}`);
+    await page.getByRole("radio").first().check({ force: true });
+    await page.getByRole("button", { name: "Conferir" }).click();
+    await page.getByRole("button", { name: "Reportar problema" }).click();
+    await page.getByLabel("O que está errado").fill(`Conferir a conta da ${id}`);
+    await page.getByRole("button", { name: "Enviar" }).click();
+    await expect(page.getByText("Relato registrado")).toBeVisible();
+
+    await page.goto("/admin");
+    await expect(page.getByRole("heading", { name: "Administração" })).toBeVisible();
+    await foto(page, "admin");
+    await page.getByRole("link", { name: new RegExp(`^${id}`) }).click();
+    await expect(page.locator("img.original")).toHaveJSProperty("complete", true);
+    expect(await page.locator("img.original").evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);
+    await foto(page, "admin-questao");
+    await page.getByLabel("Gabarito").selectOption(celular ? "B" : "A");
+    await page.getByLabel("Motivo da mudança").fill("Teste de troca");
+    await page.getByRole("button", { name: "Salvar", exact: true }).click();
+    await expect(page.getByText("Salvo, com o valor anterior no histórico.")).toBeVisible();
+    await expect(page.locator(".lista li").first()).toContainText(celular ? "gabarito, de D para B. Teste de troca" : "gabarito, de B para A. Teste de troca");
+    await page.getByRole("checkbox", { name: /Li e conferi/ }).check();
+    await page.getByRole("button", { name: "Salvar comentário" }).click();
+    await expect(page.getByText("Comentário salvo.")).toBeVisible();
+
+    await page.goto("/admin?aba=relatos");
+    const relato = page.locator("form.acao", { hasText: `Conferir a conta da ${id}` });
+    await relato.getByLabel("O que foi feito").fill("Gabarito trocado");
+    await relato.getByRole("button", { name: "Marcar como respondido" }).click();
+    await expect(page.getByText("Relato respondido.")).toBeVisible();
+    await expect(relato).toHaveCount(0);
+  });
+
+  test("pesos só salvam somando 50; datas e importação abrem", async ({ page }) => {
+    await page.goto("/admin?aba=pesos");
+    const campo = page.getByLabel("Contabilidade de Custos"), antes = await campo.inputValue();
+    await campo.fill("49");
+    await expect(page.getByRole("button", { name: "Salvar pesos" })).toBeDisabled();
+    await campo.fill(antes);
+    await page.getByRole("button", { name: "Salvar pesos" }).click();
+    await expect(page.getByText("Pesos salvos.")).toBeVisible();
+    await foto(page, "admin-pesos");
+    await page.getByText("Datas", { exact: true }).click();
+    await expect(page.getByLabel("Inscrição abre").first()).toHaveValue("2027-01-26");
+    await foto(page, "admin-datas");
+    await page.getByText("Importar", { exact: true }).click();
+    await expect(page.getByRole("button", { name: "Buscar gabarito novo" })).toBeVisible();
+    await foto(page, "admin-importar");
+  });
+});
+
+test("o site publicado não tem a administração", async ({ page, request }) => {
+  await page.goto("/admin");
+  await expect(page.getByRole("heading", { name: "Página não encontrada" })).toBeVisible();
+  expect((await request.get("/admin/api/estado")).headers()["content-type"]).not.toContain("json");
+});

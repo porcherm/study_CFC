@@ -221,8 +221,8 @@ test("busca, favoritas e grifo", async ({ page }) => {
   await page.goto("/questoes");
   await foto(page, "questoes");
   await page.getByRole("searchbox").fill("ponto de equilibrio");
-  await expect(page.getByRole("status")).toHaveText(/^\d+ questões\.$/);
-  expect(Number((await page.getByRole("status").innerText()).split(" ")[0])).toBeLessThan(200);
+  await expect(page.locator(".contador")).toHaveText(/^\d+ questões\.$/);
+  expect(Number((await page.locator(".contador").innerText()).split(" ")[0])).toBeLessThan(200);
   await page.getByRole("listitem").first().getByRole("link").click();
   await expect(page.getByRole("button", { name: "Conferir" })).toBeVisible();
   await page.goBack();

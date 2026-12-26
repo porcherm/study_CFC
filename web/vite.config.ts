@@ -1,10 +1,13 @@
 import { createHash } from "node:crypto";
 import { createReadStream, existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, normalize, resolve, sep } from "node:path";
+import { pathToFileURL } from "node:url";
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 import type { Connect, Plugin } from "vite";
 import { defineConfig } from "vitest/config";
+// @ts-expect-error script sem tipos
+import { servirAdmin } from "./scripts/admin.mjs";
 
 const RECORTES = resolve(import.meta.dirname, "../dados/recortes");
 
@@ -22,6 +25,12 @@ function recortes(): Plugin {
     configurePreviewServer: (s) => void s.middlewares.use("/recortes", servir),
   };
 }
+
+/** Área de administração, só em `npm run dev`. ADMIN_DADOS aponta para uma cópia nos testes. */
+const admin = (): Plugin => ({
+  name: "admin", apply: "serve",
+  configureServer: (s) => void s.middlewares.use("/admin/api", servirAdmin(process.env.ADMIN_DADOS ? pathToFileURL(`${process.env.ADMIN_DADOS}/`) : new URL("../dados/", import.meta.url))),
+});
 
 /** Escreve o sw.js com a lista de tudo o que foi publicado. As fontes .ttf e .woff do KaTeX só servem a navegador sem woff2. */
 function semInternet(): Plugin {
@@ -41,6 +50,6 @@ function semInternet(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [react(), tailwindcss(), recortes(), semInternet()],
+  plugins: [react(), tailwindcss(), recortes(), semInternet(), admin()],
   test: { include: ["src/**/*.test.{ts,tsx}"] },
 });

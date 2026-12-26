@@ -21,7 +21,7 @@ export type TabelaDados =
   | { tipo?: undefined; cabecalho: number; linhas: string[][]; mesclas?: [number, number, number, number][] }
   | { tipo: "texto_numerado"; linhas: [string, string][] };
 /** As letras são as da prova oficial. */
-export interface Comentario { certa: string; erradas: Partial<Record<Letra, string>>; conta?: string; norma?: string }
+export interface Comentario { certa: string; erradas: Partial<Record<Letra, string>>; conta?: string; norma?: string; /** Dia em que uma pessoa conferiu. */ revisado?: string }
 export interface Questao extends Omit<ResumoQuestao, "banca" | "ano" | "status"> {
   numero: number; apoio_md: string | null; enunciado_md: string; alternativas: Record<Letra, string>;
   tabelas: TabelaDados[]; figuras: { alt: string; url: string }[]; recorte_url: string; gabarito: Letra | null;

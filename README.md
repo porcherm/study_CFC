@@ -1,7 +1,7 @@
 # Estudo para o Exame de Suficiência do CFC
 
 Plataforma de estudo com as provas oficiais do Exame de Suficiência (Bacharel em Ciências Contábeis).
-Pronto até aqui: o banco de questões (Fase 0), o site para resolver provas e simulados (Fase 1), a parte de estudo (Fase 2): trilhas com aulas, cartões com repetição espaçada, caderno de erros, edital, plano, biblioteca e desempenho, e o treino prático com os comentários das provas da FGV (Fase 3). O resultado da importação está em [pipeline/relatorio.md](pipeline/relatorio.md) e as escolhas, em [DECISOES.md](DECISOES.md).
+Pronto até aqui: o banco de questões (Fase 0), o site para resolver provas e simulados (Fase 1), a parte de estudo (Fase 2): trilhas com aulas, cartões com repetição espaçada, caderno de erros, edital, plano, biblioteca e desempenho, o treino prático com os comentários das provas da FGV (Fase 3) e o uso sem internet, impressão em PDF, lembretes, administração e guia da carteirinha (Fase 4). O resultado da importação está em [pipeline/relatorio.md](pipeline/relatorio.md) e as escolhas, em [DECISOES.md](DECISOES.md).
 
 ## Preparar
 
@@ -47,6 +47,19 @@ Para abrir no celular, na mesma rede Wi-Fi: `npm run dev -- --host` e use o ende
 
 `dev` e `build` montam `web/public/conteudo/` a partir de `dados/`. As imagens de "Ver original" saem de `dados/recortes/`. Ao publicar, informe o endereço delas em `VITE_RECORTES_URL` (veja `web/.env.example`).
 
+## Administrar
+
+Com `npm run dev` aberto, entre em <http://localhost:5173/admin>. Ali dá para revisar questões ao lado do original, trocar tema, vigência e gabarito com histórico, editar comentários, responder a relatos, mudar pesos e datas e importar provas. A área só atende este computador e não vai para o site publicado. Depois de mudar algo, use "Atualizar o site", confira e faça o commit de `dados/`.
+
+## Publicar
+
+O site é estático: publique a pasta `web/dist` em qualquer hospedagem gratuita com HTTPS. O uso sem internet e a instalação dependem do HTTPS.
+
+1. Copie `web/.env.example` para `web/.env` e preencha.
+2. Suba `dados/recortes/` (cerca de 100 MB) para um endereço público e informe em `VITE_RECORTES_URL`. Sem isso, só o botão "Ver original" deixa de funcionar.
+3. Rode `npm run build`.
+4. Configure a hospedagem para devolver `index.html` nos endereços que não existem, e para não guardar `sw.js` em cache.
+
 ## Onde fica cada coisa
 
 | Caminho | Conteúdo |
@@ -57,8 +70,10 @@ Para abrir no celular, na mesma rede Wi-Fi: `npm run dev -- --host` e use o ende
 | `dados/classificacao.json` | tema e dificuldade de cada questão |
 | `dados/correcoes.json` | trechos corrigidos à mão, conferidos no PDF original |
 | `dados/estatisticas.json` | questões por disciplina e tema, e pesos recalculados |
+| `dados/revisoes.json` | mudanças feitas na administração, com valor anterior, motivo e data |
+| `dados/relatos.json` | problemas reportados e o que foi feito |
 | `dados/calendario.json` | datas previstas das próximas provas, com a fonte |
-| `dados/estudo/` | aulas, cartões, glossário, normas e comentários das questões; o formato está em [LEIAME.md](dados/estudo/LEIAME.md) |
+| `dados/estudo/` | aulas, cartões, glossário, normas e comentários das questões e guia da carteirinha; o formato está em [LEIAME.md](dados/estudo/LEIAME.md) |
 | `web/src/nucleo/` | regras de sorteio, nota, tempo, revisão, domínio e plano, sem depender de tela |
 | `web/src/dados/` | o que é lido do banco e o que fica guardado no aparelho |
 | `web/src/telas/` | uma tela por arquivo |

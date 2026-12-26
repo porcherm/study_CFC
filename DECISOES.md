@@ -97,3 +97,15 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **Resposta igual ao gabarito não prova que a explicação está certa.** Por isso o selo "gerado por IA, não oficial" fica em todos até uma pessoa revisar. O item da norma só é citado quando havia segurança; os itens não foram conferidos um a um no texto oficial.
 - **As letras do comentário seguem a ordem da tela**, porque o simulado embaralha as alternativas. O texto nunca cita letra.
 - **Sem tutor de IA.** Ele tem custo por uso e depende de aprovação.
+
+## Sem internet, PDF, lembretes, carteirinha e administração
+
+- **O site inteiro fica guardado no aparelho na primeira visita**, cerca de 5 MB sem compressão. O service worker é nosso, com 40 linhas, em vez de mais uma dependência. Numa atualização, só baixa os arquivos que mudaram, e a versão nova entra quando as abas do site são fechadas: uma tela aberta não mistura versões.
+- **Continua no `localStorage`, e não no IndexedDB.** Ele já funciona sem internet e grava na hora. Sem login, não há o que sincronizar.
+- **"Ver original" precisa de internet.** São cerca de 100 MB de imagens.
+- **O PDF é feito pela impressão do navegador.** Sai com texto de verdade, fórmulas e tabelas, sem biblioteca. Vai sempre no tema claro.
+- **Os lembretes vão para a agenda do aparelho** (arquivo .ics ou Google Agenda), porque avisar com o site fechado exigiria servidor. Abrir um arquivo novo atualiza os mesmos eventos na maioria das agendas. O aviso de inscrição no Início pode ser desligado.
+- **O guia da carteirinha usa notícias do CFC e as Resoluções CFC 1.707/2023 e 1.807/2026**, lidas em 26/12/2026. O texto das resoluções foi lido no LegisWeb. Uma fonte secundária citava "taxa de registro"; a resolução só exige anuidade e, se for física, a taxa da carteira. Os sites de 26 dos 27 CRCs responderam a um programa. O do CRC-PE recusou acesso automático, e o endereço vem de documento do próprio conselho.
+- **A administração roda só no computador de quem cuida do banco**, porque ele são arquivos no Git. Não precisa de senha nem servidor: recusa outro aparelho da rede e página de outro site, e não entra no site publicado. Editar pela internet exige login, que ainda não existe.
+- **A mudança manual não altera o arquivo da prova.** Fica em `dados/revisoes.json`, do mais antigo ao mais novo, e é aplicada ao preparar o site. Se uma importação mudar o valor de partida, como num gabarito retificado, a decisão perde o efeito e aparece um aviso.
+- **"Reportar problema" vai por e-mail no site publicado**, se `VITE_CONTATO_EMAIL` estiver preenchido. O texto do relato fica no Git: não registre dados pessoais.

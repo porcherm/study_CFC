@@ -142,8 +142,8 @@ b, strong { font-weight: 600; }
 /* Formulário */
 .segmentos { margin-top: var(--espaco-4); padding: 0; border: 0; }
 .segmentos legend, .marcas legend, .escolhas legend { font-weight: 600; margin-bottom: var(--espaco-2); }
-.segmentos div { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border: var(--traco) solid var(--contorno); border-radius: var(--raio-controle); overflow: hidden; }
-.segmentos label { min-height: var(--toque); display: grid; place-items: center; cursor: pointer; position: relative; } .segmentos label + label { border-left: var(--traco) solid var(--contorno); }
+.segmentos div { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border: var(--traco) solid var(--contorno); border-radius: var(--raio-controle); overflow: hidden; } .segmentos div:has(label:nth-child(5)) { grid-auto-columns: auto; font-size: var(--texto-apoio); }
+.segmentos label { min-height: var(--toque); text-align: center; display: grid; place-items: center; cursor: pointer; position: relative; } .segmentos label + label { border-left: var(--traco) solid var(--contorno); }
 .segmentos input { position: absolute; opacity: 0; }
 .segmentos label:has(:checked) { background: var(--pauta); color: var(--carbono); font-weight: 600; box-shadow: inset 0 -3px var(--carbono); }
 .segmentos label:has(:focus-visible) { outline: 3px solid var(--carbono); outline-offset: -3px; }
@@ -260,6 +260,11 @@ details { margin-top: var(--espaco-4); } summary { min-height: var(--toque); dis
 .atividade i { display: inline-block; } .legenda i { width: 12px; height: 12px; margin-left: var(--espaco-2); vertical-align: -1px; }
 .atividade .n0 { background: var(--linha); } .atividade .n1 { background: color-mix(in oklab, var(--carbono) 45%, var(--folha)); } .atividade .n2 { background: color-mix(in oklab, var(--carbono) 70%, var(--folha)); } .atividade .n3 { background: var(--carbono); }
 
+/* Administração */
+.prova-futura { margin-top: var(--espaco-6); min-width: 0; border: 0; padding: 0; } .prova-futura legend { font-weight: 600; }
+.lado-original { display: grid; gap: var(--espaco-6); margin-top: var(--espaco-4); } .lado-original > * { min-width: 0; } .saida { max-height: 20rem; overflow: auto; white-space: pre-wrap; background: var(--pauta); padding: var(--espaco-3); font-size: var(--texto-nota); margin-top: var(--espaco-4); }
+form > .botao { margin-top: var(--espaco-4); }
+
 /* Guia e impressão */
 .escolhas .passo { border-bottom: var(--traco) solid var(--linha); } .escolhas .passo label { border: 0; } .passo .recuo { padding-bottom: var(--espaco-3); }
 .recuo { padding-left: calc(20px + var(--espaco-3)); }
@@ -287,6 +292,7 @@ details { margin-top: var(--espaco-4); } summary { min-height: var(--toque); dis
   .notas { bottom: 0; } .contas-t { grid-template-columns: repeat(3, 1fr); } .grupos { grid-template-columns: 1fr 1fr; }
   .mesa:has(> section) { display: grid; grid-template-columns: 1fr 1fr; gap: var(--espaco-6); align-items: start; } .mesa > section + .grupos { grid-template-columns: 1fr; gap: var(--espaco-3); position: sticky; top: var(--espaco-4); }
   .filtros { grid-template-columns: repeat(4, 1fr); } .segmentos.quatro div { grid-template-columns: repeat(4, 1fr); } .segmentos.quatro label:nth-child(n+3) { border-top: 0; } .segmentos.quatro label:nth-child(n+2) { border-left: var(--traco) solid var(--contorno); }
+  .pagina:has(.lado-original) { max-width: 80rem; } .lado-original { grid-template-columns: 1fr 1fr; align-items: start; }
   .grifar { bottom: 96px; } .aula.exemplo { margin-inline: 0; } .tema-topo { grid-template-columns: auto 1fr; align-items: center; }
   .publica { padding-top: var(--espaco-12); }
   .so-celular { display: none !important; }

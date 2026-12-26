@@ -12,5 +12,7 @@ export default defineConfig({
     { name: "celular", use: tamanho(360, 740, true) },
     { name: "computador", use: tamanho(1280, 800, false) },
   ],
-  webServer: { command: "npx vite preview --port 4173 --strictPort", url: "http://localhost:4173", reuseExistingServer: true },
+  webServer: [{ command: "npx vite preview --port 4173 --strictPort", url: "http://localhost:4173", reuseExistingServer: true },
+    // A administração grava em dados/: os testes usam uma cópia.
+    { command: "node e2e/servidor-admin.mjs", url: "http://localhost:5199", reuseExistingServer: false }],
 });

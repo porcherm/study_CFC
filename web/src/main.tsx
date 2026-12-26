@@ -54,6 +54,10 @@ const rotas = createBrowserRouter([{
         { path: "/biblioteca", lazy: () => import("./telas/Biblioteca.tsx").then((m) => ({ Component: m.Biblioteca })) },
         { path: "/desempenho", lazy: () => import("./telas/Desempenho.tsx").then((m) => ({ Component: m.Desempenho })) },
         { path: "/conta", lazy: () => import("./telas/Conta.tsx").then((m) => ({ Component: m.Conta })) },
+        ...(import.meta.env.DEV ? [
+          { path: "/admin", lazy: () => import("./telas/Admin.tsx").then((m) => ({ Component: m.Admin })) },
+          { path: "/admin/:id", lazy: () => import("./telas/Admin.tsx").then((m) => ({ Component: m.AdminQuestao })) },
+        ] : []),
         { path: "*", element: <><h1>Página não encontrada</h1><p><Link to="/inicio">Ir para o início</Link></p></> },
       ],
     },

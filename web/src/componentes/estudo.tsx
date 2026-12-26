@@ -1,6 +1,7 @@
 import { Suspense, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router";
-import { edicaoDaQuestao, nomeEdicao, urlRecorte, useConteudoDeEstudo, useIndice, type Comentario, type Questao } from "../dados/conteudo.ts";
+import { api, CONTATO, PODE_RELATAR } from "../dados/admin.ts";
+import { dataBR, edicaoDaQuestao, nomeEdicao, urlRecorte, useConteudoDeEstudo, useIndice, type Comentario, type Questao } from "../dados/conteudo.ts";
 import { alternar, anotar, avulsas, criarCartoesDeQuestoes, favoritos, grifos, idDoCartao, motivos, notas, proprios, topicos, type Grifo } from "../dados/estudo.ts";
 import { criarSessao, historico, minutosPara, novaSemente, useSessoes } from "../dados/sessoes.ts";
 import { disponiveis, sortear } from "../nucleo/sorteio.ts";
@@ -52,7 +53,7 @@ function Comentada({ c, gabarito, ordem }: { c: Comentario; gabarito: Letra; ord
   return (
     <div className="comentario">
       <h2>Comentário</h2>
-      <p className="selo">Comentário gerado por IA, não oficial. Ainda não revisado por uma pessoa.</p>
+      <p className="selo">Comentário gerado por IA, não oficial. {c.revisado ? `Revisado por uma pessoa em ${dataBR(c.revisado)}.` : "Ainda não revisado por uma pessoa."}</p>
       <p><b>Por que a {LETRAS[ordem.indexOf(gabarito)]} está certa.</b> {c.certa}</p>
       {c.conta && <p><b>Conta.</b> {c.conta}</p>}
       <h3>Por que as outras estão erradas</h3>
@@ -68,7 +69,7 @@ function Comentada({ c, gabarito, ordem }: { c: Comentario; gabarito: Letra; ord
 /** Tudo o que aparece depois de corrigir a questão. */
 export function SobreQuestao({ q, errou, ordem = LETRAS, children }: { q: Questao; errou: boolean; ordem?: readonly Letra[]; children?: ReactNode }) {
   const { edicoes, temas } = useIndice();
-  const [original, setOriginal] = useState(false);
+  const [original, setOriginal] = useState(false), [relato, setRelato] = useState(false);
   const motivo = motivos.usar()[q.id], temCartao = proprios.usar().lista.some((c) => c.id === idDoCartao(q.id));
   const edicao = edicoes.find((e) => e.id === edicaoDaQuestao(q.id))!, tema = temas.find((t) => t.slug === q.tema);
   return (
@@ -88,13 +89,30 @@ export function SobreQuestao({ q, errou, ordem = LETRAS, children }: { q: Questa
         <button className="botao contorno" disabled={temCartao || q.anulada} onClick={() => criarCartoesDeQuestoes([q.id], () => q.tema)}><Icone nome="cartoes" />{temCartao ? "Cartão criado" : "Criar cartão"}</button>
         <Favoritar id={q.id} />
         <button className="botao contorno" onClick={() => setOriginal(true)}>Ver original</button>
+        {PODE_RELATAR && <button className="botao contorno" onClick={() => setRelato(true)}>Reportar problema</button>}
       </div>
       <Anotacao alvo={`q:${q.id}`} />
       {tema && <p>Tema: <Link to={`/estudar/${q.disciplina}/${q.tema}`}>{tema.nome}</Link></p>}
       {q.normas.length > 0 && <p className="apoio">Normas citadas: <Normas nomes={q.normas} />.</p>}
       <p className="apoio">Questão {q.numero} da {nomeEdicao(edicao)}, {edicao.banca}. <a href={edicao.pdf_url}>Prova oficial</a></p>
       <Janela titulo="Questão original" aberta={original} aoFechar={() => setOriginal(false)}><Original q={q} /></Janela>
+      <Janela titulo="Reportar problema" descricao="Conte o que está errado: texto, gabarito, comentário ou classificação." aberta={relato} aoFechar={() => setRelato(false)}><Relatar id={q.id} /></Janela>
     </section>
+  );
+}
+
+function Relatar({ id }: { id: string }) {
+  const [texto, setTexto] = useState(""), [recado, setRecado] = useState("");
+  const enviar = async () => {
+    if (!import.meta.env.DEV) { location.href = `mailto:${CONTATO}?subject=${encodeURIComponent(`Problema na questão ${id}`)}&body=${encodeURIComponent(texto)}`; return setRecado("Termine o envio no seu aplicativo de e-mail."); }
+    try { await api("relatar", { questao: id, texto }); setTexto(""); setRecado("Relato registrado. Obrigado."); } catch (e) { setRecado((e as Error).message); }
+  };
+  return (
+    <>
+      <label className="campo">O que está errado<textarea rows={4} maxLength={2000} value={texto} onChange={(e) => setTexto(e.target.value)} /></label>
+      <div className="acoes-linha"><button className="botao principal" disabled={!texto.trim()} onClick={enviar}>{import.meta.env.DEV ? "Enviar" : "Enviar por e-mail"}</button></div>
+      <p role="status">{recado}</p>
+    </>
   );
 }
 
