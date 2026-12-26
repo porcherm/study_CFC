@@ -62,7 +62,7 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 
 - **As regras ficam em `web/src/nucleo/`**, sem depender de tela, rede ou banco. Os testes usam as 1.700 questões reais.
 - **Simulado de 50 segue os pesos exatos.** Nos rápidos (5, 10 e 20), a parte inteira do peso é fixa e o resto é sorteado, para nenhuma disciplina ficar sempre de fora.
-- **As questões a evitar fazem parte do pedido salvo.** Sem isso, a mesma semente daria provas diferentes para pessoas com históricos diferentes, e o link compartilhado não funcionaria.
+- **As listas "evitar" e "somente" não ficam salvas na sessão.** Cada uma chegava a 20 mil caracteres e encheria o navegador. As questões sorteadas ficam salvas, e o link compartilhado leva essas questões, não o pedido.
 - **A resposta é salva pela letra original**, mesmo com as alternativas embaralhadas. Corrigir não depende da ordem mostrada.
 - **Aprovação em simulado de outro tamanho:** metade das questões, arredondada para cima.
 - **O cronômetro guarda instantes, não uma contagem.** Recarregar a página ou bloquear o celular não muda o tempo.

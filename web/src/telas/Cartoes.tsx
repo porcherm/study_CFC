@@ -241,6 +241,7 @@ function Revisao({ baralho, tema }: { baralho: string | null; tema: string | nul
               {NOTAS.map(([n, nome]) => <button key={n} className="botao contorno" onClick={() => responder(n)}><b>{nome}</b><span className="apoio">{intervalo(vista.prazos[n] - vista.agora)}</span></button>)}
             </div>
           ) : <button className="botao principal largo" onClick={mostrar}>Mostrar resposta</button>}
+          {!/^[mq]-/.test(c!.id) && <SeloIA />}
         </>
       )}
     </div>

@@ -73,6 +73,8 @@ export const useSessoes = () => useSyncExternalStore(assinar, listarSessoes);
 
 export function criarSessao(n: Pick<Sessao, "modo" | "titulo" | "real" | "ids"> & Partial<Pick<Sessao, "edicao" | "pedido" | "avisos">> & { minutos: number }): string {
   const { minutos, ...resto } = n;
+  // As listas de questões do pedido chegam a 20 mil caracteres e só servem ao sorteio: salvas, encheriam o navegador.
+  if (resto.pedido) resto.pedido = { ...resto.pedido, evitar: undefined, somente: undefined };
   const id = crypto.randomUUID?.() ?? novaSemente() + novaSemente();
   salvar({
     avisos: [], ...resto, id, respostas: {}, riscadas: {}, marcadas: [], conferidas: [], atual: 0, rascunho: "",
@@ -96,19 +98,14 @@ export function finalizar(id: string, questoes: Map<string, Questao>) {
   });
 }
 
-/** Situação mais recente de cada questão já corrigida, para os filtros do simulado. */
-export function historico(sessoes: readonly Sessao[]) {
-  const vistas = new Set<string>(), erradas = new Set<string>(), chutadas = new Set<string>();
-  for (const s of [...sessoes].reverse()) {
-    for (const id of s.ids) {
-      const r = s.respostas[id];
-      const sit = s.resultado?.situacao[id];
-      if (r?.letra) vistas.add(id);
-      if (sit === "errada" || sit === "em_branco") erradas.add(id);
-      else if (sit === "certa") erradas.delete(id);
-      if (sit && r?.confianca === "chute") chutadas.add(id);
-      else if (sit) chutadas.delete(id);
-    }
+/** Situação mais recente de cada questão já corrigida, para os filtros do simulado. Em branco volta em "Que errei", mas não conta como vista. */
+export function historico(sessoes: readonly Sessao[], soltas: readonly Evento[] = []) {
+  const vistas = new Set([...sessoes.flatMap((s) => s.ids.filter((id) => s.respostas[id]?.letra)), ...soltas.map((e) => e.id)]);
+  const brancas = sessoes.flatMap((s) => s.ids.filter((id) => s.resultado?.situacao[id] === "em_branco").map((id): Evento => ({ id, em: s.finalizadaEm ?? 0, certa: false })));
+  const erradas = new Set<string>(), chutadas = new Set<string>();
+  for (const e of [...eventosDe(sessoes), ...brancas, ...soltas].sort((a, b) => a.em - b.em)) {
+    if (e.certa) erradas.delete(e.id); else erradas.add(e.id);
+    if (e.chute) chutadas.add(e.id); else chutadas.delete(e.id);
   }
   return { vistas, erradas, chutadas };
 }

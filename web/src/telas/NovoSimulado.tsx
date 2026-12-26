@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { Opcoes, useTitulo } from "../componentes/basicos.tsx";
 import { useIndice } from "../dados/conteudo.ts";
-import { favoritos, prioridadeDe, useResumo } from "../dados/estudo.ts";
+import { avulsas, favoritos, prioridadeDe, useResumo } from "../dados/estudo.ts";
 import { lerLink } from "../dados/link.ts";
 import { criarSessao, historico, minutosPara, novaSemente, ultimosSimulados, useSessoes, type Modo } from "../dados/sessoes.ts";
 import { disponiveis, sortear, sortearAdaptativo, type Pedido } from "../nucleo/sorteio.ts";
@@ -33,7 +33,7 @@ function Compartilhado({ busca }: { busca: URLSearchParams }) {
 function Montar() {
   useTitulo("Montar simulado");
   const { questoes, disciplinas, temas } = useIndice();
-  const sessoes = useSessoes(), favoritas = favoritos.usar(), resumo = useResumo();
+  const sessoes = useSessoes(), favoritas = favoritos.usar(), { lista } = avulsas.usar(), resumo = useResumo();
   const ir = useNavigate();
   const [quantidade, setQuantidade] = useState(10);
   const [marcadas, setMarcadas] = useState<string[]>([]);
@@ -47,13 +47,13 @@ function Montar() {
 
   const anos = useMemo(() => [...new Set(questoes.map((q) => q.ano))].sort((a, b) => b - a), [questoes]);
   const filtros = useMemo((): Omit<Pedido, "semente" | "quantidade"> => {
-    const h = origem === "todas" || origem === "favoritas" ? null : historico(sessoes);
+    const h = origem === "todas" || origem === "favoritas" ? null : historico(sessoes, lista);
     return {
       disciplinas: marcadas, temas: tema ? [tema] : [], bancas: banca ? [banca] : [],
       anos: desde ? anos.filter((a) => a >= desde) : [], dificuldades: dificuldade ? [dificuldade] : [],
       somente: origem === "favoritas" ? Object.keys(favoritas) : !h ? undefined : origem === "novas" ? questoes.filter((q) => !h.vistas.has(q.id)).map((q) => q.id) : [...(origem === "erradas" ? h.erradas : h.chutadas)],
     };
-  }, [marcadas, tema, banca, desde, dificuldade, origem, sessoes, questoes, anos, favoritas]);
+  }, [marcadas, tema, banca, desde, dificuldade, origem, sessoes, questoes, anos, favoritas, lista]);
   const livres = useMemo(() => disponiveis(questoes, filtros).length, [questoes, filtros]);
   const n = Math.min(quantidade, livres);
 

@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router";
 import { edicaoDaQuestao, nomeEdicao, urlRecorte, useConteudoDeEstudo, useIndice, type Questao } from "../dados/conteudo.ts";
-import { alternar, anotar, criarCartoesDeQuestoes, favoritos, grifos, idDoCartao, motivos, notas, proprios, topicos, type Grifo } from "../dados/estudo.ts";
+import { alternar, anotar, avulsas, criarCartoesDeQuestoes, favoritos, grifos, idDoCartao, motivos, notas, proprios, topicos, type Grifo } from "../dados/estudo.ts";
 import { criarSessao, historico, minutosPara, novaSemente, useSessoes } from "../dados/sessoes.ts";
 import { disponiveis, sortear } from "../nucleo/sorteio.ts";
 import { ESTADOS, type Dominio, type EstadoTopico } from "../nucleo/dominio.ts";
@@ -155,11 +155,11 @@ export function Grifavel({ questao, campo, className, children }: { questao: str
 
 /** Treino curto de um tema, começando pelas questões que a pessoa ainda não viu. */
 export function usePraticar() {
-  const { questoes, disciplinas } = useIndice(), sessoes = useSessoes(), ir = useNavigate();
+  const { questoes, disciplinas } = useIndice(), sessoes = useSessoes(), { lista } = avulsas.usar(), ir = useNavigate();
   return {
     quantas: (tema: string) => Math.min(5, disponiveis(questoes, { temas: [tema] }).length),
     praticar(tema: string, titulo: string) {
-      const pedido = { semente: novaSemente(), quantidade: 5, temas: [tema], evitar: [...historico(sessoes).vistas] };
+      const pedido = { semente: novaSemente(), quantidade: 5, temas: [tema], evitar: [...historico(sessoes, lista).vistas] };
       const { ids } = sortear(questoes, disciplinas, pedido);
       ir(`/simulado/${criarSessao({ modo: "trilha", titulo, real: false, minutos: minutosPara(ids.length), ids, pedido })}`);
     },

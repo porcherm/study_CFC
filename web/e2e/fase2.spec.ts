@@ -328,3 +328,31 @@ test("todas as telas cabem no celular, também no tema escuro", async ({ page })
     expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), t.slug).toBe(0);
   }
 });
+
+test("correções da auditoria: filtro dos erros, dia da prova, aviso de IA e tela que não carregou", async ({ page }) => {
+  await responder(page, Q1, false);
+  await page.goto("/simulados/novo");
+  await page.locator("summary").click();
+  await page.getByLabel("Quais questões").selectOption("erradas");
+  await expect(page.locator(".contador")).toHaveText(/^1 questão disponível/);
+  await page.getByRole("button", { name: "Começar com 1 questão" }).click();
+  await expect(page.getByRole("radio")).toHaveCount(4);
+  const pedido = await page.evaluate(() => JSON.parse(localStorage.getItem(Object.keys(localStorage).find((k) => k.startsWith("sessao:"))!)!).pedido);
+  expect(pedido.somente ?? pedido.evitar).toBeUndefined();
+  await page.goto("/cartoes/revisar?baralho=custos");
+  await expect(page.getByText("Texto gerado por IA")).toBeVisible();
+  await dia(page, "2027-01-04");
+  await page.goto("/plano");
+  await page.getByRole("button", { name: "Montar plano" }).click();
+  await expect(page.locator(".tarefa").first()).toBeVisible();
+  await dia(page, "2027-03-14");
+  await page.goto("/plano");
+  await expect(page.getByText("Sua prova é hoje.")).toBeVisible();
+  // A rede cai ao abrir uma tela ainda não baixada; ao voltar, "Tentar de novo" resolve.
+  await page.route(/assets\/Desempenho/, (r) => r.abort());
+  await page.getByRole("link", { name: "Desempenho" }).click();
+  await expect(page.getByRole("button", { name: "Tentar de novo" })).toBeVisible();
+  await page.unroute(/assets\/Desempenho/);
+  await page.getByRole("button", { name: "Tentar de novo" }).click();
+  await expect(page.getByRole("heading", { name: "Desempenho", level: 1 })).toBeVisible();
+});

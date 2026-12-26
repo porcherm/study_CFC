@@ -83,7 +83,7 @@ export function Plano() {
       <>
         <p><Link to="/estudar">Estudar</Link></p>
         <h1>Plano de estudos</h1>
-        <p className="apoio">{atual && !dias.length ? "A data da sua prova já passou. Escolha a próxima." : "Diga quando é a prova e quanto tempo você tem. O plano dá mais tempo ao que pesa mais e ao que você erra mais."}</p>
+        <p className="apoio">{atual?.prova === chaveDia(Date.now()) ? "Sua prova é hoje. Boa prova! Para continuar depois, escolha a próxima data." : atual && !dias.length ? "A data da sua prova já passou. Escolha a próxima." : "Diga quando é a prova e quanto tempo você tem. O plano dá mais tempo ao que pesa mais e ao que você erra mais."}</p>
         <Formulario aoSalvar={() => setEditando(false)} />
         {editando && <button className="botao largo" onClick={() => setEditando(false)}>Cancelar</button>}
       </>

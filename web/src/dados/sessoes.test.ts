@@ -12,12 +12,15 @@ test("tempo segue o ritmo da prova", () => {
 });
 
 test("histórico usa a correção mais recente de cada questão", () => {
-  const antiga = s({ ids: ["a", "b"], respostas: { a: { letra: "A" }, b: { letra: "B", confianca: "chute" } } as never, resultado: resultado({ a: "errada", b: "certa" }) });
-  const nova = s({ ids: ["a", "c"], respostas: { a: { letra: "C" } } as never, resultado: resultado({ a: "certa", c: "em_branco" }) });
+  const antiga = s({ ids: ["a", "b"], finalizadaEm: 2, respostas: { a: { letra: "A", em: 1 }, b: { letra: "B", em: 1, confianca: "chute" } } as never, resultado: resultado({ a: "errada", b: "certa" }) });
+  const nova = s({ ids: ["a", "c"], finalizadaEm: 4, respostas: { a: { letra: "C", em: 3 } } as never, resultado: resultado({ a: "certa", c: "em_branco" }) });
   const h = historico([nova, antiga]);
   expect([...h.vistas].sort()).toEqual(["a", "b"]);
   expect([...h.erradas]).toEqual(["c"]);
   expect([...h.chutadas]).toEqual(["b"]);
+  // Questão aberta pela busca vale igual: "b" foi errada e "c", acertada.
+  const comAvulsas = historico([nova, antiga], [{ id: "b", em: 5, certa: false }, { id: "c", em: 6, certa: true }]);
+  expect([...comAvulsas.erradas]).toEqual(["b"]); expect([...comAvulsas.vistas].sort()).toEqual(["a", "b", "c"]);
 });
 
 test("só os 3 últimos simulados contam para evitar repetição", () => {

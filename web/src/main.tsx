@@ -6,20 +6,7 @@ import { Carregando, Falha } from "./componentes/basicos.tsx";
 import { Moldura } from "./componentes/Moldura.tsx";
 import "./estilos/tailwind.css";
 import "./estilos/componentes.css";
-import { Biblioteca } from "./telas/Biblioteca.tsx";
-import { Baralho, Cartoes, Revisar } from "./telas/Cartoes.tsx";
-import { Conta } from "./telas/Conta.tsx";
-import { Desempenho } from "./telas/Desempenho.tsx";
-import { Erros } from "./telas/Erros.tsx";
-import { Edital, Estudar, Tema, Trilha } from "./telas/Estudar.tsx";
-import { Inicio } from "./telas/Inicio.tsx";
-import { NovoSimulado } from "./telas/NovoSimulado.tsx";
-import { Plano } from "./telas/Plano.tsx";
-import { Prova, Provas } from "./telas/Provas.tsx";
 import { Publica } from "./telas/Publica.tsx";
-import { Questoes, QuestaoUnica } from "./telas/Questoes.tsx";
-import { Resolver } from "./telas/Resolver.tsx";
-import { Resultado } from "./telas/Resultado.tsx";
 
 function Erro() {
   console.error(useRouteError());
@@ -33,30 +20,30 @@ function Erro() {
 const Espera = () => <Suspense fallback={<main className="pagina"><Carregando /></main>}><Outlet /></Suspense>;
 
 const rotas = createBrowserRouter([{
-  element: <Espera />, errorElement: <Erro />, children: [
+  element: <Espera />, hydrateFallbackElement: <main className="pagina"><Carregando /></main>, errorElement: <Erro />, children: [
     { path: "/", element: <Publica /> },
-    { path: "/simulado/:id", element: <Resolver /> },
+    { path: "/simulado/:id", lazy: () => import("./telas/Resolver.tsx").then((m) => ({ Component: m.Resolver })) },
     {
       element: <Moldura />, children: [
-        { path: "/inicio", element: <Inicio /> },
-        { path: "/provas", element: <Provas /> },
-        { path: "/provas/:edicao", element: <Prova /> },
-        { path: "/simulados/novo", element: <NovoSimulado /> },
-        { path: "/simulado/:id/resultado", element: <Resultado /> },
-        { path: "/estudar", element: <Estudar /> },
-        { path: "/estudar/:disciplina", element: <Trilha /> },
-        { path: "/estudar/:disciplina/:tema", element: <Tema /> },
-        { path: "/edital", element: <Edital /> },
-        { path: "/plano", element: <Plano /> },
-        { path: "/erros", element: <Erros /> },
-        { path: "/cartoes", element: <Cartoes /> },
-        { path: "/cartoes/baralho/:nome", element: <Baralho /> },
-        { path: "/cartoes/revisar", element: <Revisar /> },
-        { path: "/questoes", element: <Questoes /> },
-        { path: "/questao/:id", element: <QuestaoUnica /> },
-        { path: "/biblioteca", element: <Biblioteca /> },
-        { path: "/desempenho", element: <Desempenho /> },
-        { path: "/conta", element: <Conta /> },
+        { path: "/inicio", lazy: () => import("./telas/Inicio.tsx").then((m) => ({ Component: m.Inicio })) },
+        { path: "/provas", lazy: () => import("./telas/Provas.tsx").then((m) => ({ Component: m.Provas })) },
+        { path: "/provas/:edicao", lazy: () => import("./telas/Provas.tsx").then((m) => ({ Component: m.Prova })) },
+        { path: "/simulados/novo", lazy: () => import("./telas/NovoSimulado.tsx").then((m) => ({ Component: m.NovoSimulado })) },
+        { path: "/simulado/:id/resultado", lazy: () => import("./telas/Resultado.tsx").then((m) => ({ Component: m.Resultado })) },
+        { path: "/estudar", lazy: () => import("./telas/Estudar.tsx").then((m) => ({ Component: m.Estudar })) },
+        { path: "/estudar/:disciplina", lazy: () => import("./telas/Estudar.tsx").then((m) => ({ Component: m.Trilha })) },
+        { path: "/estudar/:disciplina/:tema", lazy: () => import("./telas/Estudar.tsx").then((m) => ({ Component: m.Tema })) },
+        { path: "/edital", lazy: () => import("./telas/Estudar.tsx").then((m) => ({ Component: m.Edital })) },
+        { path: "/plano", lazy: () => import("./telas/Plano.tsx").then((m) => ({ Component: m.Plano })) },
+        { path: "/erros", lazy: () => import("./telas/Erros.tsx").then((m) => ({ Component: m.Erros })) },
+        { path: "/cartoes", lazy: () => import("./telas/Cartoes.tsx").then((m) => ({ Component: m.Cartoes })) },
+        { path: "/cartoes/baralho/:nome", lazy: () => import("./telas/Cartoes.tsx").then((m) => ({ Component: m.Baralho })) },
+        { path: "/cartoes/revisar", lazy: () => import("./telas/Cartoes.tsx").then((m) => ({ Component: m.Revisar })) },
+        { path: "/questoes", lazy: () => import("./telas/Questoes.tsx").then((m) => ({ Component: m.Questoes })) },
+        { path: "/questao/:id", lazy: () => import("./telas/Questoes.tsx").then((m) => ({ Component: m.QuestaoUnica })) },
+        { path: "/biblioteca", lazy: () => import("./telas/Biblioteca.tsx").then((m) => ({ Component: m.Biblioteca })) },
+        { path: "/desempenho", lazy: () => import("./telas/Desempenho.tsx").then((m) => ({ Component: m.Desempenho })) },
+        { path: "/conta", lazy: () => import("./telas/Conta.tsx").then((m) => ({ Component: m.Conta })) },
         { path: "*", element: <><h1>Página não encontrada</h1><p><Link to="/inicio">Ir para o início</Link></p></> },
       ],
     },
