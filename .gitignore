@@ -46,3 +46,7 @@ desktop.ini
 
 # Conteúdo do site, gerado de dados/ por web/scripts/conteudo.mjs
 web/public/conteudo/
+
+# Firebase local
+.firebase/
+*-debug.log

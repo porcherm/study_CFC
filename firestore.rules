@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{banco}/documents {
+    // Cada pessoa só lê e grava o próprio progresso. O resto fica fechado.
+    match /usuarios/{uid}/dados/{chave} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && chave.matches('(estudo|sessao):[A-Za-z0-9-]{1,60}')
+        && request.resource.data.keys().hasOnly(['valor', 'em']) && request.resource.data.keys().hasAll(['valor', 'em'])
+        && request.resource.data.em == request.time
+        && (request.resource.data.valor == null || (request.resource.data.valor is string && request.resource.data.valor.size() <= 900000));
+    }
+  }
+}

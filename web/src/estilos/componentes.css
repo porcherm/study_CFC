@@ -261,6 +261,7 @@ details { margin-top: var(--espaco-4); } summary { min-height: var(--toque); dis
 .atividade .n0 { background: var(--linha); } .atividade .n1 { background: color-mix(in oklab, var(--carbono) 45%, var(--folha)); } .atividade .n2 { background: color-mix(in oklab, var(--carbono) 70%, var(--folha)); } .atividade .n3 { background: var(--carbono); }
 
 /* Administração */
+.entrada { max-width: 26rem; } .entrada > .botao, .entrada form .botao { width: 100%; }
 .prova-futura { margin-top: var(--espaco-6); min-width: 0; border: 0; padding: 0; } .prova-futura legend { font-weight: 600; }
 .lado-original { display: grid; gap: var(--espaco-6); margin-top: var(--espaco-4); } .lado-original > * { min-width: 0; } .saida { max-height: 20rem; overflow: auto; white-space: pre-wrap; background: var(--pauta); padding: var(--espaco-3); font-size: var(--texto-nota); margin-top: var(--espaco-4); }
 form > .botao { margin-top: var(--espaco-4); }

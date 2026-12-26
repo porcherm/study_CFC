@@ -5,6 +5,7 @@ import { Alternativas } from "../componentes/Alternativas.tsx";
 import { useTitulo } from "../componentes/basicos.tsx";
 import { Rodape } from "../componentes/Moldura.tsx";
 import { Marcado } from "../componentes/QuestaoTexto.tsx";
+import { TEM_NUVEM } from "../dados/conta.ts";
 import { consultaProva, edicaoDaQuestao, nomeEdicao, useIndice } from "../dados/conteudo.ts";
 import { LETRAS, type Letra } from "../nucleo/tipos.ts";
 
@@ -33,7 +34,7 @@ export function Publica() {
       <ul className="lista">
         <li>{indice.edicoes.length} provas oficiais, de {Math.min(...indice.edicoes.map((e) => e.ano))} a {Math.max(...indice.edicoes.map((e) => e.ano))}, com {indice.questoes.length.toLocaleString("pt-BR")} questões e gabarito.</li>
         <li>Simulados de 50 questões com a mesma divisão de disciplinas das provas recentes.</li>
-        <li>Sem cadastro: suas respostas ficam salvas neste aparelho.</li>
+        <li>Sem cadastro obrigatório: suas respostas ficam salvas neste aparelho{TEM_NUVEM && ", e uma conta gratuita leva o progresso para os outros"}.</li>
       </ul>
       <Rodape />
     </main>

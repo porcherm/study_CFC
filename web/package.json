@@ -9,11 +9,13 @@
     "build": "npm run conteudo && tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "e2e:nuvem": "npx -y firebase-tools@16 emulators:exec --project demo-estudo --only auth,firestore \"playwright test --config playwright.nuvem.config.ts\""
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.3.7",
     "@tanstack/react-query": "^5.108.10",
+    "firebase": "^13.5.1",
     "katex": "^0.19.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

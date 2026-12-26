@@ -7,7 +7,7 @@ const marcar = (v: boolean) => { if (v !== falhou) { falhou = v; daFalha.forEach
 export const useFalhaAoSalvar = () => useSyncExternalStore((f) => { daFalha.add(f); return () => void daFalha.delete(f); }, () => falhou);
 
 export function gravar(chave: string, valor: unknown) {
-  try { localStorage.setItem(chave, JSON.stringify(valor)); marcar(false); } catch { marcar(true); }
+  try { localStorage.setItem(chave, JSON.stringify(valor)); marcar(false); window.dispatchEvent(new Event("gravou")); } catch { marcar(true); }
 }
 export function lerGuardado<T>(chave: string): T | null {
   try { return JSON.parse(localStorage.getItem(chave) ?? "null"); } catch { return null; }

@@ -6,6 +6,7 @@ import { Carregando, Falha } from "./componentes/basicos.tsx";
 import { Moldura } from "./componentes/Moldura.tsx";
 import "./estilos/tailwind.css";
 import "./estilos/componentes.css";
+import { retomarConta } from "./dados/conta.ts";
 import { Publica } from "./telas/Publica.tsx";
 
 function Erro() {
@@ -23,6 +24,8 @@ const Espera = () => <Suspense fallback={<main className="pagina"><Carregando />
 const clienteDeDados = new QueryClient({ defaultOptions: { queries: { networkMode: "always" } } });
 if (import.meta.env.PROD && "serviceWorker" in navigator)
   addEventListener("load", () => void navigator.serviceWorker.register("/sw.js").catch((e) => console.error("sem uso offline:", e)));
+
+retomarConta();
 
 const rotas = createBrowserRouter([{
   element: <Espera />, hydrateFallbackElement: <main className="pagina"><Carregando /></main>, errorElement: <Erro />, children: [
@@ -54,6 +57,8 @@ const rotas = createBrowserRouter([{
         { path: "/biblioteca", lazy: () => import("./telas/Biblioteca.tsx").then((m) => ({ Component: m.Biblioteca })) },
         { path: "/desempenho", lazy: () => import("./telas/Desempenho.tsx").then((m) => ({ Component: m.Desempenho })) },
         { path: "/conta", lazy: () => import("./telas/Conta.tsx").then((m) => ({ Component: m.Conta })) },
+        { path: "/entrar", lazy: () => import("./telas/Entrar.tsx").then((m) => ({ Component: m.Entrar })) },
+        { path: "/privacidade", lazy: () => import("./telas/Entrar.tsx").then((m) => ({ Component: m.Privacidade })) },
         ...(import.meta.env.DEV ? [
           { path: "/admin", lazy: () => import("./telas/Admin.tsx").then((m) => ({ Component: m.Admin })) },
           { path: "/admin/:id", lazy: () => import("./telas/Admin.tsx").then((m) => ({ Component: m.AdminQuestao })) },

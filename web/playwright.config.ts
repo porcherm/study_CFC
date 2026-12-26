@@ -3,7 +3,7 @@ import { defineConfig } from "@playwright/test";
 const tamanho = (width: number, height: number, celular: boolean) => ({ viewport: { width, height }, hasTouch: celular, isMobile: celular });
 
 export default defineConfig({
-  testDir: "e2e",
+  testDir: "e2e", testIgnore: "nuvem/**",
   workers: 3,
   fullyParallel: true,
   outputDir: "node_modules/.cache/e2e",
