@@ -120,7 +120,7 @@ test("rápido: confere na hora, pausa e termina", async ({ page }) => {
   await expect(page.getByText("Chutes certos")).toBeVisible();
   await page.goto("/inicio");
   await expect(page.getByText("Última nota")).toBeVisible();
-  await expect(page.locator(".registro", { hasText: "Respondidas hoje" })).toContainText("5");
+  await expect(page.locator(".meta")).toContainText("5 de 10 questões");
   await foto(page, "inicio");
 });
 

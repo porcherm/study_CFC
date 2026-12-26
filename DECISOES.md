@@ -55,7 +55,7 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **A prévia (`web/design/`) é HTML simples**, sem dependências. Fica como referência do visual aprovado.
 - **Tokens e as três telas-chave aprovados em 25/12/2026.** As demais telas saíram da prévia.
 - **O projeto continua no OneDrive**, por decisão de 25/12/2026, com as dependências do site instaladas em `web/`.
-- **O menu só mostra o que existe:** Início, Provas e Simulados. Estudar, Cartões e Desempenho entram na Fase 2.
+- **O menu tem os cinco itens do design.** Os simulados ficam em Início e em Provas; "Seus dados", no rodapé.
 - **Número de tabela nunca quebra de linha.** Tabela ou fórmula larga rola dentro do próprio bloco.
 
 ## Provas e simulados
@@ -70,3 +70,19 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **No treino, o tempo para quando a página fecha** e volta quando ela abre.
 - **O progresso fica no `localStorage`**, gravado a cada resposta. Ainda não há login nem cópia na nuvem: limpar os dados do navegador apaga tudo. O IndexedDB fica para quando houver uso offline.
 - **As questões são arquivos estáticos**, um por prova. O gabarito vai junto, porque a correção é feita no aparelho.
+
+## Estudo
+
+- **As aulas, os cartões e o glossário foram escritos por IA e ainda não passaram por contador.** O aviso aparece em toda tela que os mostra. Foram conferidos no texto oficial: NBC PG 12, PG 01, PP 01, TP 01, TG 1000, 1001, 1002, 51 e 09 e TA 240, nos pontos citados. As contas dos exemplos são refeitas pelos testes. O resto vem de conhecimento geral.
+- **91 dos 157 temas têm aula.** Os outros 66 mostram o texto do edital e as questões, com aviso.
+- **Cartões com FSRS-6, e não FSRS-7.** O 7, padrão da biblioteca, adiava demais: um "Fácil" voltava em dois meses. O prazo máximo é de 60 dias, para todo cartão voltar antes da prova seguinte.
+- **Cartão feito de um erro vence na hora.** Depois da primeira revisão, segue o prazo do FSRS. O caderno de erros tem prazo próprio, de 1, 7 e 21 dias.
+- **Caderno: acerto antes da data não conta e erro antes da data recomeça.** Assim não vale a memória do mesmo dia. O caderno é refeito a partir das respostas, sem guardar estado próprio.
+- **Em branco e anulada não entram no domínio nem no caderno.** Não dizem o que a pessoa sabe.
+- **Domínio usa a última resposta de cada questão; a estimativa de nota usa a primeira.** Refazer a mesma questão inflaria a estimativa. Ela só aparece com 100 questões diferentes, em faixa de cerca de 80%, e nunca como garantia.
+- **O plano é refeito todo dia a partir do que falta.** Um dia perdido não acumula atraso. O dia de hoje fica fixo depois de montado. A reta final é definida quando o plano nasce (20% do prazo, de 3 a 21 dias) e alterna simulado e revisão contando a partir da prova.
+- **Adaptativo:** peso do tema na prova × o que falta dominar. Tema que cede uma questão perde força, para o simulado não ficar de um assunto só.
+- **O link de simulado leva as questões e a semente**, e não os filtros. Assim continua igual quando o banco crescer. Ele não leva nada sobre quem enviou, e o que chega é conferido com o banco.
+- **O marca-texto usa a API de destaque do navegador**, sem mexer no texto da questão. Em navegador antigo o botão não aparece.
+- **CSV do Anki com frente, verso e baralho.** Lacuna e lançamento viram texto. Cartão feito de questão não sai no arquivo, porque depende de tabelas e figuras.
+- **Tudo continua só no aparelho.** A cópia em "Seus dados" leva o histórico para outro aparelho enquanto não há login.

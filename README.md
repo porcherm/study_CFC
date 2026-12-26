@@ -1,7 +1,7 @@
 # Estudo para o Exame de Suficiência do CFC
 
 Plataforma de estudo com as provas oficiais do Exame de Suficiência (Bacharel em Ciências Contábeis).
-Pronto até aqui: o banco de questões (Fase 0) e o site para resolver provas e simulados (Fase 1). O resultado da importação está em [pipeline/relatorio.md](pipeline/relatorio.md) e as escolhas, em [DECISOES.md](DECISOES.md).
+Pronto até aqui: o banco de questões (Fase 0), o site para resolver provas e simulados (Fase 1) e a parte de estudo (Fase 2): trilhas com aulas, cartões com repetição espaçada, caderno de erros, edital, plano, biblioteca e desempenho. O resultado da importação está em [pipeline/relatorio.md](pipeline/relatorio.md) e as escolhas, em [DECISOES.md](DECISOES.md).
 
 ## Preparar
 
@@ -39,7 +39,7 @@ Precisa de Node 24 ou mais novo. Dentro de `web/`:
 npm install
 npm run dev        # http://localhost:5173
 npm run build      # gera web/dist
-npm test           # regras de sorteio, nota, tempo e leitura das 1.700 questões
+npm test           # regras de sorteio, nota, tempo, revisão e plano, e leitura das questões e aulas
 npm run e2e        # telas no Edge, em 360 px e 1280 px; rode o build antes
 ```
 
@@ -58,6 +58,8 @@ Para abrir no celular, na mesma rede Wi-Fi: `npm run dev -- --host` e use o ende
 | `dados/correcoes.json` | trechos corrigidos à mão, conferidos no PDF original |
 | `dados/estatisticas.json` | questões por disciplina e tema, e pesos recalculados |
 | `dados/calendario.json` | datas previstas das próximas provas, com a fonte |
-| `web/src/nucleo/` | regras de sorteio, nota e tempo, sem depender de tela |
+| `dados/estudo/` | aulas, cartões, glossário e normas; o formato está em [LEIAME.md](dados/estudo/LEIAME.md) |
+| `web/src/nucleo/` | regras de sorteio, nota, tempo, revisão, domínio e plano, sem depender de tela |
+| `web/src/dados/` | o que é lido do banco e o que fica guardado no aparelho |
 | `web/src/telas/` | uma tela por arquivo |
 | `dados/recortes/` | imagem original de cada questão (fora do Git, recriada por `montar`) |
