@@ -1027,7 +1027,7 @@
    "id": "2023.1-20",
    "numero": 20,
    "origem": "oficial",
-   "apoio_md": null,
+   "apoio_md": "Dados da questão 19 desta prova:\n\n**Considere as informações a seguir, relativas aos custos incorridos na fabricação do produto de determinada empresa industrial no exercício de 2022 (considere, também, que a empresa fabrica um único produto)**:\n\n- Estoque inicial de produtos acabados .. R$ 45.000,00\n- Depreciação das máquinas R$ 16.000,00\n- Custo de embalagens prontas (individuais) R$ 6.000,00\n\n{{tabela:1}}\n\n<u>Informações adicionais</u>:\n\n- Ao final do exercício, não havia estoques de matéria-prima, nem de produtos em elaboração;\n- Os gastos com energia elétrica e água são alocados à proporção de 25% para o setor administrativo e 75% para o departamento de produção;\n- Em 31/12/2022, o valor total do Estoque de produtos acabados era de R$ 32.500,00.",
    "enunciado_md": "Considerando as informações disponibilizadas anteriormente, inclusive a correta resolução da questão anterior, o valor do Custo das Mercadorias Vendidas (CMV) em 2022, de acordo com o método do Custeio por Absorção, é de:",
    "alternativas": {
     "A": "R$ 91.875,00.",
@@ -1035,7 +1035,33 @@
     "C": "R$ 114.375,00.",
     "D": "R$ 184.750,00."
    },
-   "tabelas": [],
+   "tabelas": [
+    {
+     "cabecalho": 0,
+     "linhas": [
+      [
+       "Aluguel do galpão fabril",
+       "R$ 18.000,00"
+      ],
+      [
+       "Mão de obra indireta",
+       "R$ 4.500,00"
+      ],
+      [
+       "Custos de transformação",
+       "R$ 70.375,00"
+      ],
+      [
+       "Matéria-prima direta",
+       "R$ 25.500,00"
+      ],
+      [
+       "Energia Elétrica/Água",
+       "R$ 12.500,00"
+      ]
+     ]
+    }
+   ],
    "figuras": [],
    "recorte_url": "2023.1/q20.webp",
    "gabarito": "C",
