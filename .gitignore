@@ -43,3 +43,6 @@ desktop.ini
 .vscode/*
 !.vscode/extensions.json
 *.log
+
+# Conteúdo do site, gerado de dados/ por web/scripts/conteudo.mjs
+web/public/conteudo/

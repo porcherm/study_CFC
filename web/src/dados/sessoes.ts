@@ -1,0 +1,120 @@
+/**
+ * Provas em andamento e feitas, guardadas neste aparelho. A gravação é síncrona e acontece a cada resposta:
+ * fechar a aba ou perder a internet não perde nada.
+ */
+import { useSyncExternalStore } from "react";
+import { ordemDasAlternativas } from "../nucleo/alternativas.ts";
+import { corrigir, type Resposta, type Resultado } from "../nucleo/correcao.ts";
+import { iniciar, retomar, type Cronometro } from "../nucleo/cronometro.ts";
+import type { Aviso, Pedido } from "../nucleo/sorteio.ts";
+import type { Letra } from "../nucleo/tipos.ts";
+import type { Questao } from "./conteudo.ts";
+
+export type Modo = "oficial" | "cfc" | "rapido" | "personalizado" | "erros";
+export interface RespostaSalva extends Resposta { em?: number }
+export interface Sessao {
+  id: string; modo: Modo; titulo: string; edicao?: string;
+  /** Sem pausa e sem correção antes do fim. */
+  real: boolean;
+  pedido?: Pedido; avisos: Aviso[]; ids: string[];
+  respostas: Record<string, RespostaSalva>;
+  riscadas: Record<string, Letra[]>;
+  marcadas: string[]; conferidas: string[];
+  atual: number; rascunho: string;
+  cronometro: Cronometro; finalizadaEm: number | null; resultado: Resultado | null;
+}
+
+const PREFIXO = "sessao:";
+const cache = new Map<string, Sessao | null>();
+const ouvintes = new Set<() => void>();
+let lista: Sessao[] | null = null;
+let falhou = false;
+
+const avisar = () => { lista = null; ouvintes.forEach((f) => f()); };
+const assinar = (f: () => void) => { ouvintes.add(f); return () => void ouvintes.delete(f); };
+if (typeof window !== "undefined")
+  window.addEventListener("storage", (e) => { if (!e.key || e.key.startsWith(PREFIXO)) { cache.clear(); avisar(); } });
+
+export function lerSessao(id: string): Sessao | null {
+  if (!cache.has(id)) {
+    try { cache.set(id, JSON.parse(localStorage.getItem(PREFIXO + id) ?? "null")); } catch { cache.set(id, null); }
+  }
+  return cache.get(id)!;
+}
+
+function salvar(s: Sessao) {
+  cache.set(s.id, s);
+  try { localStorage.setItem(PREFIXO + s.id, JSON.stringify(s)); falhou = false; } catch { falhou = true; }
+  avisar();
+}
+
+/** Muda a sessão a partir do que está salvo agora, e não do que a tela mostrava. */
+export function mudarSessao(id: string, muda: (s: Sessao) => Partial<Sessao>) {
+  const s = lerSessao(id);
+  if (s) salvar({ ...s, ...muda(s) });
+}
+
+export function listarSessoes(): Sessao[] {
+  if (!lista) {
+    const ids: string[] = [];
+    try {
+      for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i)!; if (k.startsWith(PREFIXO)) ids.push(k.slice(PREFIXO.length)); }
+    } catch { /* sem armazenamento: vale o que está na memória */ ids.push(...cache.keys()); }
+    lista = ids.map(lerSessao).filter((s) => s !== null).sort((a, b) => b.cronometro.iniciadoEm - a.cronometro.iniciadoEm);
+  }
+  return lista;
+}
+
+export const useSessao = (id: string) => useSyncExternalStore(assinar, () => lerSessao(id));
+export const useSessoes = () => useSyncExternalStore(assinar, listarSessoes);
+export const useFalhaAoSalvar = () => useSyncExternalStore(assinar, () => falhou);
+
+export function criarSessao(n: Pick<Sessao, "modo" | "titulo" | "real" | "ids"> & Partial<Pick<Sessao, "edicao" | "pedido" | "avisos">> & { minutos: number }): string {
+  const { minutos, ...resto } = n;
+  const id = crypto.randomUUID?.() ?? novaSemente() + novaSemente();
+  salvar({
+    avisos: [], ...resto, id, respostas: {}, riscadas: {}, marcadas: [], conferidas: [], atual: 0, rascunho: "",
+    cronometro: iniciar(minutos, Date.now(), !n.real), finalizadaEm: null, resultado: null,
+  });
+  return id;
+}
+
+export const novaSemente = () => [...crypto.getRandomValues(new Uint8Array(6))].map((b) => b.toString(36).padStart(2, "0")).join("");
+/** Mesmo ritmo da prova real: 4 horas para 50 questões. */
+export const minutosPara = (n: number) => Math.ceil(n * 4.8);
+
+/** Letra original em cada posição da tela. A prova oficial mantém a ordem da banca. */
+export const ordemDe = (s: Sessao, q: Questao): Letra[] =>
+  s.modo === "oficial" ? ["A", "B", "C", "D"] : ordemDasAlternativas(s.pedido?.semente ?? s.id, q.id, q.alternativas, q.enunciado_md);
+
+export function finalizar(id: string, questoes: Map<string, Questao>) {
+  mudarSessao(id, (s) => s.finalizadaEm ? {} : {
+    cronometro: retomar(s.cronometro, Date.now()), finalizadaEm: Date.now(), atual: 0,
+    resultado: corrigir(s.ids.map((i) => questoes.get(i)!), s.respostas),
+  });
+}
+
+/** Situação mais recente de cada questão já corrigida, para os filtros do simulado. */
+export function historico(sessoes: readonly Sessao[]) {
+  const vistas = new Set<string>(), erradas = new Set<string>(), chutadas = new Set<string>();
+  for (const s of [...sessoes].reverse()) {
+    for (const id of s.ids) {
+      const r = s.respostas[id];
+      const sit = s.resultado?.situacao[id];
+      if (r?.letra) vistas.add(id);
+      if (sit === "errada" || sit === "em_branco") erradas.add(id);
+      else if (sit === "certa") erradas.delete(id);
+      if (sit && r?.confianca === "chute") chutadas.add(id);
+      else if (sit) chutadas.delete(id);
+    }
+  }
+  return { vistas, erradas, chutadas };
+}
+
+export const ultimosSimulados = (sessoes: readonly Sessao[]) =>
+  [...new Set(sessoes.filter((s) => s.modo !== "oficial" && s.modo !== "erros").slice(0, 3).flatMap((s) => s.ids))];
+
+export function respondidasHoje(sessoes: readonly Sessao[], agora = new Date()): number {
+  const hoje = agora.toDateString();
+  return sessoes.reduce((n, s) => n + Object.values(s.respostas).filter((r) => r.letra && r.em && new Date(r.em).toDateString() === hoje).length, 0);
+}

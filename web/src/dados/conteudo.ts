@@ -1,0 +1,67 @@
+import { queryOptions, useQueries, useSuspenseQuery } from "@tanstack/react-query";
+import type { Disciplina, Letra, ResumoQuestao } from "../nucleo/tipos.ts";
+
+export interface Edicao {
+  id: string; ano: number; numero: number; banca: string; data_prova: string; reaplicacao: boolean; fonte_url: string;
+  pdf_url: string; gabarito_status: string; total: number; anuladas: number; a_conferir: number; ordem_sorteada: boolean;
+}
+export interface Tema { slug: string; nome: string; disciplina: string }
+export interface DataPrevista { edicao: string; data_prova: string; status_data: "prevista" | "confirmada"; fonte_url: string }
+export interface Indice {
+  edicoes: Edicao[]; questoes: ResumoQuestao[]; disciplinas: Disciplina[]; temas: Tema[]; calendario: DataPrevista[];
+}
+export type TabelaDados =
+  | { tipo?: undefined; cabecalho: number; linhas: string[][]; mesclas?: [number, number, number, number][] }
+  | { tipo: "texto_numerado"; linhas: [string, string][] };
+export interface Questao extends Omit<ResumoQuestao, "banca" | "ano" | "status"> {
+  numero: number; apoio_md: string | null; enunciado_md: string; alternativas: Record<Letra, string>;
+  tabelas: TabelaDados[]; figuras: { alt: string; url: string }[]; recorte_url: string; gabarito: Letra | null;
+  ordem_sorteada: boolean; tema_relacionado: string | null; normas: string[]; vigencia_motivo: string | null;
+}
+
+async function json<T>(caminho: string): Promise<T> {
+  const r = await fetch(`/conteudo/${caminho}`);
+  // O servidor devolve a página inicial para endereço que não existe.
+  if (!r.ok || !r.headers.get("content-type")?.includes("json")) throw new Error(`conteúdo ${caminho}: ${r.status}`);
+  return r.json();
+}
+
+const sempre = { staleTime: Infinity, gcTime: Infinity };
+export const consultaIndice = queryOptions({ queryKey: ["indice"], queryFn: () => json<Indice>("indice.json"), ...sempre });
+export const consultaProva = (id: string) =>
+  queryOptions({ queryKey: ["prova", id], queryFn: () => json<Questao[]>(`provas/${id}.json`), ...sempre });
+
+export const useIndice = () => useSuspenseQuery(consultaIndice).data;
+
+export const edicaoDaQuestao = (id: string) => id.slice(0, id.lastIndexOf("-"));
+
+/** Carrega só as provas de onde saíram as questões do simulado. */
+export function useQuestoes(ids: readonly string[]) {
+  const provas = [...new Set(ids.map(edicaoDaQuestao))];
+  return useQueries({
+    queries: provas.map(consultaProva),
+    combine: (rs) => ({
+      erro: rs.find((r) => r.error)?.error ?? null,
+      tentarDeNovo: () => rs.forEach((r) => r.error && r.refetch()),
+      questoes: rs.every((r) => r.data) ? new Map(rs.flatMap((r) => r.data!.map((q) => [q.id, q] as const))) : null,
+    }),
+  });
+}
+
+export const urlRecorte = (caminho: string) => `${import.meta.env.VITE_RECORTES_URL || "/recortes"}/${caminho}`;
+export const urlFigura = (caminho: string) => `/conteudo/figuras/${caminho}`;
+
+const CURTOS: Record<string, string> = {
+  "contabilidade-geral": "Geral", custos: "Custos", "setor-publico": "Setor Público", gerencial: "Gerencial",
+  controladoria: "Controladoria", direito: "Direito", "matematica-estatistica": "Matemática", teoria: "Teoria",
+  etica: "Ética", "principios-nbc": "Normas", auditoria: "Auditoria", pericia: "Perícia", portugues: "Português",
+};
+export const nomeCurto = (slug: string) => CURTOS[slug] ?? slug;
+
+export const dataBR = (iso: string) => iso.slice(0, 10).split("-").reverse().join("/");
+/** Dias de calendário no fuso de quem estuda. */
+export function diasAte(iso: string, hoje = new Date()): number {
+  const [a, m, d] = iso.split("-").map(Number);
+  return Math.round((Date.UTC(a, m - 1, d) - Date.UTC(hoje.getFullYear(), hoje.getMonth(), hoje.getDate())) / 86_400_000);
+}
+export const nomeEdicao = (e: Edicao) => `${e.numero}ª edição de ${e.ano}${e.reaplicacao ? " (reaplicação no RS)" : ""}`;

@@ -1,7 +1,7 @@
-/** Usa o banco real. Roda sem instalar nada: node --test "web/src/nucleo/*.test.ts" */
+/** Usa o banco real, em dados/questoes. */
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
-import { test } from "node:test";
+import { test } from "vitest";
 import { numero, ordemDasAlternativas, podeEmbaralhar } from "./alternativas.ts";
 import { corrigir, type Resposta } from "./correcao.ts";
 import { avisosEntre, formatar, iniciar, pausar, restante, retomar } from "./cronometro.ts";
