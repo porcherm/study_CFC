@@ -53,10 +53,20 @@ Com `npm run dev` aberto, entre em <http://localhost:5173/admin>. Ali dá para r
 
 ## Publicar
 
+O site está em <https://exame-suficiencia-estudo.web.app>, no plano gratuito do Firebase. Para publicar de novo, com o login do Firebase feito neste computador:
+
+```
+npx firebase-tools@16 deploy
+```
+
+Ele monta o site, junta as imagens de `dados/recortes/` e envia tudo, inclusive as regras do banco. Os testes de conta usam um simulador local e precisam de Java: `npm run e2e:nuvem`, em `web/`.
+
+### Em outra hospedagem
+
 O site é estático: publique a pasta `web/dist` em qualquer hospedagem gratuita com HTTPS. O uso sem internet e a instalação dependem do HTTPS.
 
 1. Copie `web/.env.example` para `web/.env` e preencha.
-2. Suba `dados/recortes/` (cerca de 100 MB) para um endereço público e informe em `VITE_RECORTES_URL`. Sem isso, só o botão "Ver original" deixa de funcionar.
+2. Junte `dados/recortes/` ao site com `node scripts/publicar.mjs` depois do passo 3, ou suba (cerca de 100 MB) para um endereço público e informe em `VITE_RECORTES_URL`. Sem isso, só o botão "Ver original" deixa de funcionar.
 3. Rode `npm run build`.
 4. Configure a hospedagem para devolver `index.html` nos endereços que não existem, e para não guardar `sw.js` em cache.
 

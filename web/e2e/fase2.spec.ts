@@ -281,6 +281,13 @@ test("desempenho, biblioteca e cópia de segurança", async ({ page }) => {
   await expect(page.locator(".ponto")).toHaveCount(6);
   await page.locator(".ponto").nth(2).focus();
   await foto(page, "desempenho");
+  const numero = (n: string) => page.locator(".numeros > div").filter({ hasText: n }).locator("dd");
+  await expect(numero("Respondidas")).toHaveText("50");
+  await page.getByText("30 dias", { exact: true }).click();
+  await expect(numero("Respondidas")).toHaveText("200");
+  await page.getByText("Tudo", { exact: true }).click();
+  await expect(numero("Respondidas")).toHaveText("300");
+  await expect(numero("Acerto")).toHaveText("50%");
   await page.getByText("Ver em tabela").click();
   await expect(page.locator(".evolucao tbody tr")).toHaveCount(6);
   await page.getByRole("button", { name: "Trocar tema" }).click();

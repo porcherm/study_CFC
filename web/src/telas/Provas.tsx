@@ -14,15 +14,20 @@ export function Provas() {
   useTitulo("Provas");
   const { edicoes } = useIndice();
   const sessoes = useSessoes();
+  const feitas = edicoes.filter((e) => situacao(sessoes, e).melhor !== null).length;
   const anos = [...new Set(edicoes.map((e) => e.ano))].sort((a, b) => b - a);
   return (
     <>
       <h1>Provas</h1>
       <p className="apoio">{edicoes.length} provas, com {edicoes.reduce((s, e) => s + e.total, 0).toLocaleString("pt-BR")} questões. <Link to="/simulados/novo">Montar um simulado</Link></p>
+      <div className="meta">
+        <p><b>Provas feitas</b> <span>{feitas} de {edicoes.length}</span></p>
+        <div className="progresso" aria-hidden="true"><i style={{ width: `${(100 * feitas) / edicoes.length}%` }} /></div>
+      </div>
       {anos.map((ano) => (
         <section key={ano}>
           <h2>{ano}</h2>
-          <ul className="pautado">
+          <ul className="pautado duas">
             {edicoes.filter((e) => e.ano === ano).map((e) => {
               const { aberta, melhor } = situacao(sessoes, e);
               return (

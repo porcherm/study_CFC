@@ -101,11 +101,27 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 ## Sem internet, PDF, lembretes, carteirinha e administração
 
 - **O site inteiro fica guardado no aparelho na primeira visita**, cerca de 5 MB sem compressão. O service worker é nosso, com 40 linhas, em vez de mais uma dependência. Numa atualização, só baixa os arquivos que mudaram, e a versão nova entra quando as abas do site são fechadas: uma tela aberta não mistura versões.
-- **Continua no `localStorage`, e não no IndexedDB.** Ele já funciona sem internet e grava na hora. Sem login, não há o que sincronizar.
+- **Continua no `localStorage`, e não no IndexedDB.** Ele já funciona sem internet e grava na hora. A conta, quando usada, sincroniza a partir dele.
 - **"Ver original" precisa de internet.** São cerca de 100 MB de imagens.
 - **O PDF é feito pela impressão do navegador.** Sai com texto de verdade, fórmulas e tabelas, sem biblioteca. Vai sempre no tema claro.
 - **Os lembretes vão para a agenda do aparelho** (arquivo .ics ou Google Agenda), porque avisar com o site fechado exigiria servidor. Abrir um arquivo novo atualiza os mesmos eventos na maioria das agendas. O aviso de inscrição no Início pode ser desligado.
 - **O guia da carteirinha usa notícias do CFC e as Resoluções CFC 1.707/2023 e 1.807/2026**, lidas em 26/12/2026. O texto das resoluções foi lido no LegisWeb. Uma fonte secundária citava "taxa de registro"; a resolução só exige anuidade e, se for física, a taxa da carteira. Os sites de 26 dos 27 CRCs responderam a um programa. O do CRC-PE recusou acesso automático, e o endereço vem de documento do próprio conselho.
-- **A administração roda só no computador de quem cuida do banco**, porque ele são arquivos no Git. Não precisa de senha nem servidor: recusa outro aparelho da rede e página de outro site, e não entra no site publicado. Editar pela internet exige login, que ainda não existe.
+- **A administração roda só no computador de quem cuida do banco**, porque ele são arquivos no Git. Não precisa de senha nem servidor: recusa outro aparelho da rede e página de outro site, e não entra no site publicado. Editar pela internet exigiria conta de administrador, que não existe.
 - **A mudança manual não altera o arquivo da prova.** Fica em `dados/revisoes.json`, do mais antigo ao mais novo, e é aplicada ao preparar o site. Se uma importação mudar o valor de partida, como num gabarito retificado, a decisão perde o efeito e aparece um aviso.
 - **"Reportar problema" vai por e-mail no site publicado**, se `VITE_CONTATO_EMAIL` estiver preenchido. O texto do relato fica no Git: não registre dados pessoais.
+
+## Conta, sincronização e publicação
+
+- **Firebase, e não Vercel com Supabase.** As duas vagas gratuitas do Supabase já estavam em uso, o projeto gratuito dele pausa após uma semana com pouco acesso, e o e-mail de login embutido só chega a quem é da equipe, até 2 por hora. O Firebase não pausa, envia os e-mails de senha e cobre site, imagens, login e banco em um serviço. Consulta feita em 26/12/2026.
+- **O que se perde com isso:** o tráfego gratuito é de 10 GB por mês, contra 100 GB na Vercel. Se passar, o site sai do ar até o mês seguinte ou até ativar o plano pago. Como o site fica guardado no aparelho, cada pessoa baixa quase tudo uma vez só. O banco não é Postgres: em vez de migrations, há `firestore.rules`.
+- **A conta é opcional.** O aparelho continua sendo a fonte principal, e a nuvem guarda uma cópia de cada dado. O conteúdo de estudo não vai para o banco.
+- **Dois aparelhos se juntam por comparação com o último estado igual** (`nucleo/unir.ts`): vale o que só um lado mudou, inclusive o que apagou. Se os dois mudaram a mesma coisa: contagens somam, no cartão vale a revisão mais recente, a prova encerrada vence a aberta e o plano deste aparelho prevalece.
+- **Só se lê o que mudou desde a última vez**, para caber nas 50 mil leituras e 20 mil gravações gratuitas por dia. O envio espera 30 segundos ou a pessoa sair da página.
+- **Sair apaga os dados do aparelho, depois de confirmar o envio.** O navegador pode ser de outra pessoa.
+- **A configuração do Firebase não é segredo**, mas fica em `web/.env`. Quem protege os dados são as regras, testadas com outra conta, sem conta e com dado fora do formato.
+
+## Revisão visual
+
+- **O conceito de livro contábil ficou.** A auditoria quase não achou vícios de página gerada; o trabalho foi de organização.
+- **Outros aplicativos de prova serviram de comparação**, pelas imagens públicas das lojas: Qconcursos, Gran Questões, TEC Concursos, OAB de Bolso, Simulado OAB, Becker e UWorld. Aproveitamos padrões, sem copiar texto nem visual: resumo por período, progresso visível nas listas, ferramentas em grade e conta no topo.
+- **Ficaram de fora:** ranking, medidor em arco, ilustração de pessoas e comentários de alunos.

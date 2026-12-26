@@ -1,10 +1,12 @@
+import { useState } from "react";
 import { Link } from "react-router";
-import { Icone, Razonete, useTitulo } from "../componentes/basicos.tsx";
+import { Icone, Opcoes, Razonete, useTitulo } from "../componentes/basicos.tsx";
 import { BarraDominio } from "../componentes/estudo.tsx";
 import { nomeCurto, useIndice } from "../dados/conteudo.ts";
 import { useAtividade, useEstados, useResumo } from "../dados/estudo.ts";
 import { useSessoes, type Sessao } from "../dados/sessoes.ts";
 import { chaveDia, comoData, somarDias } from "../nucleo/dias.ts";
+import type { Evento } from "../nucleo/erros.ts";
 import { MINIMO_PROJECAO, projetar } from "../nucleo/dominio.ts";
 import { quantos } from "./Estudar.tsx";
 
@@ -57,6 +59,22 @@ function Atividade({ total }: { total: (dia: string) => number }) {
   );
 }
 
+const PERIODOS = [[1, "Hoje"], [7, "7 dias"], [30, "30 dias"], [0, "Tudo"]] as const;
+function Resumo({ eventos }: { eventos: readonly Evento[] }) {
+  const [dias, setDias] = useState<number>(7), desde = somarDias(chaveDia(Date.now()), 1 - dias);
+  const e = dias ? eventos.filter((x) => chaveDia(x.em) >= desde) : eventos, certas = e.filter((x) => x.certa).length;
+  return (
+    <>
+      <Opcoes titulo="Período" nome="periodo" valor={dias} aoMudar={setDias} opcoes={PERIODOS} />
+      <dl className="numeros" aria-live="polite">
+        <div><dt>Respondidas</dt><dd>{e.length.toLocaleString("pt-BR")}</dd></div>
+        <div><dt>Certas</dt><dd>{certas.toLocaleString("pt-BR")}</dd></div>
+        <div><dt>Acerto</dt><dd>{e.length ? `${Math.round((100 * certas) / e.length)}%` : "–"}</dd></div>
+      </dl>
+    </>
+  );
+}
+
 export function Desempenho() {
   useTitulo("Desempenho");
   const { disciplinas, temas, questoes } = useIndice(), sessoes = useSessoes(), r = useResumo(), estado = useEstados(r), atividade = useAtividade();
@@ -95,17 +113,18 @@ export function Desempenho() {
           </>
         )}
       </section>
+      <Resumo eventos={r.eventos} />
       <h2>Evolução</h2>
       {notas.length ? <Evolucao notas={notas} /> : <p>Faça uma prova ou um simulado completo, de 50 questões, para ver a evolução das notas.</p>}
       {fracos.length > 0 && (
         <>
           <h2>Onde estudar rende mais</h2>
-          <ul className="pautado">{fracos.map((t) => <li key={t.slug}><Link className="registro" to={`/estudar/${t.disciplina}/${t.slug}`}><span><b>{t.nome}</b><BarraDominio d={r.porTema.get(t.slug)} /></span><Icone nome="seta" /></Link></li>)}</ul>
+          <ul className="pautado duas">{fracos.map((t) => <li key={t.slug}><Link className="registro" to={`/estudar/${t.disciplina}/${t.slug}`}><span><b>{t.nome}</b><BarraDominio d={r.porTema.get(t.slug)} /></span><Icone nome="seta" /></Link></li>)}</ul>
         </>
       )}
       <h2>Acerto por disciplina</h2>
       <p className="apoio">Conta a última resposta de cada questão.</p>
-      <ul className="pautado">{disciplinas.map((d) => <li key={d.slug}><Link className="registro" to={`/estudar/${d.slug}`}><span><b>{d.nome}</b><BarraDominio d={r.porDisciplina.get(d.slug)} vazio="Sem respostas" /></span><Icone nome="seta" /></Link></li>)}</ul>
+      <ul className="pautado duas">{disciplinas.map((d) => <li key={d.slug}><Link className="registro" to={`/estudar/${d.slug}`}><span><b>{d.nome}</b><BarraDominio d={r.porDisciplina.get(d.slug)} vazio="Sem respostas" /></span><Icone nome="seta" /></Link></li>)}</ul>
       <h2>Temas do edital</h2>
       <Razonete esquerda="Domina" direita="Falta" linhas={lados} />
       <p className="apoio">Domina: temas revisados ou dominados. <Link to="/edital">Ver o edital</Link></p>

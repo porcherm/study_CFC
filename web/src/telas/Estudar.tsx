@@ -9,9 +9,9 @@ import { ESTADOS } from "../nucleo/dominio.ts";
 
 export const quantos = (n: number, um: string, varios: string) => `${n.toLocaleString("pt-BR")} ${n === 1 ? um : varios}`;
 const ATALHOS = [
-  ["/plano", "Plano de estudos", "O que estudar em cada dia até a prova"], ["/edital", "Edital", "Todos os tópicos e o que já foi visto"],
-  ["/erros", "Caderno de erros", "O que você errou, para refazer na data certa"], ["/treino", "Treino prático", "Razonetes, lançamentos, estoques e outros"], ["/questoes", "Buscar questões", "Por palavra, tema, favoritas ou anotadas"],
-  ["/biblioteca", "Biblioteca", "Fórmulas, glossário e normas"], ["/carteirinha", "Do exame à carteirinha", "O que fazer depois de passar"],
+  ["/plano", "agenda", "Plano de estudos", "O que estudar em cada dia até a prova"], ["/edital", "edital", "Edital", "Todos os tópicos e o que já foi visto"],
+  ["/erros", "caderno", "Caderno de erros", "O que você errou, para refazer na data certa"], ["/treino", "razonete", "Treino prático", "Razonetes, lançamentos, estoques e outros"], ["/questoes", "busca", "Buscar questões", "Por palavra, tema, favoritas ou anotadas"],
+  ["/biblioteca", "biblioteca", "Biblioteca", "Fórmulas, glossário e normas"], ["/carteirinha", "carteira", "Do exame à carteirinha", "O que fazer depois de passar"],
 ] as const;
 
 export function Estudar() {
@@ -29,13 +29,13 @@ export function Estudar() {
           <h2>Tudo</h2>
         </>
       )}
-      <ul className="pautado">
-        {ATALHOS.map(([para, nome, sobre]) => (
-          <li key={para}><Link className="registro" to={para}><span><b>{nome}</b><span className="apoio">{sobre}</span></span><Icone nome="seta" /></Link></li>
+      <ul className="atalhos">
+        {ATALHOS.map(([para, icone, nome, sobre]) => (
+          <li key={para}><Link to={para}><Icone nome={icone} /><span><b>{nome}</b><span className="apoio">{sobre}</span></span></Link></li>
         ))}
       </ul>
       <h2>Disciplinas</h2>
-      <ul className="pautado">
+      <ul className="pautado duas">
         {disciplinas.map((d) => {
           const meus = temas.filter((t) => t.disciplina === d.slug), vistos = meus.filter((t) => estado(t.slug) !== "nao_visto").length;
           return (

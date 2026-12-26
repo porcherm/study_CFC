@@ -21,6 +21,7 @@ export function Publica() {
   const [corrigida, setCorrigida] = useState(false);
   return (
     <main className="pagina publica">
+      <header className="linha-topo marca-topo"><b className="titulo">Estudo para o Exame de Suficiência</b>{TEM_NUVEM && <Link to="/entrar">Entrar</Link>}</header>
       <h1>Responda uma questão do Exame de Suficiência</h1>
       <p className="apoio">Questão {q.numero} da {nomeEdicao(edicao)}, banca {edicao.banca}</p>
       <div className="enunciado"><Marcado md={q.enunciado_md} q={q} /></div>

@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import { Icone, useTitulo } from "../componentes/basicos.tsx";
+import { TEM_NUVEM, useConta } from "../dados/conta.ts";
 import { dataBR, diasAte, useIndice } from "../dados/conteudo.ts";
 import { lembretes, meta, useAtividade, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
 import { useSessoes } from "../dados/sessoes.ts";
@@ -12,7 +13,7 @@ import { Hoje } from "./Plano.tsx";
 
 export function Inicio() {
   useTitulo("Início");
-  const { calendario } = useIndice();
+  const { calendario } = useIndice(), conta = useConta();
   const sessoes = useSessoes();
   const proxima = calendario.find((c) => diasAte(c.data_prova) >= 0);
   const aberta = sessoes.find((s) => !s.finalizadaEm);
@@ -24,7 +25,8 @@ export function Inicio() {
   const dias = proxima ? diasAte(proxima.data_prova) : 0;
   return (
     <>
-      <h1>Início</h1>
+      <div className="linha-topo"><h1>Início</h1><Link className="botao ir-conta" to={TEM_NUVEM && conta.estado === "fora" ? "/entrar" : "/conta"}><Icone nome="conta" />{TEM_NUVEM && conta.estado === "fora" ? "Entrar" : "Conta"}</Link></div>
+      <div className="com-painel"><div>
       {proxima && (
         <p className="contagem">
           <b className="titulo">{dias}</b>
@@ -71,12 +73,13 @@ export function Inicio() {
           </>
         )}
       </section>
+      {falta && (aberta || cartoes > 0 || erros > 0) && <><h2>Hoje no seu plano</h2><Hoje blocos={agenda[0].blocos} prontos={prontos} /></>}
+      </div><div>
       <div className="meta">
         <p><b>Meta de hoje</b> <span>{questoesHoje} de {alvo} questões</span></p>
         <div className="progresso" aria-hidden="true"><i style={{ width: `${Math.min(100, (100 * questoesHoje) / alvo)}%` }} /></div>
         {seguidos > 1 && <p className="apoio">{seguidos} dias seguidos de estudo.</p>}
       </div>
-      {falta && (aberta || cartoes > 0 || erros > 0) && <><h2>Hoje no seu plano</h2><Hoje blocos={agenda[0].blocos} prontos={prontos} /></>}
       <ul className="pautado">
         {ultima?.resultado && (
           <li><Link className="registro" to={`/simulado/${ultima.id}/resultado`}>
@@ -103,6 +106,7 @@ export function Inicio() {
           </ul>
         </>
       )}
+      </div></div>
     </>
   );
 }
