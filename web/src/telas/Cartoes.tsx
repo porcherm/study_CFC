@@ -2,12 +2,12 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router";
 import { Alternativas } from "../componentes/Alternativas.tsx";
 import { Carregando, Falha, Icone, Janela, useTitulo } from "../componentes/basicos.tsx";
-import { SeloIA, Texto } from "../componentes/estudo.tsx";
+import { Lancamento, SeloIA, Texto } from "../componentes/estudo.tsx";
 import { Marcado } from "../componentes/QuestaoTexto.tsx";
 import { baixar, importar, lerLado, nomeDoBaralho, novoId, paraLinhas } from "../dados/baralhos.ts";
 import { useIndice, useQuestoes, type Questao } from "../dados/conteudo.ts";
 import { diario, excluirCartao, proprios, revisoes, useCartoes } from "../dados/estudo.ts";
-import { avaliar, esconder, intervalo, NOTAS, previa, revelar, temLacuna, TIPOS, vencidos, type Cartao, type Lado, type Nota, type TipoCartao } from "../nucleo/cartoes.ts";
+import { avaliar, esconder, intervalo, NOTAS, previa, revelar, temLacuna, TIPOS, vencidos, type Cartao, type Nota, type TipoCartao } from "../nucleo/cartoes.ts";
 import { lerCsv, paraCsv } from "../nucleo/csv.ts";
 import { chaveDia } from "../nucleo/dias.ts";
 import { LETRAS, type Letra } from "../nucleo/tipos.ts";
@@ -141,18 +141,6 @@ export function Baralho() {
   );
 }
 
-/** Débito e crédito nos dois lados do T. */
-function Lancamento({ debito, credito }: { debito: Lado; credito: Lado }) {
-  const linhas = Math.max(debito.length, credito.length);
-  const celula = (l?: [string, string]) => <td>{l && <><span>{l[0]}</span> <b>{l[1]}</b></>}</td>;
-  return (
-    <table className="razonete lancamento">
-      <caption className="so-leitor">Débito e crédito</caption>
-      <thead><tr><th scope="col">Débito</th><th scope="col">Crédito</th></tr></thead>
-      <tbody>{Array.from({ length: linhas }, (_, i) => <tr key={i}>{celula(debito[i])}{celula(credito[i])}</tr>)}</tbody>
-    </table>
-  );
-}
 function Verso({ c }: { c: Cartao }) {
   return (
     <div className="verso">

@@ -39,6 +39,8 @@ const rotas = createBrowserRouter([{
         { path: "/cartoes", lazy: () => import("./telas/Cartoes.tsx").then((m) => ({ Component: m.Cartoes })) },
         { path: "/cartoes/baralho/:nome", lazy: () => import("./telas/Cartoes.tsx").then((m) => ({ Component: m.Baralho })) },
         { path: "/cartoes/revisar", lazy: () => import("./telas/Cartoes.tsx").then((m) => ({ Component: m.Revisar })) },
+        { path: "/treino", lazy: () => import("./telas/Treino.tsx").then((m) => ({ Component: m.Treinos })) },
+        { path: "/treino/:ferramenta", lazy: () => import("./telas/Treino.tsx").then((m) => ({ Component: m.Treino })) },
         { path: "/questoes", lazy: () => import("./telas/Questoes.tsx").then((m) => ({ Component: m.Questoes })) },
         { path: "/questao/:id", lazy: () => import("./telas/Questoes.tsx").then((m) => ({ Component: m.QuestaoUnica })) },
         { path: "/biblioteca", lazy: () => import("./telas/Biblioteca.tsx").then((m) => ({ Component: m.Biblioteca })) },

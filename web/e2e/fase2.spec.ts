@@ -41,6 +41,7 @@ test("um erro vira cartão e reaparece na data certa, no baralho e no caderno", 
   await expect(page.getByText("Volta em 05/01/2027")).toBeVisible();
   await page.goto("/inicio");
   await page.getByRole("link", { name: "Revisar 1 cartão" }).click();
+  await expect(page.getByRole("button", { name: "Mostrar resposta" })).toBeVisible();
   // Aprendizado: volta ainda na mesma revisão e depois passa para dias.
   await page.keyboard.press("Space");
   await foto(page, "cartao-questao");
@@ -63,8 +64,8 @@ test("um erro vira cartão e reaparece na data certa, no baralho e no caderno", 
   await dia(page, "2027-01-05");
   await page.goto("/erros");
   await page.getByRole("button", { name: "Revisar 1 erro" }).click();
-  await page.keyboard.press("abcd"[0]);
-  await page.evaluate(() => history.back());
+  await expect(page.getByRole("radio")).toHaveCount(4);
+  await page.keyboard.press("a");
   await responder(page, Q1, true);
   await page.goto("/erros");
   await expect(page.getByText("Volta em 12/01/2027")).toBeVisible();

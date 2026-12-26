@@ -5,6 +5,7 @@ import { alternar, anotar, avulsas, criarCartoesDeQuestoes, favoritos, grifos, i
 import { criarSessao, historico, minutosPara, novaSemente, useSessoes } from "../dados/sessoes.ts";
 import { disponiveis, sortear } from "../nucleo/sorteio.ts";
 import { ESTADOS, type Dominio, type EstadoTopico } from "../nucleo/dominio.ts";
+import type { Lado } from "../nucleo/cartoes.ts";
 import { MOTIVOS } from "../nucleo/erros.ts";
 import { Icone, Janela } from "./basicos.tsx";
 import { Marcado } from "./QuestaoTexto.tsx";
@@ -172,5 +173,18 @@ export function SeletorEstado({ tema, nome, estado }: { tema: string; nome: stri
       onChange={(e) => topicos.mudar((t) => ({ ...t, estado: { ...t.estado, [tema]: e.target.value as EstadoTopico } }))}>
       {ESTADOS.map(([v, t]) => <option key={v} value={v}>{t}</option>)}
     </select>
+  );
+}
+
+/** Débito e crédito nos dois lados do T. */
+export function Lancamento({ debito, credito }: { debito: Lado; credito: Lado }) {
+  const linhas = Math.max(debito.length, credito.length);
+  const celula = (l?: [string, string]) => <td>{l && <><span>{l[0]}</span> <b>{l[1]}</b></>}</td>;
+  return (
+    <table className="razonete lancamento">
+      <caption className="so-leitor">Débito e crédito</caption>
+      <thead><tr><th scope="col">Débito</th><th scope="col">Crédito</th></tr></thead>
+      <tbody>{Array.from({ length: linhas }, (_, i) => <tr key={i}>{celula(debito[i])}{celula(credito[i])}</tr>)}</tbody>
+    </table>
   );
 }
