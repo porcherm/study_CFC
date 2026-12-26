@@ -1,5 +1,6 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Icone, Janela, Opcoes, useTitulo } from "../componentes/basicos.tsx";
+import { Lembretes } from "../componentes/Lembretes.tsx";
 import { trocarTema } from "../componentes/Moldura.tsx";
 import { baixar } from "../dados/baralhos.ts";
 import { meta } from "../dados/estudo.ts";
@@ -17,6 +18,9 @@ export function Conta() {
       <p>Tudo o que você faz fica só neste aparelho e neste navegador. Não há cadastro. Se você limpar os dados do navegador, perde o histórico: guarde uma cópia de vez em quando.</p>
       <h2>Meta do dia</h2>
       <Opcoes titulo="Questões por dia" nome="meta" valor={questoes} aoMudar={(n) => meta.mudar(() => ({ questoes: n }))} opcoes={[[5, "5"], [10, "10"], [20, "20"], [30, "30"], [50, "50"]]} />
+      <Lembretes />
+      <h2>Usar sem internet</h2>
+      <Guardado />
       <h2>Aparência</h2>
       <button className="botao contorno" onClick={trocarTema}><Icone nome="tema" />Trocar tema</button>
       <h2>Cópia de segurança</h2>
@@ -45,6 +49,17 @@ export function Conta() {
           <button className="botao contorno" onClick={() => setCopia(null)}>Cancelar</button>
         </div>
       </Janela>
+    </>
+  );
+}
+
+function Guardado() {
+  const [pronto, setPronto] = useState(false);
+  useEffect(() => { let vivo = true; void navigator.serviceWorker?.ready.then(() => vivo && setPronto(true)); return () => { vivo = false; }; }, []);
+  return (
+    <>
+      <p role="status">{pronto ? "Pronto: o site já está guardado neste aparelho." : "O site ainda não está guardado. Deixe esta página aberta, com internet, por alguns instantes."}</p>
+      <p className="apoio">Provas, simulados, aulas e cartões funcionam sem conexão. Só a imagem de "Ver original" e os links externos precisam de internet. Para abrir como aplicativo, escolha "Instalar" ou "Adicionar à tela inicial" no menu do navegador.</p>
     </>
   );
 }

@@ -1,0 +1,15 @@
+{
+  "name": "Estudo para o Exame de Suficiência",
+  "short_name": "Exame CFC",
+  "description": "Provas anteriores, simulados e estudo para o Exame de Suficiência. Site independente.",
+  "lang": "pt-BR",
+  "start_url": "/inicio",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2447a8",
+  "icons": [
+    { "src": "/icones/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icones/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icones/512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

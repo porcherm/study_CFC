@@ -260,6 +260,19 @@ details { margin-top: var(--espaco-4); } summary { min-height: var(--toque); dis
 .atividade i { display: inline-block; } .legenda i { width: 12px; height: 12px; margin-left: var(--espaco-2); vertical-align: -1px; }
 .atividade .n0 { background: var(--linha); } .atividade .n1 { background: color-mix(in oklab, var(--carbono) 45%, var(--folha)); } .atividade .n2 { background: color-mix(in oklab, var(--carbono) 70%, var(--folha)); } .atividade .n3 { background: var(--carbono); }
 
+/* Guia e impressão */
+.escolhas .passo { border-bottom: var(--traco) solid var(--linha); } .escolhas .passo label { border: 0; } .passo .recuo { padding-bottom: var(--espaco-3); }
+.recuo { padding-left: calc(20px + var(--espaco-3)); }
+.impresso .questao-impressa > * + * { margin-top: var(--espaco-2); } .opcoes, .respostas { list-style: none; padding: 0; } .opcoes li { display: flex; gap: var(--espaco-3); margin-top: var(--espaco-1); } .opcoes div { min-width: 0; }
+.respostas { columns: 9rem; margin-top: var(--espaco-4); } .respostas li { display: flex; align-items: center; gap: var(--espaco-2); padding: 3px 0; break-inside: avoid; } .respostas b { min-width: 1.75rem; text-align: right; }
+.respostas .letra { width: 20px; height: 20px; border: var(--traco) solid var(--contorno); border-radius: 50%; display: grid; place-items: center; font-size: 11px; }
+@media print {
+  @page { margin: 15mm; }
+  .moldura > .nav, .pular, .rodape, .so-tela, .faixa { display: none; } .moldura { display: block; } .moldura > .pagina { max-width: none; padding: 0; }
+  .impresso { font-size: 10.5pt; } .impresso h2 { font-size: 12pt; margin: 14pt 0 4pt; break-after: avoid; } .opcoes li, .impresso :is(tr, img) { break-inside: avoid; } .impresso .rola-x { overflow: visible; }
+  .folha-nova { break-before: page; } .folha-nova h2 { margin-top: 0; }
+}
+
 /* Celular: enquanto há conta solta, os grupos ficam à mão acima do menu. */
 @media (max-width: 63.99rem) {
   .mesa > section + .grupos { position: sticky; bottom: calc(57px + env(safe-area-inset-bottom)); z-index: 1; grid-template-columns: 1fr 1fr; gap: var(--espaco-2); padding-block: var(--espaco-3); background: var(--folha); border-top: var(--traco) solid var(--linha); } .mesa > section + .grupos ul { display: none; } .mesa > section + .grupos .botao { height: 100%; }

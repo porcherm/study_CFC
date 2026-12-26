@@ -13,7 +13,7 @@ export interface Estudo {
   aulas: Record<string, Aula>; edital: Record<string, { referencia: string; texto: string }>;
   glossario: { termo: string; texto: string }[]; normas: { consultado_em: string; normas: Norma[] };
 }
-export interface DataPrevista { edicao: string; data_prova: string; status_data: "prevista" | "confirmada"; fonte_url: string }
+export interface DataPrevista { edicao: string; data_prova: string; inscricao_inicio: string | null; inscricao_fim: string | null; status_data: "prevista" | "confirmada"; fonte_url: string }
 export interface Indice {
   edicoes: Edicao[]; questoes: ResumoQuestao[]; disciplinas: Disciplina[]; temas: Tema[]; calendario: DataPrevista[];
 }
@@ -43,6 +43,11 @@ export const consultaProva = (id: string) =>
 
 export const consultaEstudo = queryOptions({ queryKey: ["estudo"], queryFn: () => json<Estudo>("estudo.json"), ...sempre });
 export const consultaCartoes = queryOptions({ queryKey: ["cartoes"], queryFn: () => json<Cartao[]>("cartoes.json"), ...sempre });
+export interface GuiaCarteirinha {
+  consultado_em: string; fontes: { nome: string; url: string }[]; crcs: [string, string, string][];
+  grupos: { nome: string; passos: { id: string; titulo: string; texto: string; url?: string; link?: string }[] }[];
+}
+export const consultaCarteirinha = queryOptions({ queryKey: ["carteirinha"], queryFn: () => json<GuiaCarteirinha>("carteirinha.json"), ...sempre });
 export const useConteudoDeEstudo = () => useSuspenseQuery(consultaEstudo).data;
 
 export const useIndice = () => useSuspenseQuery(consultaIndice).data;

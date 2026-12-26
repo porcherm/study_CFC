@@ -1,0 +1,46 @@
+{
+ "consultado_em": "2026-12-26",
+ "fontes": [
+  { "nome": "Notícia do CFC sobre os próximos passos (09/11/2026)", "url": "https://cfc.org.br/noticias/conquistou-a-aprovacao-no-exame-de-suficiencia-confira-os-proximos-passos-para-exercer-a-profissao/" },
+  { "nome": "Notícia do CFC sobre a Certidão de Aprovação (26/10/2026)", "url": "https://cfc.org.br/noticias/2a-edicao-do-exame-de-suficiencia-resultado-final-publicado/" },
+  { "nome": "Resolução CFC nº 1.707/2023", "url": "https://www.legisweb.com.br/legislacao/?id=452096" },
+  { "nome": "Resolução CFC nº 1.807/2026, anuidade de 2027", "url": "https://www.legisweb.com.br/legislacao/?id=504919" }
+ ],
+ "grupos": [
+  {
+   "nome": "Depois do resultado",
+   "passos": [
+    { "id": "certidao", "titulo": "Emitir a Certidão de Aprovação", "texto": "Sai no site do CFC, depois do resultado final. A aprovação não vence e não há prazo obrigatório para pedir o registro. Sem o registro ativo, porém, não dá para exercer a profissão.", "url": "https://sistemas.cfc.org.br/certificado", "link": "Certidão no site do CFC" },
+    { "id": "crc", "titulo": "Fazer o pré-cadastro no CRC", "texto": "O pedido é feito no CRC do lugar onde você vai trabalhar. O site do conselho também emite as guias de pagamento." }
+   ]
+  },
+  {
+   "nome": "Documentos",
+   "passos": [
+    { "id": "requerimento", "titulo": "Requerimento assinado, com foto 3x4", "texto": "Foto recente, colorida e com fundo branco." },
+    { "id": "diploma", "titulo": "Diploma de Ciências Contábeis", "texto": "Precisa estar registrado. Se ainda não saiu, valem o histórico escolar e uma declaração da faculdade com o ato que reconheceu o curso, o nome do curso, a conclusão e a data da colação de grau." },
+    { "id": "identidade", "titulo": "Documento de identificação e CPF", "texto": "" },
+    { "id": "endereco", "titulo": "Comprovante de endereço residencial recente", "texto": "" },
+    { "id": "militar", "titulo": "Comprovante do serviço militar", "texto": "Só para pessoas do sexo masculino com menos de 46 anos." },
+    { "id": "digitalizar", "titulo": "Digitalizar tudo em PDF colorido", "texto": "Também valem os originais. Veja no site do seu CRC como ele recebe os documentos." }
+   ]
+  },
+  {
+   "nome": "Pagamento e carteira",
+   "passos": [
+    { "id": "anuidade", "titulo": "Pagar a anuidade", "texto": "Em 2027, a anuidade de contador é de R$ 749,00. Quem pede o registro em 2027 tem 75% de desconto e paga em cota única. De fevereiro em diante, o valor é proporcional aos meses que faltam. O valor exato vem na guia do CRC." },
+    { "id": "fisica", "titulo": "Decidir se quer a carteira física", "texto": "É opcional e custa R$ 51,00 em 2027. A carteira digital é gratuita, no aplicativo CRCDigital, e vale tanto quanto a física." },
+    { "id": "enviar", "titulo": "Enviar o pedido e guardar o protocolo", "texto": "O prazo de análise varia entre os conselhos. Pergunte ao seu CRC." }
+   ]
+  }
+ ],
+ "crcs": [
+  ["AC", "Acre", "https://crcac.org.br/"], ["AL", "Alagoas", "https://www.crcal.org.br/"], ["AP", "Amapá", "https://crcap.org.br/"], ["AM", "Amazonas", "https://www.crcam.org.br/"],
+  ["BA", "Bahia", "https://www.crcba.org.br/"], ["CE", "Ceará", "https://www.crc-ce.org.br/"], ["DF", "Distrito Federal", "https://crcdf.org.br/"], ["ES", "Espírito Santo", "https://www.crc-es.org.br/"],
+  ["GO", "Goiás", "https://crcgo.org.br/"], ["MA", "Maranhão", "https://www.crcma.org.br/"], ["MT", "Mato Grosso", "https://www.crcmt.org.br/"], ["MS", "Mato Grosso do Sul", "https://crcms.org.br/"],
+  ["MG", "Minas Gerais", "https://crcmg.org.br/"], ["PA", "Pará", "https://www.crcpa.org.br/"], ["PB", "Paraíba", "https://crcpb.org.br/"], ["PR", "Paraná", "https://www.crcpr.org.br/"],
+  ["PE", "Pernambuco", "https://crcpe.org.br/"], ["PI", "Piauí", "https://crcpi.org.br/"], ["RJ", "Rio de Janeiro", "https://www.crc.org.br/"], ["RN", "Rio Grande do Norte", "https://crcrn.org.br/"],
+  ["RS", "Rio Grande do Sul", "https://www.crcrs.org.br/"], ["RO", "Rondônia", "https://portal.crcro.org.br/"], ["RR", "Roraima", "https://crcrr.org.br/"], ["SC", "Santa Catarina", "https://www.crcsc.org.br/"],
+  ["SP", "São Paulo", "https://www.crcsp.org.br/"], ["SE", "Sergipe", "https://crcse.org.br/"], ["TO", "Tocantins", "https://crcto.org.br/"]
+ ]
+}

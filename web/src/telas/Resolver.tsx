@@ -4,7 +4,7 @@ import { Alternativas } from "../componentes/Alternativas.tsx";
 import { Carregando, Falha, Icone, Janela, useTitulo } from "../componentes/basicos.tsx";
 import { Grifavel, SobreQuestao } from "../componentes/estudo.tsx";
 import { Ferramentas } from "../componentes/Ferramentas.tsx";
-import { FalhaAoSalvar } from "../componentes/Moldura.tsx";
+import { FalhaAoSalvar, SemInternet } from "../componentes/Moldura.tsx";
 import { Marcado } from "../componentes/QuestaoTexto.tsx";
 import { useIndice, useQuestoes, type Questao } from "../dados/conteudo.ts";
 import { finalizar, mudarSessao, ordemDe, useSessao, type Sessao } from "../dados/sessoes.ts";
@@ -157,6 +157,7 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
       ) : (
         <main className="pagina questao" key={q.id}>
           <FalhaAoSalvar />
+          <SemInternet />
           <div role="status">{aviso && <p className="faixa">{aviso}</p>}</div>
           {s.atual === 0 && !revisando && s.avisos.map((a, i) => <p key={i} className="faixa">{textoAviso(a, disciplinas)}</p>)}
           {mostraAssunto && <p className="apoio">{disciplinas.find((d) => d.slug === q.disciplina)?.nome}, {temas.find((t) => t.slug === q.tema)?.nome}</p>}

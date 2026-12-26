@@ -59,6 +59,7 @@ gravar("indice.json", {
   }))),
 });
 gravar("cartoes.json", cartoes);
+gravar("carteirinha.json", ler("estudo/carteirinha.json"));
 gravar("estudo.json", { aulas, edital, glossario: lerGlossario(new URL("estudo/glossario.md", dados)), normas: ler("estudo/normas.json") });
 console.log(`conteúdo: ${edicoes.length} provas, ${questoes.length} questões, ${Object.keys(aulas).length} aulas, ${cartoes.length} cartões, ${comentadas} comentários` + (semFigura ? `; ${semFigura} figuras faltando, rode "importar.py montar"` : ""));
 if (emRevisao.length) console.log(`revisar_comentario (resposta diferente do gabarito, não publicados): ${emRevisao.join(", ")}`);

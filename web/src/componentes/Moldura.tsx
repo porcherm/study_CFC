@@ -1,4 +1,5 @@
 import { Link, Outlet, ScrollRestoration, useLocation } from "react-router";
+import { useSyncExternalStore } from "react";
 import { useFalhaAoSalvar } from "../dados/guardado.ts";
 import { Icone } from "./basicos.tsx";
 
@@ -11,6 +12,11 @@ export function trocarTema() {
 export const FalhaAoSalvar = () => useFalhaAoSalvar()
   ? <p className="faixa" role="alert">O navegador não deixou salvar. Se fechar esta página, você perde o que respondeu. Libere espaço ou saia da janela anônima.</p> : null;
 
+const ouvirRede = (f: () => void) => { addEventListener("online", f); addEventListener("offline", f); return () => { removeEventListener("online", f); removeEventListener("offline", f); }; };
+export const SemInternet = () => (
+  <div role="status">{!useSyncExternalStore(ouvirRede, () => navigator.onLine) && <p className="faixa">Sem internet. Pode continuar: tudo fica salvo neste aparelho.</p>}</div>
+);
+
 export const Rodape = () => (
   <footer className="rodape">
     <p>Site independente, sem vínculo com o CFC, os CRCs ou a FGV. As questões vêm das provas oficiais, com a fonte indicada em cada prova.</p>
@@ -21,7 +27,7 @@ export const Rodape = () => (
 /** Cada item acende também nas telas que ficam dentro dele. */
 const MENU = [
   ["/inicio", "inicio", "Início", /^\/inicio/], ["/provas", "provas", "Provas", /^\/(provas|simulado)/],
-  ["/estudar", "estudar", "Estudar", /^\/(estudar|edital|plano|erros|treino|quest|biblioteca)/], ["/cartoes", "cartoes", "Cartões", /^\/cartoes/],
+  ["/estudar", "estudar", "Estudar", /^\/(estudar|edital|plano|erros|treino|quest|biblioteca|carteirinha)/], ["/cartoes", "cartoes", "Cartões", /^\/cartoes/],
   ["/desempenho", "desempenho", "Desempenho", /^\/desempenho/],
 ] as const;
 
@@ -33,7 +39,7 @@ export function Moldura() {
       <nav className="barra nav" aria-label="Principal">
         {MENU.map(([para, icone, nome, dentro]) => <Link key={para} className="item" to={para} aria-current={dentro.test(pathname) ? (pathname === para ? "page" : "true") : undefined}><Icone nome={icone} />{nome}</Link>)}
       </nav>
-      <main id="conteudo" className="pagina"><FalhaAoSalvar /><Outlet /><Rodape /></main>
+      <main id="conteudo" className="pagina"><FalhaAoSalvar /><SemInternet /><Outlet /><Rodape /></main>
       <ScrollRestoration />
     </div>
   );

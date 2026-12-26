@@ -11,7 +11,7 @@ export const quantos = (n: number, um: string, varios: string) => `${n.toLocaleS
 const ATALHOS = [
   ["/plano", "Plano de estudos", "O que estudar em cada dia até a prova"], ["/edital", "Edital", "Todos os tópicos e o que já foi visto"],
   ["/erros", "Caderno de erros", "O que você errou, para refazer na data certa"], ["/treino", "Treino prático", "Razonetes, lançamentos, estoques e outros"], ["/questoes", "Buscar questões", "Por palavra, tema, favoritas ou anotadas"],
-  ["/biblioteca", "Biblioteca", "Fórmulas, glossário e normas"],
+  ["/biblioteca", "Biblioteca", "Fórmulas, glossário e normas"], ["/carteirinha", "Do exame à carteirinha", "O que fazer depois de passar"],
 ] as const;
 
 export function Estudar() {

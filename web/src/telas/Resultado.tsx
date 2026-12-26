@@ -55,9 +55,11 @@ export function Resultado() {
           try { await navigator.clipboard.writeText(l); setRecado("Link copiado. Quem abrir faz o mesmo simulado."); } catch { setRecado("Copie o link abaixo."); }
         }}>Compartilhar simulado</button>}
       </div>
+      <p><Link to={`/simulado/${id}/imprimir`}>Imprimir ou salvar em PDF</Link></p>
       <p role="status">{recado}</p>
       {link && <label className="campo">Link do simulado<input readOnly value={link} onFocus={(e) => e.target.select()} /></label>}
       {erros.some((i) => r.situacao[i] === "errada") && <p className="apoio">O que você errou foi para o <Link to="/erros">caderno de erros</Link>. Marque o motivo de cada um ao revisar.</p>}
+      {r.aprovado && (s.modo === "oficial" || s.modo === "cfc") && <p>Passou no exame de verdade? Veja o caminho <Link to="/carteirinha">do exame à carteirinha</Link>.</p>}
       {s.modo === "trilha" && s.pedido?.temas?.[0] && <p><Link to={`/estudar/${questoes.find((q) => q.id === s.ids[0])?.disciplina}/${s.pedido.temas[0]}`}>Voltar ao tema</Link></p>}
       <h2>Detalhes</h2>
       <dl className="detalhes">

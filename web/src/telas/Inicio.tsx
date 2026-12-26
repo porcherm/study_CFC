@@ -1,8 +1,10 @@
 import { Link } from "react-router";
 import { Icone, useTitulo } from "../componentes/basicos.tsx";
 import { dataBR, diasAte, useIndice } from "../dados/conteudo.ts";
-import { meta, useAtividade, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
+import { lembretes, meta, useAtividade, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
 import { useSessoes } from "../dados/sessoes.ts";
+import { avisoDeInscricao } from "../nucleo/agenda.ts";
+import { chaveDia } from "../nucleo/dias.ts";
 import { formatar, restante } from "../nucleo/cronometro.ts";
 import { useRefazer } from "./Erros.tsx";
 import { quantos } from "./Estudar.tsx";
@@ -18,6 +20,7 @@ export function Inicio() {
   const ultima = feitas[0], r = useResumo(), cartoes = useVencidos(), refazer = useRefazer(), erros = r.errosDeHoje.length;
   const { questoes: alvo } = meta.usar(), { questoesHoje, seguidos } = useAtividade(), { atual: plano, dias: agenda } = usePlano(r);
   const comPlano = !!plano && agenda.length > 0, prontos = plano?.hoje?.prontos ?? [], falta = comPlano && agenda[0].blocos.some((_, i) => !prontos.includes(i));
+  const { avisar } = lembretes.usar(), inscricao = proxima && avisar ? avisoDeInscricao(proxima, chaveDia(Date.now())) : null;
   const dias = proxima ? diasAte(proxima.data_prova) : 0;
   return (
     <>
@@ -29,6 +32,12 @@ export function Inicio() {
             <a className="apoio" href={proxima.fonte_url}>{proxima.status_data === "prevista" ? "Prevista para" : "Marcada para"} {dataBR(proxima.data_prova)}</a>
           </span>
         </p>
+      )}
+      {proxima && inscricao && (
+        <p className="faixa"><Icone nome="aviso" /><span>
+          {inscricao === "aberta" ? `Época de inscrição: até ${dataBR(proxima.inscricao_fim!)}.` : `Inscrições de ${dataBR(proxima.inscricao_inicio!)} a ${dataBR(proxima.inscricao_fim!)}.`}
+          {proxima.status_data === "prevista" && " Datas previstas."} <a href={proxima.fonte_url}>Confira no CFC</a>. <Link to="/conta">Criar lembretes</Link>
+        </span></p>
       )}
       <section className="acao">
         {aberta ? (

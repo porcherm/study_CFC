@@ -71,6 +71,7 @@ export function Prova() {
         <label><input type="radio" name="modo" checked={!real} onChange={() => setReal(false)} /><span><b>Treino</b><span className="apoio">Corrige na hora e deixa pausar o tempo.</span></span></label>
       </fieldset>
       <button className={`botao largo ${aberta ? "contorno" : "principal"}`} onClick={comecar}>{aberta ? "Começar de novo" : "Começar prova"}</button>
+      <p><Link to={`/provas/${e.id}/imprimir`}>Imprimir ou salvar em PDF</Link></p>
       <h2>Sobre esta prova</h2>
       <ul className="lista">
         <li>{e.total} questões. Aprovação com {Math.ceil(e.total / 2)} pontos.</li>

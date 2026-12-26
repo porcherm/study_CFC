@@ -19,6 +19,11 @@ function Erro() {
 }
 const Espera = () => <Suspense fallback={<main className="pagina"><Carregando /></main>}><Outlet /></Suspense>;
 
+// Sem internet, os arquivos saem do aparelho: a consulta não deve esperar a conexão.
+const clienteDeDados = new QueryClient({ defaultOptions: { queries: { networkMode: "always" } } });
+if (import.meta.env.PROD && "serviceWorker" in navigator)
+  addEventListener("load", () => void navigator.serviceWorker.register("/sw.js").catch((e) => console.error("sem uso offline:", e)));
+
 const rotas = createBrowserRouter([{
   element: <Espera />, hydrateFallbackElement: <main className="pagina"><Carregando /></main>, errorElement: <Erro />, children: [
     { path: "/", element: <Publica /> },
@@ -27,6 +32,9 @@ const rotas = createBrowserRouter([{
       element: <Moldura />, children: [
         { path: "/inicio", lazy: () => import("./telas/Inicio.tsx").then((m) => ({ Component: m.Inicio })) },
         { path: "/provas", lazy: () => import("./telas/Provas.tsx").then((m) => ({ Component: m.Provas })) },
+        { path: "/provas/:edicao/imprimir", lazy: () => import("./telas/Imprimir.tsx").then((m) => ({ Component: m.ImprimirProva })) },
+        { path: "/simulado/:id/imprimir", lazy: () => import("./telas/Imprimir.tsx").then((m) => ({ Component: m.ImprimirSimulado })) },
+        { path: "/carteirinha", lazy: () => import("./telas/Carteirinha.tsx").then((m) => ({ Component: m.Carteirinha })) },
         { path: "/provas/:edicao", lazy: () => import("./telas/Provas.tsx").then((m) => ({ Component: m.Prova })) },
         { path: "/simulados/novo", lazy: () => import("./telas/NovoSimulado.tsx").then((m) => ({ Component: m.NovoSimulado })) },
         { path: "/simulado/:id/resultado", lazy: () => import("./telas/Resultado.tsx").then((m) => ({ Component: m.Resultado })) },
@@ -53,4 +61,4 @@ const rotas = createBrowserRouter([{
 }]);
 
 createRoot(document.getElementById("raiz")!).render(
-  <StrictMode><QueryClientProvider client={new QueryClient()}><RouterProvider router={rotas} /></QueryClientProvider></StrictMode>);
+  <StrictMode><QueryClientProvider client={clienteDeDados}><RouterProvider router={rotas} /></QueryClientProvider></StrictMode>);

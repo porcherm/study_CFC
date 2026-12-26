@@ -7,7 +7,7 @@ export default defineConfig({
   workers: 3,
   fullyParallel: true,
   outputDir: "node_modules/.cache/e2e",
-  use: { baseURL: "http://localhost:4173", channel: "msedge", locale: "pt-BR" },
+  use: { baseURL: "http://localhost:4173", channel: "msedge", locale: "pt-BR", serviceWorkers: "block" },
   projects: [
     { name: "celular", use: tamanho(360, 740, true) },
     { name: "computador", use: tamanho(1280, 800, false) },

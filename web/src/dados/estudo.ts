@@ -22,6 +22,8 @@ export const revisoes = guardado<Record<string, Revisao>>("revisoes", {});
 export const topicos = guardado<{ estado: Record<string, EstadoTopico>; lidas: Record<string, number> }>("topicos", { estado: {}, lidas: {} });
 export const avulsas = guardado<{ lista: Evento[] }>("avulsas", { lista: [] });
 export const meta = guardado<{ questoes: number }>("meta", { questoes: 10 });
+export const lembretes = guardado<{ avisar: boolean; hora: string }>("lembretes", { avisar: true, hora: "19:00" });
+export const carteirinha = guardado<{ feitos: string[]; uf: string }>("carteirinha", { feitos: [], uf: "" });
 export interface PlanoSalvo {
   prova: string; minutos: number[]; reta: number; feitos: Record<string, number>;
   /** O dia de hoje fica fixo, para o plano não mudar enquanto se estuda. */
