@@ -1,0 +1,66 @@
+import * as Dialog from "@radix-ui/react-dialog";
+import { useEffect, type ReactNode } from "react";
+
+const TRACOS = {
+  inicio: "M4 11l8-7 8 7v9h-5v-6H9v6H4z", provas: "M6 3h9l4 4v14H6zM9 11h7M9 15h7", simulados: "M4 4h6v6H4zM4 14h6v6H4zM14 6h6M14 9h4M14 16h6M14 19h4",
+  voltar: "M15 5l-7 7 7 7", seta: "M9 5l7 7-7 7", mapa: "M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z", marcar: "M6 3h12v18l-6-5-6 5z",
+  certo: "M4 12.5l5 5L20 6.5", erro: "M6 6l12 12M18 6L6 18", riscar: "M4 12h16M8 7.5c0-2 2-3 4-3s3.5.7 4 2M8 17c.7 1.500 2 2.500 4 2.500 2.500 0 4-1.500 4-3.500",
+  pausa: "M9 5v14M15 5v14", ferramentas: "M5 3h14v18H5zM8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01",
+  aviso: "M12 4l9 16H3zM12 10v4M12 17h.01", tema: "M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z",
+} as const;
+export function Icone({ nome }: { nome: keyof typeof TRACOS }) {
+  return <svg viewBox="0 0 24 24" aria-hidden="true"><path d={TRACOS[nome]} /></svg>;
+}
+
+export function Janela({ titulo, descricao, aberta, aoFechar, children }: {
+  titulo: string; descricao?: string; aberta: boolean; aoFechar: () => void; children: ReactNode;
+}) {
+  return (
+    <Dialog.Root open={aberta} onOpenChange={(a) => !a && aoFechar()}>
+      <Dialog.Portal>
+        <Dialog.Overlay className="veu" />
+        <Dialog.Content className="janela" {...(descricao ? {} : { "aria-describedby": undefined })}>
+          <div className="janela-topo">
+            <Dialog.Title>{titulo}</Dialog.Title>
+            <Dialog.Close className="botao so-icone" aria-label="Fechar"><Icone nome="erro" /></Dialog.Close>
+          </div>
+          {descricao && <Dialog.Description>{descricao}</Dialog.Description>}
+          {children}
+        </Dialog.Content>
+      </Dialog.Portal>
+    </Dialog.Root>
+  );
+}
+
+/** Conta em T: dois lados que se comparam. */
+export function Razonete({ esquerda, direita, linhas }: { esquerda: string; direita: string; linhas: { nome: string; a: number; b: number }[] }) {
+  const soma = (k: "a" | "b") => linhas.reduce((s, l) => s + l[k], 0);
+  return (
+    <table className="razonete">
+      <caption className="so-leitor">{esquerda} e {direita.toLowerCase()} por disciplina</caption>
+      <thead><tr><th scope="col"><Icone nome="certo" />{esquerda}</th><th scope="col"><Icone nome="erro" />{direita}</th></tr></thead>
+      <tbody>
+        {linhas.map((l) => (
+          <tr key={l.nome}>
+            <td><span>{l.nome}</span> <b>{l.a}</b></td>
+            <td><b>{l.b}</b><span aria-hidden="true">{l.nome}</span></td>
+          </tr>
+        ))}
+      </tbody>
+      <tfoot><tr><td className="verde"><span className="so-leitor">Total </span>{soma("a")}</td><td className="vermelho">{soma("b")}</td></tr></tfoot>
+    </table>
+  );
+}
+
+export const Carregando = () => <p className="estado apoio" role="status">Carregando…</p>;
+
+export function Falha({ tentar }: { tentar: () => void }) {
+  return (
+    <div className="estado" role="alert">
+      <p>{navigator.onLine ? "Não foi possível carregar as questões." : "Sem internet. O que você já respondeu está salvo neste aparelho."}</p>
+      <button className="botao contorno" onClick={tentar}>Tentar de novo</button>
+    </div>
+  );
+}
+
+export const useTitulo = (t: string) => useEffect(() => { document.title = `${t} · Estudo para o Exame de Suficiência`; }, [t]);
