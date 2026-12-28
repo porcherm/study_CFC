@@ -61,6 +61,8 @@ npx firebase-tools@16 deploy
 
 Ele monta o site, junta as imagens de `dados/recortes/` e envia tudo, inclusive as regras do banco. Os testes de conta usam um simulador local e precisam de Java: `npm run e2e:nuvem`, em `web/`.
 
+As formas de entrar (e-mail e Google) ficam no console do Firebase, em Authentication, e não neste repositório, porque a configuração do Google exige um e-mail de suporte.
+
 ### Em outra hospedagem
 
 O site é estático: publique a pasta `web/dist` em qualquer hospedagem gratuita com HTTPS. O uso sem internet e a instalação dependem do HTTPS.
