@@ -130,6 +130,13 @@ test("comentário: aparece só depois de corrigir, com selo, contas e norma; o q
   await expect(comentario(page).locator("li b")).toHaveText(["A", "C", "D"]);
   await expect(comentario(page).getByRole("link", { name: "NBC TG 01" })).toHaveAttribute("href", /cfc\.org\.br/);
   await foto(page, "comentario");
+  // Nenhuma questão real diverge do gabarito: a divergência é simulada no arquivo da prova.
+  await page.route("**/conteudo/provas/2024.2.json", async (rota) => {
+    const resposta = await rota.fetch(), prova: { id: string; comentario?: object; revisar_comentario?: true }[] = await resposta.json();
+    const q = prova.find((x) => x.id === "2024.2-38")!;
+    delete q.comentario; q.revisar_comentario = true;
+    await rota.fulfill({ response: resposta, json: prova });
+  });
   for (const [id, aviso] of [["2024.2-38", true], ["2024.2-37", false]] as const) {
     await page.goto(`/questao/${id}`);
     await page.getByRole("radio").first().check({ force: true });

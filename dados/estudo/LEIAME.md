@@ -16,7 +16,7 @@ Mudar a frente de um cartão cria um cartão novo: quem já o estudava recomeça
 
 Cada arquivo de `comentarios/` é uma prova. Cada `## id` tem uma linha por campo: `Resposta`, `Certa`, uma para cada letra errada (`A`, `B`, `C` ou `D`, na ordem da prova oficial) e, se houver, `Conta` e `Norma`.
 
-A resposta foi dada sem ver o gabarito. Na preparação do site, `npm run conteudo` compara as duas: se forem iguais, o comentário é publicado; se não, a questão recebe `revisar_comentario` e o texto fica de fora. Questão anulada não tem comentário. Não escreva letras de alternativas no meio do texto, porque a ordem muda nos simulados.
+A primeira resposta de cada questão foi dada sem ver o gabarito. A que divergir pode ser reaberta com o gabarito à vista (ver DECISOES.md). Na preparação do site, `npm run conteudo` compara as duas: se forem iguais, o comentário é publicado; se não, a questão recebe `revisar_comentario` e o texto fica de fora. Questão anulada não tem comentário. Não escreva letras de alternativas no meio do texto, porque a ordem muda nos simulados.
 
 `Revisado: AAAA-MM-DD` marca o comentário que uma pessoa conferiu; o selo do site muda. A administração escreve essa linha.
 

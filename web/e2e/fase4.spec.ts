@@ -122,6 +122,7 @@ test.describe("administração", () => {
     await page.goto("/admin");
     await expect(page.getByRole("heading", { name: "Administração" })).toBeVisible();
     await foto(page, "admin");
+    await page.goto(`/admin?fila=todas&busca=${id}`);
     await page.getByRole("link", { name: new RegExp(`^${id}`) }).click();
     await expect(page.locator("img.original")).toHaveJSProperty("complete", true);
     expect(await page.locator("img.original").evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);
@@ -134,6 +135,9 @@ test.describe("administração", () => {
     await page.getByRole("checkbox", { name: /Li e conferi/ }).check();
     await page.getByRole("button", { name: "Salvar comentário" }).click();
     await expect(page.getByText("Comentário salvo.")).toBeVisible();
+    // Com o gabarito trocado, o comentário passa a divergir e entra na primeira fila.
+    await page.goto("/admin");
+    await expect(page.getByRole("link", { name: new RegExp(`^${id}`) })).toBeVisible();
 
     await page.goto("/admin?aba=relatos");
     const relato = page.locator("form.acao", { hasText: `Conferir a conta da ${id}` });

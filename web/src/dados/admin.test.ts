@@ -42,8 +42,10 @@ test("trocar o tema troca a disciplina, e revisão sobre valor que mudou perde o
 test("comentário: valida, grava no lugar e publica quando a resposta bate", () => {
   const id = "2024.2-38", bloco = admin.questao(id).comentario;
   expect(() => admin.comentar(id, { bloco: "Resposta: B\nCerta: x" })).toThrow("faltam");
-  expect(admin.comentar(id, { bloco, revisado: false })).toEqual({ publicado: false });
+  expect(admin.comentar(id, { bloco, revisado: false })).toEqual({ publicado: true });
   expect(readFileSync(new URL("estudo/comentarios/2024.2.md", pasta), "utf8")).toBe(readFileSync(new URL("estudo/comentarios/2024.2.md", origem), "utf8").replaceAll("\r", ""));
+  expect(admin.comentar(id, { bloco: "Resposta: A\nCerta: x\nB: b\nC: c\nD: d" })).toEqual({ publicado: false });
+  expect(admin.estado().questoes.find((q: any) => q.id === id).comentario).toBe("diverge");
   expect(admin.comentar(id, { bloco: "Resposta: B\nCerta: x\nA: a\nC: c\nD: d", revisado: true })).toEqual({ publicado: true });
   expect(admin.questao(id).comentario).toContain("Revisado: 2027-01-02");
 });
