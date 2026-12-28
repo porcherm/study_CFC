@@ -1,7 +1,11 @@
 # Estudo para o Exame de Suficiência do CFC
 
 Plataforma de estudo com as provas oficiais do Exame de Suficiência (Bacharel em Ciências Contábeis).
-Pronto até aqui: o banco de questões (Fase 0), o site para resolver provas e simulados (Fase 1), a parte de estudo (Fase 2): trilhas com aulas, cartões com repetição espaçada, caderno de erros, edital, plano, biblioteca e desempenho, o treino prático com os comentários das provas da FGV (Fase 3) e o uso sem internet, impressão em PDF, lembretes, administração e guia da carteirinha (Fase 4). O resultado da importação está em [pipeline/relatorio.md](pipeline/relatorio.md) e as escolhas, em [DECISOES.md](DECISOES.md), e a parte de segurança e LGPD, em [SEGURANCA.md](SEGURANCA.md).
+Pronto até aqui: o banco de questões (Fase 0), o site para resolver provas e simulados (Fase 1), a parte de estudo (Fase 2): trilhas com aulas, cartões com repetição espaçada, caderno de erros, edital, plano, biblioteca e desempenho, o treino prático com os comentários das provas da FGV (Fase 3) e o uso sem internet, impressão em PDF, lembretes, administração e guia da carteirinha (Fase 4). Depois delas veio o Meu Caderno. O resultado da importação está em [pipeline/relatorio.md](pipeline/relatorio.md) e as escolhas, em [DECISOES.md](DECISOES.md), e a parte de segurança e LGPD, em [SEGURANCA.md](SEGURANCA.md), com a revisão item a item em [AUDITORIA-SEGURANCA.md](AUDITORIA-SEGURANCA.md).
+
+## Meu Caderno
+
+Em `/caderno` ficam as anotações e os grifos de questões e aulas, com fórmulas, anexos, etiquetas, busca e filtros. Uma nota pode virar cartão, ser marcada para revisão, sair em PDF ou ir para a lixeira, de onde pode ser restaurada. É diferente do caderno de erros, em `/erros`, que se monta sozinho com o que foi respondido errado.
 
 ## Preparar
 
@@ -88,5 +92,6 @@ O site é estático: publique a pasta `web/dist` em qualquer hospedagem gratuita
 | `dados/estudo/` | aulas, cartões, glossário, normas e comentários das questões e guia da carteirinha; o formato está em [LEIAME.md](dados/estudo/LEIAME.md) |
 | `web/src/nucleo/` | regras de sorteio, nota, tempo, revisão, domínio e plano, sem depender de tela |
 | `web/src/dados/` | o que é lido do banco e o que fica guardado no aparelho |
+| `web/src/componentes/` | partes de tela reaproveitadas, como alternativas e o editor do caderno |
 | `web/src/telas/` | uma tela por arquivo |
 | `dados/recortes/` | imagem original de cada questão (fora do Git, recriada por `montar`) |
