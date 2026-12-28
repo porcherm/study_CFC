@@ -48,6 +48,7 @@ const rotas = createBrowserRouter([{
           { path: "/provas/:edicao", lazy: () => import("./telas/Provas.tsx").then((m) => ({ Component: m.Prova })) },
           { path: "/simulados/novo", lazy: () => import("./telas/NovoSimulado.tsx").then((m) => ({ Component: m.NovoSimulado })) },
           { path: "/simulado/:id/resultado", lazy: () => import("./telas/Resultado.tsx").then((m) => ({ Component: m.Resultado })) },
+          { path: "/caderno", lazy: () => import("./telas/Caderno.tsx") },
           { path: "/estudar", lazy: () => import("./telas/Estudar.tsx").then((m) => ({ Component: m.Estudar })) },
           { path: "/estudar/:disciplina", lazy: () => import("./telas/Estudar.tsx").then((m) => ({ Component: m.Trilha })) },
           { path: "/estudar/:disciplina/:tema", lazy: () => import("./telas/Estudar.tsx").then((m) => ({ Component: m.Tema })) },

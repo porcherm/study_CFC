@@ -1,3 +1,4 @@
+import { RevisaoCaderno } from "../componentes/RevisaoCaderno.tsx";
 import { Link } from "react-router";
 import { Icone, useTitulo } from "../componentes/basicos.tsx";
 import { useConta } from "../dados/conta.ts";
@@ -29,7 +30,7 @@ export function Inicio() {
   const dias = proxima ? diasAte(proxima.data_prova) : 0;
   return (
     <>
-      <div className="linha-topo"><h1>Início</h1><Link className="botao ir-conta" to="/conta"><Icone nome="conta" />Seus dados</Link></div>
+      <div className="linha-topo"><h1>Início</h1><Link className="botao ir-conta" to="/conta"><Icone nome="conta" />Seus dados</Link></div><RevisaoCaderno />
       <div className="com-painel metade"><div>
       <section className={`capa ${questoesHoje >= alvo ? "meta-atingida" : ""}`} aria-label="Seu ritmo">
         <div className="capa-topo">

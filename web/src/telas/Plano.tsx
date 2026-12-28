@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { RevisaoCaderno } from "../componentes/RevisaoCaderno.tsx";
 import { Link } from "react-router";
 import { Icone, Opcoes, useTitulo } from "../componentes/basicos.tsx";
 import { dataBR, diasAte, useIndice } from "../dados/conteudo.ts";
@@ -99,7 +100,7 @@ export function Plano() {
     return (
       <>
         <p><Link to="/estudar">Estudar</Link></p>
-        <h1>Plano de estudos</h1>
+        <h1>Plano de estudos</h1><RevisaoCaderno />
         <p className="apoio">{atual?.prova === chaveDia(Date.now()) ? "Sua prova é hoje. Boa prova! Para continuar depois, escolha a próxima data." : atual && !dias.length ? "A data da sua prova já passou. Escolha a próxima." : "Diga quando é a prova e quanto tempo você tem. O plano dá mais tempo ao que pesa mais e ao que você erra mais."}</p>
         <Formulario aoSalvar={() => setEditando(false)} />
         {editando && <button className="botao largo" onClick={() => setEditando(false)}>Cancelar</button>}
@@ -121,7 +122,7 @@ export function Plano() {
   return (
     <>
       <p><Link to="/estudar">Estudar</Link></p>
-      <h1>Plano de estudos</h1>
+      <h1>Plano de estudos</h1><RevisaoCaderno />
       <p className="apoio">Prova em {dataBR(atual.prova)}. {reta && `Reta final a partir de ${dataBR(reta.dia)}, com simulados e revisão.`}</p>
       <section className="acao semana">
         <h2>Hoje</h2>

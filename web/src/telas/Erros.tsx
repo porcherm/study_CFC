@@ -28,7 +28,7 @@ export function Erros() {
   return (
     <>
       <p><Link to="/estudar">Estudar</Link></p>
-      <h1>Caderno de erros</h1>
+      <h1>Caderno de erros</h1><Link to="/caderno?f=Questões">Minhas notas de questões</Link>
       {!abertos.length ? (
         <div className="estado"><p>Nenhum erro para revisar. Faça um simulado rápido de 10 questões.</p><Link className="botao principal" to="/simulados/novo">Montar simulado</Link></div>
       ) : (

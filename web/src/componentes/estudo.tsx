@@ -29,9 +29,11 @@ export function BarraDominio({ d, vazio }: { d: Dominio | undefined; vazio?: str
   );
 }
 
+import { caderno, registrar, idGrifo } from "../dados/caderno.ts";
 export function Anotacao({ alvo }: { alvo: string }) {
-  const texto = notas.usar()[alvo] ?? "";
-  return <label className="campo">Anotações<textarea rows={3} value={texto} onChange={(e) => anotar(alvo, e.target.value)} /></label>;
+  const texto = notas.usar()[alvo] ?? "", dados=caderno.usar(), anterior=useRef(texto);
+  if(dados[alvo]?.lixo) return <button className="botao" onClick={()=>caderno.mudar(m=>({...m,[alvo]:{...m[alvo],lixo:false}}))}>Restaurar anotação</button>;
+  return <><label className="campo">Anotações<textarea rows={3} onFocus={()=>{anterior.current=texto}} onBlur={()=>{if(anterior.current!==texto) registrar(alvo,anterior.current)}} value={texto} onChange={(e) => anotar(alvo, e.target.value)} /></label><Link to={`/caderno?id=${encodeURIComponent(alvo)}`}>Abrir no caderno</Link></>;
 }
 
 export function Favoritar({ id }: { id: string }) {
@@ -129,11 +131,11 @@ function Original({ q }: { q: Questao }) {
 }
 
 /* Marca-texto. Usa a API de destaque do navegador: não mexe no texto da questão. */
-const pintados = new Map<string, Range[]>();
+const pintados = new Map<string, {r:Range;cor:number}[]>();
 const temDestaque = typeof CSS !== "undefined" && "highlights" in CSS;
-function pintar(chave: string, ranges: Range[]) {
+function pintar(chave: string, ranges: {r:Range;cor:number}[]) {
   if (ranges.length) pintados.set(chave, ranges); else pintados.delete(chave);
-  if (temDestaque) CSS.highlights.set("grifo", new Highlight(...[...pintados.values()].flat()));
+  if (temDestaque) for(let i=0;i<5;i++) CSS.highlights.set("grifo"+(i||""), new Highlight(...[...pintados.values()].flat().filter(x=>x.cor===i).map(x=>x.r)));
 }
 function trecho(raiz: Node, ini: number, fim: number): Range | null {
   const r = document.createRange(), nos = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT);
@@ -151,14 +153,14 @@ const NENHUM: Grifo[] = [];
 export function Grifavel({ questao, campo, className, children }: { questao: string; campo: string; className: string; children: ReactNode }) {
   const raiz = useRef<HTMLDivElement>(null);
   const [selecao, setSelecao] = useState<{ ini: number; texto: string } | null>(null);
-  const lista = grifos.usar()[questao] ?? NENHUM, meus = lista.filter((g) => g.campo === campo);
+  const dados=caderno.usar(), lista = grifos.usar()[questao] ?? NENHUM, meus = lista.filter((g) => g.campo === campo && !dados[idGrifo(questao,g)]?.lixo);
   const chave = `${questao}/${campo}`;
 
   useLayoutEffect(() => {
     const el = raiz.current!;
     const aplicar = () => pintar(chave, meus.flatMap((g) => {
       const r = trecho(el, g.ini, g.ini + g.texto.length);
-      return r && r.toString() === g.texto ? [r] : [];
+      return r && r.toString() === g.texto ? [{r,cor:g.cor??0}] : [];
     }));
     aplicar();
     // A fórmula chega depois e muda a contagem de letras.
@@ -181,9 +183,16 @@ export function Grifavel({ questao, campo, className, children }: { questao: str
   }, []);
 
   const toca = (g: Grifo) => !!selecao && g.campo === campo && g.ini < selecao.ini + selecao.texto.length && selecao.ini < g.ini + g.texto.length;
-  const grifado = lista.some(toca);
+  const grifado = meus.some(toca);
   const aplicar = () => {
-    grifos.mudar((t) => ({ ...t, [questao]: grifado ? lista.filter((g) => !toca(g)) : [...lista, { campo, ...selecao! }] }));
+    const novo={campo,...selecao!};
+    const afetados=grifado?meus.filter(toca):[novo];
+    caderno.mudar(m=>{
+      const copia={...m};
+      for(const g of afetados){const id=idGrifo(questao,g);copia[id]={...m[id],lixo:grifado,em:Date.now()}}
+      return copia;
+    });
+    if(!grifado&&!lista.some(g=>idGrifo(questao,g)===idGrifo(questao,novo))) grifos.mudar(t=>({...t,[questao]:[...lista,novo]}));
     getSelection()?.removeAllRanges();
   };
   return (

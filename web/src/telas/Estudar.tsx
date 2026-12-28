@@ -5,7 +5,8 @@ import { Contar, Ficha } from "../componentes/vida.tsx";
 import { Anotacao, BarraDominio, Normas, SeletorEstado, SeloIA, Texto, usePraticar } from "../componentes/estudo.tsx";
 import { useConteudoDeEstudo, useIndice } from "../dados/conteudo.ts";
 import { procurar } from "../dados/busca.ts";
-import { notas, topicos, useCartoes, useEstados, useResumo } from "../dados/estudo.ts";
+import { useNotasAtivas } from "../dados/caderno.ts";
+import { topicos, useCartoes, useEstados, useResumo } from "../dados/estudo.ts";
 import { ESTADOS } from "../nucleo/dominio.ts";
 
 export const quantos = (n: number, um: string, varios: string) => `${n.toLocaleString("pt-BR")} ${n === 1 ? um : varios}`;
@@ -17,7 +18,7 @@ const ATALHOS = [
 
 export function Estudar() {
   useTitulo("Estudar");
-  const { disciplinas, temas } = useIndice(), r = useResumo(), estado = useEstados(r), minhas = notas.usar();
+  const { disciplinas, temas } = useIndice(), r = useResumo(), estado = useEstados(r), minhas = useNotasAtivas();
   const [busca, setBusca] = useState(""), acha = procurar(busca), achados = busca.trim() ? temas.filter((t) => acha(`${t.nome} ${minhas[`t:${t.slug}`] ?? ""}`)) : [];
   return (
     <>

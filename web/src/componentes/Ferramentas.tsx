@@ -72,7 +72,9 @@ function Financeira() {
   );
 }
 
-export function Ferramentas({ rascunho, aoEscrever }: { rascunho: string; aoEscrever: (t: string) => void }) {
+import { criar } from "../dados/caderno.ts";
+export function Ferramentas({ questao, rascunho, aoEscrever }: { questao:string; rascunho: string; aoEscrever: (t: string) => void }) {
+  const [salvo, setSalvo] = useState("");
   const [qual, setQual] = useState("simples");
   return (
     <>
@@ -82,8 +84,10 @@ export function Ferramentas({ rascunho, aoEscrever }: { rascunho: string; aoEscr
       </fieldset>
       {qual === "simples" ? <Calculadora /> : <Financeira />}
       <label className="campo">Rascunho
-        <textarea rows={5} value={rascunho} onChange={(e) => aoEscrever(e.target.value)} />
+        <textarea rows={5} value={rascunho} onChange={(e) => {setSalvo(""); aoEscrever(e.target.value)}} />
       </label>
+      <div className="acoes-linha">{["Salvar rascunho no caderno","Transformar em anotação"].map((t,i)=><button key={t} className="botao" disabled={!rascunho.trim() || !!salvo} onClick={()=>{criar(rascunho,{rascunho:!i,origem:"q:"+questao}); setSalvo("Salvo no caderno")}}>{t}</button>)}
+      <button className="botao" onClick={()=>{if(confirm("Limpar o rascunho da sessão?")) {aoEscrever(""); setSalvo("")}}}>Limpar rascunho</button></div><p role="status">{salvo}</p>
     </>
   );
 }

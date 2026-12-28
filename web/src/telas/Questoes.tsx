@@ -7,7 +7,8 @@ import { Grifavel, SobreQuestao } from "../componentes/estudo.tsx";
 import { Marcado } from "../componentes/QuestaoTexto.tsx";
 import { normalizar, procurar, semMarcas, textoDaQuestao } from "../dados/busca.ts";
 import { consultaProva, edicaoDaQuestao, nomeEdicao, useIndice, useQuestoes } from "../dados/conteudo.ts";
-import { avulsas, favoritos, notas } from "../dados/estudo.ts";
+import { useNotasAtivas } from "../dados/caderno.ts";
+import { avulsas, favoritos } from "../dados/estudo.ts";
 import { LETRAS, type Letra } from "../nucleo/tipos.ts";
 import { quantos } from "./Estudar.tsx";
 
@@ -16,7 +17,7 @@ const NENHUMA: string[] = [];
 
 export function Questoes() {
   useTitulo("Buscar questões");
-  const { questoes, disciplinas, temas, edicoes } = useIndice(), favoritas = favoritos.usar(), anotadas = notas.usar();
+  const { questoes, disciplinas, temas, edicoes } = useIndice(), favoritas = favoritos.usar(), anotadas = useNotasAtivas();
   const [url, setUrl] = useSearchParams(), v = (k: string) => url.get(k) ?? "";
   // Os filtros ficam no endereço: voltar de uma questão traz a mesma lista.
   const mudar = (novo: Record<string, string>) => setUrl((u) => { for (const [k, x] of Object.entries(novo)) { if (x) u.set(k, x); else u.delete(k); } return u; }, { replace: true });

@@ -40,7 +40,7 @@ b, strong { font-weight: 600; }
 
 /* Barras de baixo */
 .barra { display: grid; border-top: var(--traco) solid var(--linha); background: var(--folha); }
-.barra.nav { grid-template-columns: repeat(5, auto); padding: 0 var(--espaco-2); }
+.barra.nav { grid-template-columns: repeat(6, auto); padding: 0 var(--espaco-2); }
 .barra.acoes { grid-template-columns: 1fr 1fr 1fr 1.5fr; align-items: center; padding: var(--espaco-2); gap: var(--espaco-1); }
 .barra .item { min-height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: var(--texto-nota); color: var(--chumbo); position: relative; padding: 0; }
 .barra.acoes .item { min-height: 48px; }
@@ -50,7 +50,7 @@ b, strong { font-weight: 600; }
 .barra .item[aria-pressed="true"] svg { fill: currentColor; }
 
 .barra .item { text-decoration: none; }
-.moldura > .nav { grid-template-columns: repeat(5, 1fr); position: sticky; bottom: 0; order: 1; padding-bottom: env(safe-area-inset-bottom); z-index: 2; }
+.moldura > .nav { grid-template-columns: repeat(6, auto); position: sticky; bottom: 0; order: 1; padding-bottom: env(safe-area-inset-bottom); z-index: 2; }
 
 /* Questão */
 .cabeca { padding: var(--espaco-3) var(--espaco-4) 0; }
@@ -318,4 +318,13 @@ form > .botao { margin-top: var(--espaco-4); }
   .rola-x { margin-inline: 0; } .contabil { width: auto; min-width: 60%; font-size: var(--texto-apoio); } .contabil :is(th, td) { padding: var(--espaco-2) var(--espaco-3); }
 }
 }
+@media (max-width: 28rem) {
+  .moldura > .barra.nav {padding-inline:0}
+  .moldura > .barra.nav .item {font-size: clamp(9px,2.78vw,12px)}
+  .moldura > .barra.nav .item svg {width:42px;padding-inline:9px}
+}
+::highlight(grifo1){background:#9debb7;color:#14233b}
+::highlight(grifo2){background:#ffb1aa;color:#14233b}
+::highlight(grifo3){background:#acd9ff;color:#14233b}
+::highlight(grifo4){background:#e2bdff;color:#14233b}
 ::highlight(grifo) { background-color: var(--marca-texto); color: var(--sobre-marca-texto); }

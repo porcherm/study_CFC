@@ -28,7 +28,7 @@ export const Rodape = () => (
 /** Cada item acende também nas telas que ficam dentro dele. */
 const MENU = [
   ["/inicio", "inicio", "Início", /^\/inicio/], ["/provas", "provas", "Provas", /^\/(provas|simulado)/],
-  ["/estudar", "estudar", "Estudar", /^\/(estudar|edital|plano|erros|treino|quest|desafios|biblioteca|carteirinha)/], ["/cartoes", "cartoes", "Cartões", /^\/cartoes/],
+  ["/estudar", "estudar", "Estudar", /^\/(estudar|edital|plano|erros|treino|quest|desafios|biblioteca|carteirinha)/], ["/caderno", "livro", "Caderno", /^\/caderno/], ["/cartoes", "cartoes", "Cartões", /^\/cartoes/],
   ["/desempenho", "desempenho", "Desempenho", /^\/desempenho/],
 ] as const;
 

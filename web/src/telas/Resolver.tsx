@@ -201,7 +201,7 @@ function Tela({ s, questoes }: { s: Sessao; questoes: Map<string, Questao> }) {
 
       <Janela titulo="Mapa das questões" aberta={janela === "mapa"} aoFechar={() => setJanela(null)}>{mapa}</Janela>
       <Janela titulo="Calculadora e rascunho" aberta={janela === "ferramentas"} aoFechar={() => setJanela(null)}>
-        <Ferramentas rascunho={s.rascunho} aoEscrever={(t) => mudarSessao(s.id, () => ({ rascunho: t }))} />
+        <Ferramentas questao={q.id} rascunho={s.rascunho} aoEscrever={(t) => mudarSessao(s.id, () => ({ rascunho: t }))} />
       </Janela>
       <Janela titulo="Finalizar e corrigir?" aberta={janela === "fim"} aoFechar={() => setJanela(null)}
         descricao={brancas ? `${brancas === 1 ? "1 questão está" : `${brancas} questões estão`} em branco e ${brancas === 1 ? "conta" : "contam"} como erro. Depois de finalizar, não dá para mudar.` : "Todas foram respondidas. Depois de finalizar, não dá para mudar."}>

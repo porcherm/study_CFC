@@ -14,8 +14,8 @@ import { eventosDe, useSessoes, type Sessao } from "./sessoes.ts";
 /** Favoritas, por questão. O valor é o instante em que foi marcada. */
 export const favoritos = guardado<Record<string, number>>("favoritos", {});
 /** Anotações: "q:<questão>" ou "t:<tema>". */
-export const notas = guardado<Record<string, string>>("notas", {});
-export type Grifo = { campo: string; ini: number; texto: string };
+export { textos as notas, escrever as anotar } from "./caderno.ts";
+export type Grifo = { campo: string; ini: number; texto: string; cor?: number };
 export const grifos = guardado<Record<string, Grifo[]>>("grifos", {});
 export const motivos = guardado<Record<string, Motivo>>("motivos", {});
 export const proprios = guardado<{ lista: Cartao[] }>("cartoes", { lista: [] });
@@ -44,7 +44,7 @@ export const diario = guardado<Record<string, number>>("diario", {});
 export const plano = guardado<{ atual: PlanoSalvo | null }>("plano", { atual: null });
 
 export const alternar = (id: string) => favoritos.mudar(({ [id]: tinha, ...resto }) => (tinha ? resto : { ...resto, [id]: Date.now() }));
-export const anotar = (alvo: string, texto: string) => notas.mudar(({ [alvo]: _, ...resto }) => (texto.trim() ? { ...resto, [alvo]: texto } : resto));
+
 
 export const BARALHO_DE_ERROS = "Questões que errei";
 export const idDoCartao = (questao: string) => `q-${questao}`;

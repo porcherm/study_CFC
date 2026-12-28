@@ -262,3 +262,26 @@ test("trocar e-mail e senha: pede a senha, envia link e só muda depois de confi
   await entrar(outro, novoEndereco);
   await outro.waitForURL("**/inicio");
 });
+
+test("o caderno sincroniza texto, revisão e desenho em outro aparelho", async ({ page, browser }) => {
+  const email = novoEmail();
+  await entrar(page, email, true);
+  await chegou(page);
+  await page.goto("/caderno");
+  await page.getByText("+ Nova anotação").click();
+  await page.getByLabel("Título da nota").fill("Resumo da aula");
+  await page.getByLabel("Texto da nota").fill("Saldo de abertura");
+  await page.getByText("Amanhã", { exact: true }).click();
+  await page.getByText("Desenhar", { exact: true }).click();
+  await page.getByText("Salvar desenho").click();
+  await expect(page.getByAltText("Desenho.png")).toBeVisible();
+  await sincronizar(page);
+  const outro = await aparelho(browser);
+  await entrar(outro, email);
+  await chegou(outro);
+  await outro.goto("/caderno");
+  await outro.getByText("Resumo da aula").click();
+  await expect(outro.getByLabel("Texto da nota")).toHaveValue("Saldo de abertura");
+  await expect(outro.getByLabel("Data da revisão")).not.toHaveValue("");
+  await expect(outro.getByAltText("Desenho.png")).toBeVisible();
+});
