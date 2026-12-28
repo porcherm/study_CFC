@@ -1,5 +1,6 @@
 import { Link, Outlet, ScrollRestoration, useLocation } from "react-router";
 import { useSyncExternalStore } from "react";
+import { useLiberado } from "../dados/conta.ts";
 import { useFalhaAoSalvar } from "../dados/guardado.ts";
 import { Icone } from "./basicos.tsx";
 
@@ -27,19 +28,19 @@ export const Rodape = () => (
 /** Cada item acende também nas telas que ficam dentro dele. */
 const MENU = [
   ["/inicio", "inicio", "Início", /^\/inicio/], ["/provas", "provas", "Provas", /^\/(provas|simulado)/],
-  ["/estudar", "estudar", "Estudar", /^\/(estudar|edital|plano|erros|treino|quest|biblioteca|carteirinha)/], ["/cartoes", "cartoes", "Cartões", /^\/cartoes/],
+  ["/estudar", "estudar", "Estudar", /^\/(estudar|edital|plano|erros|treino|quest|desafios|biblioteca|carteirinha)/], ["/cartoes", "cartoes", "Cartões", /^\/cartoes/],
   ["/desempenho", "desempenho", "Desempenho", /^\/desempenho/],
 ] as const;
 
 export function Moldura() {
-  const { pathname } = useLocation();
+  const { pathname } = useLocation(), liberado = useLiberado();
   return (
-    <div className="moldura">
+    <div className={`moldura ${liberado ? "" : "sem-menu"}`}>
       <a className="pular" href="#conteudo">Ir para o conteúdo</a>
-      <nav className="barra nav" aria-label="Principal">
+      {liberado && <nav className="barra nav" aria-label="Principal">
         {MENU.map(([para, icone, nome, dentro]) => <Link key={para} className="item" to={para} aria-current={dentro.test(pathname) ? (pathname === para ? "page" : "true") : undefined}><Icone nome={icone} />{nome}</Link>)}
-      </nav>
-      <main id="conteudo" className="pagina"><FalhaAoSalvar /><SemInternet /><Outlet /><Rodape /></main>
+      </nav>}
+      <main id="conteudo" className="pagina">{!liberado && <header className="marca-topo"><Link className="titulo" to="/">Estudo para o Exame de Suficiência</Link></header>}<FalhaAoSalvar /><SemInternet /><Outlet /><Rodape /></main>
       <ScrollRestoration />
     </div>
   );

@@ -116,8 +116,9 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 
 - **Firebase, e não Vercel com Supabase.** As duas vagas gratuitas do Supabase já estavam em uso, o projeto gratuito dele pausa após uma semana com pouco acesso, e o e-mail de login embutido só chega a quem é da equipe, até 2 por hora. O Firebase não pausa, envia os e-mails de senha e cobre site, imagens, login e banco em um serviço. Consulta feita em 26/12/2026.
 - **O que se perde com isso:** o tráfego gratuito é de 10 GB por mês, contra 100 GB na Vercel. Se passar, o site sai do ar até o mês seguinte ou até ativar o plano pago. Como o site fica guardado no aparelho, cada pessoa baixa quase tudo uma vez só. O banco não é Postgres: em vez de migrations, há `firestore.rules`.
-- **A conta é opcional.** O aparelho continua sendo a fonte principal, e a nuvem guarda uma cópia de cada dado. O conteúdo de estudo não vai para o banco.
-- **Dois aparelhos se juntam por comparação com o último estado igual** (`nucleo/unir.ts`): vale o que só um lado mudou, inclusive o que apagou. Se os dois mudaram a mesma coisa: contagens somam, no cartão vale a revisão mais recente, a prova encerrada vence a aberta e o plano deste aparelho prevalece.
+- **A conta é obrigatória para estudar, desde 27/12/2026, por decisão do dono do projeto.** Ficam livres a primeira questão, o questionário, a privacidade e "Seus dados", para quem quiser baixar ou apagar o que já fez. O aparelho continua sendo a fonte principal, e a nuvem guarda uma cópia de cada dado: quem já entrou estuda sem internet.
+- **O bloqueio é na tela, não no servidor.** As questões são públicas e os arquivos do site também. O que as regras do banco protegem são os dados de cada pessoa. O conteúdo de estudo não vai para o banco.
+- **Dois aparelhos se juntam por comparação com o último estado igual** (`nucleo/unir.ts`): vale o que só um lado mudou, inclusive o que apagou. Se os dois mudaram a mesma coisa: contagens somam, no cartão vale a revisão mais recente, a prova encerrada vence a aberta e o plano deste aparelho prevalece. Na primeira vez que o aparelho entra na conta, vale o plano com a prova mais adiante; no empate, o da conta.
 - **Só se lê o que mudou desde a última vez**, para caber nas 50 mil leituras e 20 mil gravações gratuitas por dia. O envio espera 30 segundos ou a pessoa sair da página.
 - **Sair apaga os dados do aparelho, depois de confirmar o envio.** O navegador pode ser de outra pessoa.
 - **A configuração do Firebase não é segredo**, mas fica em `web/.env`. Quem protege os dados são as regras, testadas com outra conta, sem conta e com dado fora do formato.
@@ -134,10 +135,11 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 
 ## Experiência de uso
 
-- **Mostrar valor antes de pedir algo.** A ordem é questão real, três perguntas, plano e só então o convite para a conta. O login continua opcional e nada fica bloqueado sem ele.
+- **Mostrar valor antes de pedir algo.** A ordem é questão real, três perguntas, plano e só então a conta.
 - **O questionário é uma tela só, com "Pular".** A data da prova e o tempo por dia montam o plano. O ponto dos estudos decide o que é sugerido primeiro: a aula de hoje ou o nivelamento.
 - **O nivelamento tem 10 questões** e entra no histórico como qualquer simulado. O plano de hoje é montado depois dele quando a pessoa começa por ele.
-- **O convite para a conta fica só no resultado.** Recusado, volta uma única vez, após três dias de estudo. Os três dias são uma escolha nossa, a rever com uso real.
+- **Questões parecidas são outras do mesmo tema**, todas de provas reais. Vêm antes as não vistas, depois as de dificuldade mais próxima e as mais novas. Aparecem na questão avulsa, no resultado e no caderno de erros, e não no meio de um simulado. Em tema com uma questão só, o botão não aparece.
+- **O desafio é individual e semanal**, de segunda a domingo: uma meta de questões por disciplina. Só a meta é guardada; o andamento sai das respostas. Questão repetida conta uma vez, e o que já foi feito na semana conta. Não há disputa entre pessoas, porque mostraria dados de uma a outra.
 - **Quem entra volta para a tela de onde saiu.**
 - **O Início tem contagem, meta e uma tarefa.** O histórico foi para Desempenho.
 - **O resultado mostra um próximo passo.** Refazer, criar cartões, compartilhar e imprimir ficam em "Mais opções". O nivelamento não diz "aprovado" nem "abaixo do mínimo": é ponto de partida.

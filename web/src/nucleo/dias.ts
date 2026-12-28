@@ -7,6 +7,8 @@ const partes = (dia: string) => dia.split("-").map(Number) as [number, number, n
 /** Meio-dia evita erro em mudança de horário de verão. */
 export const comoData = (dia: string) => { const [a, m, d] = partes(dia); return new Date(a, m - 1, d, 12); };
 export const somarDias = (dia: string, n: number): string => { const [a, m, d] = partes(dia); return chaveDia(new Date(a, m - 1, d + n, 12)); };
+/** Segunda-feira da semana do dia. */
+export const segundaDe = (dia: string) => somarDias(dia, -((comoData(dia).getDay() + 6) % 7));
 export const diasEntre = (de: string, ate: string): number => {
   const u = (x: string) => { const [a, m, d] = partes(x); return Date.UTC(a, m - 1, d); };
   return Math.round((u(ate) - u(de)) / 86_400_000);

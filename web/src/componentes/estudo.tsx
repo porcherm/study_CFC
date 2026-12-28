@@ -1,10 +1,10 @@
-import { Suspense, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router";
 import { api, CONTATO, PODE_RELATAR } from "../dados/admin.ts";
 import { dataBR, edicaoDaQuestao, nomeEdicao, urlRecorte, useConteudoDeEstudo, useIndice, type Comentario, type Questao } from "../dados/conteudo.ts";
 import { alternar, anotar, avulsas, criarCartoesDeQuestoes, favoritos, grifos, idDoCartao, motivos, notas, proprios, topicos, type Grifo } from "../dados/estudo.ts";
 import { criarSessao, historico, minutosPara, novaSemente, useSessoes } from "../dados/sessoes.ts";
-import { disponiveis, sortear } from "../nucleo/sorteio.ts";
+import { disponiveis, parecidas, sortear } from "../nucleo/sorteio.ts";
 import { ESTADOS, type Dominio, type EstadoTopico } from "../nucleo/dominio.ts";
 import type { Lado } from "../nucleo/cartoes.ts";
 import { MOTIVOS } from "../nucleo/erros.ts";
@@ -67,7 +67,7 @@ function Comentada({ c, gabarito, ordem }: { c: Comentario; gabarito: Letra; ord
 }
 
 /** Tudo o que aparece depois de corrigir a questão. */
-export function SobreQuestao({ q, errou, ordem = LETRAS, children }: { q: Questao; errou: boolean; ordem?: readonly Letra[]; children?: ReactNode }) {
+export function SobreQuestao({ q, errou, treinar, ordem = LETRAS, children }: { q: Questao; errou: boolean; /** Oferece parecidas. No meio de um simulado, tiraria a pessoa dele. */ treinar?: boolean; ordem?: readonly Letra[]; children?: ReactNode }) {
   const { edicoes, temas } = useIndice();
   const [original, setOriginal] = useState(false), [relato, setRelato] = useState(false);
   const motivo = motivos.usar()[q.id], temCartao = proprios.usar().lista.some((c) => c.id === idDoCartao(q.id));
@@ -85,6 +85,7 @@ export function SobreQuestao({ q, errou, ordem = LETRAS, children }: { q: Questa
           <div>{MOTIVOS.map(([v, t]) => <label key={v}><input type="radio" name={`motivo-${q.id}`} checked={motivo === v} onChange={() => motivos.mudar((m) => ({ ...m, [q.id]: v }))} />{t}</label>)}</div>
         </fieldset>
       )}
+      {errou && treinar && <Parecidas erradas={[q.id]} limite={5} />}
       <div className="acoes-linha">
         <button className="botao contorno" disabled={temCartao || q.anulada} onClick={() => criarCartoesDeQuestoes([q.id], () => q.tema)}><Icone nome="cartoes" />{temCartao ? "Cartão criado" : "Criar cartão"}</button>
         <Favoritar id={q.id} />
@@ -190,6 +191,24 @@ export function Grifavel({ questao, campo, className, children }: { questao: str
       <div ref={raiz} className={className}>{children}</div>
       {selecao && <button className="botao principal grifar" onPointerDown={(e) => e.preventDefault()} onClick={aplicar}>{grifado ? "Tirar grifo" : "Grifar"}</button>}
     </>
+  );
+}
+
+/** Outras questões de prova dos mesmos temas das erradas. As de simulados abertos ficam por último, para não adiantar a resposta. */
+export function useParecidas(erradas: readonly string[], limite = 10) {
+  const { questoes } = useIndice(), sessoes = useSessoes(), { lista } = avulsas.usar(), ir = useNavigate(), chave = erradas.join();
+  const ids = useMemo(() => parecidas(questoes, chave ? chave.split(",") : [], new Set([...historico(sessoes, lista).vistas, ...sessoes.flatMap((s) => (s.finalizadaEm ? [] : s.ids))]), limite), [questoes, sessoes, lista, chave, limite]);
+  return { quantas: ids.length, treinar: () => ir(`/simulado/${criarSessao({ modo: "trilha", titulo: "Questões parecidas", real: false, minutos: minutosPara(ids.length), ids })}`) };
+}
+export function Parecidas({ erradas, limite }: { erradas: readonly string[]; limite?: number }) {
+  const { quantas, treinar } = useParecidas(erradas, limite), um = quantas === 1;
+  if (!quantas) return null;
+  return (
+    <section className="acao">
+      <h2>Treine com questões parecidas</h2>
+      <p className="apoio">{um ? "É outra questão" : `São outras ${quantas} questões`} de prova {erradas.length > 1 ? "sobre os temas que você errou" : "sobre o mesmo tema"}.</p>
+      <button className="botao contorno" onClick={treinar}>Treinar {um ? "1 parecida" : `${quantas} parecidas`}</button>
+    </section>
   );
 }
 

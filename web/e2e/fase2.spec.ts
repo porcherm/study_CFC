@@ -334,13 +334,18 @@ test("desempenho, biblioteca e cópia de segurança", async ({ page }) => {
 
 test("todas as telas cabem no celular, também no tema escuro", async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem("tema", "escuro"));
-  for (const [nome, url] of Object.entries({ inicio: "/inicio", estudar: "/estudar", tema: "/estudar/custos", edital: "/edital", plano: "/plano", erros: "/erros", cartoes: "/cartoes", questoes: "/questoes", biblioteca: "/biblioteca", conta: "/conta", novo: "/simulados/novo" })) {
+  for (const [nome, url] of Object.entries({ inicio: "/inicio", desafios: "/desafios", estudar: "/estudar", tema: "/estudar/custos", edital: "/edital", plano: "/plano", erros: "/erros", cartoes: "/cartoes", questoes: "/questoes", biblioteca: "/biblioteca", conta: "/conta", novo: "/simulados/novo" })) {
     await page.goto(url);
     await foto(page, `escuro-${nome}`);
   }
-  // Toda aula cabe na largura da tela.
+});
+
+// Toda aula cabe na largura da tela. Em partes, para rodarem ao mesmo tempo.
+for (const parte of [0, 1, 2]) test(`toda aula cabe na tela, parte ${parte + 1}`, async ({ page }) => {
+  await page.goto("/estudar");
+  await expect(page.locator("h1")).toBeVisible();
   const temas: { slug: string; disciplina: string; aula: boolean }[] = await page.evaluate(async () => (await (await fetch("/conteudo/indice.json")).json()).temas);
-  for (const t of temas.filter((x) => x.aula)) {
+  for (const t of temas.filter((x) => x.aula).filter((_, i) => i % 3 === parte)) {
     await page.evaluate((u) => { history.pushState({}, "", u); dispatchEvent(new PopStateEvent("popstate")); }, `/estudar/${t.disciplina}/${t.slug}`);
     await expect(page.locator("article.aula")).toBeVisible();
     await expect(page.locator(".formula[aria-busy]")).toHaveCount(0);
@@ -417,4 +422,66 @@ test("primeira visita: pular leva ao Início e o questionário não insiste", as
   await expect(page.getByRole("link", { name: "Montar meu plano" })).toHaveCount(0);
   await expect(page.getByRole("link", { name: "Montar plano de estudos" })).toBeVisible();
   await foto(page, "inicio-pulou");
+});
+
+test("depois do erro, treina outras questões do mesmo tema", async ({ page, isMobile }) => {
+  const { questoes: banco } = JSON.parse(readFileSync("public/conteudo/indice.json", "utf8")) as { questoes: { id: string; tema: string }[] };
+  const tema = new Map(banco.map((q) => [q.id, q.tema]));
+  await responder(page, Q1, true);
+  await expect(page.getByRole("heading", { name: "Treine com questões parecidas" })).toHaveCount(0);
+  await responder(page, Q1, false);
+  await foto(page, "parecidas-questao");
+  await page.getByRole("button", { name: "Treinar 5 parecidas" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("1 de 5");
+  const { ids } = await page.evaluate(() => JSON.parse(localStorage.getItem(Object.keys(localStorage).find((k) => k.startsWith("sessao:"))!)!)) as { ids: string[] };
+  expect(ids).not.toContain(Q1);
+  expect(new Set(ids.map((id) => tema.get(id)))).toEqual(new Set([tema.get(Q1)]));
+  // No meio do treino não há convite para sair dele; no resultado, sim.
+  await page.getByRole("radio").first().check({ force: true });
+  await page.getByRole("button", { name: "Conferir" }).click();
+  await expect(page.locator(".correcao")).toBeVisible();
+  await expect(page.getByRole("button", { name: /^Treinar/ })).toHaveCount(0);
+  if (isMobile) await page.getByRole("button", { name: "Mapa", exact: true }).click();
+  await page.getByRole("button", { name: "Finalizar e corrigir" }).last().click();
+  await page.getByRole("dialog", { name: "Finalizar e corrigir?" }).getByRole("button", { name: "Finalizar e corrigir" }).click();
+  await expect(page.getByRole("button", { name: /^Treinar \d+ parecidas?$/ })).toBeVisible();
+  await foto(page, "parecidas-resultado");
+  await page.goto("/erros");
+  await page.getByRole("button", { name: /^Treinar \d+ parecidas?$/ }).click();
+  await expect(page.getByRole("radio")).toHaveCount(4);
+});
+
+test("desafio da semana: cria, pratica, conta e conclui", async ({ page }) => {
+  await dia(page, "2027-01-06");
+  await page.goto("/estudar");
+  await page.getByRole("link", { name: /^Desafios da semana/ }).click();
+  await page.getByLabel("Disciplina").selectOption("setor-publico");
+  await expect(page.getByRole("radio")).toHaveCount(1);
+  await page.getByLabel("Disciplina").selectOption("custos");
+  await page.getByText("20", { exact: true }).click();
+  await page.getByRole("button", { name: "Criar desafio" }).click();
+  const desafio = page.getByRole("region", { name: "Contabilidade de Custos" });
+  await expect(desafio).toContainText("0 de 20");
+  await expect(desafio).toContainText("Você tem hoje e mais 4 dias.");
+  await foto(page, "desafios");
+  await desafio.getByRole("button", { name: "Praticar 10" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("1 de 10");
+  const { custos } = await page.evaluate(async () => {
+    const i = await (await fetch("/conteudo/indice.json")).json();
+    return { custos: i.questoes.filter((q: { disciplina: string }) => q.disciplina === "custos").map((q: { id: string }) => q.id) };
+  });
+  // Faltava uma nesta semana e havia outra na passada.
+  const quando = +new Date("2027-01-05T10:00:00");
+  await page.evaluate(([ids, t]) => localStorage.setItem("estudo:avulsas", JSON.stringify({ lista: [...(ids as string[]).slice(0, 19).map((id) => ({ id, em: t, certa: true })), { id: (ids as string[])[30], em: (t as number) - 5 * 86_400_000, certa: true }] })), [custos, quando] as const);
+  await page.goto("/inicio");
+  await expect(page.getByRole("link", { name: /Contabilidade de Custos/ })).toContainText("19 de 20");
+  await foto(page, "inicio-desafio");
+  await page.evaluate(([id, t]) => { const a = JSON.parse(localStorage.getItem("estudo:avulsas")!); a.lista.push({ id, em: t, certa: false }); localStorage.setItem("estudo:avulsas", JSON.stringify(a)); }, [custos[40], quando] as const);
+  await page.goto("/desafios");
+  await expect(desafio).toContainText("Desafio concluído");
+  await dia(page, "2027-01-11");
+  await page.goto("/desafios");
+  await expect(page.getByRole("heading", { name: "Crie o desafio desta semana" })).toBeVisible();
+  await expect(page.getByText("Semana de 04/01/2027. Concluído")).toBeVisible();
+  await foto(page, "desafios-antigos");
 });

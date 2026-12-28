@@ -4,6 +4,7 @@ import { useEffect, useMemo } from "react";
 import { revisaoNova, vencidos, type Cartao, type Revisao } from "../nucleo/cartoes.ts";
 import { chaveDia, diasEntre, somarDias } from "../nucleo/dias.ts";
 import { acertoEsperado, diasSeguidos, dominioPor, estadoSugerido, media, porDia, type Dominio, type EstadoTopico } from "../nucleo/dominio.ts";
+import { andamento } from "../nucleo/desafios.ts";
 import { cadernoDeErros, type ErroAberto, type Evento, type Motivo } from "../nucleo/erros.ts";
 import { montarPlano, tamanhoDaReta, type Bloco, type DiaDoPlano } from "../nucleo/plano.ts";
 import { consultaCartoes, useIndice, type Indice } from "./conteudo.ts";
@@ -25,8 +26,10 @@ export const meta = guardado<{ questoes: number }>("meta", { questoes: 10 });
 export const lembretes = guardado<{ avisar: boolean; hora: string }>("lembretes", { avisar: true, hora: "19:00" });
 export const carteirinha = guardado<{ feitos: string[]; uf: string }>("carteirinha", { feitos: [], uf: "" });
 export type Fase = "comecando" | "revisando" | "refazendo";
-/** Respostas da primeira visita e os dias em que a pessoa recusou criar conta. */
-export const perfil = guardado<{ fase: Fase | null; pulou: boolean; recusas: string[] }>("perfil", { fase: null, pulou: false, recusas: [] });
+/** Respostas da primeira visita. */
+export const perfil = guardado<{ fase: Fase | null; pulou: boolean }>("perfil", { fase: null, pulou: false });
+/** Meta de questões de cada desafio, por "<segunda-feira>|<disciplina>". O que foi feito sai das respostas. */
+export const desafios = guardado<Record<string, number>>("desafios", {});
 export interface PlanoSalvo {
   prova: string; minutos: number[]; reta: number; feitos: Record<string, number>;
   /** O dia de hoje fica fixo, para o plano não mudar enquanto se estuda. */
@@ -106,6 +109,11 @@ export function useAtividade() {
     const dias = new Set([...questoes.keys(), ...Object.keys(cartoes)]);
     return { questoesHoje: questoes.get(hoje) ?? 0, total, dias, seguidos: diasSeguidos(dias, hoje) };
   }, [sessoes, lista, cartoes]);
+}
+
+export function useDesafios(r: Resumo) {
+  const metas = desafios.usar(), { questoes } = useIndice();
+  return useMemo(() => { const d = new Map(questoes.map((q) => [q.id, q.disciplina])); return andamento(metas, r.eventos, (id) => d.get(id)); }, [metas, questoes, r.eventos]);
 }
 
 /** Quanto vale praticar cada tema agora: peso na prova × o que falta dominar. */

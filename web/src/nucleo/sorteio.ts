@@ -100,6 +100,26 @@ export function sortear(questoes: readonly ResumoQuestao[], disciplinas: readonl
 }
 
 /**
+ * Outras questões dos mesmos temas das erradas, uma por erro a cada volta, para nenhum tema tomar o treino todo.
+ * Vêm antes as que a pessoa ainda não viu, depois as de dificuldade mais próxima e as mais novas.
+ */
+export function parecidas(questoes: readonly ResumoQuestao[], erradas: readonly string[], vistas: ReadonlySet<string>, limite: number): string[] {
+  const fora = new Set(erradas), ids = new Set<string>();
+  const filas = questoes.filter((q) => fora.has(q.id)).sort((a, b) => erradas.indexOf(a.id) - erradas.indexOf(b.id)).map((e) => {
+    const longe = (q: ResumoQuestao) => Math.abs(q.dificuldade - e.dificuldade);
+    return questoes.filter((q) => q.tema === e.tema && !fora.has(q.id) && sorteavel(q))
+      .sort((a, b) => +vistas.has(a.id) - +vistas.has(b.id) || longe(a) - longe(b) || b.ano - a.ano || (a.id < b.id ? -1 : 1));
+  });
+  while (ids.size < limite && filas.some((f) => f.length))
+    for (const fila of filas) {
+      let q = fila.shift();
+      while (q && ids.has(q.id)) q = fila.shift();
+      if (q && ids.size < limite) ids.add(q.id);
+    }
+  return [...ids];
+}
+
+/**
  * Simulado adaptativo: cada questão sai de um tema sorteado na proporção da prioridade (peso na prova × o que falta
  * dominar). O tema perde força a cada questão que cede, para o simulado não ficar de um assunto só.
  */

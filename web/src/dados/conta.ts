@@ -10,12 +10,15 @@ const ouvintes = new Set<() => void>();
 export const definir = (s: Partial<Situacao>) => { atual = { ...atual, ...s }; ouvintes.forEach((f) => f()); };
 export const useConta = () => useSyncExternalStore((f) => { ouvintes.add(f); return () => void ouvintes.delete(f); }, () => atual);
 
+/** Pode estudar: tem conta aberta, está abrindo a sua, ou o site foi montado sem contas. */
+export const useLiberado = () => { const { email, estado } = useConta(); return !TEM_NUVEM || !!email || estado !== "fora"; };
+/** Este aparelho já guarda os dados de uma conta. */
+export const jaEntrou = () => { try { return !!localStorage.getItem(ESTADO); } catch { return false; } };
+
 export const nuvem = () => import("./nuvem.ts");
 /** Quem já entrou neste aparelho volta a sincronizar sozinho, depois que a tela abre. */
 export function retomarConta() {
-  let entrou = false;
-  try { entrou = !!localStorage.getItem(ESTADO); } catch { /* sem armazenamento não há conta */ }
-  if (!TEM_NUVEM || !entrou) return;
+  if (!TEM_NUVEM || !jaEntrou()) return;
   definir({ estado: "abrindo" });
   setTimeout(() => void nuvem().catch(() => definir({ estado: "erro", motivo: "Não foi possível abrir sua conta agora." })), 1500);
 }

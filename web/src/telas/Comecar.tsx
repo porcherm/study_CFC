@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router";
 import { Opcoes, useTitulo } from "../componentes/basicos.tsx";
 import { FalhaAoSalvar, Rodape } from "../componentes/Moldura.tsx";
+import { useLiberado } from "../dados/conta.ts";
 import { dataBR, diasAte, useIndice } from "../dados/conteudo.ts";
 import { perfil, plano, salvarPlano, type Fase } from "../dados/estudo.ts";
 import { criarSessao, minutosPara, novaSemente } from "../dados/sessoes.ts";
@@ -52,7 +53,7 @@ function Perguntas({ aoSalvar }: { aoSalvar: () => void }) {
 
 function Pronto() {
   useTitulo("Seu plano está pronto");
-  const { questoes, disciplinas } = useIndice(), ir = useNavigate(), { atual } = plano.usar(), { fase } = perfil.usar();
+  const { questoes, disciplinas } = useIndice(), ir = useNavigate(), { atual } = plano.usar(), { fase } = perfil.usar(), liberado = useLiberado();
   const nivelar = () => {
     const pedido = { semente: novaSemente(), quantidade: NIVELAMENTO }, { ids, avisos } = sortear(questoes, disciplinas, pedido);
     ir(`/simulado/${criarSessao({ modo: "nivelamento", titulo: "Nivelamento", real: false, minutos: minutosPara(ids.length), ids, avisos, pedido })}`);
@@ -64,12 +65,23 @@ function Pronto() {
     <>
       <h1>Seu plano está pronto</h1>
       {atual && <p className="apoio">Prova em {dataBR(atual.prova)}.</p>}
+      {!liberado ? (
+      <section className="acao">
+        <h2>Crie sua conta para começar</h2>
+        <p className="apoio">É gratuita e guarda seu plano, suas respostas e seus desafios. Este plano já vai com você.</p>
+        <div className="pilha">
+          <Link className="botao principal largo" to="/entrar" state={{ de: "/comecar", criar: true }}>Criar conta gratuita</Link>
+          <Link className="botao contorno largo" to="/entrar" state={{ de: "/comecar" }}>Já tenho conta</Link>
+        </div>
+      </section>
+      ) : <>
       <section className="acao" role="status">
         <h2>Quer fazer um nivelamento?</h2>
         <p className="apoio">São {NIVELAMENTO} questões de prova. {estudou ? "Como você já estudou, elas mostram ao plano o que ainda falta." : "Se preferir, comece pela aula de hoje e faça depois."}</p>
         <div className="pilha">{estudou ? [nivelamento, hoje] : [hoje, nivelamento]}</div>
       </section>
       <p className="espaco"><Link to="/conta#lembretes">Criar lembretes na agenda</Link></p>
+      </>}
     </>
   );
 }

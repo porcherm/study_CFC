@@ -42,3 +42,11 @@ test("juntar de novo não muda nada", () => {
   const l = j({ d: 15 }), r = j({ d: 12 }), m = unir("estudo:diario", j({ d: 10 }), l, r);
   expect(unir("estudo:diario", m, m, m)).toBe(m);
 });
+test("plano: ao entrar na conta vale o de prova mais adiante; depois, o deste aparelho", () => {
+  const p = (prova: string, reta = 0) => ({ atual: { prova, reta } }), nenhum = { atual: null };
+  expect(junta("estudo:plano", null, p("2027-03-14"), p("2027-03-14", 9))).toEqual(p("2027-03-14", 9));
+  expect(junta("estudo:plano", null, p("2027-03-14"), p("2026-09-20"))).toEqual(p("2027-03-14"));
+  expect(junta("estudo:plano", null, p("2027-03-14"), nenhum)).toEqual(p("2027-03-14"));
+  expect(junta("estudo:plano", null, nenhum, p("2026-09-20"))).toEqual(p("2026-09-20"));
+  expect(junta("estudo:plano", nenhum, p("2027-03-14"), p("2027-09-19"))).toEqual(p("2027-03-14"));
+});

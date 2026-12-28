@@ -6,7 +6,7 @@ import { useTitulo } from "../componentes/basicos.tsx";
 import { Rodape } from "../componentes/Moldura.tsx";
 import { Contar } from "../componentes/vida.tsx";
 import { Marcado } from "../componentes/QuestaoTexto.tsx";
-import { TEM_NUVEM } from "../dados/conta.ts";
+import { TEM_NUVEM, useLiberado } from "../dados/conta.ts";
 import { consultaProva, edicaoDaQuestao, nomeEdicao, useIndice } from "../dados/conteudo.ts";
 import { LETRAS, type Letra } from "../nucleo/tipos.ts";
 
@@ -15,14 +15,14 @@ const VITRINE = "2026.2-37";
 
 export function Publica() {
   useTitulo("Comece por uma questão");
-  const indice = useIndice();
+  const indice = useIndice(), liberado = useLiberado();
   const q = useSuspenseQuery(consultaProva(edicaoDaQuestao(VITRINE))).data.find((x) => x.id === VITRINE)!;
   const edicao = indice.edicoes.find((e) => e.id === edicaoDaQuestao(VITRINE))!;
   const [escolhida, setEscolhida] = useState<Letra | null>(null);
   const [corrigida, setCorrigida] = useState(false);
   return (
     <main className="pagina publica">
-      <header className="linha-topo marca-topo"><b className="titulo">Estudo para o Exame de Suficiência</b>{TEM_NUVEM && <Link to="/entrar">Já tenho conta</Link>}</header>
+      <header className="linha-topo marca-topo"><b className="titulo">Estudo para o Exame de Suficiência</b>{!liberado && <Link to="/entrar">Já tenho conta</Link>}</header>
       <section className="capa">
         <div>
           <h1>Responda uma questão do Exame de Suficiência</h1>
@@ -41,13 +41,14 @@ export function Publica() {
       <div className="acoes-linha">
         {corrigida ? <Link className="botao principal" to="/comecar">Montar meu plano</Link>
           : <button className="botao principal" disabled={!escolhida} onClick={() => setCorrigida(true)}>Conferir</button>}
-        <Link className="botao contorno" to="/inicio">Ir para o início</Link>
+        {liberado && <Link className="botao contorno" to="/inicio">Ir para o início</Link>}
       </div>
       <h2>O que há aqui</h2>
       <ul className="lista">
         <li>{indice.edicoes.length} provas oficiais, de {Math.min(...indice.edicoes.map((e) => e.ano))} a {Math.max(...indice.edicoes.map((e) => e.ano))}, com {indice.questoes.length.toLocaleString("pt-BR")} questões e gabarito.</li>
         <li>Simulados de 50 questões com a mesma divisão de disciplinas das provas recentes.</li>
-        <li>Sem cadastro obrigatório: suas respostas ficam salvas neste aparelho{TEM_NUVEM && ", e uma conta gratuita leva o progresso para os outros"}.</li>
+        <li>Caderno de erros, questões parecidas com as que você errou e desafios por semana.</li>
+        {TEM_NUVEM && <li>Conta gratuita: suas respostas, seu plano e seus desafios aparecem em todos os seus aparelhos.</li>}
       </ul>
       <Rodape />
     </main>

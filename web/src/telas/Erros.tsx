@@ -1,5 +1,6 @@
 import { Link, useNavigate } from "react-router";
 import { Icone, useTitulo } from "../componentes/basicos.tsx";
+import { useParecidas } from "../componentes/estudo.tsx";
 import { dataBR, useIndice, useQuestoes } from "../dados/conteudo.ts";
 import { criarCartoesDeQuestoes, motivos, useResumo } from "../dados/estudo.ts";
 import { semMarcas } from "../dados/busca.ts";
@@ -21,7 +22,7 @@ export function Erros() {
   useTitulo("Caderno de erros");
   const { temas, questoes: resumo } = useIndice(), { caderno, errosDeHoje } = useResumo(), motivo = motivos.usar(), refazer = useRefazer();
   const abertos = [...caderno.values()].sort((a, b) => a.proxima.localeCompare(b.proxima)), ids = abertos.map((e) => e.id);
-  const { questoes } = useQuestoes(ids), [recado, setRecado] = useState("");
+  const { questoes } = useQuestoes(ids), [recado, setRecado] = useState(""), parecidas = useParecidas(ids);
   const tema = new Map(resumo.map((q) => [q.id, q.tema])), hoje = chaveDia(Date.now());
   const grupos = [...MOTIVOS, [undefined, "Sem motivo marcado"] as const].map(([m, nome]) => [nome, abertos.filter((e) => motivo[e.id] === m)] as const);
   return (
@@ -40,6 +41,7 @@ export function Erros() {
           </section>
           <div className="acoes-linha">
             <button className="botao contorno" onClick={() => refazer(ids)}>{ids.length > 50 ? "Praticar 50 agora" : "Praticar todos agora"}</button>
+            {parecidas.quantas > 0 && <button className="botao contorno" onClick={parecidas.treinar}>Treinar {quantos(parecidas.quantas, "parecida", "parecidas")}</button>}
             <button className="botao contorno" onClick={() => { const n = criarCartoesDeQuestoes(ids, (id) => tema.get(id)); setRecado(n ? `${quantos(n, "cartão criado", "cartões criados")}.` : "Todos já têm cartão."); }}>Criar cartões</button>
           </div>
           <p role="status">{recado}</p>

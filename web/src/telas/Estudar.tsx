@@ -11,7 +11,7 @@ import { ESTADOS } from "../nucleo/dominio.ts";
 export const quantos = (n: number, um: string, varios: string) => `${n.toLocaleString("pt-BR")} ${n === 1 ? um : varios}`;
 const ATALHOS = [
   ["/plano", "agenda", "Plano de estudos", "O que estudar em cada dia até a prova"], ["/edital", "edital", "Edital", "Todos os tópicos e o que já foi visto"],
-  ["/erros", "caderno", "Caderno de erros", "O que você errou, para refazer na data certa"], ["/treino", "razonete", "Treino prático", "Razonetes, lançamentos, estoques e outros"], ["/questoes", "busca", "Buscar questões", "Por palavra, tema, favoritas ou anotadas"],
+  ["/erros", "caderno", "Caderno de erros", "O que você errou, para refazer na data certa"], ["/desafios", "desafio", "Desafios da semana", "Uma meta de questões, de segunda a domingo"], ["/treino", "razonete", "Treino prático", "Razonetes, lançamentos, estoques e outros"], ["/questoes", "busca", "Buscar questões", "Por palavra, tema, favoritas ou anotadas"],
   ["/biblioteca", "biblioteca", "Biblioteca", "Fórmulas, glossário e normas"], ["/carteirinha", "carteira", "Do exame à carteirinha", "O que fazer depois de passar"],
 ] as const;
 

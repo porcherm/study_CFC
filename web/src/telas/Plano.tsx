@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { Icone, Opcoes, useTitulo } from "../componentes/basicos.tsx";
 import { dataBR, diasAte, useIndice } from "../dados/conteudo.ts";
 import { marcarBloco, plano, salvarPlano, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
-import { chaveDia, comoData, diasEntre, somarDias } from "../nucleo/dias.ts";
+import { chaveDia, comoData, diasEntre, segundaDe, somarDias } from "../nucleo/dias.ts";
 import { type Bloco, type DiaDoPlano } from "../nucleo/plano.ts";
 
 const SEMANA = [[1, "Segunda"], [2, "Terça"], [3, "Quarta"], [4, "Quinta"], [5, "Sexta"], [6, "Sábado"], [0, "Domingo"]] as const;
@@ -91,8 +91,6 @@ function Formulario({ aoSalvar }: { aoSalvar: () => void }) {
   );
 }
 
-/** Segunda-feira da semana do dia. */
-const segunda = (dia: string) => somarDias(dia, -((comoData(dia).getDay() + 6) % 7));
 
 export function Plano() {
   useTitulo("Plano de estudos");
@@ -108,7 +106,7 @@ export function Plano() {
       </>
     );
   const semanas = new Map<string, DiaDoPlano[]>();
-  for (const d of dias) semanas.set(segunda(d.dia), [...(semanas.get(segunda(d.dia)) ?? []), d]);
+  for (const d of dias) semanas.set(segundaDe(d.dia), [...(semanas.get(segundaDe(d.dia)) ?? []), d]);
   const [[, esta], ...outras] = [...semanas], reta = dias.find((d) => d.retaFinal);
   const linhas = (ds: DiaDoPlano[]) => (
     <ul className="agenda">

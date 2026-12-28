@@ -3,11 +3,12 @@ import { Icone, useTitulo } from "../componentes/basicos.tsx";
 import { useConta } from "../dados/conta.ts";
 import { Anel, Contar, Semana } from "../componentes/vida.tsx";
 import { dataBR, diasAte, useIndice } from "../dados/conteudo.ts";
-import { lembretes, meta, perfil, useAtividade, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
+import { lembretes, meta, perfil, useAtividade, useDesafios, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
 import { useSessoes } from "../dados/sessoes.ts";
 import { avisoDeInscricao } from "../nucleo/agenda.ts";
 import { chaveDia } from "../nucleo/dias.ts";
 import { formatar, restante } from "../nucleo/cronometro.ts";
+import { Andamento, estaSemana, useNomeDoDesafio } from "./Desafios.tsx";
 import { useRefazer } from "./Erros.tsx";
 import { quantos } from "./Estudar.tsx";
 import { Hoje } from "./Plano.tsx";
@@ -24,6 +25,7 @@ export function Inicio() {
   const { avisar } = lembretes.usar(), inscricao = proxima && avisar ? avisoDeInscricao(proxima, chaveDia(Date.now())) : null;
   // Quem acabou de entrar pode ter um plano a caminho, vindo de outro aparelho.
   const { fase, pulou } = perfil.usar(), novato = !plano && !fase && !pulou && conta.estado !== "abrindo" && conta.estado !== "enviando";
+  const semana = estaSemana(), desafios = useDesafios(r).filter((d) => d.semana === semana), nome = useNomeDoDesafio();
   const dias = proxima ? diasAte(proxima.data_prova) : 0;
   return (
     <>
@@ -45,6 +47,14 @@ export function Inicio() {
         {seguidos > 1 && <p className="seguidos">{seguidos} dias seguidos de estudo</p>}
         <p className="apoio regra">Uma questão ou um cartão já conta o dia.</p>
       </section>
+      {desafios.length > 0 && (
+        <>
+          <h2>{desafios.length === 1 ? "Desafio da semana" : "Desafios da semana"}</h2>
+          <ul className="pautado">
+            {desafios.map((d) => <li key={d.chave}><Link className="registro" to="/desafios"><span><b>{nome(d.disciplina)}</b><Andamento d={d} />{d.feitas >= d.meta && <span className="apoio">Concluído</span>}</span><Icone nome="seta" /></Link></li>)}
+          </ul>
+        </>
+      )}
       {proxima && inscricao && (
         <p className="faixa"><Icone nome="aviso" /><span>
           {inscricao === "aberta" ? `Época de inscrição: até ${dataBR(proxima.inscricao_fim!)}.` : `Inscrições de ${dataBR(proxima.inscricao_inicio!)} a ${dataBR(proxima.inscricao_fim!)}.`}

@@ -28,7 +28,7 @@ export function Entrar() {
   return (
     <div className="entrada">
       <h1>{titulo}</h1>
-      <p>{modo === "recuperar" ? "Enviamos um link para você criar outra senha." : "Com a conta, seu progresso aparece em todos os seus aparelhos. O que você já fez neste vai junto."}</p>
+      <p>{modo === "recuperar" ? "Enviamos um link para você criar outra senha." : modo === "criar" ? "A conta é gratuita e guarda suas respostas, seus erros, seu plano e seus desafios. O que você já fez neste aparelho vai junto." : "Seu progresso aparece em todos os seus aparelhos. O que você já fez neste vai junto."}</p>
       {modo !== "recuperar" && <button className="botao contorno" disabled={ocupado} onClick={() => void fazer((n) => n.entrarComGoogle(), () => ir(destino, { replace: true }))}>Continuar com o Google</button>}
       <form onSubmit={enviar}>
         <label className="campo">E-mail<input name="email" type="email" autoComplete="email" required maxLength={200} /></label>
@@ -43,7 +43,7 @@ export function Entrar() {
         {modo !== "entrar" && <button className="botao" onClick={() => mudar("entrar")}>Já tenho conta</button>}
         {modo === "entrar" && <button className="botao" onClick={() => mudar("recuperar")}>Esqueci a senha</button>}
       </div>
-      <p className="apoio">A conta é opcional: sem ela, tudo funciona e fica salvo neste aparelho. Veja <Link to="/privacidade">o que guardamos</Link>.</p>
+      <p className="apoio">Antes de criar a conta, veja <Link to="/privacidade">o que guardamos</Link>.</p>
     </div>
   );
 }
@@ -54,9 +54,9 @@ export function Privacidade() {
   return (
     <>
       <h1>Privacidade</h1>
-      <p>Atualizado em 26 de dezembro de 2026.</p>
+      <p>Atualizado em 27 de dezembro de 2026.</p>
       <h2>Sem conta</h2>
-      <p>Suas respostas, cartões, anotações e plano ficam só no seu navegador. Nada disso chega até nós. O site não tem anúncio nem ferramenta de rastreamento. A hospedagem, do Google, registra os acessos, como todo servidor.</p>
+      <p>Dá para responder a primeira questão e montar o plano sem conta. O que você faz antes de criar a sua fica só no seu navegador e não chega até nós. O site não tem anúncio nem ferramenta de rastreamento. A hospedagem, do Google, registra os acessos, como todo servidor.</p>
       <h2>Com conta</h2>
       <ul>
         <li><b>O que guardamos:</b> seu e-mail e uma cópia do seu progresso. Se você entrar com o Google, também o nome e a foto do perfil, que o Google envia e o site não usa. A senha fica com o serviço de contas do Google, e nós não a vemos.</li>

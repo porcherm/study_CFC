@@ -33,7 +33,11 @@ const REGRAS: Record<string, Conflito> = {
   // O estado de um cartão é um conjunto só: vale a revisão mais recente, sem misturar campos.
   "estudo:revisoes": (b, l, r) => porChave(b, l as Mapa, r as Mapa, (_, y, z) => (((y as Mapa).ultima as number) ?? 0) >= (((z as Mapa).ultima as number) ?? 0) ? y : z),
   // Misturar dois planos daria um terceiro que ninguém montou.
-  "estudo:plano": (_, l) => l,
+  // No primeiro encontro com a conta, vale o de prova mais adiante e, no empate, o da conta, que já tem o tempo estudado.
+  "estudo:plano": (b, l, r) => {
+    const prova = (v: Valor) => ((v as { atual: { prova: string } | null }).atual?.prova ?? "");
+    return b === undefined && prova(r) >= prova(l) ? r : l;
+  },
 };
 const respondidas = (s: Mapa) => Object.keys((s.respostas as Mapa) ?? {}).length;
 /** A prova encerrada vence a aberta; entre duas abertas, a que tem mais respostas. */

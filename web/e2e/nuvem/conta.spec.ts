@@ -5,12 +5,20 @@ const novoEmail = () => `teste-${crypto.randomUUID()}@example.com`;
 const aparelho = async (b: Browser, viewport?: { width: number; height: number }) => (await b.newContext(viewport && { viewport })).newPage();
 const ler = (p: Page, k: string) => p.evaluate((c) => JSON.parse(localStorage.getItem(c) ?? "null"), k);
 const por = (p: Page, k: string, v: unknown) => p.evaluate(([c, t]) => localStorage.setItem(c, t), [k, JSON.stringify(v)] as const);
-async function entrar(p: Page, email: string, criar = false) {
-  await p.goto("/entrar");
-  if (criar) await p.getByRole("button", { name: "Criar conta" }).click();
+const pasta = process.env.CAPTURAS;
+const foto = async (p: Page, nome: string) => {
+  expect(await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), nome).toBe(0);
+  if (pasta) { await p.waitForTimeout(1300); await p.screenshot({ path: `${pasta}/${test.info().project.name}-${nome}.png`, fullPage: true }); }
+};
+async function preencher(p: Page, email: string) {
   await p.getByLabel("E-mail").fill(email);
   await p.getByLabel("Senha").fill(SENHA);
   await p.locator("form").getByRole("button").click();
+}
+async function entrar(p: Page, email: string, criar = false) {
+  await p.goto("/entrar");
+  if (criar) await p.getByRole("button", { name: "Criar conta" }).click();
+  await preencher(p, email);
 }
 const chegou = async (p: Page) => { await p.waitForURL("**/inicio"); await sincronizar(p); };
 const emDia = (p: Page) => expect(p.getByText(/^Progresso sincronizado às/)).toBeVisible({ timeout: 15_000 });
@@ -63,14 +71,14 @@ test("sair tira os dados do aparelho; entrar traz de volta; outra conta não os 
   await entrar(page, email, true);
   await chegou(page);
   await page.getByRole("button", { name: "Sair" }).click();
-  await page.waitForURL("**/inicio");
+  await page.waitForURL((u) => u.pathname === "/");
   expect(await page.evaluate(() => Object.keys(localStorage).filter((k) => /^(estudo|sessao|nuvem):/.test(k) && k !== "estudo:lembretes"))).toEqual([]);
 
   await entrar(page, novoEmail(), true);
   await chegou(page);
   expect(await ler(page, "estudo:notas")).toBeNull();
   await page.getByRole("button", { name: "Sair" }).click();
-  await page.waitForURL("**/inicio");
+  await page.waitForURL((u) => u.pathname === "/");
   await entrar(page, email);
   await chegou(page);
   expect(await ler(page, "estudo:notas")).toEqual({ "q:2024.1-1": "minha" });
@@ -119,32 +127,67 @@ test("as regras barram quem não é dono e dado fora do formato", async ({ reque
   expect((await request.get(`${raiz}/usuarios`, { headers: outro.cab })).status()).toBe(403);
 });
 
-test("convite no resultado: recusar esconde; criar conta volta para o resultado", async ({ page, isMobile }) => {
-  await page.goto("/simulados/novo");
-  await page.getByRole("button", { name: "5 questões", exact: true }).click();
+test("visitante: questão e plano livres, conta para o resto, e o plano vai junto", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByRole("link", { name: "Ir para o início" })).toHaveCount(0);
   await page.getByRole("radio").first().check({ force: true });
   await page.getByRole("button", { name: "Conferir" }).click();
-  if (isMobile) await page.getByRole("button", { name: "Mapa", exact: true }).click();
-  await page.getByRole("button", { name: "Finalizar e corrigir" }).last().click();
-  await page.getByRole("dialog", { name: "Finalizar e corrigir?" }).getByRole("button", { name: "Finalizar e corrigir" }).click();
-  const convite = page.getByRole("heading", { name: "Guarde seu progresso" });
-  await expect(convite).toBeVisible();
-  const resultado = page.url();
-  await page.getByRole("link", { name: "Criar conta" }).click();
+  await page.getByRole("link", { name: "Montar meu plano" }).click();
+  await page.getByRole("button", { name: "Montar meu plano" }).click();
+  await expect(page.getByRole("heading", { name: "Crie sua conta para começar" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Fazer o nivelamento" })).toHaveCount(0);
+  await foto(page, "comecar-conta");
+  const plano = (await ler(page, "estudo:plano")).atual;
+  await page.getByRole("link", { name: "Criar conta gratuita" }).click();
   await expect(page.getByRole("heading", { name: "Criar conta" })).toBeVisible();
-  await page.goBack();
-  await page.getByRole("button", { name: "Agora não" }).click();
-  await expect(convite).toHaveCount(0);
+  await expect(page.getByRole("navigation", { name: "Principal" })).toHaveCount(0);
+  await foto(page, "criar-conta");
+  await preencher(page, novoEmail());
+  await page.waitForURL("**/comecar");
+  await page.getByRole("button", { name: "Fazer o nivelamento" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("1 de 10");
+  expect((await ler(page, "estudo:plano")).atual.prova).toBe(plano.prova);
+});
+
+test("sem conta, as telas de estudo levam à entrada e voltam para o mesmo endereço", async ({ page }) => {
+  for (const url of ["/inicio", "/provas/2026.2", "/questao/2026.2-37", "/desafios", "/simulado/nada", "/carteirinha"]) {
+    await page.goto(url);
+    await expect(page.getByRole("heading", { name: "Criar conta" }), url).toBeVisible();
+  }
+  for (const url of ["/conta", "/privacidade"]) { await page.goto(url); await expect(page, url).toHaveURL(new RegExp(`${url}$`)); await expect(page.locator("h1")).toBeVisible(); }
+  await foto(page, "privacidade-fora");
+  await page.goto("/questoes?tema=custos-conceitos");
+  await preencher(page, novoEmail());
+  await page.waitForURL("**/questoes?tema=custos-conceitos");
   await page.reload();
-  await expect(page.getByRole("heading", { name: "Detalhes" })).toBeVisible();
-  await expect(convite).toHaveCount(0);
-  // Sem a recusa, o convite leva à conta e volta para cá.
-  await page.evaluate(() => localStorage.removeItem("estudo:perfil"));
-  await page.reload();
-  await page.getByRole("link", { name: "Criar conta" }).click();
-  await page.getByLabel("E-mail").fill(novoEmail());
-  await page.getByLabel("Senha").fill(SENHA);
-  await page.locator("form").getByRole("button").click();
-  await page.waitForURL(resultado);
-  await expect(convite).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Buscar questões" })).toBeVisible();
+  await expect(page.getByRole("navigation", { name: "Principal" })).toBeVisible();
+});
+
+test("sessão perdida pede para entrar; apagar os dados libera o aparelho para outra conta", async ({ page }) => {
+  await page.goto("/conta");
+  await por(page, "nuvem:estado", { uid: "de-outra-pessoa", cursor: null, base: {} });
+  await page.goto("/inicio");
+  await expect(page.getByRole("heading", { name: "Entrar" })).toBeVisible({ timeout: 10_000 });
+  await entrar(page, novoEmail(), true);
+  await expect(page.getByRole("alert")).toContainText("Este aparelho guarda dados de outra conta");
+  await page.goto("/conta");
+  await expect(page.getByRole("link", { name: "Entrar ou criar conta" })).toBeVisible();
+  await page.getByRole("button", { name: "Apagar meus dados" }).click();
+  await page.getByRole("dialog").getByRole("button", { name: "Apagar tudo" }).click();
+  await expect(page.getByRole("heading", { name: "Criar conta" })).toBeVisible();
+  await preencher(page, novoEmail());
+  await page.waitForURL("**/inicio");
+});
+
+test("o desafio aparece no outro aparelho", async ({ browser }) => {
+  const email = novoEmail(), a = await aparelho(browser), b = await aparelho(browser);
+  await entrar(a, email, true); await chegou(a);
+  await a.goto("/desafios");
+  await a.getByRole("button", { name: "Criar desafio" }).click();
+  await expect(a.getByText("0 de 30")).toBeVisible();
+  await sincronizar(a);
+  await entrar(b, email); await chegou(b);
+  await b.goto("/desafios");
+  await expect(b.getByText("0 de 30")).toBeVisible();
 });

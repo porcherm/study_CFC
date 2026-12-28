@@ -89,7 +89,7 @@ function Aberta({ id }: { id: string }) {
       {q.apoio_md && <Grifavel questao={id} campo="apoio" className="enunciado apoio-texto"><Marcado md={q.apoio_md} q={q} /></Grifavel>}
       <Grifavel questao={id} campo="enunciado" className="enunciado"><Marcado md={q.enunciado_md} q={q} /></Grifavel>
       <Alternativas q={q} ordem={[...LETRAS]} escolhida={letra} corrigida={corrigida} aoEscolher={setLetra} />
-      {corrigida ? <SobreQuestao q={q} errou={!q.anulada && letra !== q.gabarito} />
+      {corrigida ? <SobreQuestao q={q} treinar errou={!q.anulada && letra !== q.gabarito} />
         : <div className="acoes-linha"><button className="botao principal" disabled={!letra} onClick={conferir}>Conferir</button></div>}
     </>
   );

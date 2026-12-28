@@ -4,14 +4,14 @@ import { Icone, Janela, Opcoes, useTitulo } from "../componentes/basicos.tsx";
 import { Lembretes } from "../componentes/Lembretes.tsx";
 import { trocarTema } from "../componentes/Moldura.tsx";
 import { baixar } from "../dados/baralhos.ts";
-import { nuvem, TEM_NUVEM, useConta } from "../dados/conta.ts";
+import { ESTADO, nuvem, TEM_NUVEM, useConta } from "../dados/conta.ts";
 import { meta } from "../dados/estudo.ts";
 import { apagarTudo, copiaDeSeguranca, restaurar } from "../dados/guardado.ts";
 import { chaveDia } from "../nucleo/dias.ts";
 
 export function Conta() {
   useTitulo("Seus dados");
-  const { questoes } = meta.usar(), { email } = useConta(), arquivo = useRef<HTMLInputElement>(null);
+  const { questoes } = meta.usar(), { email, estado } = useConta(), arquivo = useRef<HTMLInputElement>(null);
   const [apagar, setApagar] = useState(false), [copia, setCopia] = useState<string | null>(null), [erro, setErro] = useState("");
   const guardar = () => baixar(`estudo-cfc-${chaveDia(Date.now())}.json`, copiaDeSeguranca(), "application/json");
   return (
@@ -38,7 +38,12 @@ export function Conta() {
       <div className="acoes-linha"><button className="botao contorno" onClick={() => setApagar(true)}>Apagar meus dados</button></div>
       <Janela titulo="Apagar tudo?" descricao="Não dá para desfazer. Se quiser guardar algo, baixe a cópia antes." aberta={apagar} aoFechar={() => setApagar(false)}>
         <div className="acoes-linha">
-          <button className="botao principal" onClick={() => { apagarTudo(); location.assign("/inicio"); }}>Apagar tudo</button>
+          <button className="botao principal" onClick={() => { 
+            apagarTudo();
+            // Fora da conta, o aparelho fica livre para outra pessoa entrar. Dentro dela, a marca leva a exclusão até a nuvem.
+            if (estado === "fora") localStorage.removeItem(ESTADO);
+            location.assign("/inicio");
+          }}>Apagar tudo</button>
           <button className="botao contorno" onClick={guardar}>Baixar cópia</button>
         </div>
       </Janela>
@@ -68,7 +73,7 @@ function SuaConta() {
     <>
       <p>Tudo o que você faz fica neste aparelho e neste navegador. Se você limpar os dados do navegador, perde o histórico.</p>
       {c.motivo && <p role="alert" className="vermelho">{c.motivo}</p>}
-      {TEM_NUVEM && <><p>Com uma conta gratuita, o progresso fica guardado e aparece nos seus outros aparelhos.</p><div className="acoes-linha"><Link className="botao principal" to="/entrar" state={{ de: "/conta" }}>Entrar ou criar conta</Link></div></>}
+      {TEM_NUVEM && <><p>Para estudar, entre na sua conta ou crie uma gratuita. O que já está aqui vai junto.</p><div className="acoes-linha"><Link className="botao principal" to="/entrar" state={{ de: "/conta" }}>Entrar ou criar conta</Link></div></>}
     </>
   );
   return (
@@ -77,7 +82,7 @@ function SuaConta() {
       <p role="status">{c.estado === "enviando" ? "Sincronizando…" : c.estado === "erro" ? c.motivo : c.em ? `Progresso sincronizado às ${hora(c.em)}.` : ""}</p>
       <div className="acoes-linha">
         <button className="botao contorno" disabled={ocupado || c.estado === "enviando"} onClick={() => void fazer((n) => n.sincronizar())}>Sincronizar agora</button>
-        <button className="botao contorno" disabled={ocupado} onClick={() => void fazer((n) => n.sair(), () => location.assign("/inicio"))}>Sair</button>
+        <button className="botao contorno" disabled={ocupado} onClick={() => void fazer((n) => n.sair(), () => location.assign("/"))}>Sair</button>
         <button className="botao" onClick={() => { setErro(""); setExcluir(true); }}>Excluir conta</button>
       </div>
       <p className="apoio">Ao sair, seus dados são tirados deste aparelho e continuam na conta.</p>

@@ -1,6 +1,6 @@
 /** Peças que dão movimento e cor às telas. O movimento em si fica em vida.css e some com "menos movimento" no sistema. */
 import { useLayoutEffect, useRef } from "react";
-import { chaveDia, comoData, somarDias } from "../nucleo/dias.ts";
+import { chaveDia, segundaDe, somarDias } from "../nucleo/dias.ts";
 import { Icone } from "./basicos.tsx";
 
 const escrever = (n: number) => n.toLocaleString("pt-BR");
@@ -35,7 +35,7 @@ export function Anel({ parte }: { parte: number }) {
 const NOMES = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"];
 /** Os sete dias desta semana, marcados quando houve estudo. */
 export function Semana({ total }: { total: (dia: string) => number }) {
-  const hoje = chaveDia(Date.now()), segunda = somarDias(hoje, -((comoData(hoje).getDay() + 6) % 7));
+  const hoje = chaveDia(Date.now()), segunda = segundaDe(hoje);
   return (
     <ol className="semana-dias" aria-label="Estudo nesta semana">
       {NOMES.map((nome, i) => {

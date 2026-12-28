@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, Navigate, useNavigate, useParams } from "react-router";
-import { ConviteConta } from "../componentes/ConviteConta.tsx";
+import { Parecidas } from "../componentes/estudo.tsx";
 import { Icone, Razonete, useTitulo } from "../componentes/basicos.tsx";
 import { nomeCurto, useIndice } from "../dados/conteudo.ts";
 import { criarCartoesDeQuestoes } from "../dados/estudo.ts";
@@ -72,7 +72,7 @@ export function Resultado() {
       {erros.some((i) => r.situacao[i] === "errada") && <p className="apoio">O que você errou foi para o <Link to="/erros">caderno de erros</Link>. Marque o motivo de cada um ao revisar.</p>}
       {r.aprovado && (s.modo === "oficial" || s.modo === "cfc") && <p>Passou no exame de verdade? Veja o caminho <Link to="/carteirinha">do exame à carteirinha</Link>.</p>}
       {s.modo === "trilha" && s.pedido?.temas?.[0] && <p><Link to={`/estudar/${questoes.find((q) => q.id === s.ids[0])?.disciplina}/${s.pedido.temas[0]}`}>Voltar ao tema</Link></p>}
-      <ConviteConta />
+      <Parecidas erradas={erros} />
       <h2>Detalhes</h2>
       <dl className="detalhes">
         <div><dt>Tempo médio por questão</dt><dd>{duracao(r.segundos / r.total)}</dd></div>

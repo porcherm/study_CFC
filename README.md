@@ -40,7 +40,7 @@ npm install
 npm run dev        # http://localhost:5173
 npm run build      # gera web/dist
 npm test           # regras de sorteio, nota, tempo, revisão e plano, e leitura das questões e aulas
-npm run e2e        # telas no Edge, em 360 px e 1280 px; rode o build antes
+npm run e2e        # telas no Edge, em 360 px e 1280 px; monta uma cópia sem contas
 ```
 
 Para abrir no celular, na mesma rede Wi-Fi: `npm run dev -- --host` e use o endereço de rede que aparecer.

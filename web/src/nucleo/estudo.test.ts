@@ -2,11 +2,12 @@ import { describe, expect, test } from "vitest";
 import { avaliar, esconder, intervalo, previa, revelar, revisaoNova, vencidos } from "./cartoes.ts";
 import { lerCsv, paraCsv } from "./csv.ts";
 import { chaveDia, comoData, diasEntre, somarDias } from "./dias.ts";
-import { podeConvidar, diasSeguidos, dominioPor, estadoSugerido, projetar } from "./dominio.ts";
+import { diasSeguidos, dominioPor, estadoSugerido, projetar } from "./dominio.ts";
+import { andamento, chaveDoDesafio, TODAS } from "./desafios.ts";
 import { cadernoDeErros, type Evento } from "./erros.ts";
 import { calcular, ler, mostrar, type Valores } from "./financeira.ts";
 import { montarPlano, type TemaDoPlano } from "./plano.ts";
-import { sortearAdaptativo } from "./sorteio.ts";
+import { parecidas, sortearAdaptativo } from "./sorteio.ts";
 import type { ResumoQuestao } from "./tipos.ts";
 
 const em = (dia: string) => +comoData(dia);
@@ -175,10 +176,26 @@ describe("calculadora financeira", () => {
   });
 });
 
-test("convite para a conta: aparece, volta uma vez após três dias de estudo e some", () => {
-  const dias = (...d: string[]) => new Set(d.map((x) => `2027-01-${x}`));
-  expect(podeConvidar([], dias("01"))).toBe(true);
-  expect(podeConvidar(["2027-01-01"], dias("01", "02", "03"))).toBe(false);
-  expect(podeConvidar(["2027-01-01"], dias("01", "02", "05", "09"))).toBe(true);
-  expect(podeConvidar(["2027-01-01", "2027-01-09"], dias("10", "11", "12", "13"))).toBe(false);
+describe("questões parecidas", () => {
+  const q = (id: string, tema: string, dificuldade: 1 | 2 | 3 = 2, ano = 2024, extra = {}): ResumoQuestao =>
+    ({ id, disciplina: "d", tema, banca: "FGV", ano, dificuldade, anulada: false, status: "valida", vigencia: "vigente", confianca_classificacao: 1, ...extra });
+  test("mesmo tema, não vistas primeiro, depois dificuldade e ano; fora do sorteio não entra", () => {
+    const banco = [q("e", "a"), q("vista", "a"), q("dificil", "a", 3), q("velha", "a", 2, 2015), q("nova", "a", 2, 2026), q("nula", "a", 2, 2026, { anulada: true }), q("outra", "b")];
+    expect(parecidas(banco, ["e"], new Set(["vista"]), 10)).toEqual(["nova", "velha", "dificil", "vista"]);
+    expect(parecidas(banco, ["outra"], new Set(), 10)).toEqual([]);
+    expect(parecidas(banco, [], new Set(), 10)).toEqual([]);
+  });
+  test("reveza os temas, sem repetir questão nem devolver outra errada", () => {
+    const banco = [q("e1", "a"), q("e2", "a"), q("e3", "b"), q("a1", "a"), q("a2", "a"), q("a3", "a"), q("b1", "b")];
+    expect(parecidas(banco, ["e3", "e1", "e2"], new Set(), 3)).toEqual(["b1", "a1", "a2"]);
+    expect(parecidas(banco, ["e1", "e2", "e3"], new Set(), 10).sort()).toEqual(["a1", "a2", "a3", "b1"]);
+  });
+});
+
+test("desafio: conta questões diferentes, de segunda a domingo, só da disciplina", () => {
+  // 04/01/2027 é segunda.
+  const h = [ev("2027-01-03", true, "c0"), ev("2027-01-04", true, "c1"), ev("2027-01-06", false, "c1"), ev("2027-01-10", false, "c2"), ev("2027-01-10", true, "x"), ev("2027-01-11", true, "c3")];
+  const metas = { [chaveDoDesafio("2026-12-28", "custos")]: 10, [chaveDoDesafio("2027-01-04", "custos")]: 2, [chaveDoDesafio("2027-01-04", TODAS)]: 20 };
+  expect(andamento(metas, h, (id) => (id[0] === "c" ? "custos" : "etica")).map((d) => [d.semana, d.disciplina, d.feitas, d.meta])).toEqual([
+    ["2027-01-04", "custos", 2, 2], ["2027-01-04", TODAS, 3, 20], ["2026-12-28", "custos", 1, 10]]);
 });
