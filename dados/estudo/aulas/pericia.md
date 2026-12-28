@@ -78,3 +78,30 @@ fontes: Decreto-Lei 5.452/1943, NBC TP 01, ITP 01
 F Férias proporcionais com adicional | Remuneração × meses ÷ 12 × 4/3
 C O que é apuração de haveres? | O cálculo do valor devido ao sócio que se retira, é excluído ou falece.
 C Quantos dias do mês contam como 1/12 de férias ou 13º? | 15 dias ou mais.
+
+# per-normas
+fontes: NBC PP 01, NBC TP 01, ITP 01, Código de Processo Civil, Decreto-Lei 9.295/1946
+**Quem diz o quê:**
+
+- **NBC TP 01:** como se faz a perícia, os procedimentos e o laudo.
+- **NBC PP 01:** quem é o perito, sua habilitação, impedimentos e honorários.
+- **ITP 01:** apuração de haveres na saída de sócio.
+- **CPC:** nomeação, prazos e provas na Justiça.
+
+A perícia contábil é privativa do **contador** com registro regular. O perito prova a habilitação pela certidão do CRC ou pelo cadastro nacional de peritos.
+
+**Prazos do CPC que caem:**
+
+- **15 dias** para as partes indicarem **assistente técnico**, fazerem quesitos e apontarem impedimento ou suspeição.
+- **5 dias** para o perito apresentar proposta de honorários.
+- Laudo **pelo menos 20 dias antes** da audiência.
+- Prorrogação **uma vez**, pela **metade** do prazo original.
+
+O perito é **substituído** se faltar conhecimento ou se perder o prazo sem motivo.
+
+> O juiz deu 40 dias para o laudo. Por motivo justificado, pode dar mais 20, uma única vez.
+= 40/2 = 20
+C Qual norma trata da pessoa do perito? E a do trabalho? | NBC PP 01 trata do perito; NBC TP 01, da perícia.
+C Em quanto tempo as partes indicam assistente técnico? | 15 dias, contados da intimação da nomeação do perito.
+C Por quanto tempo o prazo do laudo pode ser prorrogado? | Uma vez, pela metade do prazo original.
+C Técnico em contabilidade pode ser perito contábil? | Não. A perícia é privativa do contador com registro regular.

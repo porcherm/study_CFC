@@ -85,3 +85,103 @@ fontes: Edital 2026.3
 F Probabilidade de A ou B | \( P(A) + P(B) - P(A \cap B) \)
 C Como calcular "pelo menos um"? | 1 − probabilidade de nenhum.
 F Probabilidade condicional de A dado B | \( \dfrac{P(A \cap B)}{P(B)} \)
+
+# descontos
+fontes: Edital 2026.3
+**Desconto** é o que se perde por receber antes do vencimento. \(N\) é o valor nominal (no vencimento), \(A\) é o valor atual (hoje).
+
+- **Comercial (bancário, por fora):** calculado sobre o **valor nominal**. \( D = N \cdot i \cdot n \)
+- **Racional (por dentro):** calculado sobre o **valor atual**. \( A = \dfrac{N}{1 + i \cdot n} \)
+- **Racional composto:** \( A = \dfrac{N}{(1+i)^n} \)
+
+O comercial é sempre **maior** que o racional na mesma taxa. Por isso, a **taxa efetiva** da operação é maior que a taxa de desconto.
+
+> Título de R$ 10.000,00, com 3 meses de antecedência e taxa de 2% ao mês. Comercial: desconto de R$ 600,00 e valor de R$ 9.400,00. Racional simples: valor de R$ 9.433,96. A taxa efetiva do comercial é 600 ÷ 9.400 = 6,38% no período.
+= 10000*0.02*3 = 600
+= 10000/(1+0.02*3) = 9433.96
+= 600/9400*100 = 6.38
+F Desconto comercial simples | D = N · i · n
+F Valor atual no desconto racional simples | A = N ÷ (1 + i · n)
+C Na mesma taxa, qual desconto simples é maior? | O comercial, porque incide sobre o valor nominal.
+
+# mat-inflacao
+fontes: Edital 2026.3
+**Taxa nominal** é a do contrato. **Taxa real** é o ganho depois da inflação. Não se subtrai: divide-se.
+
+\( 1 + i_{real} = \dfrac{1 + i_{nominal}}{1 + \text{inflação}} \)
+
+**Número-índice** mede a variação desde uma base. A inflação do período é o índice final dividido pelo inicial, menos 1. Para **corrigir** um valor, multiplique por essa divisão.
+
+- Inflações de vários meses se **multiplicam**, não se somam.
+- **Deflação** é queda geral de preços, com variação negativa.
+- **Desinflação** é a inflação perder força. Os preços ainda sobem.
+
+> Aplicação rende 10% com inflação de 4%: ganho real de 5,77%, e não 6%. Índice de 120 para 126: inflação de 5%. R$ 2.000,00 corrigidos viram R$ 2.100,00.
+= (1.1/1.04-1)*100 = 5.77
+= (126/120-1)*100 = 5
+= 2000*126/120 = 2100
+F Taxa real | (1 + taxa nominal) ÷ (1 + inflação) − 1
+F Inflação pelo número-índice | Índice final ÷ índice inicial − 1
+C Qual é a diferença entre deflação e desinflação? | Na deflação os preços caem; na desinflação, sobem mais devagar.
+
+# est-inferencia
+fontes: Edital 2026.3
+**Inferência** é concluir sobre a população a partir da amostra. **Parâmetro** é da população; **estimativa**, da amostra.
+
+**Amostragem probabilística:** simples (sorteio), sistemática (de tantos em tantos), estratificada (sorteio dentro de cada grupo) e por conglomerados (sorteio de grupos inteiros).
+
+**Intervalo de confiança da média**, com desvio conhecido:
+
+\( \bar{x} \pm z \cdot \dfrac{\sigma}{\sqrt{n}} \)
+
+Para 95%, \(z = 1{,}96\). Mais confiança alarga o intervalo; amostra maior estreita.
+
+**Teste de hipótese.** \(H_0\) é a hipótese inicial.
+
+- **Erro tipo I:** rejeitar \(H_0\) verdadeira. A chance é o nível de significância.
+- **Erro tipo II:** não rejeitar \(H_0\) falsa.
+- **Valor-p menor** que a significância: rejeita-se \(H_0\).
+
+> Média de R$ 500,00, desvio de 50 e amostra de 100. Margem: 1,96 × 50 ÷ 10 = 9,80. Intervalo: de R$ 490,20 a R$ 509,80.
+= 1.96*50/10 = 9.8
+= 500-9.8 = 490.2
+F Margem de erro da média | z × desvio-padrão ÷ √n
+C O que é erro tipo I? | Rejeitar a hipótese nula quando ela é verdadeira.
+C Para cortar a margem pela metade, o que se faz com a amostra? | Multiplica-se por 4, porque a margem depende da raiz de n.
+
+# est-regressao
+fontes: Edital 2026.3
+**Correlação (r)** mede força e direção da relação **linear**, de −1 a +1. Perto de zero, a relação linear é fraca. Correlação **não prova causa**.
+
+**Regressão linear** desenha a reta que melhor se ajusta aos dados:
+
+\( \hat{y} = a + b \cdot x \)
+
+- \(b\): quanto **y** muda quando **x** sobe 1.
+- \(a\): valor de **y** quando **x** é zero.
+- **R²:** parte da variação de **y** explicada pela reta. Na regressão simples, é o quadrado de r.
+
+Em custos, \(a\) estima o **custo fixo** e \(b\), o **variável unitário**. A reta passa sempre pelo ponto das médias. Cuidado com previsão muito fora dos dados observados.
+
+> A reta do custo é 10.000 + 5x. Para 2.000 unidades, custo estimado de R$ 20.000,00. Se r = 0,9, a reta explica 81% da variação.
+= 10000+5*2000 = 20000
+= 0.9*0.9*100 = 81
+C O que o b da regressão mostra? | Quanto y varia, em média, quando x aumenta uma unidade.
+C Correlação alta prova que uma variável causa a outra? | Não. Mostra só que variam juntas.
+F R² na regressão linear simples | Quadrado do coeficiente de correlação
+
+# est-aplicada
+fontes: NBC TA 530, NBC TG 25, Edital 2026.3
+A prova pede estatística dentro de situações contábeis:
+
+- **Auditoria:** testar uma amostra e **projetar** a distorção para a população.
+- **Provisões:** com muitos itens parecidos, como garantias, usa-se o **valor esperado**, a soma de cada valor vezes sua probabilidade. Com uma obrigação só, o desfecho **mais provável** costuma ser a melhor estimativa.
+- **Perda de crédito:** percentual histórico por faixa de atraso, ajustado pelo que se espera.
+- **Orçamento:** média, tendência ou regressão para projetar vendas e custos.
+
+> Garantia: 20% de chance de gastar R$ 100.000,00, 5% de gastar R$ 400.000,00 e 75% de não gastar nada. Provisão: R$ 40.000,00. Auditoria: erro de R$ 3.000,00 em R$ 60.000,00 testados. Projetado para R$ 900.000,00: R$ 45.000,00.
+= 0.2*100000+0.05*400000 = 40000
+= 3000/60000*900000 = 45000
+F Valor esperado | Soma de cada valor × sua probabilidade
+F Distorção projetada pela proporção | Distorção na amostra ÷ valor da amostra × valor da população
+C Provisão de garantia para muitos clientes usa qual estimativa? | O valor esperado, que pondera os desfechos pelas probabilidades.

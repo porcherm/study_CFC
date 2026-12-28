@@ -51,3 +51,44 @@ Só há lucro depois de manter o capital. A pergunta é: que capital?
 = 130-120 = 10
 C Qual base de mensuração o conceito de capital físico exige? | Custo corrente.
 C Quando há lucro na manutenção do capital financeiro? | Quando o PL final supera o inicial, excluídas as transações com sócios.
+
+# teo-elementos
+fontes: NBC TG Estrutura Conceitual
+**Ativo:** recurso econômico **presente**, controlado pela entidade, por evento **passado**. **Passivo:** obrigação presente de transferir recurso econômico, por evento passado. **Patrimônio líquido:** o que sobra do ativo depois do passivo.
+
+**Receita** é aumento de ativo ou redução de passivo que aumenta o PL. **Despesa** é o contrário. **Aporte e distribuição aos sócios não são** receita nem despesa.
+
+Na teoria:
+
+- **Ganho e perda:** resultado de fatos fora da atividade principal ou que a entidade não controla, como a venda de um imóvel de uso.
+- **Teoria do proprietário:** Ativo − Passivo = PL. A riqueza é do dono.
+- **Teoria da entidade:** Ativo = Passivo + PL. A empresa tem vida própria, separada dos donos.
+- **Teoria dos fundos:** olha o conjunto de recursos e as restrições de uso, sem focar no dono.
+
+**Reconhecer** é colocar no balanço ou no resultado. **Mensurar** é dar o valor.
+
+> Sócio coloca R$ 50.000,00 na empresa: o PL sobe, mas não há receita. Cliente paga por serviço já prestado e não registrado: há receita.
+C Aporte de sócio é receita? | Não. Aumenta o PL, mas vem do proprietário.
+C Qual equação representa a teoria do proprietário? | Ativo − Passivo = Patrimônio líquido.
+C O que define um ativo na Estrutura Conceitual? | Recurso econômico presente, controlado pela entidade, resultado de eventos passados.
+
+# teo-historia
+fontes: Edital 2026.3
+**Marco:** em **1494**, em Veneza, o frei **Luca Pacioli** publicou a obra que divulgou as **partidas dobradas**. Ele descreveu o método que os mercadores já usavam; não o inventou.
+
+As escolas e a ideia de cada uma:
+
+- **Contismo:** o centro é a conta.
+- **Personalismo** (Cerboni): as contas representam pessoas, com direitos e obrigações.
+- **Controlismo** (Fabio Besta): a Contabilidade serve ao controle da riqueza.
+- **Reditualismo** (Schmalenbach): o centro é o resultado.
+- **Aziendalismo** (Zappa): estuda a entidade como um todo.
+- **Patrimonialismo** (Vincenzo Masi): o objeto é o **patrimônio**. Influenciou muito o Brasil.
+- **Escola norte-americana:** foco na informação útil ao **usuário**.
+
+**Teoria normativa** diz como a Contabilidade **deveria** ser. **Teoria positiva** explica como ela **é** e por que as empresas escolhem certas práticas.
+
+> "O objeto da Contabilidade é o patrimônio, em seus aspectos estático e dinâmico": é a ideia do Patrimonialismo.
+C Quem publicou, em 1494, a obra que divulgou as partidas dobradas? | Luca Pacioli.
+C Qual escola vê o patrimônio como objeto da Contabilidade, e quem é seu nome principal? | O Patrimonialismo, de Vincenzo Masi.
+C Qual é a diferença entre teoria normativa e positiva? | A normativa prescreve como deve ser; a positiva explica e prevê o que acontece na prática.

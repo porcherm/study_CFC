@@ -115,3 +115,22 @@ F Ciclo operacional | Prazo médio de estoques + prazo médio de recebimento
 F Ciclo financeiro | Ciclo operacional − prazo médio de pagamento
 F Capital circulante líquido | Ativo circulante − passivo circulante
 C Aumentar o prazo dos fornecedores muda qual ciclo? | Reduz o ciclo financeiro. O operacional fica igual.
+
+# preco-venda
+fontes: NBC TG 16
+**Pelo custo, com markup.** O preço precisa cobrir o custo e ainda pagar os percentuais que incidem **sobre ele mesmo**: tributos, comissão, despesas e lucro.
+
+\( \text{Preço} = \dfrac{\text{Custo}}{1 - (\text{tributos} + \text{despesas} + \text{lucro})} \)
+
+O erro comum é somar os percentuais **sobre o custo**.
+
+**Pelo mercado (custo-alvo).** O preço vem de fora. Custo máximo = preço de mercado − lucro desejado.
+
+**Preço de transferência** é o preço entre setores da mesma empresa. Pode seguir o **custo** (de preferência o padrão, para não repassar ineficiência), o **mercado** (melhor quando existe um) ou a **negociação**. Sem capacidade ociosa, o mínimo é o custo variável mais a margem que se deixa de ganhar fora.
+
+> Custo de R$ 60,00, tributos de 18%, comissão de 5% e lucro de 17%. Os percentuais somam 40%. Preço: 60 ÷ 0,60 = R$ 100,00.
+= 60/(1-0.18-0.05-0.17) = 100
+F Preço pelo markup divisor | Custo ÷ (1 − soma dos percentuais sobre o preço)
+F Custo-alvo | Preço de mercado − lucro desejado
+C Por que usar custo-padrão no preço de transferência? | Para o setor que vende não repassar a própria ineficiência.
+C Preço de transferência pelo custo real tem qual defeito? | Repassa a ineficiência e não motiva quem fornece.

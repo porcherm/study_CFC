@@ -73,8 +73,10 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 
 ## Estudo
 
-- **As aulas, os cartões e o glossário foram escritos por IA e ainda não passaram por contador.** O aviso aparece em toda tela que os mostra. Foram conferidos no texto oficial: NBC PG 12, PG 01, PP 01, TP 01, TG 1000, 1001, 1002, 51 e 09 e TA 240, nos pontos citados. As contas dos exemplos são refeitas pelos testes. O resto vem de conhecimento geral.
-- **91 dos 157 temas têm aula.** Os outros 66 mostram o texto do edital e as questões, com aviso.
+- **As aulas, os cartões e o glossário foram escritos por IA e ainda não passaram por contador.** O aviso aparece em toda tela que os mostra. Foram conferidos no texto oficial: NBC PG 12, PG 01, PP 01, TP 01, TG 01, 03, 07, 09, 15, 16, 20, 23, 24, 26, 29, 32, 46, 48, 51, 1000, 1001 e 1002, TSP 01, 02, 04, 05, 06, 09, 12, 18, 26, 35, 37 e 38, TA 210 a 330, 402, 450 a 620, 700 e 701 (menos TA 220 e TA 600, que não abriram), TI 01, TAS 5000, TDS 01 e 02, ITG 2002 e 2004, Leis 4.320, 6.404, 8.213 e 11.101, LRF, Código Civil e LC 214, nos pontos citados. As contas dos exemplos são refeitas pelos testes. O resto vem de conhecimento geral.
+- **Os 157 temas têm aula.** Se um tema novo entrar sem aula, a tela mostra o texto do edital e as questões, com aviso.
+- **Aulas que citam regra de 2027 dizem a data.** São NBC TSP 35, 37 e 38, TG 51, TA 570 (R1), TAS 5000 e o calendário da reforma tributária. A prova cobra a norma vigente na data do edital: rever essas aulas a cada edição.
+- **MCASP, escolas do pensamento e ortografia** foram escritos de conhecimento geral: o manual não pôde ser baixado.
 - **Cartões com FSRS-6, e não FSRS-7.** O 7, padrão da biblioteca, adiava demais: um "Fácil" voltava em dois meses. O prazo máximo é de 60 dias, para todo cartão voltar antes da prova seguinte.
 - **Cartão feito de um erro vence na hora.** Depois da primeira revisão, segue o prazo do FSRS. O caderno de erros tem prazo próprio, de 1, 7 e 21 dias.
 - **Caderno: acerto antes da data não conta e erro antes da data recomeça.** Assim não vale a memória do mesmo dia. O caderno é refeito a partir das respostas, sem guardar estado próprio.

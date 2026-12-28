@@ -38,3 +38,37 @@ O desempenho é medido em **centros de responsabilidade**: de custos, de receita
 F Como se calcula o EVA? | Lucro operacional após tributos − (capital investido × custo do capital)
 C Quais são as quatro perspectivas do Balanced Scorecard? | Financeira, clientes, processos internos e aprendizado e crescimento.
 F Como se calcula o ROI? | Lucro ÷ investimento
+
+# ctr-gestao
+fontes: Edital 2026.3
+**Processo de gestão:** planejamento estratégico, planejamento operacional, execução e **controle**, que compara o real com o planejado e corrige.
+
+- **Estratégico:** longo prazo, direção geral, a empresa toda. Parte da missão, da visão e da análise do ambiente.
+- **Tático:** médio prazo, por área.
+- **Operacional:** curto prazo, tarefas e metas.
+
+A **análise SWOT** separa o que é **interno** (forças e fraquezas) do que é **externo** (oportunidades e ameaças).
+
+O **modelo de gestão** reúne as crenças e regras de como se administra, inclusive quanto se delega. No **processo decisório**, define-se o problema, comparam-se alternativas, escolhe-se e acompanha-se.
+
+> Dólar em alta para quem importa: ameaça, porque é externa. Equipe sem treino: fraqueza, porque é interna.
+C Na SWOT, o que é interno e o que é externo? | Forças e fraquezas são internas; oportunidades e ameaças, externas.
+C Que nível de planejamento é de longo prazo e da empresa toda? | O estratégico.
+C O que faz a etapa de controle? | Compara o realizado com o planejado e corrige os desvios.
+
+# ctr-sistemas
+fontes: Edital 2026.3
+**Dado** é o registro bruto. **Informação** é o dado tratado, útil para quem decide. **Conhecimento** é saber usar a informação.
+
+- **Transacional (SPT):** registra a rotina, como vendas e folha.
+- **Gerencial (SIG):** resume os dados em relatórios para os gestores.
+- **Apoio à decisão (SAD):** simula cenários em problemas menos estruturados.
+- **ERP:** integra as áreas em **um só banco de dados**. O lançamento entra uma vez e serve a todos.
+- **BI:** cruza grandes volumes de dados para mostrar tendências.
+
+Informação boa é correta, no prazo, relevante e vale mais do que custa. A **governança** define quem acessa, quem altera e como se audita.
+
+> Uma lista de 5.000 vendas é dado. "As vendas do Sul caíram 12% no trimestre" é informação.
+C Qual é a diferença entre dado e informação? | Dado é o registro bruto; informação é o dado tratado, com sentido para quem decide.
+C O que caracteriza um ERP? | Integrar as áreas da empresa em um só banco de dados.
+C Que sistema simula cenários para decisões pouco estruturadas? | O sistema de apoio à decisão (SAD).

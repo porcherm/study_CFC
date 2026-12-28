@@ -250,7 +250,7 @@
   },
   {
    "nome": "NBC TSP 07",
-   "assunto": "Ativo imobilizado no setor público",
+   "assunto": "Ativo imobilizado no setor público (até 2026; depois, NBC TSP 37)",
    "versao": null,
    "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/"
   },
@@ -529,6 +529,216 @@
    "assunto": "Conteúdo programático do exame",
    "versao": null,
    "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cfc-edital-2026.3-05.10.2026.pdf"
+  },
+  {
+   "nome": "NBC TSP 05",
+   "assunto": "Concessão de serviços públicos: concedente",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP05(R1)&arquivo=NBCTSP05(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 06",
+   "assunto": "Propriedade para investimento no setor público",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP06(R1)&arquivo=NBCTSP06(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 10",
+   "assunto": "Redução ao valor recuperável de ativo gerador de caixa",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP10(R1)&arquivo=NBCTSP10(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 12",
+   "assunto": "Demonstração dos fluxos de caixa no setor público",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP12(R1)&arquivo=NBCTSP12(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 18",
+   "assunto": "Coligada e empreendimento controlado em conjunto no setor público",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP18(R1)&arquivo=NBCTSP18(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 26",
+   "assunto": "Ativo biológico e produto agrícola no setor público",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP26(R1)&arquivo=NBCTSP26(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 31",
+   "assunto": "Instrumentos financeiros no setor público",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP31(R1)&arquivo=NBCTSP31(R1).docx"
+  },
+  {
+   "nome": "NBC TSP 35",
+   "assunto": "Arrendamentos no setor público (a partir de 1º/1/2027)",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2026/NBCTSP35&arquivo=NBCTSP35.docx"
+  },
+  {
+   "nome": "NBC TSP 37",
+   "assunto": "Ativo imobilizado no setor público (a partir de 1º/1/2027)",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2025/NBCTSP37&arquivo=NBC_TSP_37.docx"
+  },
+  {
+   "nome": "NBC TSP 38",
+   "assunto": "Mensuração no setor público (a partir de 1º/1/2027)",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2026/NBCTSP38&arquivo=NBCTSP38.docx"
+  },
+  {
+   "nome": "NBC TA Estrutura Conceitual",
+   "assunto": "Trabalhos de asseguração",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2015/NBCTAESTRUTURACONCEITUAL"
+  },
+  {
+   "nome": "NBC TA 220",
+   "assunto": "Gestão de qualidade da auditoria",
+   "versao": "R3",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2021/NBCTA220(R3)&arquivo=NBCTA220%20(R3).doc"
+  },
+  {
+   "nome": "NBC TA 250",
+   "assunto": "Leis e regulamentos na auditoria",
+   "versao": null,
+   "url": "https://www1.cfc.org.br/sisweb/sre/detalhes_sre.aspx?codigo=2019/NBCTA250"
+  },
+  {
+   "nome": "NBC TA 260",
+   "assunto": "Comunicação com a governança",
+   "versao": "R2",
+   "url": "https://cfc.org.br/wp-content/uploads/2026/06/NBCTA260-R2-2.pdf"
+  },
+  {
+   "nome": "NBC TA 265",
+   "assunto": "Comunicação de deficiências de controle interno",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2009/001210"
+  },
+  {
+   "nome": "NBC TA 402",
+   "assunto": "Entidade que usa organização prestadora de serviços",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2009/001215"
+  },
+  {
+   "nome": "NBC TA 450",
+   "assunto": "Avaliação das distorções identificadas",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA450(R1)"
+  },
+  {
+   "nome": "NBC TA 540",
+   "assunto": "Auditoria de estimativas contábeis",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2019/NBCTA540(R2)&arquivo=NBCTA540(R2).doc"
+  },
+  {
+   "nome": "NBC TA 550",
+   "assunto": "Partes relacionadas",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2009/001224"
+  },
+  {
+   "nome": "NBC TA 560",
+   "assunto": "Eventos subsequentes",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA560(R1)"
+  },
+  {
+   "nome": "NBC TA 570",
+   "assunto": "Continuidade operacional",
+   "versao": "R1",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2026/NBCTA570(R1)&arquivo=NBCTA570(R1).docx"
+  },
+  {
+   "nome": "NBC TA 600",
+   "assunto": "Auditoria de grupos",
+   "versao": "R2",
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2023/NBCTA600(R2)&arquivo=NBC%20TA%20600%20(R2).doc"
+  },
+  {
+   "nome": "NBC TA 610",
+   "assunto": "Uso do trabalho da auditoria interna",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2014/NBCTA610"
+  },
+  {
+   "nome": "NBC TA 701",
+   "assunto": "Principais assuntos de auditoria",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA701"
+  },
+  {
+   "nome": "ITG 2004",
+   "assunto": "Entidade cooperativa",
+   "versao": null,
+   "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2017/ITG2004&arquivo=ITG2004.doc"
+  },
+  {
+   "nome": "Lei 11.101/2005",
+   "assunto": "Recuperação judicial, extrajudicial e falência",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101compilado.htm"
+  },
+  {
+   "nome": "Lei 8.212/1991",
+   "assunto": "Custeio da seguridade social",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8212cons.htm"
+  },
+  {
+   "nome": "Lei 8.213/1991",
+   "assunto": "Benefícios da previdência social",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+  },
+  {
+   "nome": "Decreto-Lei 4.657/1942",
+   "assunto": "Lei de Introdução às Normas do Direito Brasileiro",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  {
+   "nome": "Lei 9.249/1995",
+   "assunto": "Imposto de Renda das empresas e CSLL",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9249.htm"
+  },
+  {
+   "nome": "Lei 9.430/1996",
+   "assunto": "Apuração dos tributos federais",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"
+  },
+  {
+   "nome": "Lei Complementar 116/2003",
+   "assunto": "ISS",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm"
+  },
+  {
+   "nome": "Lei Complementar 224/2025",
+   "assunto": "Redução de benefícios tributários e lucro presumido",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm"
+  },
+  {
+   "nome": "Lei 15.270/2025",
+   "assunto": "Imposto de Renda mínimo e retenção sobre dividendos",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm"
+  },
+  {
+   "nome": "Decreto 6.583/2008",
+   "assunto": "Acordo Ortográfico da Língua Portuguesa",
+   "versao": null,
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm"
   }
  ]
 }

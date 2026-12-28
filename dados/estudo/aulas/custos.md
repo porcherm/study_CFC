@@ -121,3 +121,64 @@ Custo-padrão é a **meta** de custo, definida antes de produzir. Serve ao contr
 F Como se calcula a variação de quantidade? | (Quantidade real − quantidade padrão) × preço padrão
 F Como se calcula a variação de preço? | (Preço real − preço padrão) × quantidade padrão
 C Custo real maior que o padrão é variação favorável? | Não. É desfavorável.
+
+# materiais-mao-de-obra
+fontes: NBC TG 16
+**Material direto** é o que se mede em cada produto: matéria-prima, embalagem. O de pouco valor ou difícil de medir, como cola, vai para os custos indiretos. O **desperdício normal** entra no custo; o **anormal** é perda do período.
+
+**Mão de obra direta** é a de quem trabalha no produto **e** tem o tempo medido. Supervisor e limpeza são mão de obra **indireta**. O custo da hora inclui salário, férias, 13º e encargos, dividido pelas **horas produtivas**. Tempo ocioso normal costuma ir para os custos indiretos.
+
+**Lote econômico de compra** equilibra o custo de pedir e o de guardar:
+
+\( LEC = \sqrt{\dfrac{2 \times \text{Demanda} \times \text{Custo por pedido}}{\text{Custo de manter uma unidade}}} \)
+
+> Operário custa R$ 5.400,00 por mês com encargos e trabalha 180 horas produtivas: R$ 30,00 por hora. Demanda de 1.000 unidades, R$ 50,00 por pedido e R$ 10,00 para manter cada unidade: o lote econômico é 100.
+= 5400/180 = 30
+= 2*1000*50/10-100*100 = 0
+C Salário do supervisor da fábrica é mão de obra direta? | Não. É indireta e vai para os custos indiretos.
+C Desperdício anormal de matéria-prima entra no custo? | Não. É perda do período.
+F Custo da hora de mão de obra direta | (Salário + férias, 13º e encargos) ÷ horas produtivas
+
+# custos-conjuntos
+fontes: NBC TG 16
+Um só processo gera vários produtos, como o boi que vira carne, couro e ossos. Os custos até o **ponto de separação** são **conjuntos** e precisam de rateio.
+
+- **Coprodutos:** têm receita importante. Dividem o custo conjunto, em geral pelo **valor de mercado**.
+- **Subprodutos:** receita pequena, mas venda certa. Seu valor líquido de realização **reduz** o custo dos principais.
+- **Sucatas:** venda incerta. Não recebem custo; a venda é outra receita.
+
+> Custo conjunto de R$ 30.000,00. O produto A vale R$ 30.000,00 e o B, R$ 20.000,00. A recebe R$ 18.000,00 e B, R$ 12.000,00.
+= 30000*30000/50000 = 18000
+= 30000*20000/50000 = 12000
+C O que é ponto de separação? | O momento em que os produtos de um processo comum passam a ser identificáveis.
+C Como se trata o subproduto? | Seu valor líquido de realização reduz o custo dos produtos principais.
+F Rateio pelo valor de mercado | Custo conjunto × (valor de mercado do produto ÷ valor de mercado total)
+
+# rkw
+fontes: NBC TG 16
+No **custeio pleno (RKW)**, o produto recebe **todos** os gastos do período: custos de produção **e** despesas administrativas, de vendas e, no conceito original, até as financeiras.
+
+Serve como referência de **preço**: gasto total por unidade mais o lucro desejado. **Não** é aceito nas demonstrações contábeis, porque despesa não pode ficar no estoque.
+
+A fraqueza é o rateio de tudo por critérios discutíveis, sem olhar o que o mercado aceita pagar.
+
+> Materiais 40.000, mão de obra 35.000, custos indiretos 15.000 e despesas 10.000, para 2.000 unidades. Custo pleno unitário: R$ 50,00. Pela absorção, sem as despesas: R$ 45,00.
+= (40000+35000+15000+10000)/2000 = 50
+= (40000+35000+15000)/2000 = 45
+C O que diferencia o custeio pleno da absorção? | O pleno inclui também as despesas; a absorção, só os custos de produção.
+C O RKW pode avaliar estoques no balanço? | Não. Despesa não entra no custo do estoque.
+
+# custos-acumulacao
+fontes: NBC TG 16
+O sistema segue o jeito de produzir:
+
+- **Ordem de produção (encomenda):** cada pedido é diferente. O custo se acumula **na ordem**, até ela terminar. Exemplos: gráfica, estaleiro, móveis sob medida.
+- **Processo (produção contínua):** unidades iguais, em série. O custo se acumula **por processo ou departamento** no período e se divide pela produção. Exemplos: cimento, bebidas.
+
+Na ordem em aberto, o custo fica em **produtos em elaboração**. No processo, o que está pela metade é medido por **equivalentes de produção**. **Produção conjunta** é outro assunto: um processo que gera vários produtos.
+
+> A ordem 15 recebeu material de 2.000, mão de obra de 1.500 e custos indiretos de 500. Se terminou, são 4.000 em acabados. Se não, 4.000 em elaboração.
+= 2000+1500+500 = 4000
+C Fábrica de cimento acumula custos por ordem ou por processo? | Por processo: a produção é contínua e igual.
+C Ordem de produção não terminada fica em que conta? | Produtos em elaboração.
+C Em qual sistema se usa equivalente de produção? | No de acumulação por processo.

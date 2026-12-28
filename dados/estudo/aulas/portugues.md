@@ -66,3 +66,26 @@ fontes: Edital 2026.3
 C "Conquanto" indica o quê? | Concessão. Equivale a "embora".
 C "Porquanto" indica o quê? | Causa ou explicação. Equivale a "porque".
 C "Portanto" e "entretanto": que relações indicam? | Portanto conclui; entretanto opõe.
+
+# port-ortografia
+fontes: Decreto 6.583/2008
+**O que mudou no acento:**
+
+- **Trema:** acabou, menos em nomes estrangeiros. Tranquilo, linguiça.
+- **Éi e ói abertos:** sem acento na **penúltima** sílaba. Ideia, assembleia, heroico. Na última, ficam: papéis, herói.
+- **Letras dobradas:** sem acento. Voo, leem, creem.
+- **Diferencial:** caiu em para e pelo. **Ficou** em **pôde** (passado) e **pôr** (verbo). Têm e vêm, no plural, também seguem com acento.
+
+**Hífen com prefixo:**
+
+- **Letra igual** no encontro: com hífen. Micro-ondas, inter-regional.
+- **Vogais diferentes:** junto. Autoescola, infraestrutura.
+- **Vogal + r ou s:** junto, com a letra dobrada. Antirrugas, minissaia.
+- **Antes de h:** com hífen. Anti-higiênico.
+- **Prefixo co-:** em geral, junto. Coobrigado, coautor.
+
+> "Os sócios creem que a ideia de ontem pôde evitar o voo." Creem, ideia e voo sem acento; pôde, no passado, com.
+C "Assembleia" tem acento? | Não. O ditongo aberto ei perdeu o acento na penúltima sílaba.
+C "Autoescola" ou "auto-escola"? | Autoescola: as vogais do encontro são diferentes.
+C Quais acentos diferenciais continuam obrigatórios? | Pôde (passado) e pôr (verbo), além de têm e vêm no plural.
+C "Micro-ondas" tem hífen por quê? | Porque a vogal final do prefixo é igual à que começa a palavra seguinte.
