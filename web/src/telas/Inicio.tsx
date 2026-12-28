@@ -1,3 +1,4 @@
+import { fonteWeb } from "../nucleo/links.ts";
 import { RevisaoCaderno } from "../componentes/RevisaoCaderno.tsx";
 import { Link } from "react-router";
 import { Icone, useTitulo } from "../componentes/basicos.tsx";
@@ -38,7 +39,7 @@ export function Inicio() {
             <p className="contagem">
               <b className="titulo"><Contar n={dias} /></b>
               <span>{dias === 1 ? "dia" : "dias"} até a prova<br />
-                <a className="apoio" href={proxima.fonte_url}>{proxima.status_data === "prevista" ? "Prevista para" : "Marcada para"} {dataBR(proxima.data_prova)}</a>
+                <a className="apoio" href={fonteWeb(proxima.fonte_url)}>{proxima.status_data === "prevista" ? "Prevista para" : "Marcada para"} {dataBR(proxima.data_prova)}</a>
               </span>
             </p>
           ) : <p>A próxima prova ainda não tem data.</p>}
@@ -59,7 +60,7 @@ export function Inicio() {
       {proxima && inscricao && (
         <p className="faixa"><Icone nome="aviso" /><span>
           {inscricao === "aberta" ? `Época de inscrição: até ${dataBR(proxima.inscricao_fim!)}.` : `Inscrições de ${dataBR(proxima.inscricao_inicio!)} a ${dataBR(proxima.inscricao_fim!)}.`}
-          {proxima.status_data === "prevista" && " Datas previstas."} <a href={proxima.fonte_url}>Confira no CFC</a>. <Link to="/conta">Criar lembretes</Link>
+          {proxima.status_data === "prevista" && " Datas previstas."} <a href={fonteWeb(proxima.fonte_url)}>Confira no CFC</a>. <Link to="/conta">Criar lembretes</Link>
         </span></p>
       )}
       </div><div>

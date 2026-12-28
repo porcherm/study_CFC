@@ -52,7 +52,7 @@ export function Entrar() {
   return (
     <div className="entrada">
       <h1>{titulo}</h1>
-      <p>{modo === "recuperar" ? "Enviamos um link para você criar outra senha." : modo === "criar" ? "A conta é gratuita e guarda suas respostas, seus erros, seu plano e seus desafios. O que você já fez neste aparelho vai junto." : "Seu progresso aparece em todos os seus aparelhos. O que você já fez neste vai junto."}</p>
+      <p>{modo === "recuperar" ? "Informe seu e-mail para receber um link de recuperação." : modo === "criar" ? "A conta é gratuita e guarda suas respostas, seus erros, seu plano e seus desafios. O que você já fez neste aparelho vai junto." : "Seu progresso aparece em todos os seus aparelhos. O que você já fez neste vai junto."}</p>
       {modo !== "recuperar" && <button className="botao contorno" disabled={ocupado} onClick={() => { if (modo !== "criar" || concordo.current!.reportValidity()) void fazer((n) => n.entrarComGoogle(), seguir); }}>Continuar com o Google</button>}
       <form onSubmit={enviar}>
         <label className="campo">E-mail<input name="email" type="email" autoComplete="email" required maxLength={200} /></label>

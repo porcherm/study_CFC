@@ -107,7 +107,8 @@ test("carteirinha: marca passos, escolhe o estado e lembra depois de recarregar"
 });
 
 test.describe("administração", () => {
-  test.use({ baseURL: "http://localhost:5199" });
+  const baseURL = "http://localhost:5199";
+  test.use({ baseURL, httpCredentials: { origin: baseURL, username: "admin", password: process.env.CFC_TEST_ADMIN! } });
   test("revisa a questão ao lado do original, com histórico, e responde a um relato", async ({ page }) => {
     // Os dois tamanhos rodam ao mesmo tempo sobre a mesma cópia: cada um mexe na sua questão.
     const celular = test.info().project.name === "celular", id = celular ? "2025.1-49" : "2024.2-38";

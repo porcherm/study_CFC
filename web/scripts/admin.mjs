@@ -1,4 +1,5 @@
 /** Área de administração: lê e grava `dados/`. Só existe em `npm run dev` e só atende este computador; o site publicado não a leva. */
+import { timingSafeEqual } from "node:crypto";
 import { execFile, spawn } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -143,6 +144,30 @@ function importar({ acao, edicao }, res, dados) {
     p.on("exit", (codigo) => { if (codigo === 0) seguir(); else if (ocupado) { ocupado = false; res.end("\nFalhou. Nada mais foi feito; veja a mensagem acima."); } });
   };
   seguir();
+}
+
+/** O único perfil da ferramenta local é o operador que iniciou o servidor. */
+export function protegerAdmin(senha) {
+  const ativa = typeof senha === "string" && senha.trim().length >= 20;
+  const esperado = ativa ? Buffer.from("Basic " + Buffer.from("admin:" + senha).toString("base64")) : null;
+  return (req, res, next) => {
+    res.setHeader("Cache-Control", "no-store");
+    if (!permitido(req) || req.headers["sec-fetch-site"] === "cross-site") {
+      res.writeHead(403).end();
+      return;
+    }
+    if (!esperado) {
+      res.writeHead(503, { "Content-Type": "application/json" }).end(JSON.stringify({ erro: "Defina ADMIN_SENHA no servidor local e reinicie." }));
+      return;
+    }
+    const recebido = Buffer.from(req.headers.authorization ?? "");
+    if (recebido.length !== esperado.length || !timingSafeEqual(recebido, esperado)) {
+      res.writeHead(401, { "WWW-Authenticate": 'Basic realm="Administracao local", charset="UTF-8"', "Content-Type": "application/json" })
+        .end(JSON.stringify({ erro: "Acesso reservado ao operador local." }));
+      return;
+    }
+    next();
+  };
 }
 
 export function servirAdmin(dados) {

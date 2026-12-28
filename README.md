@@ -49,7 +49,7 @@ Para abrir no celular, na mesma rede Wi-Fi: `npm run dev -- --host` e use o ende
 
 ## Administrar
 
-Com `npm run dev` aberto, entre em <http://localhost:5173/admin>. Ali dá para revisar questões ao lado do original, trocar tema, vigência e gabarito com histórico, editar comentários, responder a relatos, mudar pesos e datas e importar provas. A área só atende este computador e não vai para o site publicado. Depois de mudar algo, use "Atualizar o site", confira e faça o commit de `dados/`.
+Para administrar, defina `ADMIN_SENHA` em `web/.env.local` com uma senha aleatória exclusiva de pelo menos 20 caracteres. Reinicie o Vite e use o usuário `admin` e essa senha no navegador. A mesma credencial protege os relatos locais. Use apenas no computador do operador, sem proxy ou túnel. Com `npm run dev` aberto, entre em <http://localhost:5173/admin>. Ali dá para revisar questões ao lado do original, trocar tema, vigência e gabarito com histórico, editar comentários, responder a relatos, mudar pesos e datas e importar provas. A área só atende este computador e não vai para o site publicado. Depois de mudar algo, use "Atualizar o site", confira e faça o commit de `dados/`.
 
 ## Publicar
 

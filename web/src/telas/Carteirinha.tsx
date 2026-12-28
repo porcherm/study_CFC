@@ -1,3 +1,4 @@
+import { fonteWeb } from "../nucleo/links.ts";
 import { Link } from "react-router";
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { useTitulo } from "../componentes/basicos.tsx";
@@ -17,7 +18,7 @@ export function Carteirinha() {
       <label className="campo">Seu estado
         <select value={uf} onChange={(e) => carteirinha.mudar((c) => ({ ...c, uf: e.target.value }))}><option value="">Escolha</option>{crcs.map(([s, nome]) => <option key={s} value={s}>{nome}</option>)}</select>
       </label>
-      {crc && <p className="contador"><a href={crc[2]}>Site do CRC-{crc[0]}</a></p>}
+      {crc && <p className="contador"><a href={fonteWeb(crc[2])}>Site do CRC-{crc[0]}</a></p>}
       <p role="status" className="contador apoio">{prontos} de {passos.length} passos feitos</p>
       {grupos.map((g) => (
         <fieldset key={g.nome} className="escolhas">
@@ -25,13 +26,13 @@ export function Carteirinha() {
           {g.passos.map((p) => (
             <div key={p.id} className="passo">
               <label><input type="checkbox" checked={feitos.includes(p.id)} onChange={() => marcar(p.id)} /><span><b>{p.titulo}</b>{p.texto && <span className="apoio">{p.texto}</span>}</span></label>
-              {p.url && <p className="apoio recuo"><a href={p.url}>{p.link}</a></p>}
+              {p.url && <p className="apoio recuo"><a href={fonteWeb(p.url)}>{p.link}</a></p>}
             </div>
           ))}
         </fieldset>
       ))}
       <h2>Fontes</h2>
-      <ul className="lista">{fontes.map((f) => <li key={f.url}><a href={f.url}>{f.nome}</a></li>)}</ul>
+      <ul className="lista">{fontes.map((f) => <li key={f.url}><a href={fonteWeb(f.url)}>{f.nome}</a></li>)}</ul>
     </>
   );
 }

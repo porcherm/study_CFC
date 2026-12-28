@@ -4,9 +4,24 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { beforeEach, expect, test } from "vitest";
 // @ts-expect-error script sem tipos
-import { criarAdmin, permitido } from "../../scripts/admin.mjs";
+import { criarAdmin, permitido, protegerAdmin } from "../../scripts/admin.mjs";
 // @ts-expect-error script sem tipos
 import { aplicarRevisoes } from "../../scripts/revisoes.mjs";
+
+test("a administração exige o operador local e falha fechada sem configuração", () => {
+  const senha = crypto.randomUUID();
+  function acesso(config: string | undefined, usuario?: string) {
+    let status = 0;
+    const headers = { host: "localhost", authorization: usuario && "Basic " + Buffer.from(usuario + ":" + senha).toString("base64") };
+    const res = { setHeader() {}, writeHead(n: number) { status = n; return this; }, end() {} };
+    protegerAdmin(config)({ method: "GET", socket: { remoteAddress: "127.0.0.1" }, headers }, res, () => { status = 200; });
+    return status;
+  }
+  expect(acesso(undefined)).toBe(503);
+  expect(acesso(senha)).toBe(401);
+  expect(acesso(senha, "outro")).toBe(401);
+  expect(acesso(senha, "admin")).toBe(200);
+});
 
 const origem = new URL("../../../dados/", import.meta.url);
 let pasta: URL, admin: any;

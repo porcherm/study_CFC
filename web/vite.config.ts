@@ -6,8 +6,9 @@ import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 import type { Connect, Plugin } from "vite";
 import { defineConfig } from "vitest/config";
+import { loadEnv } from "vite";
 // @ts-expect-error script sem tipos
-import { servirAdmin } from "./scripts/admin.mjs";
+import { protegerAdmin, servirAdmin } from "./scripts/admin.mjs";
 
 const RECORTES = resolve(import.meta.dirname, "../dados/recortes");
 
@@ -29,7 +30,12 @@ function recortes(): Plugin {
 /** Área de administração, só em `npm run dev`. ADMIN_DADOS aponta para uma cópia nos testes. */
 const admin = (): Plugin => ({
   name: "admin", apply: "serve",
-  configureServer: (s) => void s.middlewares.use("/admin/api", servirAdmin(process.env.ADMIN_DADOS ? pathToFileURL(`${process.env.ADMIN_DADOS}/`) : new URL("../dados/", import.meta.url))),
+  configureServer(s) {
+    const { ADMIN_SENHA } = loadEnv(s.config.mode, s.config.envDir, "ADMIN_");
+    s.middlewares.use("/admin", protegerAdmin(ADMIN_SENHA));
+    const dados = process.env.ADMIN_DADOS ? pathToFileURL(process.env.ADMIN_DADOS + "/") : new URL("../dados/", import.meta.url);
+    s.middlewares.use("/admin/api", servirAdmin(dados));
+  },
 });
 
 /** Escreve o sw.js com a lista de tudo o que foi publicado. As fontes .ttf e .woff do KaTeX só servem a navegador sem woff2. */

@@ -1,3 +1,4 @@
+import { fonteWeb } from "../nucleo/links.ts";
 import { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router";
 import { api, CONTATO, PODE_RELATAR } from "../dados/admin.ts";
@@ -46,7 +47,7 @@ export function Normas({ nomes }: { nomes: readonly string[] }) {
   return nomes.map((n, i) => {
     // "NBC TG 16 (R2)" e "NBC TG 16" são a mesma norma.
     const x = normas.find((k) => k.nome === n.replace(/\s*\(R\d+\)$/, ""));
-    return <span key={n}>{i > 0 && ", "}{x ? <a href={x.url}>{n}</a> : n}</span>;
+    return <span key={n}>{i > 0 && ", "}{x ? <a href={fonteWeb(x.url)}>{n}</a> : n}</span>;
   });
 }
 
@@ -97,7 +98,7 @@ export function SobreQuestao({ q, errou, treinar, ordem = LETRAS, children }: { 
       <Anotacao alvo={`q:${q.id}`} />
       {tema && <p>Tema: <Link to={`/estudar/${q.disciplina}/${q.tema}`}>{tema.nome}</Link></p>}
       {q.normas.length > 0 && <p className="apoio">Normas citadas: <Normas nomes={q.normas} />.</p>}
-      <p className="apoio">Questão {q.numero} da {nomeEdicao(edicao)}, {edicao.banca}. <a href={edicao.pdf_url}>Prova oficial</a></p>
+      <p className="apoio">Questão {q.numero} da {nomeEdicao(edicao)}, {edicao.banca}. <a href={fonteWeb(edicao.pdf_url)}>Prova oficial</a></p>
       <Janela titulo="Questão original" aberta={original} aoFechar={() => setOriginal(false)}><Original q={q} /></Janela>
       <Janela titulo="Reportar problema" descricao="Conte o que está errado: texto, gabarito, comentário ou classificação." aberta={relato} aoFechar={() => setRelato(false)}><Relatar id={q.id} /></Janela>
     </section>

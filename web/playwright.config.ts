@@ -2,6 +2,9 @@ import { defineConfig } from "@playwright/test";
 
 const tamanho = (width: number, height: number, celular: boolean) => ({ viewport: { width, height }, hasTouch: celular, isMobile: celular });
 
+// Credencial efêmera herdada somente pelo servidor e pelos processos de teste.
+process.env.CFC_TEST_ADMIN ??= crypto.randomUUID();
+
 const DIST = "node_modules/.cache/dist-e2e";
 
 export default defineConfig({
@@ -20,5 +23,5 @@ export default defineConfig({
     url: "http://localhost:4173", reuseExistingServer: false, timeout: 120_000, env: { VITE_FIREBASE_CONFIG: "" },
   },
     // A administração grava em dados/: os testes usam uma cópia.
-    { command: "node e2e/servidor-admin.mjs", url: "http://localhost:5199", reuseExistingServer: false }],
+    { command: "node e2e/servidor-admin.mjs", env: { ADMIN_SENHA: process.env.CFC_TEST_ADMIN }, url: "http://localhost:5199", reuseExistingServer: false }],
 });

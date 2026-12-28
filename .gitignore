@@ -4,6 +4,15 @@
 !.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.env.local
+*firebase-adminsdk*.json
+*service-account*.json
+*serviceAccount*.json
+application_default_credentials.json
 
 # Python
 .venv/

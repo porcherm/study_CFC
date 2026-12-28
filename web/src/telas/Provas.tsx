@@ -1,3 +1,4 @@
+import { fonteWeb } from "../nucleo/links.ts";
 import { useState } from "react";
 import { Link, useNavigate, useParams } from "react-router";
 import { Icone, useTitulo } from "../componentes/basicos.tsx";
@@ -85,7 +86,7 @@ export function Prova() {
         {e.a_conferir > 0 && <li>{e.a_conferir === 1 ? "1 questão pode estar desatualizada" : `${e.a_conferir} questões podem estar desatualizadas`} pelas normas atuais. O aviso aparece na correção.</li>}
         {e.gabarito_status !== "definitivo" && <li>O gabarito é o preliminar: ainda pode mudar ou foi o único publicado.</li>}
         {e.ordem_sorteada && <li>Esta prova foi feita no computador e o arquivo oficial não tem letras. A ordem das alternativas foi sorteada por nós.</li>}
-        <li>Fonte: <a href={e.fonte_url}>página oficial</a> e <a href={e.pdf_url}>arquivo da prova</a>.</li>
+        <li>Fonte: <a href={fonteWeb(e.fonte_url)}>página oficial</a> e <a href={fonteWeb(e.pdf_url)}>arquivo da prova</a>.</li>
       </ul>
     </>
   );

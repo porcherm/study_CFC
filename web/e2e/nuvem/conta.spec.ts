@@ -285,3 +285,16 @@ test("o caderno sincroniza texto, revisão e desenho em outro aparelho", async (
   await expect(outro.getByLabel("Data da revisão")).not.toHaveValue("");
   await expect(outro.getByAltText("Desenho.png")).toBeVisible();
 });
+
+test("recuperação mantém mensagem genérica e evita reenvio imediato", async ({ page }) => {
+  const email = novoEmail();
+  await page.goto("/entrar");
+  await page.getByRole("button", { name: "Esqueci a senha" }).click();
+  const enviar = page.getByRole("button", { name: "Enviar link" });
+  await page.getByLabel("E-mail").fill(email);
+  await enviar.click();
+  await expect(page.getByText(/Se houver uma conta/)).toBeVisible();
+  await page.getByLabel("E-mail").fill(email.toUpperCase());
+  await enviar.click();
+  await expect(page.getByRole("alert")).toContainText("Aguarde um minuto");
+});

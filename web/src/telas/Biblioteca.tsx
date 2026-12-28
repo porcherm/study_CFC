@@ -1,3 +1,4 @@
+import { fonteWeb } from "../nucleo/links.ts";
 import { useDeferredValue, useState } from "react";
 import { Link } from "react-router";
 import { Opcoes, useTitulo } from "../componentes/basicos.tsx";
@@ -35,7 +36,7 @@ export function Biblioteca() {
       {aba === "normas" && (
         <>
           <p className="apoio">Links oficiais conferidos em {dataBR(normas.consultado_em)}. Confira na página se há revisão mais nova.</p>
-          <ul className="pautado">{achadas.map((x) => <li key={x.nome} className="registro"><span><b><a href={x.url}>{x.nome}{x.versao && ` (${x.versao})`}</a></b><span className="apoio">{x.assunto}</span></span></li>)}</ul>
+          <ul className="pautado">{achadas.map((x) => <li key={x.nome} className="registro"><span><b><a href={fonteWeb(x.url)}>{x.nome}{x.versao && ` (${x.versao})`}</a></b><span className="apoio">{x.assunto}</span></span></li>)}</ul>
         </>
       )}
     </>

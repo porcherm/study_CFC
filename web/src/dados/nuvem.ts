@@ -112,16 +112,38 @@ export async function criar(email: string, senha: string) {
   if (lerGuardado<Estado>(ESTADO)) throw new Error(OUTRA);
   const { user } = await createUserWithEmailAndPassword(auth, email, senha);
   await entrou(user);
-  void sendEmailVerification(user).catch((e) => console.error("confirmação:", e));
+  void confirmarEmail().catch(() => console.warn("Não foi possível enviar a confirmação."));
 }
-export const confirmarEmail = () => sendEmailVerification(auth.currentUser!);
+// Evita duplicar pedidos na mesma aba sem guardar endereços em disco.
+// Cotas e validação dos links continuam sob responsabilidade do Firebase.
+const envios = new Map<string, number>();
+async function enviarUmaVez(chave: string, enviar: () => Promise<void>) {
+  const agora = Date.now();
+  for (const [k, vence] of envios) if (vence <= agora) envios.delete(k);
+  if (envios.has(chave)) throw new Error("Aguarde um minuto antes de solicitar outro link. Confira também o spam.");
+  envios.set(chave, agora + 60_000);
+  try { await enviar(); }
+  catch (erro) {
+    if ((erro as { code?: string }).code !== "auth/too-many-requests") envios.delete(chave);
+    throw erro;
+  }
+}
+export const confirmarEmail = () => {
+  const usuario = auth.currentUser!;
+  return enviarUmaVez("confirmar:" + usuario.uid, () => sendEmailVerification(usuario));
+};
 /** O e-mail só muda depois que a pessoa abre o link enviado ao novo endereço. */
 export async function trocarEmail(novo: string, senha: string) {
   const u = auth.currentUser!;
   await reauthenticateWithCredential(u, EmailAuthProvider.credential(u.email!, senha));
   await verifyBeforeUpdateEmail(u, novo);
 }
-export const recuperar = (email: string) => sendPasswordResetEmail(auth, email);
+export const recuperar = (email: string) => enviarUmaVez("recuperar:" + email.trim().toLowerCase(), async () => {
+  try { await sendPasswordResetEmail(auth, email.trim()); }
+  catch (erro) {
+    if ((erro as { code?: string }).code !== "auth/user-not-found") throw erro;
+  }
+});
 
 /** Só tira os dados do aparelho depois de confirmar que estão na nuvem: outra pessoa pode usar o mesmo navegador. */
 export async function sair() {
@@ -145,7 +167,7 @@ export async function excluirConta(senha: string) {
 const SENHA_CURTA = `Use uma senha com pelo menos ${MINIMO_DA_SENHA} caracteres.`;
 const ERROS: Record<string, string> = {
   "auth/invalid-credential": "E-mail ou senha não conferem.", "auth/wrong-password": "E-mail ou senha não conferem.", "auth/user-not-found": "E-mail ou senha não conferem.",
-  "auth/email-already-in-use": "Já existe uma conta com esse e-mail. Entre com ela ou recupere a senha.",
+  "auth/email-already-in-use": "Não foi possível criar a conta. Confira os dados ou use a recuperação de senha.",
   "auth/invalid-email": "Confira o e-mail digitado.", "auth/weak-password": SENHA_CURTA, "auth/password-does-not-meet-requirements": SENHA_CURTA,
   "auth/too-many-requests": "Muitas tentativas. Espere alguns minutos.", "auth/network-request-failed": "Sem conexão com o serviço de contas. Tente de novo.",
   "auth/popup-blocked": "O navegador bloqueou a janela do Google. Libere as janelas deste site e tente de novo.",

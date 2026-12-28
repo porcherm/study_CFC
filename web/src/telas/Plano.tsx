@@ -1,3 +1,4 @@
+import { fonteWeb } from "../nucleo/links.ts";
 import { useState } from "react";
 import { RevisaoCaderno } from "../componentes/RevisaoCaderno.tsx";
 import { Link } from "react-router";
@@ -47,7 +48,7 @@ export function DataDaProva({ titulo, prova, aoMudar }: { titulo: string; prova:
   return (
     <>
       <label className="campo">{titulo}<input type="date" required min={somarDias(chaveDia(Date.now()), 1)} value={prova} onChange={(e) => aoMudar(e.target.value)} /></label>
-      {proxima && prova === proxima.data_prova && <p className="apoio">{proxima.status_data === "prevista" ? "Data prevista pelo CFC" : "Data marcada pelo CFC"}. <a href={proxima.fonte_url}>Fonte</a></p>}
+      {proxima && prova === proxima.data_prova && <p className="apoio">{proxima.status_data === "prevista" ? "Data prevista pelo CFC" : "Data marcada pelo CFC"}. <a href={fonteWeb(proxima.fonte_url)}>Fonte</a></p>}
     </>
   );
 }
