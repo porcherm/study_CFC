@@ -60,6 +60,7 @@ test("impressão: o gabarito do simulado segue a ordem em que as alternativas ap
   await page.getByRole("dialog", { name: "Finalizar e corrigir?" }).getByRole("button", { name: "Finalizar e corrigir" }).click();
   await page.waitForURL(/resultado/);
   const id = page.url().split("/").at(-2);
+  await page.getByText("Mais opções").click();
   await page.getByRole("link", { name: "Imprimir ou salvar em PDF" }).click();
   await expect(page.locator(".questao-impressa")).toHaveCount(5);
   const letras = (await page.locator(".respostas").last().locator("li span").allTextContents());

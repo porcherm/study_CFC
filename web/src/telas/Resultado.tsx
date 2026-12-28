@@ -21,6 +21,7 @@ export function Resultado() {
   if (!s) return <><h1>Resultado não encontrado</h1><p><Link to="/inicio">Ir para o início</Link></p></>;
   const r = s.resultado;
   if (!r) return <Navigate to={`/simulado/${id}`} replace />;
+  const nivelamento = s.modo === "nivelamento";
   const erros = s.ids.filter((i) => ["errada", "em_branco"].includes(r.situacao[i]));
   const anuladas = s.ids.filter((i) => r.situacao[i] === "anulada").length;
   const brancas = s.ids.filter((i) => r.situacao[i] === "em_branco").length;
@@ -37,33 +38,40 @@ export function Resultado() {
     <>
       <h1>{s.titulo}</h1>
       <Razonete esquerda="Acertos" direita="Erros" linhas={linhas} />
-      <p className={`saldo ${r.aprovado ? "verde" : "vermelho"}`}>
-        <Icone nome={r.aprovado ? "certo" : "erro"} />
-        <span><strong>{r.aprovado ? "Aprovado" : "Abaixo do mínimo"}: {r.saldo === 0 ? "exatamente no mínimo" : r.saldo > 0 ? `${pontos(r.saldo)} acima do mínimo` : `${r.saldo === -1 ? "faltou" : "faltaram"} ${pontos(-r.saldo)}`}</strong>
-          <span className="apoio">O mínimo é {r.minimo} de {r.total}.</span></span>
-        {r.aprovado && <span className="carimbo" aria-hidden="true">Aprovado</span>}
-      </p>
+      {nivelamento ? <p>Este é o seu ponto de partida. O plano dá mais tempo ao que você errou.</p> : (
+        <p className={`saldo ${r.aprovado ? "verde" : "vermelho"}`}>
+          <Icone nome={r.aprovado ? "certo" : "erro"} />
+          <span><strong>{r.aprovado ? "Aprovado" : "Abaixo do mínimo"}: {r.saldo === 0 ? "exatamente no mínimo" : r.saldo > 0 ? `${pontos(r.saldo)} acima do mínimo` : `${r.saldo === -1 ? "faltou" : "faltaram"} ${pontos(-r.saldo)}`}</strong>
+            <span className="apoio">O mínimo é {r.minimo} de {r.total}.</span></span>
+          {r.aprovado && <span className="carimbo" aria-hidden="true">Aprovado</span>}
+        </p>
+      )}
       <div className="acoes-linha">
-        {erros.length > 0 && <button className="botao principal" onClick={() => rever(true)}>Revisar erros</button>}
-        <button className={`botao ${erros.length ? "contorno" : "principal"}`} onClick={() => rever(false)}>Rever tudo</button>
-        {erros.length > 0 && <button className="botao contorno" onClick={() => ir(`/simulado/${criarSessao({ modo: "erros", titulo: `Erros: ${s.titulo}`, real: false, minutos: minutosPara(erros.length), ids: erros })}`)}>Refazer erros</button>}
-        {erros.length > 0 && <button className="botao contorno" onClick={() => {
-          const tema = new Map(questoes.map((q) => [q.id, q.tema])), n = criarCartoesDeQuestoes(erros, (x) => tema.get(x));
-          setRecado(n ? `${quantos(n, "cartão criado", "cartões criados")}. Já dá para revisar em Cartões.` : "Esses erros já têm cartão.");
-        }}>Criar cartões dos erros</button>}
-        {s.modo !== "oficial" && <button className="botao contorno" onClick={async () => {
-          const l = fazerLink(s, location.origin);
-          setLink(l);
-          try { await navigator.clipboard.writeText(l); setRecado("Link copiado. Quem abrir faz o mesmo simulado."); } catch { setRecado("Copie o link abaixo."); }
-        }}>Compartilhar simulado</button>}
+        {nivelamento && <Link className="botao principal" to="/inicio">Ver o que estudar hoje</Link>}
+        <button className={`botao ${nivelamento ? "contorno" : "principal"}`} onClick={() => rever(erros.length > 0)}>{erros.length ? "Revisar erros" : "Rever tudo"}</button>
       </div>
-      <p className="espaco"><Link to={`/simulado/${id}/imprimir`}>Imprimir ou salvar em PDF</Link></p>
+      <details>
+        <summary>Mais opções</summary>
+        <div className="acoes-linha">
+          {erros.length > 0 && <button className="botao contorno" onClick={() => rever(false)}>Rever tudo</button>}
+          {erros.length > 0 && <button className="botao contorno" onClick={() => ir(`/simulado/${criarSessao({ modo: "erros", titulo: `Erros: ${s.titulo}`, real: false, minutos: minutosPara(erros.length), ids: erros })}`)}>Refazer erros</button>}
+          {erros.length > 0 && <button className="botao contorno" onClick={() => {
+            const tema = new Map(questoes.map((q) => [q.id, q.tema])), n = criarCartoesDeQuestoes(erros, (x) => tema.get(x));
+            setRecado(n ? `${quantos(n, "cartão criado", "cartões criados")}. Já dá para revisar em Cartões.` : "Esses erros já têm cartão.");
+          }}>Criar cartões dos erros</button>}
+          {s.modo !== "oficial" && <button className="botao contorno" onClick={async () => {
+            const l = fazerLink(s, location.origin);
+            setLink(l);
+            try { await navigator.clipboard.writeText(l); setRecado("Link copiado. Quem abrir faz o mesmo simulado."); } catch { setRecado("Copie o link abaixo."); }
+          }}>Compartilhar simulado</button>}
+          <Link className="botao contorno" to={`/simulado/${id}/imprimir`}>Imprimir ou salvar em PDF</Link>
+        </div>
+      </details>
       <p role="status">{recado}</p>
       {link && <label className="campo">Link do simulado<input readOnly value={link} onFocus={(e) => e.target.select()} /></label>}
       {erros.some((i) => r.situacao[i] === "errada") && <p className="apoio">O que você errou foi para o <Link to="/erros">caderno de erros</Link>. Marque o motivo de cada um ao revisar.</p>}
       {r.aprovado && (s.modo === "oficial" || s.modo === "cfc") && <p>Passou no exame de verdade? Veja o caminho <Link to="/carteirinha">do exame à carteirinha</Link>.</p>}
       {s.modo === "trilha" && s.pedido?.temas?.[0] && <p><Link to={`/estudar/${questoes.find((q) => q.id === s.ids[0])?.disciplina}/${s.pedido.temas[0]}`}>Voltar ao tema</Link></p>}
-      {s.modo === "nivelamento" && <div className="acoes-linha"><Link className="botao contorno" to="/inicio">Ver o que estudar hoje</Link></div>}
       <ConviteConta />
       <h2>Detalhes</h2>
       <dl className="detalhes">

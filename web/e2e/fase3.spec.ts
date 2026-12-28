@@ -142,6 +142,7 @@ test("comentário: aparece só depois de corrigir, com selo, contas e norma; o q
 
 test("comentário: no treino, as letras acompanham a ordem da tela", async ({ page }) => {
   await page.goto("/simulados/novo");
+  await page.getByText("Do seu jeito").click();
   await page.getByText("Mais filtros").click();
   await page.getByLabel("Provas a partir de").selectOption("2024");
   await page.getByRole("button", { name: "Começar com 10 questões" }).click();

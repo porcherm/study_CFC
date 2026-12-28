@@ -81,54 +81,59 @@ function Montar() {
       <div className="trio">
         {[5, 10, 20].map((k) => <button key={k} className="botao contorno" onClick={() => comecar("rapido", `Rápido de ${hoje()}`, k, false, {})}>{k} questões</button>)}
       </div>
-      <h2>Adaptativo</h2>
-      <p className="apoio">Mais questões do que pesa na prova e você ainda erra. Quanto mais você responde, melhor ele escolhe.</p>
-      <div className="trio">
-        {[10, 20, 50].map((k) => <button key={k} className="botao contorno" aria-label={`${k} questões adaptativas`} onClick={() => comecar("adaptativo", `Adaptativo de ${hoje()}`, k, false, {})}>{k} questões</button>)}
-      </div>
-      <h2>Do seu jeito</h2>
-      <form onSubmit={(e) => { e.preventDefault(); if (n) comecar("personalizado", `Personalizado de ${hoje()}`, n, real === "prova", filtros, Number(minutos) || minutosPara(n)); }}>
-        <Opcoes titulo="Quantas questões" nome="qtd" valor={quantidade} aoMudar={setQuantidade} opcoes={[[5, "5"], [10, "10"], [20, "20"], [50, "50"]]} />
-        <fieldset className="marcas">
-          <legend>Disciplinas <span className="apoio">(nenhuma marcada: todas)</span></legend>
-          {disciplinas.map((d) => <label key={d.slug}><input type="checkbox" checked={marcadas.includes(d.slug)} onChange={() => alternar(d.slug)} />{d.nome}</label>)}
-        </fieldset>
-        <Opcoes titulo="Correção" nome="correcao" valor={real} aoMudar={setReal} opcoes={[["treino", "Na hora"], ["prova", "Só no fim"]]} />
-        <details>
-          <summary>Mais filtros</summary>
-          <label className="campo">Tema
-            <select value={tema} onChange={(e) => setTema(e.target.value)}>
-              <option value="">Todos</option>
-              {disciplinas.map((d) => {
-                const ts = temasVisiveis.filter((t) => t.disciplina === d.slug);
-                return ts.length > 0 && <optgroup key={d.slug} label={d.nome}>{ts.map((t) => <option key={t.slug} value={t.slug}>{t.nome}</option>)}</optgroup>;
-              })}
-            </select>
-          </label>
-          <label className="campo">Banca
-            <select value={banca} onChange={(e) => setBanca(e.target.value)}><option value="">Todas</option>{["FGV", "Consulplan", "FBC"].map((b) => <option key={b}>{b}</option>)}</select>
-          </label>
-          <label className="campo">Provas a partir de
-            <select value={desde} onChange={(e) => setDesde(Number(e.target.value))}><option value={0}>Qualquer ano</option>{anos.map((a) => <option key={a}>{a}</option>)}</select>
-          </label>
-          <label className="campo">Dificuldade estimada
-            <select value={dificuldade} onChange={(e) => setDificuldade(Number(e.target.value))}><option value={0}>Todas</option><option value={1}>Fácil</option><option value={2}>Média</option><option value={3}>Difícil</option></select>
-          </label>
-          <label className="campo">Quais questões
-            <select value={origem} onChange={(e) => setOrigem(e.target.value as Origem)}>
-              <option value="todas">Todas</option><option value="favoritas">Favoritas</option><option value="novas">Que ainda não respondi</option><option value="erradas">Que errei</option><option value="chutadas">Que chutei</option>
-            </select>
-          </label>
-          <label className="campo">Tempo em minutos
-            <input type="number" inputMode="numeric" min={1} max={600} placeholder={String(minutosPara(n || quantidade))} value={minutos} onChange={(e) => setMinutos(e.target.value)} />
-          </label>
-        </details>
-        <p role="status" className="contador">
-          {livres === 0 ? "Nenhuma questão com esses filtros. Tire algum para continuar."
-            : `${livres.toLocaleString("pt-BR")} ${livres === 1 ? "questão disponível" : "questões disponíveis"}${livres < quantidade ? `, menos que as ${quantidade} pedidas` : ""}.`}
-        </p>
-        <button className="botao principal largo" disabled={!n}>{n ? `Começar com ${n} ${n === 1 ? "questão" : "questões"}` : "Começar"}</button>
-      </form>
+      <h2>Outros jeitos</h2>
+      <details className="grupo">
+        <summary>Adaptativo <span className="apoio">pelo que você erra</span></summary>
+        <p className="apoio">Mais questões do que pesa na prova e você ainda erra. Quanto mais você responde, melhor ele escolhe.</p>
+        <div className="trio">
+          {[10, 20, 50].map((k) => <button key={k} className="botao contorno" aria-label={`${k} questões adaptativas`} onClick={() => comecar("adaptativo", `Adaptativo de ${hoje()}`, k, false, {})}>{k} questões</button>)}
+        </div>
+      </details>
+      <details className="grupo">
+        <summary>Do seu jeito <span className="apoio">escolha os filtros</span></summary>
+        <form onSubmit={(e) => { e.preventDefault(); if (n) comecar("personalizado", `Personalizado de ${hoje()}`, n, real === "prova", filtros, Number(minutos) || minutosPara(n)); }}>
+          <Opcoes titulo="Quantas questões" nome="qtd" valor={quantidade} aoMudar={setQuantidade} opcoes={[[5, "5"], [10, "10"], [20, "20"], [50, "50"]]} />
+          <fieldset className="marcas">
+            <legend>Disciplinas <span className="apoio">(nenhuma marcada: todas)</span></legend>
+            {disciplinas.map((d) => <label key={d.slug}><input type="checkbox" checked={marcadas.includes(d.slug)} onChange={() => alternar(d.slug)} />{d.nome}</label>)}
+          </fieldset>
+          <Opcoes titulo="Correção" nome="correcao" valor={real} aoMudar={setReal} opcoes={[["treino", "Na hora"], ["prova", "Só no fim"]]} />
+          <details>
+            <summary>Mais filtros</summary>
+            <label className="campo">Tema
+              <select value={tema} onChange={(e) => setTema(e.target.value)}>
+                <option value="">Todos</option>
+                {disciplinas.map((d) => {
+                  const ts = temasVisiveis.filter((t) => t.disciplina === d.slug);
+                  return ts.length > 0 && <optgroup key={d.slug} label={d.nome}>{ts.map((t) => <option key={t.slug} value={t.slug}>{t.nome}</option>)}</optgroup>;
+                })}
+              </select>
+            </label>
+            <label className="campo">Banca
+              <select value={banca} onChange={(e) => setBanca(e.target.value)}><option value="">Todas</option>{["FGV", "Consulplan", "FBC"].map((b) => <option key={b}>{b}</option>)}</select>
+            </label>
+            <label className="campo">Provas a partir de
+              <select value={desde} onChange={(e) => setDesde(Number(e.target.value))}><option value={0}>Qualquer ano</option>{anos.map((a) => <option key={a}>{a}</option>)}</select>
+            </label>
+            <label className="campo">Dificuldade estimada
+              <select value={dificuldade} onChange={(e) => setDificuldade(Number(e.target.value))}><option value={0}>Todas</option><option value={1}>Fácil</option><option value={2}>Média</option><option value={3}>Difícil</option></select>
+            </label>
+            <label className="campo">Quais questões
+              <select value={origem} onChange={(e) => setOrigem(e.target.value as Origem)}>
+                <option value="todas">Todas</option><option value="favoritas">Favoritas</option><option value="novas">Que ainda não respondi</option><option value="erradas">Que errei</option><option value="chutadas">Que chutei</option>
+              </select>
+            </label>
+            <label className="campo">Tempo em minutos
+              <input type="number" inputMode="numeric" min={1} max={600} placeholder={String(minutosPara(n || quantidade))} value={minutos} onChange={(e) => setMinutos(e.target.value)} />
+            </label>
+          </details>
+          <p role="status" className="contador">
+            {livres === 0 ? "Nenhuma questão com esses filtros. Tire algum para continuar."
+              : `${livres.toLocaleString("pt-BR")} ${livres === 1 ? "questão disponível" : "questões disponíveis"}${livres < quantidade ? `, menos que as ${quantidade} pedidas` : ""}.`}
+          </p>
+          <button className="botao principal largo" disabled={!n}>{n ? `Começar com ${n} ${n === 1 ? "questão" : "questões"}` : "Começar"}</button>
+        </form>
+      </details>
     </>
   );
 }

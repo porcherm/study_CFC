@@ -141,6 +141,7 @@ test("treino: recarregar não gasta o tempo parado", async ({ page }) => {
 
 test("personalizado: respeita a disciplina e avisa quando não há questões", async ({ page }) => {
   await page.goto("/simulados/novo");
+  await page.getByText("Do seu jeito").click();
   await page.getByRole("checkbox", { name: "Contabilidade de Custos" }).check();
   await page.getByText("Mais filtros").click();
   await page.getByLabel("Quais questões").selectOption("erradas");

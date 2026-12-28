@@ -7,9 +7,8 @@ import { perfil, plano, salvarPlano, type Fase } from "../dados/estudo.ts";
 import { criarSessao, minutosPara, novaSemente } from "../dados/sessoes.ts";
 import { chaveDia } from "../nucleo/dias.ts";
 import { sortear } from "../nucleo/sorteio.ts";
-import { DataDaProva, dataValida } from "./Plano.tsx";
+import { DataDaProva, dataValida, TempoPorDia } from "./Plano.tsx";
 
-const TEMPO = [[30, "30 min"], [60, "1 h"], [120, "2 h"], [180, "3 h"]] as const;
 const FASES = [["comecando", "Começando"], ["revisando", "Revisando"], ["refazendo", "Já fiz a prova"]] as const;
 const NIVELAMENTO = 10;
 
@@ -42,7 +41,7 @@ function Perguntas({ aoSalvar }: { aoSalvar: () => void }) {
         aoSalvar();
       }}>
         <DataDaProva titulo="Quando é sua prova?" prova={prova} aoMudar={setProva} />
-        <Opcoes titulo="Quanto tempo você tem por dia?" nome="minutos" valor={minutos} aoMudar={setMinutos} opcoes={TEMPO} />
+        <TempoPorDia minutos={minutos} aoMudar={setMinutos} />
         <p className="apoio">Depois dá para mudar o tempo de cada dia e marcar folgas.</p>
         <Opcoes titulo="Em que ponto você está?" nome="fase" valor={fase} aoMudar={setFase} opcoes={FASES} />
         <button className="botao principal largo" disabled={!dataValida(prova)}>Montar meu plano</button>

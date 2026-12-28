@@ -140,4 +140,7 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **O convite para a conta fica só no resultado.** Recusado, volta uma única vez, após três dias de estudo. Os três dias são uma escolha nossa, a rever com uso real.
 - **Quem entra volta para a tela de onde saiu.**
 - **O Início tem contagem, meta e uma tarefa.** O histórico foi para Desempenho.
+- **O resultado mostra um próximo passo.** Refazer, criar cartões, compartilhar e imprimir ficam em "Mais opções". O nivelamento não diz "aprovado" nem "abaixo do mínimo": é ponto de partida.
+- **Simulados abre com o completo e o rápido.** Adaptativo e "Do seu jeito" ficam recolhidos.
+- **O plano pede um tempo só para todos os dias.** O ajuste por dia da semana, com folgas, é opcional.
 - **O site não pede permissão de notificação.** Os lembretes vão para a agenda do aparelho.

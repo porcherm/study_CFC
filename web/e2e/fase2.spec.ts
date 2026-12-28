@@ -115,6 +115,14 @@ test("plano: monta, marca feito, não muda no mesmo dia e se ajusta ao dia perdi
   await page.goto("/plano");
   await expect(page.getByLabel("Data da prova")).toHaveValue("2027-03-14");
   await foto(page, "plano-vazio");
+  // O tempo é igual todo dia, até a pessoa abrir o ajuste e marcar uma folga.
+  await page.getByRole("radio", { name: "2 h" }).check({ force: true });
+  await page.getByText("Ajustar cada dia").click();
+  await expect(page.getByLabel("Quarta")).toHaveValue("120");
+  await page.getByRole("radio", { name: "1 h" }).check({ force: true });
+  await page.getByLabel("Domingo").selectOption("0");
+  await expect(page.getByRole("status").filter({ hasText: "por semana" })).toHaveText("6 h por semana.");
+  await expect(page.getByRole("radio", { name: "1 h" })).not.toBeChecked();
   await page.getByRole("button", { name: "Montar plano" }).click();
   const hoje = page.locator(".tarefa .registro b");
   await expect(hoje.first()).toBeVisible();
@@ -201,6 +209,7 @@ test("link compartilhado: outra pessoa recebe a mesma prova, na mesma ordem", as
   await page.getByRole("button", { name: isMobile ? "Mapa" : "Finalizar e corrigir", exact: true }).last().click();
   if (isMobile) await page.getByRole("button", { name: "Finalizar e corrigir" }).last().click();
   await page.getByRole("dialog", { name: "Finalizar e corrigir?" }).getByRole("button", { name: "Finalizar e corrigir" }).click();
+  await page.getByText("Mais opções").click();
   await page.getByRole("button", { name: "Compartilhar simulado" }).click();
   const link = await page.getByLabel("Link do simulado").inputValue();
   await foto(page, "resultado-link");
@@ -247,6 +256,7 @@ test("busca, favoritas e grifo", async ({ page }) => {
 
 test("calculadora financeira acha a parcela", async ({ page }) => {
   await page.goto("/simulados/novo");
+  await page.getByText("Adaptativo", { exact: false }).first().click();
   await page.getByRole("button", { name: "10 questões adaptativas" }).click();
   await page.getByRole("button", { name: "Calculadora e rascunho" }).or(page.locator(".painel")).first().click();
   const area = page.getByText("Financeira", { exact: true }).last();
@@ -341,7 +351,8 @@ test("todas as telas cabem no celular, também no tema escuro", async ({ page })
 test("correções da auditoria: filtro dos erros, dia da prova, aviso de IA e tela que não carregou", async ({ page }) => {
   await responder(page, Q1, false);
   await page.goto("/simulados/novo");
-  await page.locator("summary").click();
+  await page.getByText("Do seu jeito").click();
+  await page.getByText("Mais filtros").click();
   await page.getByLabel("Quais questões").selectOption("erradas");
   await expect(page.locator(".contador")).toHaveText(/^1 questão disponível/);
   await page.getByRole("button", { name: "Começar com 1 questão" }).click();
@@ -366,7 +377,7 @@ test("correções da auditoria: filtro dos erros, dia da prova, aviso de IA e te
   await expect(page.getByRole("heading", { name: "Desempenho", level: 1 })).toBeVisible();
 });
 
-test("primeira visita: da questão ao plano em três respostas, com nivelamento", async ({ page }) => {
+test("primeira visita: da questão ao plano em três respostas, com nivelamento", async ({ page, isMobile }) => {
   await dia(page, "2027-01-04");
   await page.goto("/");
   await page.getByRole("radio").first().check({ force: true });
@@ -385,6 +396,15 @@ test("primeira visita: da questão ao plano em três respostas, com nivelamento"
   await page.goto("/inicio");
   await expect(page.getByRole("heading", { name: "Nivelamento" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Hoje no seu plano" })).toBeVisible();
+  await page.getByRole("link", { name: "Continuar simulado" }).click();
+  if (isMobile) await page.getByRole("button", { name: "Mapa", exact: true }).click();
+  await page.getByRole("button", { name: "Finalizar e corrigir" }).last().click();
+  await page.getByRole("dialog", { name: "Finalizar e corrigir?" }).getByRole("button", { name: "Finalizar e corrigir" }).click();
+  await expect(page.getByText("Este é o seu ponto de partida")).toBeVisible();
+  await expect(page.getByText("Abaixo do mínimo")).toHaveCount(0);
+  await foto(page, "nivelamento");
+  await page.getByRole("link", { name: "Ver o que estudar hoje" }).click();
+  await expect(page).toHaveURL(/inicio$/);
 });
 
 test("primeira visita: pular leva ao Início e o questionário não insiste", async ({ page }) => {

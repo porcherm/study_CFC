@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router";
-import { Icone, useTitulo } from "../componentes/basicos.tsx";
+import { Icone, Opcoes, useTitulo } from "../componentes/basicos.tsx";
 import { dataBR, diasAte, useIndice } from "../dados/conteudo.ts";
 import { marcarBloco, plano, salvarPlano, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
 import { chaveDia, comoData, diasEntre, somarDias } from "../nucleo/dias.ts";
@@ -51,11 +51,17 @@ export function DataDaProva({ titulo, prova, aoMudar }: { titulo: string; prova:
   );
 }
 
+/** O mesmo tempo todos os dias. -1 quando os dias são diferentes. */
+export const TempoPorDia = ({ minutos, aoMudar }: { minutos: number; aoMudar: (m: number) => void }) =>
+  <Opcoes titulo="Quanto tempo você tem por dia?" nome="minutos" valor={minutos} aoMudar={aoMudar} opcoes={[[30, "30 min"], [60, "1 h"], [120, "2 h"], [180, "3 h"]]} />;
+
 function Formulario({ aoSalvar }: { aoSalvar: () => void }) {
   const { calendario } = useIndice(), { atual } = plano.usar(), hoje = chaveDia(Date.now());
   const proxima = calendario.find((c) => diasAte(c.data_prova) > 0);
   const [prova, setProva] = useState(atual && atual.prova > hoje ? atual.prova : proxima?.data_prova ?? "");
-  const [minutos, setMinutos] = useState<number[]>(atual?.minutos ?? [0, 60, 60, 60, 60, 60, 120]);
+  const [minutos, setMinutos] = useState<number[]>(atual?.minutos ?? Array<number>(7).fill(60));
+  // Quem já tem dias diferentes vê os dias abertos.
+  const igual = minutos.every((m) => m === minutos[0]), [ajustar, setAjustar] = useState(!igual);
   const total = minutos.reduce((a, b) => a + b, 0), valida = dataValida(prova);
   return (
     <form onSubmit={(e) => {
@@ -65,16 +71,20 @@ function Formulario({ aoSalvar }: { aoSalvar: () => void }) {
       aoSalvar();
     }}>
       <DataDaProva titulo="Data da prova" prova={prova} aoMudar={setProva} />
-      <fieldset className="horas">
-        <legend>Tempo livre em cada dia</legend>
-        {SEMANA.map(([d, nome]) => (
-          <label key={d}>{nome}
-            <select value={minutos[d]} onChange={(e) => setMinutos(minutos.map((m, i) => (i === d ? Number(e.target.value) : m)))}>
-              {TEMPOS.map((m) => <option key={m} value={m}>{m ? tempo(m) : "Folga"}</option>)}
-            </select>
-          </label>
-        ))}
-      </fieldset>
+      <TempoPorDia minutos={igual ? minutos[0] : -1} aoMudar={(m) => setMinutos(Array<number>(7).fill(m))} />
+      <details open={ajustar} onToggle={(e) => setAjustar(e.currentTarget.open)}>
+        <summary>Ajustar cada dia e marcar folgas</summary>
+        <fieldset className="horas">
+          <legend>Tempo livre em cada dia da semana</legend>
+          {SEMANA.map(([d, nome]) => (
+            <label key={d}>{nome}
+              <select value={minutos[d]} onChange={(e) => setMinutos(minutos.map((m, i) => (i === d ? Number(e.target.value) : m)))}>
+                {TEMPOS.map((m) => <option key={m} value={m}>{m ? tempo(m) : "Folga"}</option>)}
+              </select>
+            </label>
+          ))}
+        </fieldset>
+      </details>
       <p role="status" className="contador">{!prova ? "Escolha a data da prova." : !valida ? "A data precisa ser depois de hoje e em até 2 anos." : total ? `${tempo(total)} por semana.` : "Escolha pelo menos um dia para estudar."}</p>
       <button className="botao principal largo" disabled={!valida || !total}>{atual ? "Refazer plano" : "Montar plano"}</button>
     </form>
