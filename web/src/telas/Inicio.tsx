@@ -31,7 +31,7 @@ export function Inicio() {
     <>
       <div className="linha-topo"><h1>Início</h1><Link className="botao ir-conta" to="/conta"><Icone nome="conta" />Seus dados</Link></div>
       <div className="com-painel metade"><div>
-      <section className="capa" aria-label="Seu ritmo">
+      <section className={`capa ${questoesHoje >= alvo ? "meta-atingida" : ""}`} aria-label="Seu ritmo">
         <div className="capa-topo">
           {proxima ? (
             <p className="contagem">

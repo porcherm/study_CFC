@@ -24,6 +24,8 @@
 .semana-dias li { display: grid; justify-items: center; gap: var(--espaco-1); color: var(--capa-apoio); } .semana-dias i { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: rgb(255 255 255 / .12); } .semana-dias svg { width: 18px; height: 18px; stroke-width: 3; }
 .semana-dias .hoje { color: var(--sobre-capa); font-weight: 600; } .semana-dias .hoje i { box-shadow: 0 0 0 2px var(--marca-texto); } .semana-dias .fez i { background: var(--marca-texto); color: var(--sobre-marca-texto); animation: carimba 350ms var(--mola) backwards; } .semana-dias li:nth-child(2) i { animation-delay: 60ms; } .semana-dias li:nth-child(3) i { animation-delay: 120ms; } .semana-dias li:nth-child(4) i { animation-delay: 180ms; } .semana-dias li:nth-child(5) i { animation-delay: 240ms; } .semana-dias li:nth-child(6) i { animation-delay: 300ms; } .semana-dias li:nth-child(7) i { animation-delay: 360ms; }
 .capa .seguidos { margin-top: var(--espaco-3); text-align: center; font-weight: 600; color: var(--marca-texto); }
+.capa.meta-atingida .meta-anel > div { animation: meta-concluida 520ms var(--mola) 350ms backwards; }
+.capa.meta-atingida .meta-anel .cheio { filter: drop-shadow(0 0 5px var(--marca-texto)); }
 .pagina .capa h1 { font-size: 2rem; } .cifras { display: flex; gap: var(--espaco-6); margin-top: var(--espaco-6); } .cifras dt { font-size: var(--texto-nota); color: var(--capa-apoio); } .cifras > div { display: flex; flex-direction: column-reverse; } .cifras dd { margin: 0; font: 600 var(--texto-titulo-1)/1.1 var(--fonte-titulo); font-stretch: var(--largura-titulo); }
 .mini-t { display: none; }
 
@@ -37,7 +39,7 @@
 .numeros { border-width: 2px; border-style: solid; border-color: var(--linha); border-radius: var(--raio-cartao); } .numeros dd { font-size: 2rem; }
 
 /* Trilha: um caminho, com os temas ligados por uma linha */
-.caminho { list-style: none; padding: 0; margin-top: var(--espaco-6); } .caminho > li { position: relative; } .caminho > li:not(:last-child)::before { content: ""; position: absolute; left: 21px; top: 44px; bottom: -12px; width: 3px; background: var(--linha); } .caminho > li:is(.dominado, .revisado, .estudando):not(:last-child)::before { background: var(--carbono); }
+.caminho { list-style: none; padding: 0; margin-top: var(--espaco-6); } .caminho > li { position: relative; } .caminho > li:not(:last-child)::before { content: ""; position: absolute; left: 21px; top: 44px; bottom: -12px; width: 3px; background: var(--linha); transform-origin: top; } .caminho > li:is(.dominado, .revisado, .estudando):not(:last-child)::before { background: var(--carbono); animation: preenche-caminho 500ms var(--suave) backwards; }
 .caminho .registro { display: flex; gap: var(--espaco-3); align-items: center; min-height: 76px; color: inherit; text-decoration: none; padding: var(--espaco-2) 0; } .caminho .registro .apoio { display: block; }
 .no { flex: none !important; align-self: flex-start; margin-top: 6px; width: 44px; height: 44px; border-radius: 50%; border: 3px solid var(--linha); background: var(--folha); display: grid; place-items: center; font-weight: 600; position: relative; z-index: 1; }
 .estudando .no { border-color: var(--carbono); color: var(--carbono); } :is(.dominado, .revisado) .no { border-color: var(--carbono); background: var(--carbono); color: var(--sobre-carbono); } .caminho .aqui .no { border-color: var(--marca-texto); background: var(--marca-texto); color: var(--sobre-marca-texto); } .aqui .no::after { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 3px solid var(--marca-texto); opacity: 0; animation: onda 1.2s ease-out 500ms 3; }
@@ -49,12 +51,12 @@
 .alt.certa { border-color: var(--verde-livro); box-shadow: 0 2px 0 var(--verde-livro); } .alt.errada { background: color-mix(in oklab, var(--estorno) 7%, var(--folha)); border-color: var(--estorno); box-shadow: 0 2px 0 var(--estorno); }
 .capa + .apoio { margin-top: var(--espaco-6); }
 @media (max-width: 40rem) { .alt .corpo:has(.veredito) { flex-wrap: wrap; } .alt .corpo:has(.veredito) .texto { flex: 1 0 calc(100% - 3.5rem); } .alt .veredito { flex: 1 0 100%; max-width: none; margin: 0; padding-left: 44px; justify-content: flex-start; text-align: left; } }
-.viva .certa { animation: pulo 450ms var(--mola); } .viva .errada { animation: treme 400ms ease-in-out; } .viva .veredito path { stroke-dasharray: 40; animation: traca 450ms var(--suave) 120ms backwards; }
+.viva .certa { animation: pulo 450ms var(--mola); } .viva .errada { animation: treme 400ms ease-in-out; } .viva .alt:nth-child(2) { animation-delay: 70ms; } .viva .alt:nth-child(3) { animation-delay: 140ms; } .viva .alt:nth-child(4) { animation-delay: 210ms; } .viva .veredito path { stroke-dasharray: 40; animation: traca 450ms var(--suave) 120ms backwards; }
 .seguidas { display: inline-flex; margin-top: var(--espaco-4); padding: var(--espaco-1) var(--espaco-3); border-radius: 999px; background: var(--marca-texto); color: var(--sobre-marca-texto); font-weight: 600; animation: carimba 450ms var(--mola) 250ms backwards; }
 .segmentos label { transition: background var(--tempo-longo), box-shadow var(--tempo-longo); } .mapa button { transition: background var(--tempo-longo), scale var(--tempo-curto); } .mapa button:active { scale: .92; }
 
 /* Cartões: a pilha e a virada */
-.revisar { perspective: 1000px; } .cartao { border-width: 2px; border-radius: var(--raio-cartao); background: var(--folha); margin-bottom: var(--espaco-8); box-shadow: 0 7px 0 -3px var(--folha), 0 7px 0 -1px var(--contorno), 0 14px 0 -6px var(--folha), 0 14px 0 -4px var(--contorno); animation: chega 350ms var(--suave); } .cartao.virado { animation: vira 420ms var(--suave); }
+.revisar { perspective: 1000px; } .cartao { --arrasto: 0px; border-width: 2px; border-radius: var(--raio-cartao); background: var(--folha); margin-bottom: var(--espaco-8); box-shadow: 0 7px 0 -3px var(--folha), 0 7px 0 -1px var(--contorno), 0 14px 0 -6px var(--folha), 0 14px 0 -4px var(--contorno); animation: chega 350ms var(--suave); translate: var(--arrasto) 0; transition: translate 260ms var(--mola); touch-action: pan-y; cursor: grab; } .cartao.arrastando { transition: none; cursor: grabbing; } .cartao.virado { animation: vira 420ms var(--suave); }
 
 /* Resultado */
 .razonete tbody tr { animation: entra 350ms var(--suave) backwards; } .razonete tbody tr:nth-child(2) { animation-delay: 50ms; } .razonete tbody tr:nth-child(3) { animation-delay: 100ms; } .razonete tbody tr:nth-child(4) { animation-delay: 150ms; } .razonete tbody tr:nth-child(5) { animation-delay: 200ms; } .razonete tbody tr:nth-child(6) { animation-delay: 250ms; } .razonete tbody tr:nth-child(n+7) { animation-delay: 300ms; }
@@ -85,6 +87,8 @@ details[open] > :not(summary) { animation: entra 250ms var(--suave); }
 @keyframes enche { from { stroke-dashoffset: 1; } }
 @keyframes revela { from { clip-path: inset(-12px 100% -12px 0); } to { clip-path: inset(-12px -12px -12px 0); } }
 @keyframes onda { from { opacity: .9; } to { opacity: 0; scale: 1.7; } }
+@keyframes preenche-caminho { from { transform: scaleY(0); } }
+@keyframes meta-concluida { 40% { scale: 1.08; } }
 
 @media (min-width: 64rem) {
   .capa { padding: var(--espaco-8); } .capa .contagem b { font-size: 6.5rem; } .anel { width: 120px; height: 120px; } .semana-dias i { width: 36px; height: 36px; }

@@ -168,6 +168,7 @@ function Revisao({ baralho, tema }: { baralho: string | null; tema: string | nul
   const fila = naFila.filter((id) => porId.has(id));
   const [total] = useState(fila.length), [feitos, setFeitos] = useState(0), [errados, setErrados] = useState(0);
   const [vira, setVira] = useState(false), [letra, setLetra] = useState<Letra | null>(null);
+  const [arrasto, setArrasto] = useState(0), arrastando = useRef(false), inicioX = useRef(0);
   const [daFila] = useState(() => fila.flatMap((id) => porId.get(id)?.questao ?? []));
   const { questoes, erro, tentarDeNovo } = useQuestoes(daFila);
   const c = porId.get(fila[0]), q = c?.questao ? questoes?.get(c.questao) : undefined;
@@ -177,6 +178,15 @@ function Revisao({ baralho, tema }: { baralho: string | null; tema: string | nul
   const vista = useMemo(() => (vira && c ? { agora: Date.now(), prazos: previa(c.id, revisoes.ler()[c.id], Date.now()) } : null), [vira, c]);
   const face = useRef<HTMLDivElement>(null);
   const mostrar = () => { setVira(true); requestAnimationFrame(() => face.current?.focus()); };
+  const tocarCartao = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType === "mouse" && e.button !== 0) return;
+    arrastando.current = true; inicioX.current = e.clientX; e.currentTarget.setPointerCapture(e.pointerId); setArrasto(0);
+  };
+  const moverCartao = (e: React.PointerEvent<HTMLDivElement>) => { if (arrastando.current) setArrasto(e.clientX - inicioX.current); };
+  const soltarCartao = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (!arrastando.current) return;
+    arrastando.current = false; e.currentTarget.releasePointerCapture(e.pointerId); setArrasto(0);
+  };
   const responder = (n: Nota) => {
     if (!c || !vista) return;
     const nova = avaliar(c.id, revisoes.ler()[c.id], n, vista.agora), logo = nova.proxima - vista.agora < AINDA_AGORA;
@@ -216,7 +226,9 @@ function Revisao({ baralho, tema }: { baralho: string | null; tema: string | nul
       <div className="progresso" aria-hidden="true"><i style={{ width: `${(100 * feitos) / total}%` }} /></div>
       {erro && !pronto ? <Falha tentar={tentarDeNovo} /> : !pronto ? <Carregando /> : (
         <>
-          <div className={`cartao ${vira ? "virado" : ""}`} ref={face} tabIndex={-1} key={`${c!.id}-${feitos}-${errados}`}>
+          <div className={`cartao ${vira ? "virado" : ""} ${arrastando.current ? "arrastando" : ""}`} ref={face} tabIndex={-1}
+            onPointerDown={tocarCartao} onPointerMove={moverCartao} onPointerUp={soltarCartao} onPointerCancel={soltarCartao}
+            style={{ "--arrasto": `${arrasto}px` } as React.CSSProperties} key={`${c!.id}-${feitos}-${errados}`}>
             {q ? <FaceDaQuestao q={q} letra={letra} aoEscolher={setLetra} virado={vira} /> : (
               <>
                 <div className="frente"><Texto md={esconder(c!.frente)} /></div>
