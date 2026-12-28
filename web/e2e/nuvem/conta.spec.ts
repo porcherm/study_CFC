@@ -12,6 +12,7 @@ async function entrar(p: Page, email: string, criar = false) {
   await p.getByLabel("Senha").fill(SENHA);
   await p.locator("form").getByRole("button").click();
 }
+const chegou = async (p: Page) => { await p.waitForURL("**/inicio"); await sincronizar(p); };
 const emDia = (p: Page) => expect(p.getByText(/^Progresso sincronizado às/)).toBeVisible({ timeout: 15_000 });
 const sincronizar = async (p: Page) => { await p.goto("/conta"); await emDia(p); };
 
@@ -21,10 +22,10 @@ test("o progresso de visitante vai para a conta e dois aparelhos se juntam", asy
   await por(a, "estudo:notas", { "q:2024.1-1": "do celular" });
   await por(a, "estudo:diario", { "2026-12-26": 5 });
   await entrar(a, email, true);
-  await emDia(a);
+  await chegou(a);
 
   await entrar(b, email);
-  await emDia(b);
+  await chegou(b);
   expect(await ler(b, "estudo:notas")).toEqual({ "q:2024.1-1": "do celular" });
 
   // Os dois estudam sem se falar.
@@ -43,7 +44,7 @@ test("o progresso de visitante vai para a conta e dois aparelhos se juntam", asy
 test("o uso normal envia sozinho", async ({ page, browser }) => {
   const email = novoEmail();
   await entrar(page, email, true);
-  await emDia(page);
+  await chegou(page);
   await page.goto("/questao/2026.2-37");
   await page.getByRole("radio").first().check({ force: true });
   await page.getByRole("button", { name: "Conferir" }).click();
@@ -51,7 +52,7 @@ test("o uso normal envia sozinho", async ({ page, browser }) => {
   await expect.poll(() => ler(page, "estudo:favoritos")).toHaveProperty(["2026.2-37"]);
   await page.evaluate(() => { Object.defineProperty(document, "visibilityState", { value: "hidden", configurable: true }); document.dispatchEvent(new Event("visibilitychange")); });
   const b = await aparelho(browser);
-  await expect(async () => { await entrar(b, email); await emDia(b); }).toPass();
+  await expect(async () => { await entrar(b, email); await chegou(b); }).toPass();
   await expect(async () => { await sincronizar(b); expect(await ler(b, "estudo:favoritos")).toHaveProperty(["2026.2-37"]); }).toPass({ timeout: 20_000 });
 });
 
@@ -60,18 +61,18 @@ test("sair tira os dados do aparelho; entrar traz de volta; outra conta não os 
   await page.goto("/inicio");
   await por(page, "estudo:notas", { "q:2024.1-1": "minha" });
   await entrar(page, email, true);
-  await emDia(page);
+  await chegou(page);
   await page.getByRole("button", { name: "Sair" }).click();
   await page.waitForURL("**/inicio");
   expect(await page.evaluate(() => Object.keys(localStorage).filter((k) => /^(estudo|sessao|nuvem):/.test(k) && k !== "estudo:lembretes"))).toEqual([]);
 
   await entrar(page, novoEmail(), true);
-  await emDia(page);
+  await chegou(page);
   expect(await ler(page, "estudo:notas")).toBeNull();
   await page.getByRole("button", { name: "Sair" }).click();
   await page.waitForURL("**/inicio");
   await entrar(page, email);
-  await emDia(page);
+  await chegou(page);
   expect(await ler(page, "estudo:notas")).toEqual({ "q:2024.1-1": "minha" });
 });
 
@@ -80,7 +81,7 @@ test("excluir a conta apaga a nuvem e mantém o aparelho", async ({ page }) => {
   await page.goto("/inicio");
   await por(page, "estudo:notas", { "q:2024.1-1": "fica" });
   await entrar(page, email, true);
-  await emDia(page);
+  await chegou(page);
   await page.getByRole("button", { name: "Excluir conta" }).click();
   const janela = page.getByRole("dialog");
   await janela.getByLabel(/Sua senha/).fill("errada-mesmo");
@@ -116,4 +117,34 @@ test("as regras barram quem não é dono e dado fora do formato", async ({ reque
   expect((await request.get(url, { headers: dono.cab })).status()).toBe(200);
   expect((await request.get(url, { headers: outro.cab })).status()).toBe(403);
   expect((await request.get(`${raiz}/usuarios`, { headers: outro.cab })).status()).toBe(403);
+});
+
+test("convite no resultado: recusar esconde; criar conta volta para o resultado", async ({ page, isMobile }) => {
+  await page.goto("/simulados/novo");
+  await page.getByRole("button", { name: "5 questões", exact: true }).click();
+  await page.getByRole("radio").first().check({ force: true });
+  await page.getByRole("button", { name: "Conferir" }).click();
+  if (isMobile) await page.getByRole("button", { name: "Mapa", exact: true }).click();
+  await page.getByRole("button", { name: "Finalizar e corrigir" }).last().click();
+  await page.getByRole("dialog", { name: "Finalizar e corrigir?" }).getByRole("button", { name: "Finalizar e corrigir" }).click();
+  const convite = page.getByRole("heading", { name: "Guarde seu progresso" });
+  await expect(convite).toBeVisible();
+  const resultado = page.url();
+  await page.getByRole("link", { name: "Criar conta" }).click();
+  await expect(page.getByRole("heading", { name: "Criar conta" })).toBeVisible();
+  await page.goBack();
+  await page.getByRole("button", { name: "Agora não" }).click();
+  await expect(convite).toHaveCount(0);
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "Detalhes" })).toBeVisible();
+  await expect(convite).toHaveCount(0);
+  // Sem a recusa, o convite leva à conta e volta para cá.
+  await page.evaluate(() => localStorage.removeItem("estudo:perfil"));
+  await page.reload();
+  await page.getByRole("link", { name: "Criar conta" }).click();
+  await page.getByLabel("E-mail").fill(novoEmail());
+  await page.getByLabel("Senha").fill(SENHA);
+  await page.locator("form").getByRole("button").click();
+  await page.waitForURL(resultado);
+  await expect(convite).toHaveCount(0);
 });

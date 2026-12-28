@@ -118,8 +118,9 @@ test("rápido: confere na hora, pausa e termina", async ({ page }) => {
   }
   await page.getByRole("dialog").getByRole("button", { name: "Finalizar e corrigir" }).click();
   await expect(page.getByText("Chutes certos")).toBeVisible();
+  await page.goto("/desempenho");
+  await expect(page.getByRole("heading", { name: "Últimas provas e simulados" })).toBeVisible();
   await page.goto("/inicio");
-  await expect(page.getByText("Última nota")).toBeVisible();
   await expect(page.locator(".capa")).toContainText("5 de 10 questões");
   await foto(page, "inicio");
 });

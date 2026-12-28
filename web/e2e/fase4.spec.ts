@@ -68,7 +68,7 @@ test("impressão: o gabarito do simulado segue a ordem em que as alternativas ap
     const texto = await page.locator(".questao-impressa").nth(i).locator(".opcoes li").nth("ABCD".indexOf(letras[i])).locator("> div").innerText();
     const [edicao, q] = await page.evaluate(([s, k]) => { const x = JSON.parse(localStorage.getItem(`sessao:${s}`)!).ids[Number(k)]; return [x.slice(0, x.lastIndexOf("-")), x]; }, [id!, String(i)]);
     const oficial = JSON.parse(readFileSync(new URL(`../../dados/questoes/${edicao}.json`, import.meta.url), "utf8")).questoes.find((x: any) => x.id === q);
-    const so = (t: string) => t.replace(/[^\p{L}\d]/gu, "").slice(0, 25);
+    const so = (t: string) => t.replace(/<\/?u>|[^\p{L}\d]/gu, "").slice(0, 25);
     if (!/[\\{$]/.test(oficial.alternativas[oficial.gabarito])) expect(so(texto), q).toBe(so(oficial.alternativas[oficial.gabarito]));
   }
 });

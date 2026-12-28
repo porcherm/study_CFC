@@ -22,7 +22,7 @@ export function Publica() {
   const [corrigida, setCorrigida] = useState(false);
   return (
     <main className="pagina publica">
-      <header className="linha-topo marca-topo"><b className="titulo">Estudo para o Exame de Suficiência</b>{TEM_NUVEM && <Link to="/entrar">Entrar</Link>}</header>
+      <header className="linha-topo marca-topo"><b className="titulo">Estudo para o Exame de Suficiência</b>{TEM_NUVEM && <Link to="/entrar">Já tenho conta</Link>}</header>
       <section className="capa">
         <div>
           <h1>Responda uma questão do Exame de Suficiência</h1>
@@ -39,7 +39,7 @@ export function Publica() {
       <div className="enunciado"><Marcado md={q.enunciado_md} q={q} /></div>
       <Alternativas q={q} ordem={[...LETRAS]} escolhida={escolhida} corrigida={corrigida} aoEscolher={setEscolhida} />
       <div className="acoes-linha">
-        {corrigida ? <Link className="botao principal" to="/simulados/novo">Fazer um simulado rápido</Link>
+        {corrigida ? <Link className="botao principal" to="/comecar">Montar meu plano</Link>
           : <button className="botao principal" disabled={!escolhida} onClick={() => setCorrigida(true)}>Conferir</button>}
         <Link className="botao contorno" to="/inicio">Ir para o início</Link>
       </div>

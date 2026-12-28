@@ -96,3 +96,7 @@ details[open] > :not(summary) { animation: entra 250ms var(--suave); }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
 @media print { .impresso, .impresso * { animation: none !important; } }
 .pagina > .espaco { margin-top: var(--espaco-4); }
+.capa .regra { margin-top: var(--espaco-2); text-align: center; }
+.comecar form .apoio { margin-top: var(--espaco-1); } .acao > .espaco { margin-top: var(--espaco-4); }
+.pilha { display: grid; gap: var(--espaco-3); } .comecar form > .botao { margin-top: var(--espaco-6); }
+@media (min-width: 64rem) { .com-painel.metade { grid-template-columns: 1fr 1fr; gap: var(--espaco-6); } .metade .acao:first-child { margin-top: var(--espaco-3); } .pagina.comecar { max-width: 34rem; } }

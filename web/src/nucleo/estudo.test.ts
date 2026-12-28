@@ -2,7 +2,7 @@ import { describe, expect, test } from "vitest";
 import { avaliar, esconder, intervalo, previa, revelar, revisaoNova, vencidos } from "./cartoes.ts";
 import { lerCsv, paraCsv } from "./csv.ts";
 import { chaveDia, comoData, diasEntre, somarDias } from "./dias.ts";
-import { diasSeguidos, dominioPor, estadoSugerido, projetar } from "./dominio.ts";
+import { podeConvidar, diasSeguidos, dominioPor, estadoSugerido, projetar } from "./dominio.ts";
 import { cadernoDeErros, type Evento } from "./erros.ts";
 import { calcular, ler, mostrar, type Valores } from "./financeira.ts";
 import { montarPlano, type TemaDoPlano } from "./plano.ts";
@@ -173,4 +173,12 @@ describe("calculadora financeira", () => {
     expect(["1.234,56", "1234,56", "-10", "0,1"].map((t) => mostrar(ler(t)!))).toEqual(["1.234,56", "1.234,56", "−10,00", "0,10"]);
     expect([ler("abc"), ler("1,2,3"), ler("")]).toEqual([null, null, null]);
   });
+});
+
+test("convite para a conta: aparece, volta uma vez após três dias de estudo e some", () => {
+  const dias = (...d: string[]) => new Set(d.map((x) => `2027-01-${x}`));
+  expect(podeConvidar([], dias("01"))).toBe(true);
+  expect(podeConvidar(["2027-01-01"], dias("01", "02", "03"))).toBe(false);
+  expect(podeConvidar(["2027-01-01"], dias("01", "02", "05", "09"))).toBe(true);
+  expect(podeConvidar(["2027-01-01", "2027-01-09"], dias("10", "11", "12", "13"))).toBe(false);
 });

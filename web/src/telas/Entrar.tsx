@@ -1,12 +1,14 @@
 import { useState, type FormEvent } from "react";
-import { Link, Navigate, useNavigate } from "react-router";
+import { Link, Navigate, useLocation, useNavigate } from "react-router";
 import { useTitulo } from "../componentes/basicos.tsx";
 import { nuvem, TEM_NUVEM, useConta } from "../dados/conta.ts";
 
 const MODOS = { entrar: ["Entrar", "Entrar"], criar: ["Criar conta", "Criar conta"], recuperar: ["Recuperar senha", "Enviar link"] } as const;
 
 export function Entrar() {
-  const [modo, setModo] = useState<keyof typeof MODOS>("entrar"), [aviso, setAviso] = useState(""), [erro, setErro] = useState(""), [ocupado, setOcupado] = useState(false);
+  // Depois de entrar, volta para a tela de onde a pessoa veio.
+  const veio = useLocation().state as { de?: string; criar?: boolean } | null, destino = veio?.de ?? "/inicio";
+  const [modo, setModo] = useState<keyof typeof MODOS>(veio?.criar ? "criar" : "entrar"), [aviso, setAviso] = useState(""), [erro, setErro] = useState(""), [ocupado, setOcupado] = useState(false);
   const ir = useNavigate(), { email: dentro } = useConta(), [titulo, botao] = MODOS[modo];
   useTitulo(titulo);
   const fazer = async (acao: (n: Awaited<ReturnType<typeof nuvem>>) => Promise<unknown>, depois: () => void) => {
@@ -19,15 +21,15 @@ export function Entrar() {
     e.preventDefault();
     const f = new FormData(e.currentTarget), email = String(f.get("email")).trim(), senha = String(f.get("senha") ?? "");
     if (modo === "recuperar") void fazer((n) => n.recuperar(email), () => setAviso("Se houver uma conta com esse e-mail, o link chega em alguns minutos. Olhe também o spam."));
-    else void fazer((n) => (modo === "criar" ? n.criar(email, senha) : n.entrar(email, senha)), () => ir("/conta", { replace: true }));
+    else void fazer((n) => (modo === "criar" ? n.criar(email, senha) : n.entrar(email, senha)), () => ir(destino, { replace: true }));
   };
   const mudar = (m: keyof typeof MODOS) => { setModo(m); setErro(""); setAviso(""); };
-  if (!TEM_NUVEM || (dentro && !ocupado)) return <Navigate to="/conta" replace />;
+  if (!TEM_NUVEM || (dentro && !ocupado)) return <Navigate to={TEM_NUVEM ? destino : "/conta"} replace />;
   return (
     <div className="entrada">
       <h1>{titulo}</h1>
       <p>{modo === "recuperar" ? "Enviamos um link para você criar outra senha." : "Com a conta, seu progresso aparece em todos os seus aparelhos. O que você já fez neste vai junto."}</p>
-      {modo !== "recuperar" && <button className="botao contorno" disabled={ocupado} onClick={() => void fazer((n) => n.entrarComGoogle(), () => ir("/conta", { replace: true }))}>Continuar com o Google</button>}
+      {modo !== "recuperar" && <button className="botao contorno" disabled={ocupado} onClick={() => void fazer((n) => n.entrarComGoogle(), () => ir(destino, { replace: true }))}>Continuar com o Google</button>}
       <form onSubmit={enviar}>
         <label className="campo">E-mail<input name="email" type="email" autoComplete="email" required maxLength={200} /></label>
         {modo !== "recuperar" && <label className="campo">Senha<input name="senha" type="password" required minLength={modo === "criar" ? 8 : undefined} maxLength={200} autoComplete={modo === "criar" ? "new-password" : "current-password"} aria-describedby={modo === "criar" ? "regra" : undefined} /></label>}

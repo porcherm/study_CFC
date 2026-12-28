@@ -365,3 +365,36 @@ test("correções da auditoria: filtro dos erros, dia da prova, aviso de IA e te
   await page.getByRole("button", { name: "Tentar de novo" }).click();
   await expect(page.getByRole("heading", { name: "Desempenho", level: 1 })).toBeVisible();
 });
+
+test("primeira visita: da questão ao plano em três respostas, com nivelamento", async ({ page }) => {
+  await dia(page, "2027-01-04");
+  await page.goto("/");
+  await page.getByRole("radio").first().check({ force: true });
+  await page.getByRole("button", { name: "Conferir" }).click();
+  await page.getByRole("link", { name: "Montar meu plano" }).click();
+  await expect(page.getByLabel("Quando é sua prova?")).toHaveValue("2027-03-14");
+  await foto(page, "comecar");
+  await page.getByText("2 h", { exact: true }).click();
+  await page.getByText("Revisando", { exact: true }).click();
+  await page.getByRole("button", { name: "Montar meu plano" }).click();
+  await expect(page.getByRole("heading", { name: "Seu plano está pronto" })).toBeVisible();
+  await foto(page, "comecar-pronto");
+  expect((await guardado(page, "plano")).atual).toMatchObject({ prova: "2027-03-14", minutos: Array(7).fill(120), hoje: null });
+  await page.getByRole("button", { name: "Fazer o nivelamento" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("1 de 10");
+  await page.goto("/inicio");
+  await expect(page.getByRole("heading", { name: "Nivelamento" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Hoje no seu plano" })).toBeVisible();
+});
+
+test("primeira visita: pular leva ao Início e o questionário não insiste", async ({ page }) => {
+  await page.goto("/inicio");
+  await foto(page, "inicio-novo");
+  await page.getByRole("link", { name: "Montar meu plano" }).click();
+  await page.getByRole("button", { name: "Pular" }).click();
+  await expect(page).toHaveURL(/inicio$/);
+  await expect(page.getByRole("link", { name: "Montar simulado" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Montar meu plano" })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: "Montar plano de estudos" })).toBeVisible();
+  await foto(page, "inicio-pulou");
+});

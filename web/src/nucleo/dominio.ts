@@ -57,6 +57,9 @@ export function diasSeguidos(dias: ReadonlySet<string>, hoje: string): number {
   while (dias.has(d)) { n++; d = somarDias(d, -1); }
   return n;
 }
+/** O convite para criar conta volta uma única vez, depois de três dias de estudo desde a primeira recusa. */
+export const podeConvidar = (recusas: readonly string[], dias: ReadonlySet<string>) =>
+  !recusas.length || (recusas.length === 1 && [...dias].filter((d) => d > recusas[0]).length >= 3);
 export const porDia = (instantes: Iterable<number>) => {
   const m = new Map<string, number>();
   for (const t of instantes) { const d = chaveDia(t); m.set(d, (m.get(d) ?? 0) + 1); }

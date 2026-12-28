@@ -2,10 +2,10 @@
 import { useQuery, useSuspenseQuery } from "@tanstack/react-query";
 import { useEffect, useMemo } from "react";
 import { revisaoNova, vencidos, type Cartao, type Revisao } from "../nucleo/cartoes.ts";
-import { chaveDia, somarDias } from "../nucleo/dias.ts";
+import { chaveDia, diasEntre, somarDias } from "../nucleo/dias.ts";
 import { acertoEsperado, diasSeguidos, dominioPor, estadoSugerido, media, porDia, type Dominio, type EstadoTopico } from "../nucleo/dominio.ts";
 import { cadernoDeErros, type ErroAberto, type Evento, type Motivo } from "../nucleo/erros.ts";
-import { montarPlano, type Bloco, type DiaDoPlano } from "../nucleo/plano.ts";
+import { montarPlano, tamanhoDaReta, type Bloco, type DiaDoPlano } from "../nucleo/plano.ts";
 import { consultaCartoes, useIndice, type Indice } from "./conteudo.ts";
 import { guardado } from "./guardado.ts";
 import { eventosDe, useSessoes, type Sessao } from "./sessoes.ts";
@@ -24,6 +24,9 @@ export const avulsas = guardado<{ lista: Evento[] }>("avulsas", { lista: [] });
 export const meta = guardado<{ questoes: number }>("meta", { questoes: 10 });
 export const lembretes = guardado<{ avisar: boolean; hora: string }>("lembretes", { avisar: true, hora: "19:00" });
 export const carteirinha = guardado<{ feitos: string[]; uf: string }>("carteirinha", { feitos: [], uf: "" });
+export type Fase = "comecando" | "revisando" | "refazendo";
+/** Respostas da primeira visita e os dias em que a pessoa recusou criar conta. */
+export const perfil = guardado<{ fase: Fase | null; pulou: boolean; recusas: string[] }>("perfil", { fase: null, pulou: false, recusas: [] });
 export interface PlanoSalvo {
   prova: string; minutos: number[]; reta: number; feitos: Record<string, number>;
   /** O dia de hoje fica fixo, para o plano não mudar enquanto se estuda. */
@@ -100,7 +103,8 @@ export function useAtividade() {
     const respostas = sessoes.flatMap((s) => Object.values(s.respostas).flatMap((r) => (r.letra && r.em ? [r.em] : [])));
     const questoes = porDia([...respostas, ...lista.map((e) => e.em)]), hoje = chaveDia(Date.now());
     const total = (dia: string) => (questoes.get(dia) ?? 0) + (cartoes[dia] ?? 0);
-    return { questoesHoje: questoes.get(hoje) ?? 0, total, seguidos: diasSeguidos(new Set([...questoes.keys(), ...Object.keys(cartoes)]), hoje) };
+    const dias = new Set([...questoes.keys(), ...Object.keys(cartoes)]);
+    return { questoesHoje: questoes.get(hoje) ?? 0, total, dias, seguidos: diasSeguidos(dias, hoje) };
   }, [sessoes, lista, cartoes]);
 }
 
@@ -128,6 +132,10 @@ export function usePlano(r: Resumo): { atual: PlanoSalvo | null; dias: DiaDoPlan
     return [{ ...primeiro, blocos }, ...montarPlano({ ...pedido, feitos, hoje: somarDias(hoje, 1) })];
   }, [pedido, fixo, hoje]);
   return { atual, dias };
+}
+/** Guarda a data e o tempo livre, de domingo a sábado. O que já foi estudado continua valendo. */
+export function salvarPlano(prova: string, minutos: number[]) {
+  plano.mudar(({ atual: a }) => ({ atual: { prova, minutos, reta: a?.prova === prova ? a.reta : tamanhoDaReta(diasEntre(chaveDia(Date.now()), prova)), feitos: a?.feitos ?? {}, hoje: null } }));
 }
 export function marcarBloco(i: number, feito: boolean) {
   plano.mudar(({ atual: a }) => {

@@ -2,9 +2,9 @@ import { useState } from "react";
 import { Link } from "react-router";
 import { Icone, useTitulo } from "../componentes/basicos.tsx";
 import { dataBR, diasAte, useIndice } from "../dados/conteudo.ts";
-import { marcarBloco, plano, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
+import { marcarBloco, plano, salvarPlano, usePlano, useResumo, useVencidos } from "../dados/estudo.ts";
 import { chaveDia, comoData, diasEntre, somarDias } from "../nucleo/dias.ts";
-import { tamanhoDaReta, type Bloco, type DiaDoPlano } from "../nucleo/plano.ts";
+import { type Bloco, type DiaDoPlano } from "../nucleo/plano.ts";
 
 const SEMANA = [[1, "Segunda"], [2, "Terça"], [3, "Quarta"], [4, "Quinta"], [5, "Sexta"], [6, "Sábado"], [0, "Domingo"]] as const;
 const TEMPOS = [0, 30, 60, 90, 120, 180, 240, 300, 360, 480];
@@ -40,22 +40,31 @@ export function Hoje({ blocos, prontos }: { blocos: readonly Bloco[]; prontos: r
   );
 }
 
+export const dataValida = (prova: string) => { const hoje = chaveDia(Date.now()); return prova > hoje && diasEntre(hoje, prova) <= 730; };
+export function DataDaProva({ titulo, prova, aoMudar }: { titulo: string; prova: string; aoMudar: (dia: string) => void }) {
+  const proxima = useIndice().calendario.find((c) => diasAte(c.data_prova) > 0);
+  return (
+    <>
+      <label className="campo">{titulo}<input type="date" required min={somarDias(chaveDia(Date.now()), 1)} value={prova} onChange={(e) => aoMudar(e.target.value)} /></label>
+      {proxima && prova === proxima.data_prova && <p className="apoio">{proxima.status_data === "prevista" ? "Data prevista pelo CFC" : "Data marcada pelo CFC"}. <a href={proxima.fonte_url}>Fonte</a></p>}
+    </>
+  );
+}
+
 function Formulario({ aoSalvar }: { aoSalvar: () => void }) {
   const { calendario } = useIndice(), { atual } = plano.usar(), hoje = chaveDia(Date.now());
   const proxima = calendario.find((c) => diasAte(c.data_prova) > 0);
   const [prova, setProva] = useState(atual && atual.prova > hoje ? atual.prova : proxima?.data_prova ?? "");
   const [minutos, setMinutos] = useState<number[]>(atual?.minutos ?? [0, 60, 60, 60, 60, 60, 120]);
-  const total = minutos.reduce((a, b) => a + b, 0), valida = prova > hoje && diasEntre(hoje, prova) <= 730;
+  const total = minutos.reduce((a, b) => a + b, 0), valida = dataValida(prova);
   return (
     <form onSubmit={(e) => {
       e.preventDefault();
       if (!valida || !total) return;
-      const reta = atual?.prova === prova ? atual.reta : tamanhoDaReta(diasEntre(hoje, prova));
-      plano.mudar(({ atual: a }) => ({ atual: { prova, minutos, reta, feitos: a?.feitos ?? {}, hoje: null } }));
+      salvarPlano(prova, minutos);
       aoSalvar();
     }}>
-      <label className="campo">Data da prova<input type="date" required min={somarDias(hoje, 1)} value={prova} onChange={(e) => setProva(e.target.value)} /></label>
-      {proxima && prova === proxima.data_prova && <p className="apoio">{proxima.status_data === "prevista" ? "Data prevista pelo CFC" : "Data marcada pelo CFC"}. <a href={proxima.fonte_url}>Fonte</a></p>}
+      <DataDaProva titulo="Data da prova" prova={prova} aoMudar={setProva} />
       <fieldset className="horas">
         <legend>Tempo livre em cada dia</legend>
         {SEMANA.map(([d, nome]) => (

@@ -31,6 +31,7 @@ retomarConta();
 const rotas = createBrowserRouter([{
   element: <Espera />, hydrateFallbackElement: <main className="pagina"><Carregando /></main>, errorElement: <Erro />, children: [
     { path: "/", element: <Publica /> },
+    { path: "/comecar", lazy: () => import("./telas/Comecar.tsx").then((m) => ({ Component: m.Comecar })) },
     { path: "/simulado/:id", lazy: () => import("./telas/Resolver.tsx").then((m) => ({ Component: m.Resolver })) },
     {
       element: <Moldura />, children: [

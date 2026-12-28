@@ -55,7 +55,7 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **A prévia (`web/design/`) é HTML simples**, sem dependências. Fica como referência do visual aprovado.
 - **Tokens e as três telas-chave aprovados em 25/12/2026.** As demais telas saíram da prévia.
 - **O projeto continua no OneDrive**, por decisão de 25/12/2026, com as dependências do site instaladas em `web/`.
-- **O menu tem os cinco itens do design.** Os simulados ficam em Início e em Provas; "Seus dados", no rodapé.
+- **O menu tem os cinco itens do design.** Os simulados ficam em Provas e, sem plano para o dia, no Início; "Seus dados", no topo do Início e no rodapé.
 - **Número de tabela nunca quebra de linha.** Tabela ou fórmula larga rola dentro do próprio bloco.
 
 ## Provas e simulados
@@ -131,3 +131,13 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **Referências:** Duolingo (botão com relevo, meta do dia, caminho de lições), Khan Academy (progresso por tema), Quizlet (cartão que vira) e Brilliant (resposta imediata). Só o padrão de uso foi aproveitado; não há mascote, vidas nem confete.
 - **O movimento responde a algo que a pessoa fez** ou mostra para onde ela foi. É todo em CSS, em `web/src/estilos/vida.css`, sem biblioteca nova; só os números que contam usam script (`web/src/componentes/vida.tsx`).
 - **Quem pede menos movimento no sistema vê tudo parado**, e a impressão também sai sem animação.
+
+## Experiência de uso
+
+- **Mostrar valor antes de pedir algo.** A ordem é questão real, três perguntas, plano e só então o convite para a conta. O login continua opcional e nada fica bloqueado sem ele.
+- **O questionário é uma tela só, com "Pular".** A data da prova e o tempo por dia montam o plano. O ponto dos estudos decide o que é sugerido primeiro: a aula de hoje ou o nivelamento.
+- **O nivelamento tem 10 questões** e entra no histórico como qualquer simulado. O plano de hoje é montado depois dele quando a pessoa começa por ele.
+- **O convite para a conta fica só no resultado.** Recusado, volta uma única vez, após três dias de estudo. Os três dias são uma escolha nossa, a rever com uso real.
+- **Quem entra volta para a tela de onde saiu.**
+- **O Início tem contagem, meta e uma tarefa.** O histórico foi para Desempenho.
+- **O site não pede permissão de notificação.** Os lembretes vão para a agenda do aparelho.

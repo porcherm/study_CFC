@@ -79,7 +79,8 @@ function Resumo({ eventos }: { eventos: readonly Evento[] }) {
 export function Desempenho() {
   useTitulo("Desempenho");
   const { disciplinas, temas, questoes } = useIndice(), sessoes = useSessoes(), r = useResumo(), estado = useEstados(r), atividade = useAtividade();
-  if (!r.eventos.length)
+  const feitasAntes = sessoes.filter((s) => s.resultado).sort((a, b) => b.finalizadaEm! - a.finalizadaEm!);
+  if (!r.eventos.length && !feitasAntes.length)
     return (
       <>
         <h1>Desempenho</h1>
@@ -117,6 +118,19 @@ export function Desempenho() {
       <Resumo eventos={r.eventos} />
       <h2>Evolução</h2>
       {notas.length ? <Evolucao notas={notas} /> : <p>Faça uma prova ou um simulado completo, de 50 questões, para ver a evolução das notas.</p>}
+      {feitasAntes.length > 0 && (
+        <>
+          <h2>Últimas provas e simulados</h2>
+          <ul className="pautado duas">
+            {feitasAntes.slice(0, 10).map((s) => (
+              <li key={s.id}><Link className="registro" to={`/simulado/${s.id}/resultado`}>
+                <span><b>{s.titulo}</b><span className="apoio">{data(s.finalizadaEm!)}</span></span>
+                <span className="valor titulo">{s.resultado!.nota} de {s.resultado!.total}</span><Icone nome="seta" />
+              </Link></li>
+            ))}
+          </ul>
+        </>
+      )}
       {fracos.length > 0 && (
         <>
           <h2>Onde estudar rende mais</h2>

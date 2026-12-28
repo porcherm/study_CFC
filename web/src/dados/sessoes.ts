@@ -12,7 +12,7 @@ import type { Evento } from "../nucleo/erros.ts";
 import type { Questao } from "./conteudo.ts";
 import { gravar } from "./guardado.ts";
 
-export type Modo = "oficial" | "cfc" | "rapido" | "personalizado" | "erros" | "trilha" | "adaptativo";
+export type Modo = "oficial" | "cfc" | "rapido" | "personalizado" | "erros" | "trilha" | "adaptativo" | "nivelamento";
 export interface RespostaSalva extends Resposta { em?: number }
 export interface Sessao {
   id: string; modo: Modo; titulo: string; edicao?: string;

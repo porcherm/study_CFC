@@ -68,7 +68,7 @@ function SuaConta() {
     <>
       <p>Tudo o que você faz fica neste aparelho e neste navegador. Se você limpar os dados do navegador, perde o histórico.</p>
       {c.motivo && <p role="alert" className="vermelho">{c.motivo}</p>}
-      {TEM_NUVEM && <><p>Com uma conta gratuita, o progresso fica guardado e aparece nos seus outros aparelhos.</p><div className="acoes-linha"><Link className="botao principal" to="/entrar">Entrar ou criar conta</Link></div></>}
+      {TEM_NUVEM && <><p>Com uma conta gratuita, o progresso fica guardado e aparece nos seus outros aparelhos.</p><div className="acoes-linha"><Link className="botao principal" to="/entrar" state={{ de: "/conta" }}>Entrar ou criar conta</Link></div></>}
     </>
   );
   return (
