@@ -99,7 +99,7 @@ function Guardado() {
   return (
     <>
       <p role="status">{pronto ? "Pronto: o site já está guardado neste aparelho." : "O site ainda não está guardado. Deixe esta página aberta, com internet, por alguns instantes."}</p>
-      <p className="apoio">Provas, simulados, aulas e cartões funcionam sem conexão. Só a imagem de "Ver original" e os links externos precisam de internet. Para abrir como aplicativo, escolha "Instalar" ou "Adicionar à tela inicial" no menu do navegador.</p>
+      <p className="apoio">Provas, simulados, aulas e cartões funcionam sem conexão. Só a imagem de "Ver original" e os links externos precisam de internet.</p>
     </>
   );
 }

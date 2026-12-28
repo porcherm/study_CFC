@@ -143,4 +143,5 @@ Escolhas feitas durante a construção, com o motivo. As mais novas ficam no fim
 - **O resultado mostra um próximo passo.** Refazer, criar cartões, compartilhar e imprimir ficam em "Mais opções". O nivelamento não diz "aprovado" nem "abaixo do mínimo": é ponto de partida.
 - **Simulados abre com o completo e o rápido.** Adaptativo e "Do seu jeito" ficam recolhidos.
 - **O plano pede um tempo só para todos os dias.** O ajuste por dia da semana, com folgas, é opcional.
+- **O site não sugere instalar** na tela inicial nem no computador, por decisão do dono do projeto.
 - **O site não pede permissão de notificação.** Os lembretes vão para a agenda do aparelho.
