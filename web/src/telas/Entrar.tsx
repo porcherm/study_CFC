@@ -57,7 +57,7 @@ export function Entrar() {
       <form onSubmit={enviar}>
         <label className="campo">E-mail<input name="email" type="email" autoComplete="email" required maxLength={200} /></label>
         {modo !== "recuperar" && <label className="campo">Senha<input name="senha" type={ver ? "text" : "password"} required minLength={modo === "criar" ? MINIMO_DA_SENHA : undefined} maxLength={200} autoComplete={modo === "criar" ? "new-password" : "current-password"} aria-describedby={modo === "criar" ? "regra" : undefined} /></label>}
-        {modo === "criar" && <p className="apoio" id="regra">Pelo menos {MINIMO_DA_SENHA} caracteres. Uma frase curta serve e é mais fácil de lembrar.</p>}
+        {modo === "criar" && <p className="apoio" id="regra">Pelo menos {MINIMO_DA_SENHA} caracteres. Uma frase protege mais e é fácil de lembrar.</p>}
         {modo !== "recuperar" && <button type="button" className="botao" aria-pressed={ver} onClick={() => setVer(!ver)}>{ver ? "Esconder senha" : "Mostrar senha"}</button>}
         {modo === "criar" && <Concordo campo={concordo} />}
         <p role="alert" className="vermelho">{erro}</p>

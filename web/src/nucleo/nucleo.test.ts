@@ -134,6 +134,6 @@ test("cronômetro: sobrevive a recarregar, pausa só no treino e avisa aos 30 e 
 });
 
 test("senha: recusa repetição, sequência e o próprio e-mail; aceita frase", () => {
-  for (const s of ["aaaaaaaaaaaaaaa", "senhasenhasenha", "123456789012345", "abcdefghijklmno", "mnbvcxzlkjhgfdsa", "maria.silva1234"]) assert.equal(senhaFraca(s, "maria.silva@x.com"), true, s);
-  for (const s of ["cavalo azul na chuva", "Tr0co-pilha-verde", "senha-de-teste-longa"]) assert.equal(senhaFraca(s, "maria.silva@x.com"), false, s);
+  for (const s of ["aaaaaaaaaaaaaaa", "senhasenhasenha", "123456789012345", "abcdefghijklmno", "mnbvcxzlkjhgfdsa", "maria.silva1234", "senha123", "Senha@123", "12345678", "abcd1234", "brasil2026", "1q2w3e4r5t", "asdfghjk"]) assert.equal(senhaFraca(s, "maria.silva@x.com"), true, s);
+  for (const s of ["cavalo azul na chuva", "Tr0co-pilha-verde", "senha-de-teste-longa", "ttk39xpq", "gato7lua"]) assert.equal(senhaFraca(s, "maria.silva@x.com"), false, s);
 });

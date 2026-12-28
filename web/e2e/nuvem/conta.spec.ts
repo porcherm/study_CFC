@@ -201,7 +201,8 @@ test("conta: aceite obrigatório, senha fraca recusada, senha visível a pedido"
   await page.goto("/inicio");
   const senha = page.getByLabel("Senha", { exact: true }), criar = page.locator("form button:not([type=button])");
   await page.getByLabel("E-mail").fill(novoEmail());
-  await senha.fill("aaaaaaaaaaaaaaaaaa");
+  await expect(senha).toHaveAttribute("minlength", "8");
+  await senha.fill("senha123");
   await criar.click();
   expect(await page.getByRole("checkbox").evaluate((c: HTMLInputElement) => c.validity.valueMissing)).toBe(true);
   await page.getByRole("button", { name: "Continuar com o Google" }).click();

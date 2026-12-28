@@ -32,7 +32,7 @@ O Google é o operador. As cópias de segurança dele são apagadas em até 180 
 ## Camadas de proteção
 
 1. **Banco:** `firestore.rules` só libera cada documento ao dono, com formato, tamanho e hora conferidos. O resto fica fechado. Testado em `web/e2e/nuvem` com outra conta e sem conta.
-2. **Login:** o servidor exige senha de 15 caracteres, o mínimo do NIST SP 800-63B para senha sem segundo fator, sem obrigar símbolos. O site recusa repetição, sequência e o próprio e-mail. A mensagem de erro não revela se um e-mail tem conta. Só os dois domínios do site podem usar o login.
+2. **Login:** o servidor exige senha de 8 caracteres, sem obrigar símbolos, por escolha de quem mantém o site. O NIST SP 800-63B recomenda 15 quando não há segundo fator. O site recusa palavra comum com número, repetição, sequência e o próprio e-mail; essa recusa fica só na tela. A mensagem de erro não revela se um e-mail tem conta. Só os dois domínios do site podem usar o login.
 3. **Conta:** excluir e trocar o e-mail pedem a senha de novo. Trocar a senha derruba os outros aparelhos em até uma hora. Sair apaga os dados do aparelho.
 4. **Navegador:** os cabeçalhos em `firebase.json` só aceitam script do site e do login do Google, impedem que outra página exiba o site dentro dela e desligam câmera, microfone e localização. Os testes rodam com esses cabeçalhos.
 5. **Código:** nenhum segredo no repositório. A chave do Firebase é pública por natureza. `npm audit` antes de publicar.
@@ -40,7 +40,7 @@ O Google é o operador. As cópias de segurança dele são apagadas em até 180 
 
 ### Configuração que fica no servidor
 
-Está no projeto do Firebase (Authentication, Settings), não no Git: senha de no mínimo 15 caracteres, em modo obrigatório, sem forçar troca de quem já tinha conta; proteção contra enumeração de e-mail ligada; domínios autorizados só `web.app` e `firebaseapp.com` deste projeto.
+Está no projeto do Firebase (Authentication, Settings), não no Git: senha de no mínimo 8 caracteres, em modo obrigatório, sem forçar troca de quem já tinha conta; proteção contra enumeração de e-mail ligada; domínios autorizados só `web.app` e `firebaseapp.com` deste projeto.
 
 ### O que ainda não há
 
