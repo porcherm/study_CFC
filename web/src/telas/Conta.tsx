@@ -62,9 +62,9 @@ export function Conta() {
 
 const hora = (em: number) => new Date(em).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" });
 function SuaConta() {
-  const c = useConta(), [erro, setErro] = useState(""), [excluir, setExcluir] = useState(false), [ocupado, setOcupado] = useState(false);
+  const c = useConta(), [erro, setErro] = useState(""), [excluir, setExcluir] = useState(false), [ocupado, setOcupado] = useState(false), [trocar, setTrocar] = useState(false), [recado, setRecado] = useState("");
   const fazer = async (acao: (n: Awaited<ReturnType<typeof nuvem>>) => Promise<unknown>, depois?: () => void) => {
-    setErro(""); setOcupado(true);
+    setErro(""); setRecado(""); setOcupado(true);
     try { const n = await nuvem(); try { await acao(n); depois?.(); } catch (e) { setErro(n.explicar(e)); } } catch { setErro("Confira a internet e tente de novo."); }
     setOcupado(false);
   };
@@ -80,13 +80,25 @@ function SuaConta() {
     <>
       <p>Você está na conta <b>{c.email}</b>.</p>
       <p role="status">{c.estado === "enviando" ? "Sincronizando…" : c.estado === "erro" ? c.motivo : c.em ? `Progresso sincronizado às ${hora(c.em)}.` : ""}</p>
+      {c.confirmado === false && <p className="faixa"><span>Seu e-mail ainda não foi confirmado. Sem isso, um endereço digitado errado impede recuperar a senha. <button className="botao" disabled={ocupado} onClick={() => void fazer((n) => n.confirmarEmail(), () => setRecado("Enviamos o link. Olhe também o spam. Depois de abrir, recarregue esta página."))}>Enviar link de confirmação</button></span></p>}
       <div className="acoes-linha">
         <button className="botao contorno" disabled={ocupado || c.estado === "enviando"} onClick={() => void fazer((n) => n.sincronizar())}>Sincronizar agora</button>
         <button className="botao contorno" disabled={ocupado} onClick={() => void fazer((n) => n.sair(), () => location.assign("/"))}>Sair</button>
+        {c.comSenha && <button className="botao" disabled={ocupado} onClick={() => void fazer((n) => n.recuperar(c.email!), () => setRecado("Enviamos ao seu e-mail o link para criar outra senha. Ao trocar, os outros aparelhos pedem para entrar de novo."))}>Trocar senha</button>}
+        {c.comSenha && <button className="botao" onClick={() => { setErro(""); setTrocar(true); }}>Trocar e-mail</button>}
         <button className="botao" onClick={() => { setErro(""); setExcluir(true); }}>Excluir conta</button>
       </div>
       <p className="apoio">Ao sair, seus dados são tirados deste aparelho e continuam na conta.</p>
-      {!excluir && <p role="alert" className="vermelho">{erro}</p>}
+      <p role="status">{recado}</p>
+      <Janela titulo="Trocar o e-mail" descricao="Enviamos um link ao novo endereço. A troca só vale depois que você o abrir, e o site pede para entrar de novo." aberta={trocar} aoFechar={() => setTrocar(false)}>
+        <form onSubmit={(e) => { e.preventDefault(); const f = new FormData(e.currentTarget); void fazer((n) => n.trocarEmail(String(f.get("novo")).trim(), String(f.get("senha"))), () => { setTrocar(false); setRecado("Enviamos o link ao novo endereço. Olhe também o spam."); }); }}>
+          <label className="campo">Novo e-mail<input name="novo" type="email" autoComplete="email" required maxLength={200} /></label>
+          <label className="campo">Sua senha, para confirmar<input name="senha" type="password" autoComplete="current-password" required /></label>
+          <p role="alert" className="vermelho">{erro}</p>
+          <div className="acoes-linha"><button className="botao principal" disabled={ocupado}>Enviar link</button><button type="button" className="botao contorno" onClick={() => setTrocar(false)}>Cancelar</button></div>
+        </form>
+      </Janela>
+      {!excluir && !trocar && <p role="alert" className="vermelho">{erro}</p>}
       <Janela titulo="Excluir a conta?" descricao="Apaga a conta e o progresso guardado na nuvem. Não dá para desfazer. O que está neste aparelho continua aqui." aberta={excluir} aoFechar={() => setExcluir(false)}>
         <form onSubmit={(e) => { e.preventDefault(); const senha = String(new FormData(e.currentTarget).get("senha") ?? ""); void fazer((n) => n.excluirConta(senha), () => setExcluir(false)); }}>
           {c.comSenha ? <label className="campo">Sua senha, para confirmar<input name="senha" type="password" autoComplete="current-password" required /></label> : <p>O Google vai pedir que você confirme a conta.</p>}

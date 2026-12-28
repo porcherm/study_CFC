@@ -1,4 +1,5 @@
 /** Usa o banco real, em dados/questoes. */
+import { senhaFraca } from "./senha.ts";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "vitest";
@@ -130,4 +131,9 @@ test("cronômetro: sobrevive a recarregar, pausa só no treino e avisa aos 30 e 
   assert.deepEqual(avisosEntre(real, 31 * min, 5 * min), [30, 10]);
   assert.deepEqual(avisosEntre(iniciar(20, 0, true), 20 * min, 9 * min), [10]);
   assert.equal(formatar(2 * 3_600_000 + 41 * min + 8000), "2:41:08");
+});
+
+test("senha: recusa repetição, sequência e o próprio e-mail; aceita frase", () => {
+  for (const s of ["aaaaaaaaaaaaaaa", "senhasenhasenha", "123456789012345", "abcdefghijklmno", "mnbvcxzlkjhgfdsa", "maria.silva1234"]) assert.equal(senhaFraca(s, "maria.silva@x.com"), true, s);
+  for (const s of ["cavalo azul na chuva", "Tr0co-pilha-verde", "senha-de-teste-longa"]) assert.equal(senhaFraca(s, "maria.silva@x.com"), false, s);
 });

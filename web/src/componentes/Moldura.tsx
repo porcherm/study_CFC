@@ -21,7 +21,7 @@ export const SemInternet = () => (
 export const Rodape = () => (
   <footer className="rodape">
     <p>Site independente, sem vínculo com o CFC, os CRCs ou a FGV. As questões vêm das provas oficiais, com a fonte indicada em cada prova.</p>
-    <p className="linha-topo"><button className="botao" onClick={trocarTema}><Icone nome="tema" />Trocar tema</button> {import.meta.env.DEV && <Link to="/admin">Administração</Link>} <Link to="/privacidade">Privacidade</Link> <Link to="/conta">Seus dados</Link></p>
+    <p className="linha-topo"><button className="botao" onClick={trocarTema}><Icone nome="tema" />Trocar tema</button> {import.meta.env.DEV && <Link to="/admin">Administração</Link>} <Link to="/termos">Termos</Link> <Link to="/privacidade">Privacidade</Link> <Link to="/conta">Seus dados</Link></p>
   </footer>
 );
 

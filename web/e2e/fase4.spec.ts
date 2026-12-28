@@ -166,3 +166,19 @@ test("o site publicado não tem a administração", async ({ page, request }) =>
   await expect(page.getByRole("heading", { name: "Página não encontrada" })).toBeVisible();
   expect((await request.get("/admin/api/estado")).headers()["content-type"]).not.toContain("json");
 });
+
+test("proteções do navegador: script de fora é barrado e nenhuma tela esbarra na regra", async ({ page, request }) => {
+  const h = (await request.get("/")).headers();
+  expect(h["content-security-policy"]).toContain("script-src 'self' https://apis.google.com;");
+  expect(h["x-frame-options"]).toBe("DENY");
+  await page.addInitScript(() => { (window as unknown as { barrados: string[] }).barrados = []; document.addEventListener("securitypolicyviolation", (e) => (window as unknown as { barrados: string[] }).barrados.push(`${e.violatedDirective} ${e.blockedURI}`)); });
+  const barrados = () => page.evaluate(() => (window as unknown as { barrados: string[] }).barrados);
+  for (const u of ["/", "/questao/2011.1-32", "/provas/2024.2", "/biblioteca", "/desempenho", "/conta", "/privacidade", "/termos"]) {
+    await page.goto(u);
+    await foto(page, `csp${u.replaceAll("/", "-")}`);
+    expect(await barrados(), u).toEqual([]);
+  }
+  await page.evaluate(() => { const s = document.createElement("script"); s.textContent = "window.invadiu = 1"; document.body.append(s); });
+  expect(await page.evaluate(() => (window as unknown as { invadiu?: number }).invadiu)).toBeUndefined();
+  expect(await barrados()).toHaveLength(1);
+});

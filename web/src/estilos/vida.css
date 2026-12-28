@@ -105,3 +105,4 @@ details[open] > :not(summary) { animation: entra 250ms var(--suave); }
 /* Sem conta, não há menu */
 .moldura.sem-menu > .pagina { margin-inline: auto; } .moldura.sem-menu > .pagina:has(.entrada) { max-width: 32rem; } .sem-menu .entrada { max-width: none; } .marca-topo > .titulo { color: inherit; text-decoration: none; display: inline-flex; align-items: center; min-height: var(--toque); }
 .concluido { display: flex; align-items: center; gap: var(--espaco-2); font-weight: 600; margin-top: var(--espaco-3); }
+ul + p, .legal + p { margin-top: var(--espaco-3); } .legal dt { font-weight: 600; margin-top: var(--espaco-3); } .legal dd { margin: 0; } .marcas label a { text-decoration: underline; } .entrada .marcas { margin-top: var(--espaco-4); } .entrada .marcas label { border: 0; align-items: start; } .entrada form > .botao[type="button"] { width: auto; padding-inline: 0; }

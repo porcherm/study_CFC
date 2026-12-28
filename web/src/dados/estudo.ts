@@ -28,6 +28,10 @@ export const carteirinha = guardado<{ feitos: string[]; uf: string }>("carteirin
 export type Fase = "comecando" | "revisando" | "refazendo";
 /** Respostas da primeira visita. */
 export const perfil = guardado<{ fase: Fase | null; pulou: boolean }>("perfil", { fase: null, pulou: false });
+/** Versão dos termos e do aviso de privacidade que a pessoa aceitou. Mude VERSAO quando o texto mudar de verdade: o site pede de novo. */
+export const VERSAO = "2026-12-27";
+export const aceite = guardado<{ versao: string; em: number }>("aceite", { versao: "", em: 0 });
+export const aceitar = () => aceite.mudar(() => ({ versao: VERSAO, em: Date.now() }));
 /** Meta de questões de cada desafio, por "<segunda-feira>|<disciplina>". O que foi feito sai das respostas. */
 export const desafios = guardado<Record<string, number>>("desafios", {});
 export interface PlanoSalvo {

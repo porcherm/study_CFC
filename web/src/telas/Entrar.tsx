@@ -1,14 +1,36 @@
-import { useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router";
 import { useTitulo } from "../componentes/basicos.tsx";
-import { nuvem, TEM_NUVEM, useConta } from "../dados/conta.ts";
+import { MINIMO_DA_SENHA, nuvem, TEM_NUVEM, useConta } from "../dados/conta.ts";
+import { aceitar } from "../dados/estudo.ts";
+import { senhaFraca } from "../nucleo/senha.ts";
 
 const MODOS = { entrar: ["Entrar", "Entrar"], criar: ["Criar conta", "Criar conta"], recuperar: ["Recuperar senha", "Enviar link"] } as const;
+
+const Concordo = ({ campo }: { campo?: React.Ref<HTMLInputElement> }) => (
+  <div className="marcas"><label><input ref={campo} type="checkbox" name="aceite" required /><span>Tenho 18 anos ou mais, aceito os <Link to="/termos" target="_blank">termos de uso</Link> e li o <Link to="/privacidade" target="_blank">aviso de privacidade</Link>.</span></label></div>
+);
+
+/** Para quem já tinha conta, entrou pela primeira vez com o Google ou volta depois de uma mudança nos textos. */
+export function Aceite() {
+  useTitulo("Termos e privacidade");
+  const ir = useNavigate(), de = (useLocation().state as { de?: string } | null)?.de ?? "/inicio";
+  return (
+    <div className="entrada">
+      <h1>Antes de continuar</h1>
+      <p>Leia as regras do site e o que fazemos com seus dados. Se não concordar, você pode baixar ou excluir tudo em <Link to="/conta">Seus dados</Link>.</p>
+      <form onSubmit={(e) => { e.preventDefault(); aceitar(); ir(de, { replace: true }); }}>
+        <Concordo />
+        <button className="botao principal">Continuar</button>
+      </form>
+    </div>
+  );
+}
 
 export function Entrar() {
   // Depois de entrar, volta para a tela de onde a pessoa veio.
   const veio = useLocation().state as { de?: string; criar?: boolean } | null, destino = veio?.de ?? "/inicio";
-  const [modo, setModo] = useState<keyof typeof MODOS>(veio?.criar ? "criar" : "entrar"), [aviso, setAviso] = useState(""), [erro, setErro] = useState(""), [ocupado, setOcupado] = useState(false);
+  const [modo, setModo] = useState<keyof typeof MODOS>(veio?.criar ? "criar" : "entrar"), [aviso, setAviso] = useState(""), [erro, setErro] = useState(""), [ocupado, setOcupado] = useState(false), [ver, setVer] = useState(false), concordo = useRef<HTMLInputElement>(null);
   const ir = useNavigate(), { email: dentro } = useConta(), [titulo, botao] = MODOS[modo];
   useTitulo(titulo);
   const fazer = async (acao: (n: Awaited<ReturnType<typeof nuvem>>) => Promise<unknown>, depois: () => void) => {
@@ -21,19 +43,23 @@ export function Entrar() {
     e.preventDefault();
     const f = new FormData(e.currentTarget), email = String(f.get("email")).trim(), senha = String(f.get("senha") ?? "");
     if (modo === "recuperar") void fazer((n) => n.recuperar(email), () => setAviso("Se houver uma conta com esse e-mail, o link chega em alguns minutos. Olhe também o spam."));
-    else void fazer((n) => (modo === "criar" ? n.criar(email, senha) : n.entrar(email, senha)), () => ir(destino, { replace: true }));
+    else if (modo === "criar" && senhaFraca(senha, email)) { setAviso(""); setErro("Essa senha é fácil de adivinhar. Junte três ou quatro palavras sem relação entre si."); }
+    else void fazer((n) => (modo === "criar" ? n.criar(email, senha) : n.entrar(email, senha)), seguir);
   };
+  const seguir = () => { if (modo === "criar") aceitar(); ir(destino, { replace: true }); };
   const mudar = (m: keyof typeof MODOS) => { setModo(m); setErro(""); setAviso(""); };
   if (!TEM_NUVEM || (dentro && !ocupado)) return <Navigate to={TEM_NUVEM ? destino : "/conta"} replace />;
   return (
     <div className="entrada">
       <h1>{titulo}</h1>
       <p>{modo === "recuperar" ? "Enviamos um link para você criar outra senha." : modo === "criar" ? "A conta é gratuita e guarda suas respostas, seus erros, seu plano e seus desafios. O que você já fez neste aparelho vai junto." : "Seu progresso aparece em todos os seus aparelhos. O que você já fez neste vai junto."}</p>
-      {modo !== "recuperar" && <button className="botao contorno" disabled={ocupado} onClick={() => void fazer((n) => n.entrarComGoogle(), () => ir(destino, { replace: true }))}>Continuar com o Google</button>}
+      {modo !== "recuperar" && <button className="botao contorno" disabled={ocupado} onClick={() => { if (modo !== "criar" || concordo.current!.reportValidity()) void fazer((n) => n.entrarComGoogle(), seguir); }}>Continuar com o Google</button>}
       <form onSubmit={enviar}>
         <label className="campo">E-mail<input name="email" type="email" autoComplete="email" required maxLength={200} /></label>
-        {modo !== "recuperar" && <label className="campo">Senha<input name="senha" type="password" required minLength={modo === "criar" ? 8 : undefined} maxLength={200} autoComplete={modo === "criar" ? "new-password" : "current-password"} aria-describedby={modo === "criar" ? "regra" : undefined} /></label>}
-        {modo === "criar" && <p className="apoio" id="regra">Pelo menos 8 caracteres.</p>}
+        {modo !== "recuperar" && <label className="campo">Senha<input name="senha" type={ver ? "text" : "password"} required minLength={modo === "criar" ? MINIMO_DA_SENHA : undefined} maxLength={200} autoComplete={modo === "criar" ? "new-password" : "current-password"} aria-describedby={modo === "criar" ? "regra" : undefined} /></label>}
+        {modo === "criar" && <p className="apoio" id="regra">Pelo menos {MINIMO_DA_SENHA} caracteres. Uma frase curta serve e é mais fácil de lembrar.</p>}
+        {modo !== "recuperar" && <button type="button" className="botao" aria-pressed={ver} onClick={() => setVer(!ver)}>{ver ? "Esconder senha" : "Mostrar senha"}</button>}
+        {modo === "criar" && <Concordo campo={concordo} />}
         <p role="alert" className="vermelho">{erro}</p>
         <p role="status">{aviso}</p>
         <button className="botao principal" disabled={ocupado}>{ocupado ? "Aguarde…" : botao}</button>
@@ -43,31 +69,6 @@ export function Entrar() {
         {modo !== "entrar" && <button className="botao" onClick={() => mudar("entrar")}>Já tenho conta</button>}
         {modo === "entrar" && <button className="botao" onClick={() => mudar("recuperar")}>Esqueci a senha</button>}
       </div>
-      <p className="apoio">Antes de criar a conta, veja <Link to="/privacidade">o que guardamos</Link>.</p>
     </div>
-  );
-}
-
-const CONTATO = import.meta.env.VITE_CONTATO_EMAIL as string | undefined;
-export function Privacidade() {
-  useTitulo("Privacidade");
-  return (
-    <>
-      <h1>Privacidade</h1>
-      <p>Atualizado em 27 de dezembro de 2026.</p>
-      <h2>Sem conta</h2>
-      <p>Dá para responder a primeira questão e montar o plano sem conta. O que você faz antes de criar a sua fica só no seu navegador e não chega até nós. O site não tem anúncio nem ferramenta de rastreamento. A hospedagem, do Google, registra os acessos, como todo servidor.</p>
-      <h2>Com conta</h2>
-      <ul>
-        <li><b>O que guardamos:</b> seu e-mail e uma cópia do seu progresso. Se você entrar com o Google, também o nome e a foto do perfil, que o Google envia e o site não usa. A senha fica com o serviço de contas do Google, e nós não a vemos.</li>
-        <li><b>Para quê:</b> mostrar o mesmo progresso em todos os seus aparelhos. Não vendemos nem usamos para propaganda.</li>
-        <li><b>Onde:</b> no Firebase, do Google. O progresso fica em São Paulo; os dados de acesso podem ficar em outros países.</li>
-        <li><b>Quem vê:</b> as regras do banco só liberam seus dados para a sua conta. Quem administra o site tem acesso técnico ao banco e não o usa para ler anotações.</li>
-        <li><b>Por quanto tempo:</b> até você excluir a conta. Em <Link to="/conta">Seus dados</Link> você baixa uma cópia ou exclui tudo na hora.</li>
-      </ul>
-      <h2>Reportar um problema</h2>
-      <p>O botão abre o seu aplicativo de e-mail. Só recebemos o que você decidir enviar.</p>
-      {CONTATO && <><h2>Contato</h2><p>Dúvidas e pedidos sobre seus dados: <a href={`mailto:${CONTATO}`}>{CONTATO}</a>.</p></>}
-    </>
   );
 }

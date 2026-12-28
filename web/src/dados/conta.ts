@@ -2,8 +2,10 @@
 import { useSyncExternalStore } from "react";
 
 export const TEM_NUVEM = !!import.meta.env.VITE_FIREBASE_CONFIG;
+/** Mínimo do NIST SP 800-63B para senha sem segundo fator. O servidor cobra o mesmo: veja SEGURANCA.md. */
+export const MINIMO_DA_SENHA = 15;
 export const ESTADO = "nuvem:estado";
-export interface Situacao { email: string | null; comSenha?: boolean; estado: "fora" | "abrindo" | "enviando" | "em_dia" | "erro"; em?: number; motivo?: string }
+export interface Situacao { email: string | null; comSenha?: boolean; confirmado?: boolean; estado: "fora" | "abrindo" | "enviando" | "em_dia" | "erro"; em?: number; motivo?: string }
 
 let atual: Situacao = { email: null, estado: "fora" };
 const ouvintes = new Set<() => void>();

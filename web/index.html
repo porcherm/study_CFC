@@ -9,13 +9,7 @@
     <link rel="apple-touch-icon" href="/icones/192.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <title>Estudo para o Exame de Suficiência</title>
-    <script>
-      (function () {
-        var t = null;
-        try { t = localStorage.getItem("tema"); } catch (e) {}
-        document.documentElement.dataset.tema = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "escuro" : "claro");
-      })();
-    </script>
+    <script src="/tema.js"></script>
   </head>
   <body>
     <div id="raiz"></div>

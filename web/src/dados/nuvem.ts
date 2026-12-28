@@ -3,13 +3,13 @@ import { initializeApp } from "firebase/app";
 import {
   browserLocalPersistence, browserPopupRedirectResolver, connectAuthEmulator, createUserWithEmailAndPassword, deleteUser, EmailAuthProvider, GoogleAuthProvider,
   indexedDBLocalPersistence, initializeAuth, onAuthStateChanged, reauthenticateWithCredential, reauthenticateWithPopup, sendEmailVerification,
-  sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, type User,
+  sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, verifyBeforeUpdateEmail, type User,
 } from "firebase/auth";
 import {
   collection, connectFirestoreEmulator, deleteDoc, doc, getDocs, getFirestore, orderBy, query, runTransaction, serverTimestamp, startAfter, Timestamp,
 } from "firebase/firestore/lite";
 import { marca, unir } from "../nucleo/unir.ts";
-import { definir, ESTADO } from "./conta.ts";
+import { definir, ESTADO, MINIMO_DA_SENHA } from "./conta.ts";
 import { apagarTudo, lerGuardado } from "./guardado.ts";
 
 const app = initializeApp(JSON.parse(import.meta.env.VITE_FIREBASE_CONFIG));
@@ -90,7 +90,9 @@ export async function sincronizar(): Promise<boolean> {
 const OUTRA = "Este aparelho guarda dados de outra conta. Entre com ela, ou baixe uma cópia e apague os dados daqui antes de trocar.";
 
 onAuthStateChanged(auth, (u) => {
-  definir(u ? { email: u.email, comSenha: u.providerData.some((p) => p.providerId === "password") } : { email: null, estado: "fora", motivo: undefined });
+  // Antes de sincronizar: quem recarrega a página logo depois de entrar continua dentro.
+  if (u && !lerGuardado<Estado>(ESTADO)) localStorage.setItem(ESTADO, JSON.stringify({ uid: u.uid, cursor: null, base: {} } satisfies Estado));
+  definir(u ? { email: u.email, confirmado: u.emailVerified, comSenha: u.providerData.some((p) => p.providerId === "password") } : { email: null, estado: "fora", motivo: undefined });
   if (u) void sincronizar();
 });
 let ultima = Date.now();
@@ -111,6 +113,13 @@ export async function criar(email: string, senha: string) {
   const { user } = await createUserWithEmailAndPassword(auth, email, senha);
   await entrou(user);
   void sendEmailVerification(user).catch((e) => console.error("confirmação:", e));
+}
+export const confirmarEmail = () => sendEmailVerification(auth.currentUser!);
+/** O e-mail só muda depois que a pessoa abre o link enviado ao novo endereço. */
+export async function trocarEmail(novo: string, senha: string) {
+  const u = auth.currentUser!;
+  await reauthenticateWithCredential(u, EmailAuthProvider.credential(u.email!, senha));
+  await verifyBeforeUpdateEmail(u, novo);
 }
 export const recuperar = (email: string) => sendPasswordResetEmail(auth, email);
 
@@ -133,10 +142,11 @@ export async function excluirConta(senha: string) {
   });
 }
 
+const SENHA_CURTA = `Use uma senha com pelo menos ${MINIMO_DA_SENHA} caracteres.`;
 const ERROS: Record<string, string> = {
   "auth/invalid-credential": "E-mail ou senha não conferem.", "auth/wrong-password": "E-mail ou senha não conferem.", "auth/user-not-found": "E-mail ou senha não conferem.",
   "auth/email-already-in-use": "Já existe uma conta com esse e-mail. Entre com ela ou recupere a senha.",
-  "auth/invalid-email": "Confira o e-mail digitado.", "auth/weak-password": "Use uma senha com pelo menos 8 caracteres.",
+  "auth/invalid-email": "Confira o e-mail digitado.", "auth/weak-password": SENHA_CURTA, "auth/password-does-not-meet-requirements": SENHA_CURTA,
   "auth/too-many-requests": "Muitas tentativas. Espere alguns minutos.", "auth/network-request-failed": "Sem conexão com o serviço de contas. Tente de novo.",
   "auth/popup-blocked": "O navegador bloqueou a janela do Google. Libere as janelas deste site e tente de novo.",
   "auth/popup-closed-by-user": "", "auth/cancelled-popup-request": "",

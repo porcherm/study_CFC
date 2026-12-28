@@ -22,7 +22,7 @@ b, strong { font-weight: 600; }
 .estado { padding-block: var(--espaco-12); display: grid; gap: var(--espaco-4); justify-items: start; align-content: start; }
 .pular { position: absolute; left: -999px; } .pular:focus { left: var(--espaco-2); top: var(--espaco-2); z-index: 5; background: var(--folha); padding: var(--espaco-3); }
 .rodape { margin-top: var(--espaco-12); border-top: var(--traco) solid var(--linha); padding-top: var(--espaco-4); color: var(--chumbo); font-size: var(--texto-nota); }
-.rodape .botao { padding: 0; font-weight: 400; }
+.rodape .botao { padding: 0; font-weight: 400; } .rodape .linha-topo { flex-wrap: wrap; column-gap: var(--espaco-4); }
 .lista { padding-left: 1.25em; list-style: disc; } .lista li { margin-top: var(--espaco-2); }
 .faixa { display: flex; gap: var(--espaco-2); background: var(--pauta); border-left: 4px solid var(--carbono); padding: var(--espaco-3); margin-block: var(--espaco-3); font-size: var(--texto-apoio); }
 .acoes-linha { display: flex; flex-wrap: wrap; gap: var(--espaco-3); margin-top: var(--espaco-4); }

@@ -1,6 +1,6 @@
 import { expect, test, type Browser, type Page } from "@playwright/test";
 
-const SENHA = "senha-de-teste";
+const SENHA = "senha-de-teste-longa";
 const novoEmail = () => `teste-${crypto.randomUUID()}@example.com`;
 const aparelho = async (b: Browser, viewport?: { width: number; height: number }) => (await b.newContext(viewport && { viewport })).newPage();
 const ler = (p: Page, k: string) => p.evaluate((c) => JSON.parse(localStorage.getItem(c) ?? "null"), k);
@@ -12,8 +12,10 @@ const foto = async (p: Page, nome: string) => {
 };
 async function preencher(p: Page, email: string) {
   await p.getByLabel("E-mail").fill(email);
-  await p.getByLabel("Senha").fill(SENHA);
-  await p.locator("form").getByRole("button").click();
+  await p.getByLabel("Senha", { exact: true }).fill(SENHA);
+  const aceite = p.getByRole("checkbox", { name: /aceito os termos/ });
+  if (await aceite.count()) await aceite.check();
+  await p.locator("form button:not([type=button])").click();
 }
 async function entrar(p: Page, email: string, criar = false) {
   await p.goto("/entrar");
@@ -125,6 +127,9 @@ test("as regras barram quem não é dono e dado fora do formato", async ({ reque
   expect((await request.get(url, { headers: dono.cab })).status()).toBe(200);
   expect((await request.get(url, { headers: outro.cab })).status()).toBe(403);
   expect((await request.get(`${raiz}/usuarios`, { headers: outro.cab })).status()).toBe(403);
+  expect((await request.get(url)).status()).toBe(403);
+  expect((await request.delete(`${url}/estudo:notas`, { headers: outro.cab })).status()).toBe(403);
+  expect((await request.delete(`${url}/estudo:notas`, { headers: dono.cab })).status()).toBe(200);
 });
 
 test("visitante: questão e plano livres, conta para o resto, e o plano vai junto", async ({ page }) => {
@@ -154,7 +159,7 @@ test("sem conta, as telas de estudo levam à entrada e voltam para o mesmo ender
     await page.goto(url);
     await expect(page.getByRole("heading", { name: "Criar conta" }), url).toBeVisible();
   }
-  for (const url of ["/conta", "/privacidade"]) { await page.goto(url); await expect(page, url).toHaveURL(new RegExp(`${url}$`)); await expect(page.locator("h1")).toBeVisible(); }
+  for (const url of ["/conta", "/privacidade", "/termos"]) { await page.goto(url); await expect(page, url).toHaveURL(new RegExp(`${url}$`)); await expect(page.locator("h1")).toBeVisible(); }
   await foto(page, "privacidade-fora");
   await page.goto("/questoes?tema=custos-conceitos");
   await preencher(page, novoEmail());
@@ -190,4 +195,69 @@ test("o desafio aparece no outro aparelho", async ({ browser }) => {
   await entrar(b, email); await chegou(b);
   await b.goto("/desafios");
   await expect(b.getByText("0 de 30")).toBeVisible();
+});
+
+test("conta: aceite obrigatório, senha fraca recusada, senha visível a pedido", async ({ page }) => {
+  await page.goto("/inicio");
+  const senha = page.getByLabel("Senha", { exact: true }), criar = page.locator("form button:not([type=button])");
+  await page.getByLabel("E-mail").fill(novoEmail());
+  await senha.fill("aaaaaaaaaaaaaaaaaa");
+  await criar.click();
+  expect(await page.getByRole("checkbox").evaluate((c: HTMLInputElement) => c.validity.valueMissing)).toBe(true);
+  await page.getByRole("button", { name: "Continuar com o Google" }).click();
+  expect(page.context().pages()).toHaveLength(1);
+  await page.getByRole("checkbox").check();
+  await criar.click();
+  await expect(page.getByRole("alert")).toContainText("fácil de adivinhar");
+  await page.getByRole("button", { name: "Mostrar senha" }).click();
+  await expect(senha).toHaveAttribute("type", "text");
+  await senha.fill(SENHA);
+  await criar.click();
+  await page.waitForURL("**/inicio");
+  expect(await ler(page, "estudo:aceite")).toMatchObject({ versao: expect.stringMatching(/^\d{4}-/), em: expect.any(Number) });
+});
+
+test("quem já tinha conta aceita os termos uma vez, e o aceite vale nos outros aparelhos", async ({ browser, request }) => {
+  const email = novoEmail(), a = await aparelho(browser), b = await aparelho(browser);
+  await request.post("http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:signUp?key=demo", { data: { email, password: SENHA } });
+  await a.goto("/desafios"); await a.getByRole("button", { name: "Já tenho conta" }).click();
+  await preencher(a, email);
+  await expect(a.getByRole("heading", { name: "Antes de continuar" })).toBeVisible();
+  await foto(a, "aceite");
+  await a.getByRole("checkbox").check();
+  await a.getByRole("button", { name: "Continuar", exact: true }).click();
+  await a.waitForURL("**/desafios");
+  await sincronizar(a);
+  await entrar(b, email);
+  await b.waitForURL("**/inicio");
+  await sincronizar(b);
+  await b.goto("/desafios");
+  await expect(b.getByRole("button", { name: "Criar desafio" })).toBeVisible();
+  await b.waitForTimeout(2500);
+  await expect(b).toHaveURL(/desafios$/);
+});
+
+test("trocar e-mail e senha: pede a senha, envia link e só muda depois de confirmado", async ({ page, request }) => {
+  const antigo = novoEmail(), novoEndereco = novoEmail();
+  await entrar(page, antigo, true);
+  await chegou(page);
+  await expect(page.getByText("Seu e-mail ainda não foi confirmado")).toBeVisible();
+  await foto(page, "conta-dentro");
+  await page.getByRole("button", { name: "Trocar senha" }).click();
+  await expect(page.getByText("link para criar outra senha")).toBeVisible();
+  await page.getByRole("button", { name: "Trocar e-mail" }).click();
+  const janela = page.getByRole("dialog");
+  await janela.getByLabel("Novo e-mail").fill(novoEndereco);
+  await janela.getByLabel(/Sua senha/).fill("errada-errada-errada");
+  await janela.getByRole("button", { name: "Enviar link" }).click();
+  await expect(janela.getByRole("alert")).toHaveText("E-mail ou senha não conferem.");
+  await janela.getByLabel(/Sua senha/).fill(SENHA);
+  await janela.getByRole("button", { name: "Enviar link" }).click();
+  await expect(page.getByText("Enviamos o link ao novo endereço")).toBeVisible();
+  await expect(page.getByText(antigo)).toBeVisible();
+  const { oobCodes } = await (await request.get("http://127.0.0.1:9099/emulator/v1/projects/demo-estudo/oobCodes")).json() as { oobCodes: { requestType: string; email: string; newEmail?: string; oobLink: string }[] };
+  await request.get(oobCodes.find((o) => o.newEmail === novoEndereco)!.oobLink);
+  const outro = await page.context().browser()!.newPage();
+  await entrar(outro, novoEndereco);
+  await outro.waitForURL("**/inicio");
 });

@@ -1,7 +1,7 @@
 # Estudo para o Exame de Suficiência do CFC
 
 Plataforma de estudo com as provas oficiais do Exame de Suficiência (Bacharel em Ciências Contábeis).
-Pronto até aqui: o banco de questões (Fase 0), o site para resolver provas e simulados (Fase 1), a parte de estudo (Fase 2): trilhas com aulas, cartões com repetição espaçada, caderno de erros, edital, plano, biblioteca e desempenho, o treino prático com os comentários das provas da FGV (Fase 3) e o uso sem internet, impressão em PDF, lembretes, administração e guia da carteirinha (Fase 4). O resultado da importação está em [pipeline/relatorio.md](pipeline/relatorio.md) e as escolhas, em [DECISOES.md](DECISOES.md).
+Pronto até aqui: o banco de questões (Fase 0), o site para resolver provas e simulados (Fase 1), a parte de estudo (Fase 2): trilhas com aulas, cartões com repetição espaçada, caderno de erros, edital, plano, biblioteca e desempenho, o treino prático com os comentários das provas da FGV (Fase 3) e o uso sem internet, impressão em PDF, lembretes, administração e guia da carteirinha (Fase 4). O resultado da importação está em [pipeline/relatorio.md](pipeline/relatorio.md) e as escolhas, em [DECISOES.md](DECISOES.md), e a parte de segurança e LGPD, em [SEGURANCA.md](SEGURANCA.md).
 
 ## Preparar
 

@@ -24,8 +24,11 @@ const Espera = () => <Suspense fallback={<main className="pagina"><Carregando />
 
 // Sem internet, os arquivos saem do aparelho: a consulta não deve esperar a conexão.
 const clienteDeDados = new QueryClient({ defaultOptions: { queries: { networkMode: "always" } } });
-if (import.meta.env.PROD && "serviceWorker" in navigator)
-  addEventListener("load", () => void navigator.serviceWorker.register("/sw.js").catch((e) => console.error("sem uso offline:", e)));
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  const registrar = () => void navigator.serviceWorker.register("/sw.js").catch((e) => console.error("sem uso offline:", e));
+  // O "load" pode acontecer antes deste módulo rodar; aí esperar por ele deixaria o site sem uso offline.
+  if (document.readyState === "complete") registrar(); else addEventListener("load", registrar);
+}
 
 retomarConta();
 
@@ -64,7 +67,9 @@ const rotas = createBrowserRouter([{
         ] },
         { path: "/conta", lazy: () => import("./telas/Conta.tsx").then((m) => ({ Component: m.Conta })) },
         { path: "/entrar", lazy: () => import("./telas/Entrar.tsx").then((m) => ({ Component: m.Entrar })) },
-        { path: "/privacidade", lazy: () => import("./telas/Entrar.tsx").then((m) => ({ Component: m.Privacidade })) },
+        { path: "/privacidade", lazy: () => import("./telas/Legal.tsx").then((m) => ({ Component: m.Privacidade })) },
+        { path: "/termos", lazy: () => import("./telas/Legal.tsx").then((m) => ({ Component: m.Termos })) },
+        { path: "/aceite", lazy: () => import("./telas/Entrar.tsx").then((m) => ({ Component: m.Aceite })) },
         ...(import.meta.env.DEV ? [
           { path: "/admin", lazy: () => import("./telas/Admin.tsx").then((m) => ({ Component: m.Admin })) },
           { path: "/admin/:id", lazy: () => import("./telas/Admin.tsx").then((m) => ({ Component: m.AdminQuestao })) },

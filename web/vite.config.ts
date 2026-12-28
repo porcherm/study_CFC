@@ -49,7 +49,11 @@ function semInternet(): Plugin {
   };
 }
 
+/** O site montado aqui responde com os cabeçalhos de segurança do publicado, para os testes pegarem um bloqueio. */
+const doSite: { source: string; headers: { key: string; value: string }[] } = JSON.parse(readFileSync(resolve(import.meta.dirname, "../firebase.json"), "utf8")).hosting.headers.find((h: { source: string }) => h.source === "**");
+
 export default defineConfig({
+  preview: { headers: Object.fromEntries(doSite.headers.map((h) => [h.key, h.value])) },
   plugins: [react(), tailwindcss(), recortes(), semInternet(), admin()],
   test: { include: ["src/**/*.test.{ts,tsx}"] },
 });
