@@ -319,9 +319,14 @@ form > .botao { margin-top: var(--espaco-4); }
 }
 }
 @media (max-width: 28rem) {
-  .moldura > .barra.nav {padding-inline:0}
-  .moldura > .barra.nav .item {font-size: clamp(9px,2.78vw,12px)}
-  .moldura > .barra.nav .item svg {width:42px;padding-inline:9px}
+  .moldura > .barra.nav { padding-inline: 0; }
+  .moldura > .barra.nav .item { font-size: clamp(.75rem, 3.5vw, var(--texto-nota)); min-width: 44px; }
+  .moldura > .barra.nav .item svg { width: 42px; padding-inline: 9px; }
+}
+@media (min-width: 64rem) and (max-height: 27rem) {
+  .moldura > .nav { padding-block: var(--espaco-2); gap: 0; overflow-y: auto; }
+  .moldura > .nav .item { flex: 1; min-height: 48px; gap: 0; }
+  .moldura > .nav .item svg { height: 28px; padding-block: 2px; }
 }
 ::highlight(grifo1){background:#9debb7;color:#14233b}
 ::highlight(grifo2){background:#ffb1aa;color:#14233b}

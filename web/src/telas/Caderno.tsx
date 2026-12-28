@@ -317,7 +317,7 @@ export function Component() {
         <input
           type="search"
           aria-label="Buscar no caderno"
-          placeholder="Buscar por texto, tema ou etiqueta"
+          placeholder="Texto, tema ou etiqueta"
           value={v("busca")}
           onChange={(e) => mudar({ busca: e.target.value }, true)}
         />

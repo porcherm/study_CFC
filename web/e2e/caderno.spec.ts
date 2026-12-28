@@ -7,6 +7,27 @@ test.beforeEach(({ page }) =>
     throw e;
   }),
 );
+test("menu e busca cabem em janelas estreitas e baixas", async ({ page }) => {
+  await page.goto("/caderno");
+  const busca = page.getByLabel("Buscar no caderno");
+  await expect(busca).toBeVisible();
+  await page.evaluate(() => document.fonts.ready);
+  const itens = page.getByRole("navigation", { name: "Principal" }).getByRole("link");
+  await expect(itens).toHaveCount(6);
+  for (const [width, height] of [[320, 568], [1024, 320], [1280, 360], [360, 740]]) {
+    await page.setViewportSize({ width, height });
+    await largura(page);
+    for (const item of await itens.all()) await expect(item).toBeInViewport({ ratio: 1 });
+    expect(await itens.first().evaluate((el) => parseFloat(getComputedStyle(el).fontSize))).toBeGreaterThanOrEqual(12);
+    expect(await busca.evaluate((el: HTMLInputElement) => {
+      const estilo = getComputedStyle(el);
+      const ctx = document.createElement("canvas").getContext("2d")!;
+      ctx.font = getComputedStyle(el, "::placeholder").font || estilo.font;
+      return ctx.measureText(el.placeholder).width <= el.clientWidth - parseFloat(estilo.paddingLeft) - parseFloat(estilo.paddingRight);
+    })).toBe(true);
+  }
+});
+
 test("escrita, cartão, revisão, impressão e recuperação", async ({ page: p }) => {
   await p.clock.setFixedTime(new Date("2027-02-01T12:00:00"));
   await p.goto("/caderno");
